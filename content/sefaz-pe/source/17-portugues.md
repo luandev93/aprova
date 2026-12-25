@@ -34,7 +34,7 @@ Uma <span class="pdf-hl">sílaba</span> <span class="pdf-hl">tônica</span> <spa
 
 O acento gráfico e o acento tônico geralmente andam juntos, mas são conceitos diferentes.
 
-Os monossílabos tônicos têm autonomia fonética, são pronunciados com mais intensidade, sem se apoiar em outra palavra: meu, pé, seu, pó, dor.
+Os monossílabos tônicos têm autonomia fonética, são pronunciados com mais intensidade, sem se apoiar em outra palavra: <em>meu, pé, seu, pó, dor</em>.
 
 Os <span class="pdf-hl">monossílabos</span> <span class="pdf-hl">átonos</span> não têm autonomia fonética, pois se apoiam em outra palavra e são <span class="pdf-hl">pronunciados</span> <span class="pdf-hl">com</span> <span class="pdf-hl">menor</span> <span class="pdf-hl">intensidade</span>, como se fossem uma sílaba átona de uma palavra. Geralmente aparecem na forma de palavras vazias de sentido próprio, como artigos, preposições, conjunções, pronomes oblíquos: de, sem, em, a, com, de, em, por.
 
@@ -353,7 +353,7 @@ Então temos duas regras de acentuação dos monossílabos tônicos:
 
 As regras agrupam as palavras por tonicidade e terminação. Ou seja, uma oxítona não poderá ser acentuada pela mesma regra de um monossílabo tônico ou de uma paroxítona. Com esse raciocínio você acerta muitas questões, porque, se olhar duas palavras de tonicidade diferente e a banca disser que são acentuadas pela mesma regra, você já elimina a assertiva.
 
-Por exemplo: As palavras “parabéns” e “lúmen” são acentuadas pela mesma regra?
+Por exemplo: <em>As palavras “parabéns” e “lúmen” são acentuadas pela mesma regra</em>?
 
 Sem saber muito, você já pode marcar “errado”, pois PARABÉNS tem a sílaba tônica na última (oxítona) enquanto LÚMEN tem a tônica na penúltima (paroxítona). Logo, não podem ser acentuadas pela mesma regra.
 
@@ -379,7 +379,7 @@ Acentuam-se as oxítonas terminadas em “A(s), E(s), O(s), Em, Ens”. Questão
 
 #### Paroxítonas
 
-Na segunda linha, por oposição, teremos que <span class="pdf-hl">todas</span> <span class="pdf-hl">as</span> <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">são</span> <span class="pdf-hl">acentuadas</span>, exceto aquelas terminadas em A, E, O, EM, ENS. Ou seja, as outras terminações (l, n, um, om, r, ns, x, i, is, us, ps, ã, ão) são acentuadas. Essa é a regra geral, que engloba as diversas terminações de paroxítonas.
+Na segunda linha, por oposição, teremos que <span class="pdf-hl">todas</span> <span class="pdf-hl">as</span> <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">são</span> <span class="pdf-hl">acentuadas</span>, exceto aquelas terminadas em A, E, O, EM, ENS. Ou seja, as outras terminações (<em>l, n, um, om, r, ns, x, i, is, us, ps, ã, ão</em>) são acentuadas. Essa é a regra geral, que engloba as diversas terminações de paroxítonas.
 
 Portanto, não será acentuada a paroxítona que tiver as terminações de oxítona acentuada (A, E, O, EM, ENS - assim como as palavras MatA, AbadE, CopO, HomEM, HomENS, HifENS...). Além dessa regra geral, é importante saber que há uma OUTRA REGRA específica que despenca em prova: <span class="pdf-hl">Acentuam-se</span> <span class="pdf-hl">as</span> <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">terminadas</span> <span class="pdf-hl">em</span> <span class="pdf-hl">ditongo</span>!
 
@@ -440,11 +440,11 @@ Comentários:
 
 2) Já as paroxítonas terminadas em ditongo oral são acentuadas pela mesma regra específica. Então "história", "lírio", "palácio" e "jóquei" são acentuadas pela mesma regra específica.
 
-2) Item e itens não são acentuados porque são paroxítonas terminadas por <span class="pdf-hl">Em</span> e <span class="pdf-hl">Ens</span>
+2) Item e <em>itens</em> não são acentuados porque são paroxítonas terminadas por <span class="pdf-hl">Em</span> e <span class="pdf-hl">Ens</span>
 
 Hífen é acentuado porque é paroxítono terminado por <span class="pdf-hl">En</span> <span class="pdf-hl">(Veja</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">está</span> <span class="pdf-hl">no</span> <span class="pdf-hl">quadro)</span>
 
-Se estiver no plural, Hifens, sua terminação cai na regra acima (Em, <span class="pdf-hl">Ens</span>), e, portanto, não será acentuado.
+Se estiver no plural, <em>Hifens</em>, sua terminação cai na regra acima (Em, <span class="pdf-hl">Ens</span>), e, portanto, não será acentuado.
 
 #### Proparoxítonas
 
@@ -715,13 +715,13 @@ Comentários:
 
 Vejamos cada trecho:
 
-"... o assunto da inclusão social dessas pessoas no ambiente acadêmico ainda TEM (sem acento diferencial, pois o verbo está no singular) muito o que avançar..."
+"... <em>o assunto da inclusão social dessas pessoas no ambiente acadêmico ainda TEM</em> (sem acento diferencial, pois o verbo está no singular) muito o que avançar..."
 
-"... Andrea Soares Wuo, coordena pesquisas SOBRE a educação inclusiva dos estudantes (preposição que indica "a respeito de").
+"... <em>Andrea Soares Wuo, coordena pesquisas SOBRE a educação inclusiva dos estudantes</em> (preposição que indica "a respeito de").
 
-"... mas SOB a perspectiva das próprias pessoas com deficiência (preposição que indica "influenciado por").
+"... <em>mas SOB a perspectiva das próprias pessoas com deficiência</em> (preposição que indica "influenciado por").
 
-"... todos os estudantes com algum tipo de deficiência, ... TÊM o direito de solicitar assistência (verbo com acento circunflexo diferencial que indica plural).
+"... <em>todos os estudantes com algum tipo de deficiência, ... TÊM o direito de solicitar assistência</em> (verbo com acento circunflexo diferencial que indica plural).
 
 Gabarito letra D.
 
@@ -1918,7 +1918,7 @@ UPAs.
 
 jipe, laser, radar, óvni. É possível também usar uma sigla para formar palavras derivadas: PT (petista), AIDS (aidético) etc.
 
-Quanto às abreviações, temos também algumas regras:
+Quanto às <em>abreviações</em>, temos também algumas regras:
 
 - Escreve-se a primeira sílaba e a primeira letra da segunda sílaba, seguida de ponto
 
@@ -2009,7 +2009,7 @@ Não foi aprovado e ninguém sabe o porquê. (ninguém sabe o motivo)
 
 Está inteiramente adequado o emprego do elemento sublinhado na frase:
 
-Tomou proporções gigantescas o crescimento econômico porque foi marcado o período dos últimos quinhentos anos.
+<em>Tomou proporções gigantescas o crescimento econômico porque foi marcado o período dos últimos quinhentos anos</em>.
 
 Comentários:
 
@@ -2019,7 +2019,7 @@ Tomou proporções gigantescas o crescimento econômico por que foi marcado o pe
 
 últimos quinhentos anos.
 
-Tomou proporções gigantescas o crescimento econômico pelo qual foi marcado o período dos últimos quinhentos anos. Incorreto.
+<em>Tomou proporções gigantescas o crescimento econômico pelo qual foi marcado o período dos últimos quinhentos anos</em>. Incorreto.
 
 (IF-ES / 2019)
 
@@ -2191,7 +2191,7 @@ Comentários:
 
 (PREF. DE GRAMADO / 2019)
 
-Todos nós conhecemos famílias nonagenárias, que parecem indestrutíveis. Mas o que está por _____ de sua longevidade?
+<em>Todos nós conhecemos famílias nonagenárias, que parecem indestrutíveis. Mas o que está por</em> _____ de sua longevidade?
 
 É _______ da sétima e oitava décadas que a genética ______, acrescenta este especialista: "Todas aquelas pessoas que são nonagenárias e centenárias, além de terem tido um estilo de vida adequado, tendem a possuir uma determinada genética".
 
@@ -2325,7 +2325,7 @@ Há um caso limítrofe, considerado “facultativo”, no qual podemos subentend
 
 * Passar sem estudar é difícil, se não (for) impossível.
 
-Obs.: Em questões de ortografia, a banca também gosta de pedir verbos derivados de ter, ver, vir e pôr, que faz conjugação com a base “puse”, conforme veremos na aula de verbo.
+Obs.: Em questões de ortografia, a banca também gosta de pedir verbos <em>derivados de ter, ver, vir e pôr</em>, que faz conjugação com a base “puse”, conforme veremos na aula de verbo.
 
 Fique atento: Eles tiveram>Eles detiveram; Eles puseram>Eles propuseram.
 
@@ -2385,7 +2385,7 @@ e) Não era ouro nem prata, senão bijuteria. Gabarito letra C.
 
 O trema morreu! Foi erradicado pelo novo acordo ortográfico. Apenas permanece em palavras derivadas de nomes próprios estrangeiros, como Müller e Mülleriano.
 
-Acostume-se, então, a ler as palavras: arguir, cinquenta, delinquente, eloquente, ensanguentado, frequente, linguiça, quinquênio, sequestro e tranquilo, assim mesmo, sem trema!
+Acostume-se, então, a ler as palavras: <em>arguir, cinquenta, delinquente, eloquente, ensanguentado, frequente, linguiça, quinquênio, sequestro e tranquilo</em>, assim mesmo, sem trema!
 
 Além das regras que vimos acima, é importante salientar que os verbos terminados em <span class="pdf-hl">–guar</span>, - <span class="pdf-hl">quar</span>, e <span class="pdf-hl">–quir</span> admitem mais de uma pronúncia:
 
@@ -2393,7 +2393,7 @@ Além das regras que vimos acima, é importante salientar que os verbos terminad
 - Delinquir pode ser pronunciado como Delínquo ou Delinquo (sem acento e sem trema!).
 - Antiquar pode ser pronunciado como Antíquo ou Antiquo (sem acento e sem trema!).
 
-> **Novidades da nova ortografia:** o trema morreu! Morreu a maioria dos acentos diferenciais! Morreram os acentos de ditongo aberto em paroxítonas. Também morreu o acento agudo no U tônico do verbo arguir e seu derivado redarguir. Agora devemos escrever: eles arguem, ele argui, sem trema e sem acento, como no verbo usufruir...
+> **Novidades da nova ortografia:** o trema morreu! Morreu a maioria dos acentos diferenciais! Morreram os acentos de ditongo aberto em paroxítonas. <em>Também morreu o acento agudo no U tônico do verbo arguir e seu</em> derivado redarguir. Agora devemos escrever: eles arguem, ele argui, sem trema e sem acento, como no verbo usufruir...
 
 ### QUESTÕES COMENTADAS - REGRAS GERAIS DE ACENTUAÇÃO - FCC
 
@@ -3872,7 +3872,7 @@ Há também o processo inverso, chamado derivação regressiva, em que um substa
 
 Além disso, destaco que substantivos podem surgir por processos de **nominalização** de outras classes. Os verbos têm formas nominais:
 
-Verbo Fazer: gerúndio (fazendo), infinitivo (fazer) e particípio (feito).
+Verbo <em>Fazer</em>: gerúndio (fazendo), infinitivo (fazer) e particípio (feito).
 
 **Ex: Feito** é melhor que perfeito.
 
@@ -3928,7 +3928,7 @@ Em geral, os substantivos simples normalmente têm seu plural formado com mero a
 
 Contudo, também podem ter outras terminações:
 
-Reitores, Males, Xadrezes, Caracteres, Cônsules, Reais, Animais, Faróis, Fuzis, Répteis, Projéteis.
+<em>Reitor</em>es, Males, Xadrezes, Caracteres, Cônsules, Reais, Animais, Faróis, Fuzis, Répteis, Projéteis.
 
 Palavras como “**ônix**” e “**tórax**” <span class="pdf-hl-red">não</span> vão ao plural.
 
@@ -3946,7 +3946,7 @@ Contudo, há palavras que admitem duas e até três formas de plural:
 
 #### Plural dos substantivos compostos
 
-A regra geral é “quem varia varia; quem não varia não varia”. O que isso significa na prática?
+A regra geral é “<em>quem varia varia; quem não varia não varia</em>”. O que isso significa na prática?
 
 Significa que se o termo é formado por classes variáveis, como substantivos, adjetivos, numerais e pronomes (**exceto o verbo**), ambos variam.
 
@@ -3966,7 +3966,7 @@ Essa é a regra geral. Contudo, há exceções quando falamos em plural de nomes
 
 ##### Quando o segundo substantivo especifica o primeiro
 
-Na composição de dois substantivos, se o segundo especificar o primeiro por uma relação de tipo, semelhança ou finalidade, é mais comum que o segundo termo, por ser delimitador, não varie, fique no singular. Contudo, é também correto **<span class="pdf-hl">flexionar</span> <span class="pdf-hl">os</span> <span class="pdf-hl">dois!</span>**
+Na composição de dois substantivos, se o segundo especificar o primeiro por uma relação de <em>tipo, semelhança ou finalidade</em>, é mais comum que o segundo termo, por ser delimitador, não varie, fique no singular. Contudo, é também correto **<span class="pdf-hl">flexionar</span> <span class="pdf-hl">os</span> <span class="pdf-hl">dois!</span>**
 
 Ou seja, nesses casos são <span class="pdf-hl">corretas</span> <span class="pdf-hl">as</span> <span class="pdf-hl">duas</span> <span class="pdf-hl">formas!</span>
 
@@ -4064,11 +4064,11 @@ pazinha = pazes + zinhas => pazezinhas
 
 Em alguns casos, são aceitas como corretas duas formas. É o caso de:
 
-colherzinha OU colherinha
+<em>colherzinha</em> OU colherinha
 
-florzinha OU florinha
+florzinha OU <em>florinha</em>
 
-pastorzinho OU pastorinho
+<em>pastorzinho</em> OU pastorinho
 
 (PREF. FRECHEIRINHA (CE) / PROFESSOR / 2021)
 
@@ -4130,9 +4130,9 @@ Vejamos agora um segundo exemplo
 
 Qual termo dá nome ao objeto? A resposta deverá ser: **Violão**.
 
-Se eu perguntar: “o que quebrou?”, a resposta será O1 meu2 violão3 novo4. Dessa expressão inteira, a palavra central é “violão”, que é especificada por termos acessórios (o, meu, novo). Por isso, “violão” é o núcleo do sujeito.
+Se eu perguntar: “o que quebrou?”, a resposta será O1 meu2 violão3 novo4. Dessa expressão inteira, a palavra central é “violão”, que é especificada por termos acessórios (<em>o, meu, novo</em>). Por isso, “violão” é o núcleo do sujeito.
 
-O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de <span class="pdf-hl">bruxas</span>”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o artigo, o numeral, o adjetivo e o pronome (veremos essas classes adiante).
+O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de <span class="pdf-hl">bruxas</span>”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o <em>artigo, o numeral, o adjetivo e o pronome</em> (veremos essas classes adiante).
 
 Então, já podemos perceber que o “substantivo” é o núcleo dos termos sintáticos sublinhados nos exemplos abaixo:
 
@@ -4150,7 +4150,7 @@ Em 3, o termo “de concreto” qualifica o substantivo “muro” e está “ju
 
 Em 4, o termo “de meus defeitos” complementa o nome “consciência”, porque "quem tem consciência tem consciência de alguma coisa". No caso, consciência “de meus defeitos”. Observe novamente como o núcleo é um substantivo.
 
-Por outro lado, algumas classes de palavras também podem vir classificadas como “substantivas” (função ou **papel de substantivo**), se puderem substituir um nome, ou seja, se puderem vir no lugar de um substantivo, como “núcleo”.
+Por outro lado, algumas classes de palavras também podem vir classificadas como “substantivas” (função ou **papel de substantivo**), se puderem substituir um nome, ou seja, se puderem vir <em>no lugar</em> de um substantivo, como “núcleo”.
 
 Vejamos o exemplo abaixo
 
@@ -4172,7 +4172,7 @@ Ex: homens maus, mulheres simples, céus azuis, casas arruinadas.
 
 O adjetivo pode também ser substantivado:
 
-“Céu azul” => “O azul do céu”.
+“<em>Céu azul</em>” => “O azul do céu”.
 
 É comum também substituir o adjetivo por “locução” ou “oração” adjetiva:
 
@@ -4195,9 +4195,9 @@ Vejamos alguns exemplos de adjetivos pátrios, atenção à formação.
 
 Vou destacar as terminações típicas dos adjetivos que indicam origem.
 
-/ês/: português, inglês, francês, camaronês, norueguês
+/ês/: <em>português, inglês, francês, camaronês, norueguês</em>
 
-/ano/: goiano, americano, africano, angolano, mexicano /ense/: estadunidense, fluminense, amazonense /ão/, /eiro/: afegão, alemão, catalão, brasileiro, mineiro /ol/, /eta/, /ita/: espanhol, mongol, lisboeta, vietnamita /ino/, /eu/: argentino londrino, europeu, judeu /tico/: asiático /enho/: panamenho, costa-riquenho, porto-riquenho <span class="pdf-hl-red">Cuidado:</span> esses adjetivos são grafados com letras minúsculas.
+/ano/: <em>goiano, americano, africano, angolano, mexicano</em> /ense/: estadunidense, fluminense, amazonense /ão/, /eiro/: afegão, alemão, catalão, brasileiro, mineiro /ol/, /eta/, /ita/: espanhol, mongol, lisboeta, vietnamita /ino/, /eu/: argentino londrino, europeu, judeu /tico/: asiático /enho/: panamenho, costa-riquenho, porto-riquenho <span class="pdf-hl-red">Cuidado:</span> esses adjetivos são grafados com letras minúsculas.
 
 Como apresentado na tabela, os adjetivos chamados de <span class="pdf-hl">“uniformes”</span> têm uma só forma para masculino ou feminino e normalmente são os terminados em /a/, /e/, /ar/, /or/, /s/, /z/ ou /m/:
 
@@ -4205,7 +4205,7 @@ Ex: hipócrita, homicida, asteca, agrícola, cosmopolita árabe, breve, doce, co
 
 #### Flexão dos adjetivos compostos
 
-No plural dos adjetivos compostos, como luso-americanos, afro-brasileiras, obras político-sociais, a primeira parte do composto é reduzida e somente o segundo item da composição vai para o plural.
+No plural dos adjetivos compostos, como <em>luso-americanos, afro-brasileiras</em>, obras político-sociais, a primeira parte do composto é reduzida e somente o segundo item da composição vai para o plural.
 
 Essa é a regra para o plural dos adjetivos compostos em geral. Contudo, vejamos algumas exceções que são recorrentes em sua prova:
 
@@ -4213,7 +4213,7 @@ Essa é a regra para o plural dos adjetivos compostos em geral. Contudo, vejamos
 
 Se houver um substantivo na composição do adjetivo composto (adjetivo + substantivo), <span class="pdf-hl-red">nenhuma</span> <span class="pdf-hl-red">das</span> <span class="pdf-hl-red">partes</span> <span class="pdf-hl-red">vai</span> <span class="pdf-hl-red">variar</span>:
 
-Ex: amarelo-ouro => camisa amarelo-ouro; camisas amarelo-ouro
+<em>Ex: amarelo-ouro</em> => camisa amarelo-ouro; camisas amarelo-ouro
 
 verde-oliva => parede verde-oliva; paredes verde-oliva vermelho-sangue => caneta vermelho-sangue; canetas vermelho-sangue
 
@@ -4237,15 +4237,15 @@ turista animado turista japonês
 
 Os adjetivos chamados “de relação” são objetivos e, por isso, <span class="pdf-hl-red">não</span> aceitam variação de grau e <span class="pdf-hl-red">não</span> podem ser deslocados livremente, posicionando-se normalmente após o substantivo.
 
-São derivados de substantivos e estabelecem com o substantivo uma relação de tempo, espaço, matéria, finalidade, propriedade, procedência etc.
+São derivados de substantivos e estabelecem com o substantivo uma relação <em>de tempo, espaço, matéria, finalidade, propriedade, procedência</em> etc.
 
 Tais adjetivos indicam uma categorização “técnica”, “objetiva” e tornam mais preciso o conceito expresso pelo substantivo, restringindo seu significado.
 
 O gramático Celso Cunha dá os seguintes exemplos:
 
-Nota mensal => nota relativa ao mês
+<em>Nota mensal</em> => nota relativa ao mês
 
-Movimento estudantil => movimento feito por estudantes Casa paterna => casa onde habitam os pais Vinho português => vinho proveniente de Portugal
+<em>Movimento estudantil</em> => movimento feito por estudantes Casa paterna => casa onde habitam os pais Vinho português => vinho proveniente de Portugal
 
 Observe que não podemos escrever “português vinho” nem “vinho muito português”. Ser “português” é uma categorização objetiva do vinho, não expressa opinião.
 
@@ -4313,7 +4313,7 @@ Adjunto adnominal (O carro velho quebrou).
 
 ##### Ser um Adjetivo x Ter “valor/papel” adjetivo
 
-Apesar de “adjetivo” ser uma classe própria, outras classes serão chamadas também de “adjetivas” se tiverem o papel que o adjetivo tem, ou seja, se referirem-se a substantivos para especificá-los. Então há diferença entre “ser um adjetivo” (classe) e ter “papel/função” adjetiva.
+Apesar de “adjetivo” ser uma classe própria, outras classes serão chamadas também de “adjetivas” se tiverem o papel que o adjetivo tem, ou seja, se <em>referirem-se a substantivos</em> para especificá-los. Então há diferença entre “ser um adjetivo” (classe) e ter “papel/função” adjetiva.
 
 Observe:
 
@@ -4329,7 +4329,7 @@ Portanto, lembre-se que “papel adjetivo” está diretamente ligado a “adjun
 
 Vejamos outro exemplo:
 
-Seus filhos são bonitos
+<em>Seus filhos são bonitos</em>
 
 Na frase acima, o pronome “seus” é classificado como pronome possessivo “adjetivo”, porque se refere ao substantivo “filhos”, como um adjetivo faria.
 
@@ -4371,7 +4371,7 @@ Ex: **<span class="pdf-hl">Cão</span> bom x Bom <span class="pdf-hl">cão</span
 
 2) Muda o sentido sem mudar as classes.
 
-Ex: **<span class="pdf-hl">Candidato</span> pobre x Pobre <span class="pdf-hl">candidato</span> (Sub. + Adj.) (Adj. + Sub.) Mudança no sentido: "**pobre" é um adjetivo objetivo relativo a recursos financeiros. Na segunda expressão, "pobre" significa coitado, digno de pena.
+Ex: **<span class="pdf-hl">Candidato</span> pobre x Pobre <span class="pdf-hl">candidato</span> (Sub. + Adj.) (Adj. + Sub.) Mudança no sentido: "**pobre" é um adjetivo objetivo relativo a recursos financeiros. Na segunda expressão, "pobre" significa <em>coitado, digno de pena</em>.
 
 Vejam os pares principais que se encaixam nesse segundo caso.
 
@@ -4393,7 +4393,7 @@ O presidente foi um preso político. (substantivo + adjetivo)
 
 O presidente é um político preso. (substantivo + adjetivo)
 
-Um amigo médico me disse que comer não é doença. (substantivo + adjetivo)
+<em>Um amigo médico me disse que comer não é doença</em>. (substantivo + adjetivo)
 
 Um médico amigo não supera um médico competente. (substantivo + adjetivo)
 
@@ -4407,7 +4407,7 @@ Em alguns casos, pode ser difícil detectar quem é o substantivo (Ex: sábio re
 
 Como mencionei, locuções são grupos de palavras que equivalem a uma só.
 
-As <span class="pdf-hl">locuções</span> <span class="pdf-hl">adjetivas</span> são formadas geralmente de preposição+substantivo e substituem um <span class="pdf-hl">adjetivo</span>.
+As <span class="pdf-hl">locuções</span> <span class="pdf-hl">adjetivas</span> são formadas geralmente de preposição+substantivo e <em>substituem um</em> <span class="pdf-hl">adjetivo</span>.
 
 Essas locuções funcionam como um adjetivo, qualificam um substantivo, e desempenham normalmente uma função chamada adjunto adnominal.
 
@@ -4421,7 +4421,7 @@ Ex: Construção **<span class="pdf-hl-red"><em>do muro</em></span>** = * * *<sp
 
 Por que falaremos disso agora?
 
-Porque a Banca do seu concurso explora essa diferença entre adjunto adnominal (equivale a adjetivo) e complemento nominal justamente perguntando ao candidato qual é o termo que exerce ou não papel de adjetivo, ou seja, qual é adjunto adnominal (locução adjetiva) ou complemento nominal, respectivamente.
+Porque a Banca do seu concurso explora essa diferença entre adjunto adnominal (equivale a adjetivo) e complemento nominal justamente perguntando ao candidato <em>qual é o termo que exerce ou não papel de adjetivo</em>, ou seja, qual é adjunto adnominal (locução adjetiva) ou complemento nominal, respectivamente.
 
 Esse assunto será detalhado na aula de Sintaxe. Contudo, vamos logo acabar com sua ansiedade e ver a diferença entre os dois nesse contexto das locuções adjetivas.
 
@@ -4437,63 +4437,63 @@ As expressões preposicionadas acima são morfologicamente classificadas como lo
 
 Alguns exemplos de outras locuções e seus adjetivos correspondentes:
 
-de irmão **fraternal**
+<em>de irmão</em> **fraternal**
 
-de paixão **passional**
+<em>de paixão</em> **passional**
 
-de trás **traseiro**
+<em>de trás</em> **traseiro**
 
-de lago **lacustre**
+<em>de lago</em> **lacustre**
 
-de lebre **leporino**
+<em>de lebre</em> **leporino**
 
-de lobo **lupino**
+<em>de lobo</em> **lupino**
 
-de lua **lunar** ou **selênico**
+<em>de lua</em> **lunar** ou **selênico**
 
-de macaco **simiesco, símio** ou **macacal**
+<em>de macaco</em> **simiesco, símio** ou **macacal**
 
-de madeira **lígneo**
+<em>de madeira</em> **lígneo**
 
-de marfim **ebúrneo** ou **ebóreo**
+<em>de marfim</em> **ebúrneo** ou **ebóreo**
 
-de mestre **magistral**
+<em>de mestre</em> **magistral**
 
-de monge **monacal**
+<em>de monge</em> **monacal**
 
-de neve **níveo** ou **nival**
+<em>de neve</em> **níveo** ou **nival**
 
-de nuca **occipital**
+<em>de nuca</em> **occipital**
 
-de orelha **auricular**
+<em>de orelha</em> **auricular**
 
-de frente **frontal**
+<em>de frente</em> **frontal**
 
-de ouro **áureo**
+<em>de ouro</em> **áureo**
 
-de ovelha **ovino**
+<em>de ovelha</em> **ovino**
 
-de porco **suíno** ou **porcino**
+<em>de porco</em> **suíno** ou **porcino**
 
-de prata **argênteo** ou **argírico**
+<em>de prata</em> **argênteo** ou **argírico**
 
-de serpente **viperino**
+<em>de serpente</em> **viperino**
 
-de sonho **onírico**
+<em>de sonho</em> **onírico**
 
-de terra **telúrico, terrestre** ou **terreno**
+<em>de terra</em> **telúrico, terrestre** ou **terreno**
 
 de velho **senil**
 
-de vento **eólico**
+<em>de vento</em> **eólico**
 
-de vidro **vítreo** ou **hialino**
+<em>de vidro</em> **vítreo** ou **hialino**
 
-de leão **leonino**
+<em>de leão</em> **leonino**
 
 de aluno **discente**
 
-de visão **óptico**
+<em>de visão</em> **óptico**
 
 <span class="pdf-hl-red">Cuidado</span>: nem sempre teremos ou saberemos um adjetivo perfeito para substituir a expressão nominal. Por isso, atente-se à **relação ativa** ou de posse entre o termo preposicionado e o substantivo a que se refere.
 
@@ -4519,7 +4519,7 @@ Essa distinção separa o Complemento Nominal (passivo/completa sentido) do **Ad
 
 #### Grau dos adjetivos
 
-Basicamente, qualidades podem ser comparadas e intensificadas pela via da flexão de grau comparativo (mais belo, menos belo ou tão belo quanto) e superlativo (muito belo, tão belo, belíssimo).
+Basicamente, qualidades podem ser comparadas e intensificadas pela via da flexão de grau comparativo (<em>mais belo, menos belo ou tão belo quanto</em>) e superlativo (muito belo, tão belo, belíssimo).
 
 Vejamos a divisão que cai em prova:
 
@@ -4531,7 +4531,7 @@ Ex: Sou **mais/menos** ágil (do) que você => **grau comparativo de superiorida
 
 Perceba que o elemento **"do"** é facultativo nas estruturas comparativas.
 
-Algumas palavras têm sua forma comparativa terminada em /or/. No latim, essa terminação significava “mais”, por essa razão o “mais” <span class="pdf-hl-red">não</span> aparece nessas formas: “melhor”, “pior”, “maior”, “menor”, “superior”. Por suprimir essa palavra, a gramática o chama de comparativo sintético.
+Algumas palavras têm sua forma comparativa terminada em /or/. No latim, essa terminação significava “mais”, por essa razão o “mais” <span class="pdf-hl-red">não</span> aparece nessas formas: “melhor”, “pior”, “maior”, “menor”, “superior”. Por suprimir essa palavra, a gramática o chama de <em>comparativo sintético</em>.
 
 Temos que conhecer também o **grau superlativo**, que expressa uma qualidade em grau muito elevado.
 
@@ -4561,7 +4561,7 @@ bom => ótimo;
 
 magro => mac**érrimo**.
 
-Assim, quando as Bancas falam em **variação do adjetivo em grau**, querem dizer que o adjetivo está sofrendo algum processo de intensificação, ou seja, terá seu sentido intensificado, por um advérbio (tão bonito), por um sufixo (caríssimo) ou por um substantivo (enxaqueca monstro), por exemplo.
+Assim, quando as Bancas falam em **variação do adjetivo em grau**, querem dizer que o adjetivo está sofrendo algum <em>processo de intensificação</em>, ou seja, terá seu sentido intensificado, por um advérbio (tão bonito), por um sufixo (caríssimo) ou por um substantivo (enxaqueca monstro), por exemplo.
 
 Há outros “**<span class="pdf-hl">recursos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">superlativação</span>**”, formas estilísticas que também conferem a ideia de uma qualidade em alto grau.
 
@@ -5061,7 +5061,7 @@ O numeral é mais um termo variável que se refere ao substantivo, indicando qua
 
 Como sabemos, ter “papel adjetivo é referir-se a substantivo”. Então, podemos ter numerais <span class="pdf-hl">substantivos</span> e adjetivos.
 
-Ex: **Duas** meninas chegaram [numeral adjetivo, pois acompanha um substantivo], eu conheço as <span class="pdf-hl">duas</span> [<span class="pdf-hl">numeral</span> <span class="pdf-hl">substantivo</span>, pois substitui o substantivo "meninas"].
+Ex: **Duas** <em>meninas chegaram</em> [numeral adjetivo, pois acompanha um substantivo], eu conheço as <span class="pdf-hl">duas</span> [<span class="pdf-hl">numeral</span> <span class="pdf-hl">substantivo</span>, pois substitui o substantivo "meninas"].
 
 Os numerais são classificados em:
 
@@ -5095,7 +5095,7 @@ Na opção a o erro de concordância é visível
 
 "a" => primeira letra, numeral ordinal
 
-Flexionam-se em <span class="pdf-hl">gênero</span> os numerais cardinais <span class="pdf-hl">um</span>, <span class="pdf-hl">dois</span> e as **<span class="pdf-hl">centenas</span>** a partir de duzentos (um, um<span class="pdf-hl">a</span>, dois, du<span class="pdf-hl">as</span>, duzent<span class="pdf-hl">os</span>, duzent<span class="pdf-hl">as</span>, trezent<span class="pdf-hl">os</span>, trezent<span class="pdf-hl">as</span>...).
+Flexionam-se em <span class="pdf-hl">gênero</span> os numerais cardinais <span class="pdf-hl">um</span>, <span class="pdf-hl">dois</span> e as **<span class="pdf-hl">centenas</span>** a partir de duzentos (<em>um, um</em><span class="pdf-hl">a</span>, dois, du<span class="pdf-hl">as</span>, duzent<span class="pdf-hl">os</span>, duzent<span class="pdf-hl">as</span>, trezent<span class="pdf-hl">os</span>, trezent<span class="pdf-hl">as</span>...).
 
 Por fim, acrescento que “<span class="pdf-hl">ambos</span>” e “<span class="pdf-hl">zero</span>” são considerados <span class="pdf-hl">numerais</span>.
 
@@ -9331,7 +9331,7 @@ Ex: Perguntei o que era aquilo. Indaguei quem era ele.
 
 Não sei qual sua idade. Desconheço quantos anos você tem.
 
-Observe a frase “O que é que ele fez”. Nesse caso apenas o primeiro “que” é pronome interrogativo. Os termos sublinhados são expletivos, com finalidade de realce.
+Observe a frase “O que <em>é que ele fez</em>”. Nesse caso apenas o primeiro “que” é pronome interrogativo. Os termos sublinhados são expletivos, com finalidade de realce.
 
 #### Pronomes Indefinidos
 
@@ -9357,11 +9357,11 @@ Quando vierem depois do substantivo, certo e bastante e serão **adjetivos.**
 
 Veja a diferença
 
-Ex: Quero certo modelo de carro x Quero o modelo certo de carro
+Ex: Quero certo <em>modelo de carro</em> x Quero o modelo certo de carro
 
 (determinado) (adequado)
 
-Tenho bastante dinheiro X Tenho dinheiro bastante
+Tenho bastante <em>dinheiro X Tenho dinheiro</em> bastante
 
 (muito) (suficiente)
 
@@ -9379,13 +9379,13 @@ Tenho bastante talento. Já temos bastantes aliados (modifica substantivo => pro
 
 X
 
-Já temos aliados **bastantes (modifica substantivo => adjetivo. Tem sentido de “suficientes”).**
+<em>Já temos aliados</em> **bastantes (modifica substantivo => adjetivo. Tem sentido de “suficientes”).**
 
 X
 
-Sou bastante talentoso (modifica adjetivo => advérbio)
+Sou bastante <em>talentoso</em> (modifica adjetivo => advérbio)
 
-Estudei **bastante (modifica verbo => advérbio)**
+<em>Estudei</em> **bastante (modifica verbo => advérbio)**
 
 (DPE-RS / 2022)
 
@@ -9441,7 +9441,7 @@ Ex: Apertou-lhe a mão (= sua mão);
 
 Beijou-me a testa (= minha testa);
 
-Penteou-lhes os cabelos (= cabelos **delas).**
+Penteou-lhes <em>os cabelos</em> (= cabelos **delas).**
 
 Observe que o pronome oblíquo está preso ao verbo pelo hífen, mas sua **relação sintática** é com o substantivo objeto da posse ("mão", "testa", "cabelos"). Trata-se de um adjunto adnominal.
 
@@ -9549,7 +9549,7 @@ Ex: Aquele intercâmbio que faremos em 10 anos será caríssimo.
 
 **Espaço:**
 
-- este(s), esta (s), isto: apontam para referente **perto do falante**
+- este(s), esta (s), isto: <em>apontam para referente</em> **perto do falante**
 
 Ex: Este violão aqui na minha mão é de madeira maçiça.
 
@@ -9571,19 +9571,19 @@ Quando apontam para o <span class="pdf-hl">espaço</span>, o referente está for
 
 **Texto:**
 
-- este(s), esta (s), isto: apontam ao que **será mencionado** (anuncia)
+- este(s), esta (s), isto: <em>apontam ao que</em> **será mencionado** (anuncia)
 
 Ex: Esta é sua nova senha: ynot.xp$%; memorize-a.
 
 Ex: Isto era importante para ela: dinheiro, sucesso, prestígio.
 
-- esse(s), essa (s), isso: apontam para o que já foi mencionado
+- esse(s), essa (s), isso: <em>apontam para o que</em> já foi mencionado
 
 Ex: João passou em primeiro lugar, <span class="pdf-hl">esse</span> cara é bom.
 
 Ex: **Dinheiro, sucesso, prestígio**, <span class="pdf-hl">isso</span> tudo é sim importante (resumitivo).
 
-- aquele(s), aquela (s), aquilo: apontam para o **antecedente mais distante**, enquanto este aponta para o
+- aquele(s), aquela (s), aquilo: apontam para o **antecedente mais distante**, enquanto este <em>aponta para o</em>
 
 <span class="pdf-hl">mais</span> <span class="pdf-hl">próximo:</span>
 
@@ -9721,7 +9721,7 @@ Vamos aos pontos mais importantes, que você deve saber para sua prova:
 
 <span class="pdf-hl">1-</span> Os pronomes relativos introduzem **<span class="pdf-hl">orações</span> <span class="pdf-hl">subordinadas</span> <span class="pdf-hl">adjetivas</span>**, que levam esse nome por terem a função de um adjetivo e, muitas vezes, podem ser substituídas diretamente por um adjetivo equivalente:
 
-Ex: O menino <span class="pdf-hl">estudioso</span> passa = O menino <span class="pdf-hl">que</span> <span class="pdf-hl">estuda</span> <span class="pdf-hl">muito</span> passa.
+Ex: O menino <span class="pdf-hl"><em>estudioso</em></span> passa = O menino <span class="pdf-hl">que</span> <span class="pdf-hl">estuda</span> <span class="pdf-hl">muito</span> passa.
 
 Eu quero um carro potente = Eu quero um carro que seja potente.
 
@@ -9813,7 +9813,7 @@ Ex: A pessoa de <span class="pdf-hl">quem</span> falei chegou. (substituição p
 
 A pessoa por <span class="pdf-hl">quem</span> intervim não mostrou gratidão.
 
-Em sentenças interrogativas, “<span class="pdf-hl">quem</span>” é <span class="pdf-hl">pronome</span> <span class="pdf-hl">interrogativo</span>: <span class="pdf-hl">Quem</span> gosta de acordar cedo?
+Em sentenças interrogativas, “<span class="pdf-hl">quem</span>” é <span class="pdf-hl">pronome</span> <span class="pdf-hl">interrogativo</span>: <span class="pdf-hl">Quem</span> <em>gosta de acordar cedo</em>?
 
 Segundo Bechara, os pronomes relativos <span class="pdf-hl">quem</span> e <span class="pdf-hl">onde</span> podem aparecer com emprego **<span class="pdf-hl">absoluto</span>**, sem referência a antecedentes, ou seja, sem “retomar ninguém”:
 
@@ -9830,7 +9830,7 @@ Segundo Bechara, os pronomes relativos <span class="pdf-hl">quem</span> e <span 
 
 lembrar: nada de **<span class="pdf-hl-red">cujo</span> <span class="pdf-hl-red">o,</span> <span class="pdf-hl-red">cuja</span> <span class="pdf-hl-red">a,</span> <span class="pdf-hl-red">cujo</span> <span class="pdf-hl-red">os,</span> <span class="pdf-hl-red">cuja</span> <span class="pdf-hl-red">as</span>**...)
 
-- Não pode ser diretamente substituído por outro pronome relativo.
+- Não pode ser <em>diretamente substituído</em> por outro pronome relativo.
 
 Para achar o referente, pergunte ao termo seguinte: **“de quem?”.**
 
@@ -9840,7 +9840,7 @@ Vi o rapaz a <span class="pdf-hl">cujas</span> pernas você se referiu. (pernas 
 
 (DPE-RO / 2022)
 
-Com a derrota de Hitler em 1945 e, portanto, o fim da Segunda Guerra Mundial, da qual o Brasil participou contra as ditaduras nazifascistas — devido à entrada dos Estados Unidos da América no conflito, liderando e coordenando os esforços de guerra dos países do Eixo dos Aliados —, o mundo foi tomado pelas ideias democráticas, e o regime autoritário do Estado Novo (iniciado em 1937) já não se podia manter.
+Com a derrota de Hitler em 1945 e, portanto, o fim da Segunda Guerra Mundial, da qual o Brasil participou contra as ditaduras nazifascistas — devido à entrada dos Estados Unidos da América no conflito, <em>liderando e coordenando os esforços de guerra dos países do Eixo dos Aliados —, o mundo foi tomado pelas</em> ideias democráticas, e o regime autoritário do Estado Novo (iniciado em 1937) já não se podia manter.
 
 A correção gramatical e os sentidos do texto CG2A1-I seriam preservados com a substituição de “da qual”
 
@@ -9852,7 +9852,7 @@ O pronome “cujo” e suas variações não admitem substituição direta por n
 
 (TJ-PA / 2020 - Adaptado)
 
-Observa-se que a solidez dos lugares ocupados por cada uma das pessoas, nos moldes da família nuclear, não se adéqua à realidade social do momento, em que as relações são caracterizadas por sua dinamicidade e pluralidade. De acordo com o médico e psicanalista Jurandir Freire Costa, “família nem é mais um modo de transmissão do patrimônio material; nem de perpetuação de nomes de linhagens; nem da tradição moral ou religiosa; tampouco é a instituição que garante a estabilidade do lugar em que são educadas as crianças”.
+Observa-se que a solidez dos lugares ocupados por cada uma das pessoas, nos moldes da família nuclear, não se adéqua à realidade social do momento, em que as relações são caracterizadas por sua dinamicidade <em>e pluralidade. De acordo com o médico e psicanalista Jurandir Freire Costa, “família nem é mais um modo de</em> transmissão do patrimônio material; nem de perpetuação de nomes de linhagens; nem da tradição moral ou religiosa; tampouco é a instituição que garante a estabilidade do lugar em que são educadas as crianças”.
 
 Seria mantida a correção gramatical do texto CG1A1-I se o segmento “em que”, nas linhas 2 e 5, fosse substituído, respectivamente, por no qual e onde.
 
@@ -9860,9 +9860,9 @@ Comentários:
 
 Retomando os trechos, temos que:
 
-Observa-se que a solidez dos lugares ocupados por cada uma das pessoas, nos moldes da família nuclear, não se adéqua à realidade social do momento, em que/no qual <span class="pdf-hl">(retoma</span> <span class="pdf-hl">“momento”)</span> as relações são caracterizadas por sua dinamicidade e pluralidade.
+Observa-se que a solidez dos lugares ocupados por cada uma das pessoas, nos moldes da família nuclear, <em>não se adéqua à realidade social do momento, em que/no qual</em> <span class="pdf-hl">(retoma</span> <span class="pdf-hl">“momento”)</span> as relações são caracterizadas por sua dinamicidade e pluralidade.
 
-tampouco e a instituição que garante a estabilidade do lugar em que/onde <span class="pdf-hl">(retoma</span> <span class="pdf-hl">lugar</span> <span class="pdf-hl">físico)</span> são educadas as crianças.
+<em>tampouco e a instituição que garante a estabilidade do lugar em que/onde</em> <span class="pdf-hl">(retoma</span> <span class="pdf-hl">lugar</span> <span class="pdf-hl">físico)</span> são educadas as crianças.
 
 Portanto, as substituições por "no qual" e "onde" são possíveis. Questão correta.
 
@@ -9989,7 +9989,7 @@ O macete é pensar na concordância com o pronome **“Você”**.
 
 Vejamos o exemplo do próprio Manual de Redação da Presidência:
 
-Vossa <span class="pdf-hl">senhoria</span> nomeará <span class="pdf-hl">seu</span> substituto.
+Vossa <span class="pdf-hl">senhoria</span> <em>nomeará</em> <span class="pdf-hl">seu</span> substituto.
 
 (E não Vosso ou Vossa. Concordância com senhoria, o núcleo da expressão.)
 
@@ -10136,7 +10136,7 @@ Normalmente, o que mais temos dificuldade é em relação à classificação dos
 
 Em se tratando de Colocação pronominal, tenha em mente que a maioria das Gramáticas traz como parte do estudo da Sintaxe, mas, por uma questão didática, traremos nesta aula junto dos Pronomes.
 
-Tenha em mente que Colocação Pronominal e refere-se diretamente à posição dos pronomes oblíquos na oração. Para já aquecer, são pronomes pessoais oblíquos átonos: me, te, se, o, a, lhe, nos, vos, os, as, lhes
+Tenha em mente que Colocação Pronominal e refere-se diretamente à posição dos pronomes oblíquos na oração. Para já aquecer, são pronomes pessoais oblíquos átonos: <em>me, te, se, o, a, lhe, nos, vos, os, as, lhes</em>
 
 Nas provas de concurso, esses dois assuntos são bastante abordados pelas Bancas, por isso muito carinho e atenção a esta aula!
 
@@ -12643,9 +12643,9 @@ O modo indica a atitude da pessoa que fala em relação ao fato que enuncia. Há
 
 As categorias de número e pessoa indicam qual pessoa do discurso está relacionada ao verbo e se está no singular ou no <span class="pdf-hl">plural</span>:
 
-Primeira pessoa: a pessoa que fala (eu, nós)
+<em>Primeira pessoa</em>: a pessoa que fala (eu, nós)
 
-Segunda pessoa: a pessoa com quem se fala (tu, vós)
+<em>Segunda pessoa</em>: a pessoa com quem se fala (tu, vós)
 
 Terceira pessoa: a pessoa de quem se fala (**ele (a)**/**eles (as)**)
 
@@ -12683,7 +12683,7 @@ Então, se você souber conjugar um verbo de 1ª conjugação, poderá aplicar e
 
 Tomemos como exemplo o verbo LEVANT<span class="pdf-hl">A</span>R, de <span class="pdf-hl">1ª</span> conjugação. Vamos conjugá-lo em três tempos: **presente, pretérito perfeito** e **futuro,** respectivamente.
 
-LEVANT<span class="pdf-hl">AR</span> Modo indicativo **PRESENTE PRETÉRITO PERFEITO FUTURO** EU levant<span class="pdf-hl">o</span> EU levant<span class="pdf-hl">ei</span> EU levant<span class="pdf-hl">arei</span> TU levant<span class="pdf-hl">as</span> TU levant<span class="pdf-hl">aste</span> TU levant<span class="pdf-hl">arás</span> ELE levan<span class="pdf-hl">ta</span> ELE levant<span class="pdf-hl">ou</span> ELE levant<span class="pdf-hl">ará</span> NÓS levant<span class="pdf-hl">amos</span> NÓS levant<span class="pdf-hl">amos</span> NÓS levantar<span class="pdf-hl">emos</span> VÓS levant<span class="pdf-hl">ais</span> VÓS levant<span class="pdf-hl">astes</span> VÓS levant<span class="pdf-hl">areis</span> ELES levant<span class="pdf-hl">am</span> ELES levant<span class="pdf-hl">aram</span> ELES levant<span class="pdf-hl">arão</span>
+LEVANT<span class="pdf-hl">AR</span> Modo indicativo **PRESENTE PRETÉRITO PERFEITO FUTURO** EU levant<span class="pdf-hl">o</span> EU levant<span class="pdf-hl">ei</span> EU levant<span class="pdf-hl">arei</span> TU levant<span class="pdf-hl">as</span> TU levant<span class="pdf-hl">aste</span> TU levant<span class="pdf-hl">arás</span> ELE levan<span class="pdf-hl">ta</span> ELE levant<span class="pdf-hl">ou</span> ELE levant<span class="pdf-hl">ará</span> NÓS levant<span class="pdf-hl">amos</span> NÓS levant<span class="pdf-hl">amos</span> <em>NÓS levanta</em>r<span class="pdf-hl">emos</span> VÓS levant<span class="pdf-hl">ais</span> VÓS levant<span class="pdf-hl">astes</span> VÓS levant<span class="pdf-hl">areis</span> ELES levant<span class="pdf-hl">am</span> ELES levant<span class="pdf-hl">aram</span> ELES levant<span class="pdf-hl">arão</span>
 
 Agora, observem que se tomarmos outro verbo de mesma conjugação, nos mesmos tempo e modo, as terminações <span class="pdf-hl">seguirão</span> <span class="pdf-hl">o</span> <span class="pdf-hl">mesmo</span> <span class="pdf-hl">padrão.</span>
 
@@ -13364,7 +13364,7 @@ Suas terminações são <span class="pdf-hl">A/E</span>. Para reconhecer esse te
 
 **“Maria quer <span class="pdf-hl">que</span> <span class="pdf-hl">eu______”,</span>**
 
-Aí você terá um verbo no presente do subjuntivo: que eu faça, que eu fale, que eu caia, que eu suba, que eu beba...
+Aí você terá um verbo no presente do subjuntivo: <em>que eu faç</em>a, que eu fale, que eu caia, que eu suba, que eu beba...
 
 - **Indica possibilidade no presente ou no futuro.** Ex.:
 
@@ -13728,15 +13728,15 @@ O infinitivo é uma forma neutra, que dá nome ao verbo. O infinitivo pode ser p
 
 Veja o infinitivo pessoal do verbo “estudar”, em todas as pessoas:
 
-por estudar eu
+<em>por estudar eu</em>
 
-por estudares tu
+<em>por estudares tu</em>
 
-por estudar ele
+<em>por estudar ele</em>
 
-por estudarmos nós
+<em>por estudarmos nós</em>
 
-por estudardes vós
+<em>por estudardes vós</em>
 
 por estudarem eles
 
@@ -14006,7 +14006,7 @@ No caso 3, o verbo “fazer” também é impessoal e também não se flexiona.
 
 1) Verbos indicativos de “ação/voz/estado de animais”: **Latir, Ladrar, Galopar, Trotar, Zurrar...**
 
-2) Verbos que normalmente trazem uma oração como sujeito. Ex.:
+2) Verbos que normalmente trazem uma <em>oração como sujeito</em>. Ex.:
 
 Convém **acordar mais cedo**.
 
@@ -14585,7 +14585,7 @@ Se conjugam como <span class="pdf-hl">Pôr</span>
 
 Esses são os formatos que caem mais em prova, conjugações com base **<span class="pdf-hl">–puse+desinências</span> <span class="pdf-hl">modo-temporais.</span>**
 
-Só mais um detalhe: saliento que o verbo pôr é acentuado, para se diferenciar de "por" preposição. Seus derivados não são acentuados (compor, propor), pois serão oxítonas terminadas em R e só as oxítonas terminadas em **<span class="pdf-hl">a(s),</span> <span class="pdf-hl">e(s),</span> <span class="pdf-hl">o(s),</span> <span class="pdf-hl">em,</span> <span class="pdf-hl">ens</span>** são acentuadas.
+Só mais um detalhe: saliento que o verbo pôr é acentuado, para se diferenciar de "por" preposição. Seus derivados não são acentuados (<em>compor, propor</em>), pois serão oxítonas terminadas em R e só as oxítonas terminadas em **<span class="pdf-hl">a(s),</span> <span class="pdf-hl">e(s),</span> <span class="pdf-hl">o(s),</span> <span class="pdf-hl">em,</span> <span class="pdf-hl">ens</span>** são acentuadas.
 
 (SUPERIOR TRIBUNAL DE JUSTIÇA / 2018)
 
@@ -14601,9 +14601,9 @@ No presente do subjuntivo, a forma do verbo ‘diferir’ vai ser “difirA” (
 
 Vamos relembrar um verbo parcialmente regular.
 
-Requerer não é derivado de “querer”, ele segue, de modo geral, as terminações do verbo “beber”. Porém tem um detalhe: ele recebe um “i” na primeira pessoa do presente do indicativo (requeIro) e também no presente do subjuntivo, que deriva do indicativo (que eu requeIra; que tu requeIras; que ele requeIra...)
+Requerer não é derivado de “querer”, ele segue, de modo geral, as terminações do verbo “beber”. Porém tem um detalhe: ele recebe um “i” na primeira pessoa do presente do indicativo (requeIro) e também no presente do subjuntivo, que deriva do indicativo (que eu requeIra; que tu requeI<em>ras; que ele reque</em>Ira...)
 
-Os verbos requerer, dizer, fazer e trazer, na 2.a pessoa do singular, apresentam no imperativo afirmativo duas formas: <span class="pdf-hl">dize</span> ou **<span class="pdf-hl">diz,</span> <span class="pdf-hl">faze</span>** ou **<span class="pdf-hl">faz,</span> <span class="pdf-hl">traze</span>** ou **<span class="pdf-hl">traz,</span> <span class="pdf-hl">requere</span>** ou <span class="pdf-hl">requer</span>. Vale muito a pena memorizar a sua conjugação.
+Os verbos requerer, dizer, <em>fazer e trazer</em>, na 2.a pessoa do singular, apresentam no imperativo afirmativo duas formas: <span class="pdf-hl">dize</span> ou **<span class="pdf-hl">diz,</span> <span class="pdf-hl">faze</span>** ou **<span class="pdf-hl">faz,</span> <span class="pdf-hl">traze</span>** ou **<span class="pdf-hl">traz,</span> <span class="pdf-hl">requere</span>** ou <span class="pdf-hl">requer</span>. Vale muito a pena memorizar a sua conjugação.
 
 **CAI DEMAIS!!!** Além do presente do indicativo e do subjuntivo, atenção às diferenças nas conjugações do pretérito perfeito do indicativo e do imperfeito do subjuntivo.
 
@@ -14621,7 +14621,7 @@ QUERER
 
 <span class="pdf-hl">Futuro</span> <span class="pdf-hl">do</span> <span class="pdf-hl">pretérito</span> <span class="pdf-hl">do</span> <span class="pdf-hl">indicativo:</span> quereria, quererias, quereria, quereríamos, quereríeis, quereriam.
 
-<span class="pdf-hl">Presente</span> <span class="pdf-hl">do</span> <span class="pdf-hl">subjuntivo</span>: que<span class="pdf-hl">i</span>ra, que<span class="pdf-hl">i</span>ras, que<span class="pdf-hl">i</span>ra, que<span class="pdf-hl">i</span>ramos, que<span class="pdf-hl">i</span>rais, que<span class="pdf-hl">i</span>ram. (OBSERVEM A MUDANÇA NO RADICAL)
+<span class="pdf-hl">Presente</span> <span class="pdf-hl">do</span> <span class="pdf-hl">subjuntivo</span>: que<span class="pdf-hl">i</span>ra, que<span class="pdf-hl">i</span>ras, que<span class="pdf-hl">i</span>ra, que<span class="pdf-hl">i</span>ramos, que<span class="pdf-hl">i</span><em>rais, que</em><span class="pdf-hl">i</span>ram. (OBSERVEM A MUDANÇA NO RADICAL)
 
 <span class="pdf-hl">Pretérito</span> <span class="pdf-hl">imperfeito</span> <span class="pdf-hl">do</span> <span class="pdf-hl">subjuntivo:</span> quisesse, quisesses, quisesse, quiséssemos, quisésseis, quisessem. (OBSERVEM QUE SE GRAFAM COM “S”, NÃO “Z”. )
 
@@ -14723,7 +14723,7 @@ e) A forma correta, no futuro do subjuntivo, é “quiser". Quando algum consumi
 
 Gabarito letra C.
 
-Essas conjugações vão aparecer em geral quando o verbo vier conjugado no subjuntivo, em função de conjunções: se/que/quando/caso/embora/ainda que... Grave essas “bases”, pois nelas estarão as questões.
+Essas conjugações vão aparecer em geral quando o verbo vier conjugado no subjuntivo, em função de conjunções: <em>se/que/quando/caso/embora/ainda</em> que... Grave essas “bases”, pois nelas estarão as questões.
 
 **<span class="pdf-hl">Ter-</span> TIVE+DESINÊNCIA:** Se tivesse, quando tiver...
 
@@ -14867,7 +14867,7 @@ Há certa controvérsia entre esses verbos, pois alguns gramáticos e dicionári
 
 #### Verbo Precaver e Reaver
 
-No presente do indicativo, só se conjuga com **nós <span class="pdf-hl">(precavemos/reavemos)</span>** e **vós <span class="pdf-hl">(precaveis/reaveis).</span>** Como o presente do indicativo é a base do presente do subjuntivo, esse verbo não é conjugado neste tempo. Sabendo disso, basta conjugar o verbo precaver seguindo a segunda conjugação, como Beber.
+No presente do indicativo, só se conjuga com **nós <span class="pdf-hl">(precavemos/reavemos)</span>** e **vós <span class="pdf-hl">(precaveis/reaveis).</span>** Como o presente do indicativo é a base do presente do subjuntivo, esse verbo não é conjugado neste tempo. Sabendo disso, basta conjugar o verbo <em>precaver</em> seguindo a segunda conjugação, como Beber.
 
 No Imperativo, temos: **precavei, reavei.**
 
@@ -14877,7 +14877,7 @@ Para você não ter que estudar a conjugação dele inteira, siga essa dica: o v
 
 Obs.: Nessa mesma linha estão os verbos “falir” e “adequar”, que também só possuem as pessoas ‘nós’ e ‘vós’ no presente do indicativo.
 
-Cuidado: Apesar de “estranhos”, estes verbos **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">são</span> <span class="pdf-hl-red">considerados</span> <span class="pdf-hl-red">defectivos:</span>** **<span class="pdf-hl-red">caber,</span> <span class="pdf-hl-red">valer,</span> <span class="pdf-hl-red">redimir,</span> <span class="pdf-hl-red">polir,</span> <span class="pdf-hl-red">sortir,</span> <span class="pdf-hl-red">rir,</span> <span class="pdf-hl-red">escapulir,</span> <span class="pdf-hl-red">entupir,</span> <span class="pdf-hl-red">sacudir.</span>**
+<em>Cuidado: Apesar de “estranhos”, estes verbos</em> **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">são</span> <span class="pdf-hl-red">considerados</span> <span class="pdf-hl-red">defectivos:</span>** **<span class="pdf-hl-red">caber,</span> <span class="pdf-hl-red">valer,</span> <span class="pdf-hl-red">redimir,</span> <span class="pdf-hl-red">polir,</span> <span class="pdf-hl-red">sortir,</span> <span class="pdf-hl-red">rir,</span> <span class="pdf-hl-red">escapulir,</span> <span class="pdf-hl-red">entupir,</span> <span class="pdf-hl-red">sacudir.</span>**
 
 ### VERBO VICÁRIO
 
@@ -15933,11 +15933,11 @@ Em você sem dúvida faz o que quer de sua mulher, o verbo destacado está empre
 
 Já vimos ao longo da aula a semântica dos tempos e modos verbais. Agora, esse conhecimento vai nos ajudar a observar a correlação entre eles num período.
 
-Essa parte é muito intuitiva, pois diversas combinações são aceitas, com uma ligeira mudança de sentido. De modo geral, verbos do mesmo tempo e modo podem se relacionar: Sei que **<span class="pdf-hl">quero</span>** passar. **<span class="pdf-hl">Sabia</span>** que **<span class="pdf-hl">queria</span>** passar. **<span class="pdf-hl">Saberei</span>** se **<span class="pdf-hl">conseguirei</span>** passar. **<span class="pdf-hl">Jurava</span>** que você <span class="pdf-hl">era</span> maluco.
+Essa parte é muito intuitiva, pois diversas combinações são aceitas, com uma ligeira mudança de sentido. De modo geral, verbos do mesmo tempo e modo podem se relacionar: Sei que **<span class="pdf-hl">quero</span>** passar. **<span class="pdf-hl">Sabia</span>** que **<span class="pdf-hl">queria</span>** passar. **<span class="pdf-hl">Saberei</span>** se **<span class="pdf-hl">conseguirei</span>** passar. **<span class="pdf-hl">Jurava</span>** que você <span class="pdf-hl">era</span> <em>maluco</em>.
 
 Como regra geral, também temos que, se o verbo da oração principal estiver em algum tempo pretérito do indicativo, o verbo da subordinada substantiva (introduzida pela conjunção integrante QUE e substituível por ISSO) pode estar em qualquer tempo verbal do indicativo: Disse/dizia/dissera que o homem roubava/roubara/roubará/roubaria.
 
-Há muitas combinações possíveis, vamos ver combinações mais “clássicas”, sem esquecer que a coerência entre os tempos é fundamental e está por trás de todas elas: Se eu pudesse (hipótese), teria um cão (hipótese). Cantei (ação acabada) porque eu quis (ação acabada). Leio (hábito) porque estudo (hábito) lá.
+Há muitas combinações possíveis, vamos ver combinações mais “clássicas”, sem esquecer que a coerência entre os tempos é fundamental e está por trás de todas elas: <em>Se eu pudesse (hipótese), teria um cão (hipótese). Cantei (ação acabada) porque eu quis (ação acabada). Leio (hábito) porque estudo (hábito) lá</em>.
 
 Antes de mais nada, se esse fosse seu último minuto para estudar para a prova, eu pediria que gravasse essas “correlações essenciais”:
 
@@ -16476,7 +16476,7 @@ Ainda que haja um “OD” em “tive um cachorro”, o verbo “ter” não vai
 
 **<span class="pdf-hl">OBS:</span> <span class="pdf-hl">O</span> <span class="pdf-hl">agente</span> <span class="pdf-hl">da</span> <span class="pdf-hl">passiva</span> <span class="pdf-hl">pode</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">introduzido</span> <span class="pdf-hl">pela</span> <span class="pdf-hl">preposição</span> <span class="pdf-hl">“por”,</span> <span class="pdf-hl">“pelo(a)(s)”</span> <span class="pdf-hl">e</span> <span class="pdf-hl">“de”.</span>**
 
-Ex.: A quadrilha foi cercada **por/pelos/de** policiais.
+Ex.: <em>A quadrilha foi cercada</em> **por/pelos/de** policiais.
 
 <span class="pdf-hl">(POLÍCIA</span> <span class="pdf-hl">CIVIL-RS</span> / <span class="pdf-hl">2018)</span>
 
@@ -20957,11 +20957,11 @@ E) ... o diretor da instituição descreveria a perda como “terrível”...
 
 ### FRASE X ORAÇÃO X PERÍODO
 
-Geralmente a banca pede para analisar período X ou Y e ver se uma determinada substituição ou reescritura está correta. Temos que saber essas noções básicas para localizarmos trechos que estão sendo objetos de cobrança. Vamos, então, diferenciar os conceitos de frase, oração e período.
+Geralmente a banca pede para analisar período X ou Y e ver se uma determinada substituição ou reescritura está correta. Temos que saber essas noções básicas para localizarmos trechos que estão sendo objetos de cobrança. Vamos, então, diferenciar os conceitos de <em>frase, oração e período</em>.
 
 <span class="pdf-hl">Frase</span> é qualquer enunciado de sentido completo, que exprima ideias, emoções, ordens, apelos, ou qualquer sentido que seja plenamente comunicado e compreensível.
 
-Ex: Socorro! / Deus lhe pague / Você está sendo filmado / Morra!
+Ex: <em>Socorro! / Deus lhe pague / Você está sendo filmado / Morra</em>!
 
 Uma frase pode ter verbo ou não. Se não tiver verbo, será uma frase nominal.
 
@@ -20981,7 +20981,7 @@ Como não tem verbo, é frase nominal, não é oração.
 
 ### COORDENAÇÃO X SUBORDINAÇÃO
 
-Na prática, o período é a unidade de texto que vai até uma pontuação definitiva, que exija um recomeço com letras maiúsculas: um ponto final (.), uma exclamação (!), uma reticência (...) ou uma interrogação (?). Para contarmos orações, o mais prático é contar os verbos!
+Na prática, o período é a unidade de texto que vai até uma pontuação definitiva, que exija um recomeço com letras maiúsculas: um ponto final (.), uma exclamação (!), uma reticência (...) ou uma interrogação (?). <em>Para contarmos orações, o mais prático é contar os verbos</em>!
 
 O período composto pode conter orações coordenadas, subordinadas ou ambos os tipos, quando será chamado de <span class="pdf-hl">período</span> <span class="pdf-hl">misto</span>.
 
@@ -21003,7 +21003,7 @@ As duas primeiras orações do período acima estão unidas por coordenação, *
 
 Ex: Acordei atrasado para o trabalho. (sentido completo)
 
-Ex: Saí. (sentido completo)
+Ex: <em>Saí</em>. (sentido completo)
 
 Ex: Sem tomar café. (**sentido incompleto**)
 
@@ -21025,15 +21025,15 @@ Veja a mistura de tipos de orações: A oração 1 é subordinada temporal da 2;
 
 Essa estrutura complexa é a mais recorrente em prova, temos que treinar nosso olho para ver tais relações.
 
-Um outro detalhe: termos “coordenados” são termos listados, organizados, que têm a mesma função sintática.
+<em>Um outro detalhe</em>: termos “coordenados” são termos listados, organizados, que têm a mesma função sintática.
 
-Ex: Comprei 1roupas, 2calçados, 3acessórios.
+Ex: <em>Comprei 1roupas, 2calçados, 3acessórios</em>.
 
 Os termos “roupas”, “calçados” e “acessórios” são objetos diretos coordenados.
 
 Então, é possível haver orações subordinadas que estejam “coordenadas num período”. Veja esse período abaixo:
 
-Ex: 1Quero 2que você goste do hotel e 3que volte.
+Ex: 1Quero 2<em>que você goste do hotel e</em> 3que volte.
 
 As orações 2 e 3 são subordinadas, pois exercem função sintática na oração principal, “quero”. Observe que elas são Objetos Diretos do verbo “querer”. Porém, elas estão sendo “organizadas” por uma conjunção coordenativa, o “e”. Veja bem, não é que a oração deixou de ser subordinada, ela apenas está sendo listada, coordenada por um elemento coordenativo. Então, duas orações subordinadas estão “coordenadas” no período.
 
@@ -21045,41 +21045,41 @@ As orações 2 e 3 são subordinadas, pois exercem função sintática na oraç�
 
 É possível também haver duas orações e um **<span class="pdf-hl">verbo</span> <span class="pdf-hl">estar</span> <span class="pdf-hl">implícito</span>**. Isso ocorre com as orações comparativas: Trabalho tanto quanto meu concorrente (<span class="pdf-hl">trabalha</span>).
 
-Cuidado com verbos causativos (deixar, fazer, mandar etc) e sensitivos (ver, ouvir, sentir etc), que formam falsas locuções verbais. As formas **<span class="pdf-hl">“deixe</span> <span class="pdf-hl">aborrecer”,</span> <span class="pdf-hl">“fez</span> <span class="pdf-hl">desistir”,</span> <span class="pdf-hl">“mandei</span> <span class="pdf-hl">ir”</span>** etc. **<span class="pdf-hl-red">NÃO</span> <span class="pdf-hl-red">SÃO</span> <span class="pdf-hl-red">LOCUÇÕES</span> <span class="pdf-hl-red">VERBAIS,</span> <span class="pdf-hl-red">MAS</span> <span class="pdf-hl-red">DUAS</span> <span class="pdf-hl-red">ORAÇÕES</span> <span class="pdf-hl-red">EM</span> <span class="pdf-hl-red">UM</span> <span class="pdf-hl-red">PERÍODO</span> <span class="pdf-hl-red">COMPOSTO.</span>**
+Cuidado com verbos causativos (<em>deixar, fazer, mandar etc</em>) e sensitivos (ver, ouvir, sentir etc), que formam falsas locuções verbais. As formas **<span class="pdf-hl">“deixe</span> <span class="pdf-hl">aborrecer”,</span> <span class="pdf-hl">“fez</span> <span class="pdf-hl">desistir”,</span> <span class="pdf-hl">“mandei</span> <span class="pdf-hl">ir”</span>** etc. **<span class="pdf-hl-red">NÃO</span> <span class="pdf-hl-red">SÃO</span> <span class="pdf-hl-red">LOCUÇÕES</span> <span class="pdf-hl-red">VERBAIS,</span> <span class="pdf-hl-red">MAS</span> <span class="pdf-hl-red">DUAS</span> <span class="pdf-hl-red">ORAÇÕES</span> <span class="pdf-hl-red">EM</span> <span class="pdf-hl-red">UM</span> <span class="pdf-hl-red">PERÍODO</span> <span class="pdf-hl-red">COMPOSTO.</span>**
 
 ### ORAÇÕES COORDENADAS
 
-Orações coordenadas são independentes sintaticamente, isto é, não exercem função sintática em outra, ao contrário das subordinadas, que exercem função sintática na oração principal (funções como sujeito, objeto, adjunto adverbial etc).
+<em>Orações coordenadas são independentes sintaticamente</em>, isto é, não exercem função sintática em outra, ao contrário das subordinadas, que exercem função sintática na oração principal (funções como sujeito, objeto, adjunto adverbial etc).
 
-Na prática, é como se tivéssemos duas orações principais, perfeitas e completas em seu significado. As orações coordenadas podem ser ligadas por conjunções coordenativas. Por terem conector (síndeto), são chamadas de sindéticas. As que não trazem conjunção são chamadas de assindéticas.
+Na prática, é como se tivéssemos duas orações principais, perfeitas e completas em seu significado. As orações coordenadas podem ser ligadas por conjunções coordenativas. <em>Por terem conector (síndeto), são chamadas de sindéticas. As que não trazem conjunção são chamadas de assindéticas</em>.
 
 As sindéticas podem ser Conclusivas, <span class="pdf-hl-red">E</span>xplicativas, Aditivas, Adversativas e Alternativas. (Mnemônico C&A).
 
-➢ Orações coordenadas **conclusivas**, introduzidas pelas conjunções logo, pois (deslocado, depois do verbo), portanto, por conseguinte, por isso, assim, sendo assim, desse modo.
+➢ Orações coordenadas **conclusivas**, introduzidas pelas conjunções <em>logo, pois (deslocado, depois do</em> verbo), portanto, por conseguinte, por isso, assim, sendo assim, desse modo.
 
-Ex: Estudei pouco, por conseguinte não passei. ➢ Orações coordenadas <span class="pdf-hl-red">e</span>xplicativas, introduzidas pelas conjunções que, porque, pois (antes do verbo), porquanto.
+Ex: <em>Estudei pouco, por conseguinte não passei</em>. ➢ Orações coordenadas <span class="pdf-hl-red">e</span>xplicativas, introduzidas pelas conjunções que, porque, pois (antes do verbo), porquanto.
 
-Ex: Estude muito, porquanto não vai vir fácil a prova. ➢ Orações coordenadas aditivas, introduzidas pelas conjunções e, nem (= e não), não só... mas também, não só... como também, bem como, não só... mas ainda.
+Ex: <em>Estude muito, porquanto não vai vir fácil a prova</em>. ➢ Orações coordenadas aditivas, introduzidas pelas conjunções e, nem (= e não), não só... mas também, não só... como também, bem como, não só... mas ainda.
 
-Ex: Comprei não só frutas, como legumes. ➢ Orações coordenadas adversativas, introduzidas pelas conjunções mas, porém, contudo, todavia, entretanto, no entanto, não obstante.
+Ex: <em>Comprei não só frutas, como legumes</em>. ➢ Orações coordenadas adversativas, introduzidas pelas conjunções mas, porém, contudo, todavia, entretanto, no entanto, não obstante.
 
-Ex: Estudei pouco, não obstante passei no concurso. ➢ Orações coordenadas **alternativas**, introduzidas pelas conjunções ou, ou... ou, ora... ora, já... já, quer... quer, seja... seja, talvez... talvez.
+Ex: <em>Estudei pouco, não obstante passei no concurso</em>. ➢ Orações coordenadas **alternativas**, introduzidas pelas conjunções ou, ou... ou, ora... ora, já... já, quer... quer, seja... seja, talvez... talvez.
 
-Ex: Ou você mergulha no projeto ou desiste de vez.
+Ex: <em>Ou você mergulha no projeto ou desiste de vez</em>.
 
 ### ORAÇÕES SUBORDINADAS SUBSTANTIVAS
 
-As orações subordinadas são introduzidas por uma conjunção integrante <span class="pdf-hl">(que/se)</span> e são <span class="pdf-hl">dependentes</span> <span class="pdf-hl">sintaticamente</span> da oração principal. São classificadas como substantivas quando exercem uma função sintática típica de substantivo, como aposto, objeto direto, objeto indireto, complemento nominal, predicativo e agente da passiva. As orações subordinadas podem ser substituídas geralmente por "isso, disso, nisso..."
+As orações subordinadas são introduzidas por uma conjunção integrante <span class="pdf-hl">(que/se)</span> e são <span class="pdf-hl">dependentes</span> <span class="pdf-hl">sintaticamente</span> da oração principal. São classificadas como substantivas quando exercem uma função sintática típica de substantivo, como <em>aposto, objeto direto, objeto indireto, complemento nominal, predicativo e agente da passiva</em>. As orações subordinadas podem ser substituídas geralmente por "isso, disso, nisso..."
 
 #### Oração Subordinada Substantiva Subjetiva
 
 **<span class="pdf-hl-red">Muito</span> <span class="pdf-hl-red">importante</span>**. É o cobradíssimo sujeito oracional!
 
-Ex: É importante que se estude sempre. (desenvolvida)
+Ex: <em>É importante que se estude sempre</em>. (desenvolvida)
 
 Muito comum aparecer na forma reduzida de infinitivo. Nas reduzidas, o verbo fica em uma de suas formas nominais (infinitivo, gerúndio ou particípio), além de não vir introduzida por uma conjunção.
 
-Ex: É importante estudar sempre. ("ISSO" é importante)
+Ex: <em>É importante estudar sempre</em>. ("ISSO" é importante)
 
 Ex: É proibido fumar. ("ISSO" é proibido)
 
@@ -21089,19 +21089,19 @@ Ex: É proibido fumar. ("ISSO" é proibido)
 
 É a oração que faz papel de complemento de um verbo transitivo direto, ou seja, é um objeto direto oracional.
 
-Ex: Disse que ele deveria procurar ajuda. (desenvolvida)
+Ex: <em>Disse que ele deveria procurar ajuda</em>. (desenvolvida)
 
-Ex: Mandei-o procurar ajuda. (reduzida de infinitivo)
+Ex: <em>Mandei-o procurar ajuda</em>. (reduzida de infinitivo)
 
-Um detalhe: interessante essa última sentença, pois é um raro caso em que o pronome oblíquo tem função de sujeito (como se fosse: mandei ELE procurar).
+Um detalhe: interessante essa última sentença, pois é um raro caso em que o pronome oblíquo tem função de sujeito (<em>como se fosse: mandei ELE procurar</em>).
 
 A oração introduzida por conjunção integrante “SE” é normalmente objetiva direta:
 
-Ex: Não sei se ele vem.
+Ex: <em>Não sei se ele vem</em>.
 
-Ex: Ele não nos informou se vinha.
+Ex: <em>Ele não nos informou se vinha</em>.
 
-Em “Fazer com que ele desista”, o “com” é uma preposição enfática e a oração sublinhada é objetiva direta.
+Em “<em>Fazer com que ele desista</em>”, o “com” é uma preposição enfática e a oração sublinhada é objetiva direta.
 
 Excepcionalmente, a conjunção integrante pode vir implícita: “Esperamos (que) tomem vergonha os eleitores!”.
 
@@ -21121,13 +21121,13 @@ Mas é claro [que a gramática do inglês não é a mesma gramática do portugu�
 
 Funciona como um objeto indireto, mas com forma de oração.
 
-Ex: Desconfio de que ela conversa com a tartaruga. (desenvolvida) Ex: Insisti em falar com o médico. (reduzida de infinitivo)
+Ex: <em>Desconfio de que ela conversa com a tartaruga</em>. (desenvolvida) Ex: Insisti em falar com o médico. (reduzida de infinitivo)
 
 #### Oração Subordinada Substantiva Completiva Nominal
 
 Funciona semelhantemente a um objeto indireto, mas complementa <span class="pdf-hl">nomes</span> que têm transitividade (Volte um pouco nesta aula e releia o complemento nominal.)
 
-Ex: Tenho desconfiança de que ela conversa com a tartaruga. (desenvolvida) Ex: Tenho receio de falar com o médico. (reduzida de infinitivo)
+Ex: <em>Tenho desconfiança de que ela conversa com a tartaruga</em>. (desenvolvida) Ex: Tenho receio de falar com o médico. (reduzida de infinitivo)
 
 <span class="pdf-hl-red">OBS:</span> Diversos gramáticos entendem que é possível suprimir a preposição que iniciaria uma oração completiva nominal ou objetiva indireta:
 
@@ -21151,15 +21151,15 @@ O “mecânico” é aposto de “João”.
 
 Uma oração também pode funcionar como aposto, essa, então, é nossa oração apositiva.
 
-Ex: Tenho um sonho: que eu passe logo no concurso. (desenvolvida) Ex: Tenho um sonho: passar logo no concurso. (reduzida de infinitivo)
+Ex: <em>Tenho um sonho: que eu passe logo no concurso</em>. (desenvolvida) Ex: Tenho um sonho: passar logo no concurso. (reduzida de infinitivo)
 
 #### Oração Subordinada Substantiva Predicativa
 
-Funciona como um predicativo, qualidade que se atribui ao sujeito, por via de um verbo de ligação: Fulana é <span class="pdf-hl">bonita</span>. “Fulana” é sujeito e “bonita” é seu predicativo.
+Funciona como um predicativo, qualidade que se atribui ao sujeito, por via de um verbo de ligação: <em>Fulana é</em> <span class="pdf-hl">bonita</span>. “Fulana” é sujeito e “bonita” é seu predicativo.
 
-Ex: A intenção é que eu gabarite a prova. (desenvolvida)
+Ex: <em>A intenção é que eu gabarite a prova</em>. (desenvolvida)
 
-Ex: A intenção é gabaritar a prova. (reduzida de infinitivo)
+Ex: <em>A intenção é gabaritar a prova</em>. (reduzida de infinitivo)
 
 <span class="pdf-hl-red">OBS:</span> Um artigo pode fazer toda a diferença:
 
@@ -21177,11 +21177,11 @@ Ocorrem, em geral, nas interrogativas indiretas e são iniciadas por pronomes in
 
 Ignoro [**quem/quanto/como/onde/quando/por que** economizou] Ignoro [ISTO] Também podem ser introduzidas por pronome indefinido ou <span class="pdf-hl">advérbio</span>. Veja outros exemplos:
 
-Falava a quem quisesse ouvir.
+<em>Falava a</em> quem quisesse ouvir.
 
-Vejo <span class="pdf-hl">quão</span> felizes são vocês.
+<em>Vejo</em> <span class="pdf-hl">quão</span> felizes são vocês.
 
-Descobri <span class="pdf-hl">quando</span> ele começou a desconfiar.
+Descobri <span class="pdf-hl">quando</span> <em>ele começou a desconfiar</em>.
 
 ### ORAÇÕES SUBORDINADAS ADJETIVAS
 
@@ -21195,9 +21195,9 @@ O detalhe mais relevante sobre essas orações é <span class="pdf-hl">diferenci
 
 #### Orações adjetivas: explicativas x restritivas
 
-**<span class="pdf-hl">Orações</span> <span class="pdf-hl">adjetivas</span> <span class="pdf-hl">explicativas</span>** são aquelas que acrescentam uma informação sobre o antecedente, embora já definido, ampliando os dados e detalhes sobre ele. São informações acessórias, mas são importantes para a construção de sentido. Devem ser isoladas com vírgulas.
+**<span class="pdf-hl">Orações</span> <span class="pdf-hl">adjetivas</span> <span class="pdf-hl">explicativas</span>** são aquelas que acrescentam uma informação sobre o antecedente, embora já definido, ampliando os dados e detalhes sobre ele. São informações acessórias, mas são importantes para a construção de sentido. <em>Devem ser isoladas com vírgulas</em>.
 
-**<span class="pdf-hl">Orações</span> <span class="pdf-hl">adjetivas</span> <span class="pdf-hl">restritivas</span>** particularizam, individualizam um ser em relação a um grupo de possibilidades. Ajuda a construir a identidade/referência do termo ao qual se refere. O comentário feito se refere a uma parte menor do que o todo, a entidades específicas, não à totalidade do conjunto. Não são marcadas por pontuação.
+**<span class="pdf-hl">Orações</span> <span class="pdf-hl">adjetivas</span> <span class="pdf-hl">restritivas</span>** particularizam, individualizam um ser em relação a um grupo de possibilidades. Ajuda a construir a identidade/referência do termo ao qual se refere. O comentário feito se refere a uma parte menor do que o todo, a entidades específicas, não à totalidade do conjunto. <em>Não são marcadas por pontuação</em>.
 
 Vamos comparar:
 
@@ -21225,13 +21225,13 @@ Ex: O menino, cansado, foi dormir. (**valor explicativo**, de mero acréscimo) E
 
 Em alguns casos, por razões semânticas, somos obrigados a usar vírgula, pois não há possibilidade de haver oração restritiva. Isso ocorre com seres que já são individualizados, particularizados, únicos, como os substantivos próprios.
 
-Ex: O grande Machado de Assis, que escreveu Quincas Borba, era um gênio.
+Ex: <em>O grande Machado de Assis, que escreveu Quincas Borba, era um gênio</em>.
 
 Posso suprimir as vírgulas? Não! Pois isso daria ideia de que há vários Machados de Assis e meu comentário se restringe a um Machado de Assis específico, aquele que escreveu Quincas Borba. Essa restrição seria absurda, pois só há um!
 
 Esse raciocínio vale também para outros termos que particularizam o substantivo:
 
-Ex: O romance “O Guarani”, de José de Alencar, narra as aventuras do índio Peri.
+Ex: <em>O romance “O Guarani”, de José de Alencar, narra as aventuras do índio Peri</em>.
 
 Se retirarmos essas vírgulas, teremos um sentido restritivo de que há vários romances chamados “O Guarani” e somente o de José de Alencar narra aventuras de Peri.
 
@@ -21283,7 +21283,7 @@ Se retirarmos a expressão intercalada entre vírgulas, que tem valor adverbial 
 
 As orações são chamadas de adverbiais quando exercem uma função de advérbio. Elas trarão uma circunstância adverbial, justamente como faz o advérbio, com a diferença que terão <span class="pdf-hl">conjunção</span> <span class="pdf-hl">subordinativa</span> e verbo.
 
-Ex: Vou levar o cachorro para passear hoje à noite. (advérbio de tempo) Ex: Vou levar o cachorro para passear <span class="pdf-hl">quando</span> ela chegar. (oração adverbial de tempo)
+Ex: <em>Vou levar o cachorro para passear hoje à noite</em>. (advérbio de tempo) Ex: Vou levar o cachorro para passear <span class="pdf-hl">quando</span> ela chegar. (oração adverbial de tempo)
 
 #### Oração Subordinada Adverbial Causal
 
@@ -21293,7 +21293,7 @@ A causa é a origem de um evento, que necessariamente ocorre antes dele.
 
 Ex: Visto que acabara a luz, acendi uma vela.
 
-Ex: **Como não tinha Coca**, tive que beber uma Pepsi.
+Ex: **Como não tinha Coca**, tive que beber uma <em>Pepsi</em>.
 
 Observe que toda causa tem uma consequência.
 
@@ -21317,19 +21317,19 @@ Ex: A fome era **tamanha que** o leão comeu salada.
 
 Expressam condição, hipótese, e são introduzidas pelas conjunções condicionais <span class="pdf-hl">“SE”</span> e outras conjunções que possam assumir sentido de hipótese, como caso, contanto que, desde que, salvo se, exceto se, a não ser
 
-que, a menos que, sem que, uma vez que (seguida de <span class="pdf-hl">verbo</span> <span class="pdf-hl">no</span> <span class="pdf-hl">subjuntivo</span>).
+<em>que, a menos que, sem que, uma vez que (seguida de</em> <span class="pdf-hl">verbo</span> <span class="pdf-hl">no</span> <span class="pdf-hl">subjuntivo</span>).
 
-Ex: Se quiser passar, estude regularmente.
+Ex: Se <em>quiser passar, estude regularmente</em>.
 
-Ex: Uma vez que pague, exija o recibo. (se pagar...)
+Ex: <em>Uma vez que pagu</em>e, exija o recibo. (se pagar...)
 
-Ex: Caso pague, exija o recibo. (se pagar...)
+Ex: <em>Caso pagu</em>e, exija o recibo. (se pagar...)
 
-Ex: Sem que estude, não há como passar. (**se não estudar**...)
+Ex: <em>Sem que estud</em>e, não há como passar. (**se não estudar**...)
 
 #### Oração Subordinada Adverbial Temporal
 
-**<span class="pdf-hl">Equivale</span> <span class="pdf-hl">a</span> <span class="pdf-hl">um</span> <span class="pdf-hl">advérbio</span> <span class="pdf-hl">de</span> <span class="pdf-hl">tempo.</span>** São introduzidas pelas conjunções temporais: quando, enquanto, antes que, depois que, logo que, todas as vezes que, desde que, sempre que, assim que, agora que, mal (= assim que)...
+**<span class="pdf-hl">Equivale</span> <span class="pdf-hl">a</span> <span class="pdf-hl">um</span> <span class="pdf-hl">advérbio</span> <span class="pdf-hl">de</span> <span class="pdf-hl">tempo.</span>** São introduzidas pelas conjunções temporais: <em>quando, enquanto, antes que, depois que, logo que, todas as vezes que, desde que, sempre que, assim que, agora que, mal</em> (= assim que)...
 
 Ex: Mal (Assim que) ele saiu, o ônibus passou.
 
@@ -21341,25 +21341,25 @@ Equivale a uma expressão adverbial com sentido de concessão (expectativa de qu
 
 Nas orações concessivas, o verbo normalmente **<span class="pdf-hl">VEM</span> <span class="pdf-hl">NO</span> <span class="pdf-hl">SUBJUNTIVO</span>**. (Lembrar terminações **<span class="pdf-hl">-A/-E/-SSE</span>**) Ex: Embora fosse mulato, gago e epilético, Machado de Assis fundou a Academia Brasileira de Letras.
 
-Ex: **<span class="pdf-hl">Posto</span> <span class="pdf-hl">que</span>** estivessem grávidas, as mulheres vikings guerreavam.
+Ex: **<span class="pdf-hl">Posto</span> <span class="pdf-hl">que</span>** <em>estive</em>ssem grávidas, as mulheres vikings guerreavam.
 
-Ex: <span class="pdf-hl">Ainda</span> <span class="pdf-hl">que</span> eu falasse a língua dos anjos, sem amor eu nada seria.
+Ex: <span class="pdf-hl">Ainda</span> <span class="pdf-hl">que</span> <em>eu fala</em>sse a língua dos anjos, sem amor eu nada seria.
 
-Ex: Tenho que aceitar críticas, <span class="pdf-hl">conquanto</span> não goste.
+Ex: Tenho que aceitar críticas, <span class="pdf-hl">conquanto</span> <em>não gost</em>e.
 
-Ex: <span class="pdf-hl">Não</span> <span class="pdf-hl">obstante</span> durma pouco, está sempre animado.
+Ex: <span class="pdf-hl">Não</span> <span class="pdf-hl">obstante</span> <em>durm</em>a pouco, está sempre animado.
 
-Ex: Os trabalhadores, pobres <span class="pdf-hl">que</span> sejam, mantêm as contas em dia.
+<em>Ex: Os trabalhadores, pobres</em> <span class="pdf-hl">que</span> sejam, mantêm as contas em dia.
 
 Ex: Os obstáculos, <span class="pdf-hl">que</span> sejam muitos, não o desanimam.
 
-Ex: Por mais inteligente <span class="pdf-hl">que</span> seja, precisa estudar!
+<em>Ex: Por mais inteligente</em> <span class="pdf-hl">que</span> seja, precisa estudar!
 
 <span class="pdf-hl-red">OBS:</span> “Não obstante” também aparece na lista das conjunções coordenadas adversativas, usada com verbo no indicativo (Ex: Estudei pouco, não obstante fui aprovado). Quando conjunção concessiva, virá com verbo no subjuntivo (Ex: Não obstante tenha medo, nunca deixo de tentar.)
 
 É possível iniciar essas orações com locuções prepositivas de sentido concessivo: **<span class="pdf-hl">apesar</span> <span class="pdf-hl">de,</span> <span class="pdf-hl">a</span> <span class="pdf-hl">despeito</span> <span class="pdf-hl">de</span>**... Contudo, a presença da preposição vai levar o verbo para o infinitivo, numa oração reduzida:
 
-Ex: Por mais que fosse engenheiro, errava todas as contas.
+<em>Ex: Por mais que fo</em>sse engenheiro, errava todas as contas.
 
 Ex: Apesar de ser engenheiro, errava todas as contas.
 
@@ -21379,11 +21379,11 @@ Exato. Na oração concessiva, há um fato que cria a expectativa de um determin
 
 #### Oração Subordinada Adverbial Final
 
-Traz uma circunstância adverbial de finalidade. Indica propósito, motivo, finalidade: para que, a fim de que, de modo que, de sorte que, porque (quando igual a para que), que.
+Traz uma circunstância adverbial de finalidade. Indica propósito, motivo, finalidade: <em>para que, a fim de que, de modo que, de sorte que, porque (quando igual a para que), que</em>.
 
-Ex: Dou exemplos para que você entenda tudo.
+Ex: Dou exemplos para que <em>você entenda tudo</em>.
 
-Ex: Estude todo dia a fim de que acumule conhecimento ao longo do mês.
+Ex: Estude todo dia a fim de que <em>acumule conhecimento ao longo do mês</em>.
 
 Ex: Fiz o que pude porque você passasse logo. (para que você passasse...)
 
@@ -21423,7 +21423,7 @@ Ex: **À medida que** o tempo passa, a confiança vai aumentando.
 
 #### Oração Subordinada Adverbial Comparativa
 
-Traz uma comparação ou contraste em relação à oração principal: como, assim como, tal qual, tal como, mais que, menos, tanto quanto. Nesses pares, as palavras <span class="pdf-hl">tanto</span> e <span class="pdf-hl">quanto</span> são correlatas. Por isso, podemos chamar esses pares de correlações. O mesmo vale para outros pares que possuem função de uma conjunção.
+Traz uma comparação ou contraste em relação à oração principal: <em>como, assim como, tal qual, tal como, mais que, menos, tanto quanto</em>. Nesses pares, as palavras <span class="pdf-hl">tanto</span> e <span class="pdf-hl">quanto</span> são correlatas. Por isso, podemos chamar esses pares de correlações. O mesmo vale para outros pares que possuem função de uma conjunção.
 
 Ex: Essa matéria é mais fácil do que a que estudamos ontem.
 
@@ -21435,7 +21435,7 @@ Observe no exemplo acima que o verbo da oração subordinada costuma vir implíc
 
 #### Orações Subordinadas Adverbiais Conformativas
 
-Indicam que uma ação ou fato se desenvolve de acordo com outro. São introduzidas pelas conjunções conformativas: como, conforme, consoante, segundo.
+<em>Indicam que uma ação ou fato se desenvolve de acordo com outro</em>. São introduzidas pelas conjunções conformativas: como, conforme, consoante, segundo.
 
 Ex: A prova se desenrolou como tínhamos treinado!
 
@@ -21449,31 +21449,31 @@ O período composto é aquele que tem mais de uma oração. Essas orações pode
 
 As orações subordinadas poderão ser:
 
-1) <span class="pdf-hl">Substantivas</span> (introduzidas por <span class="pdf-hl">conjunção</span> <span class="pdf-hl">integrante</span>; substituíveis por <span class="pdf-hl">ISTO</span>; exercem função sintática típica de substantivo, como Sujeito, OD, OI...)
+1) <span class="pdf-hl">Substantivas</span> (introduzidas por <span class="pdf-hl">conjunção</span> <span class="pdf-hl">integrante</span>; substituíveis por <span class="pdf-hl">ISTO</span>; exercem função sintática típica de substantivo, como <em>Sujeito, OD, OI</em>...)
 
 2) Adjetivas (introduzidas por pronome relativo; se referem ao substantivo antecedente; exercem papel adjetivo, ou seja, modificam o substantivo)
 
-3) Adverbiais (introduzidas pelas **conjunções subordinativas adverbiais**—causais, temporais, concessivas, condicionais; tem valor de advérbio e trazem sentido de circunstância da ação verbal, como tempo, condição...)
+3) Adverbiais (introduzidas pelas **conjunções subordinativas adverbiais**—<em>causais, temporais, concessivas, condicionais</em>; tem valor de advérbio e trazem sentido de circunstância da ação verbal, como tempo, condição...)
 
 Feita essa recapitulação, podemos agora estabelecer a diferença entre as orações desenvolvidas e as reduzidas.
 
-As desenvolvidas terão **<span class="pdf-hl">conjunção</span> <span class="pdf-hl">integrante</span>, pronome relativo** ou **conjunções adverbiais**. Além disso, o verbo estará conjugado.
+As desenvolvidas terão **<span class="pdf-hl">conjunção</span> <span class="pdf-hl">integrante</span>, pronome relativo** ou **conjunções adverbiais**. Além disso, <em>o verbo estará conjugado</em>.
 
 Por outro lado, as reduzidas não terão esses “conectivos” e os verbos não estarão conjugados, aparecerão em suas formas nominais: **<span class="pdf-hl">infinitivo</span> <span class="pdf-hl">(comer),</span> <span class="pdf-hl">particípio</span> <span class="pdf-hl">(comido)</span> <span class="pdf-hl">e</span> <span class="pdf-hl">gerúndio</span> <span class="pdf-hl">(comendo)</span>**. Podem vir com preposição, mas não vêm com conjunção nem pronome relativo. São menores, pois têm menos elementos.
 
 Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo) e (2) conjugar seu verbo. Ok, ok, ok. Vamos ver isso na prática:
 
-Ex: Ao me ver, não me cumprimente! (oração reduzida de infinitivo: sem conjunção; com verbo no infinitivo e com preposição)
+Ex: Ao me ver, não me cumprimente! (<em>oração reduzida de infinitivo</em>: sem conjunção; com verbo no infinitivo e com preposição)
 
 Ex: Quando me vir, não me cumprimente! (oração desenvolvida, com conjunção temporal “quando”, verbo conjugado no futuro do subjuntivo)
 
 Viram a equivalência? Essa é uma forma de reescritura. Vamos a outro exemplo:
 
-Ex: Vi alguém chorando! (oração reduzida de gerúndio: verbo no gerúndio, sem conjunção)
+<em>Ex: Vi alguém chora</em>ndo! (oração reduzida de gerúndio: verbo no gerúndio, sem conjunção)
 
-Ex: Vi alguém que chorava. (oração desenvolvida: verbo conjugado, no pretérito imperfeito; pronome relativo “que”)
+<em>Ex: Vi alguém que chor</em>ava. (oração desenvolvida: verbo conjugado, no pretérito imperfeito; pronome relativo “que”)
 
-Ex: Li um livro explicando esse tema. (oração reduzida de gerúndio: verbo no gerúndio, sem conjunção)
+<em>Ex: Li um livro explica</em>ndo esse tema. (oração reduzida de gerúndio: verbo no gerúndio, sem conjunção)
 
 Ex: Li um livro que explicava esse tema. (oração desenvolvida: verbo conjugado, no pretérito
 
@@ -21481,7 +21481,7 @@ imperfeito; pronome relativo “que”)
 
 Vejamos agora uma reduzida de particípio:
 
-Ex: Terminado o serviço, foi embora. (oração reduzida de particípio: verbo no particípio; sem conjunção)
+Ex: Terminado o serviço, foi embora. (<em>oração reduzida de particípio</em>: verbo no particípio; sem conjunção)
 
 Ex: Assim que terminou o serviço, foi embora (oração desenvolvida: verbo conjugado, no pretérito perfeito; conjunção temporal “assim que”)
 
@@ -21531,7 +21531,7 @@ f) **Temporais**: Ao rever a ex-professora, ele se emocionou.
 
 **3 - Subordinadas Adjetivas**
 
-Ex. Ela não é mulher de negligenciar os filhos. (...que negligencia) Ex. Esse é o último livro a ser escrito por Machado de Assis. (...que foi escrito...)
+Ex. Ela não é mulher de negligenciar os filhos. (...<em>que negligencia</em>) Ex. Esse é o último livro a ser escrito por Machado de Assis. (...que foi escrito...)
 
 <span class="pdf-hl-red">OBS:</span> Nem sempre o sentido de uma oração reduzida é óbvio e indiscutível, de modo que a conversão em oração desenvolvida (e vice-versa) pode ser feita de mais de uma maneira, tudo vai depender do contexto.
 
@@ -21541,9 +21541,9 @@ Ex: **Quando o verão chegar,** ficaremos felizes. (Ao chegar o verão/ Chegado 
 
 Além disso, há diversas orações reduzidas fixas, “cristalizadas” na língua, que não conseguimos desenvolver:
 
-Ex: Coube-nos **pagar a conta.**
+<em>Ex: Coube-nos</em> **pagar a conta.**
 
-Ex: Não há mais **tentar ou negociar agora.**
+<em>Ex: Não há mais</em> **tentar ou negociar agora.**
 
 Ex: Ele, **além de ser bonito**, era gentil.
 
@@ -21551,7 +21551,7 @@ Ex: “**Em vez de você viver chorando por ele**, pense em mim...”
 
 Ex: **Longe de desanimar**, empolgou-se.
 
-Ex: Não faz outra coisa **senão estudar**.
+<em>Ex: Não faz outra coisa</em> **senão estudar**.
 
 Portanto, não enlouqueça tentando dar o “sentido” de todas as orações e fazer a conversão em cada caso. Não é viável nem é necessário para a prova, ok?
 
@@ -21611,13 +21611,13 @@ Além de buscar alterar os padrões socioculturais de conduta e suprimir todas a
 
 ### PARALELISMO
 
-Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante. Para escrever bem e organizar bem o pensamento, a norma culta recomenda que só devemos coordenar frases que tenham constituintes do mesmo tipo (adjetivo com adjetivo, substantivo com substantivo, termo preposicionado com termo preposicionado, oração desenvolvida com oração desenvolvida...); então, fere o paralelismo sintático o uso de segmentos estruturalmente diferentes em uma coordenação/enumeração de termos de mesmo valor sintático. Vejamos isso na prática, usando os exemplos mais relevantes para a prova:
+Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante. Para escrever bem e organizar bem o pensamento, a norma culta recomenda que só devemos coordenar frases que tenham constituintes do mesmo tipo (<em>adjetivo com adjetivo, substantivo com substantivo, termo preposicionado com termo preposicionado, oração desenvolvida com oração desenvolvida</em>...); então, fere o paralelismo sintático o uso de segmentos estruturalmente diferentes em uma coordenação/enumeração de termos de mesmo valor sintático. Vejamos isso na prática, usando os exemplos mais relevantes para a prova:
 
 Ex: Tenho um primo <span class="pdf-hl">inteligente</span> e <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">tem</span> <span class="pdf-hl-red">muito</span> <span class="pdf-hl-red">dinheiro</span>.
 
 Algum problema? Aparentemente nenhum, não é?
 
-Porém, essa oração não foi construída com paralelismo, pois coordena dois termos com mesma função sintática (adjunto adnominal de “primo”), mas que não têm a mesma forma. Temos adjetivo (inteligente) no primeiro item, mas uma oração adjetiva no segundo (que tem muito dinheiro), uma estrutura diferente, assimétrica. Ajustando o paralelismo, teríamos uma oração com ambos os termos em forma de adjetivo simples.
+Porém, essa oração não foi construída com paralelismo, pois coordena dois termos com mesma função sintática (adjunto adnominal de “primo”), mas que não têm a mesma forma. Temos adjetivo (inteligente) no primeiro item, mas uma oração adjetiva no segundo (<em>que tem muito dinheiro</em>), uma estrutura diferente, assimétrica. Ajustando o paralelismo, teríamos uma oração com ambos os termos em forma de adjetivo simples.
 
 Ex: Tenho um primo inteligente e rico.
 
@@ -21677,7 +21677,7 @@ E aí, pessoal? Entenderam o espírito da coisa? A lógica geral é essa acima, 
 
 Agora, vamos analisar algumas frases retiradas de prova e avaliar o paralelismo:
 
-1) Os empregados daquela firma planejam **<span class="pdf-hl">nova</span> <span class="pdf-hl">manifestação</span>** pública e **<span class="pdf-hl-red">interditar</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">acesso</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">viaduto</span> <span class="pdf-hl-red">principal</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">cidade.</span>**
+1) <em>Os empregados daquela firma planejam</em> **<span class="pdf-hl">nova</span> <span class="pdf-hl">manifestação</span>** pública e **<span class="pdf-hl-red">interditar</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">acesso</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">viaduto</span> <span class="pdf-hl-red">principal</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">cidade.</span>**
 
 Observe que o primeiro complemento de “planejam” tem forma nominal e o segundo tem forma de oração. Não houve paralelismo.
 
@@ -21697,11 +21697,11 @@ Ex: Esse é o contrato que assinei e concordei.
 
 Ex: Esse é o contrato que assinei e com que concordei.
 
-Por essa mesma lógica, seria incorreto dizer: Eu gosto e respeito meu professor.
+Por essa mesma lógica, seria incorreto dizer: <em>Eu gosto e respeito meu professor</em>.
 
 Analisemos mais um período quanto à observância do paralelismo.
 
-3) O tumulto começava **<span class="pdf-hl">na</span> <span class="pdf-hl">esquina</span> <span class="pdf-hl">de</span> <span class="pdf-hl">minha</span> <span class="pdf-hl">rua</span>** e **<span class="pdf-hl-red">que</span> <span class="pdf-hl-red">era</span> <span class="pdf-hl-red">perto</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">gabinetes</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">ministro</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">secretário.</span>**
+3) <em>O tumulto começava</em> **<span class="pdf-hl">na</span> <span class="pdf-hl">esquina</span> <span class="pdf-hl">de</span> <span class="pdf-hl">minha</span> <span class="pdf-hl">rua</span>** e **<span class="pdf-hl-red">que</span> <span class="pdf-hl-red">era</span> <span class="pdf-hl-red">perto</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">gabinetes</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">ministro</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">secretário.</span>**
 
 Não houve paralelismo. O primeiro adjunto adverbial veio em forma nominal, o segundo veio numa confusa estrutura de oração adjetiva.
 
@@ -21709,9 +21709,9 @@ Não houve paralelismo. O primeiro adjunto adverbial veio em forma nominal, o se
 
 Devemos observar também o paralelismo “semântico”, que se refere à coerência de sentido entre os termos coordenados.
 
-Ex: O policial fez duas operações: uma **<span class="pdf-hl">no</span> <span class="pdf-hl">Morro</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Juramento</span>** e outra **<span class="pdf-hl-red">no</span> <span class="pdf-hl-red">pulmão.</span>**
+<em>Ex: O policial fez duas operações: uma</em> **<span class="pdf-hl">no</span> <span class="pdf-hl">Morro</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Juramento</span>** e outra **<span class="pdf-hl-red">no</span> <span class="pdf-hl-red">pulmão.</span>**
 
-Embora haja paralelismo estrutural, não há paralelismo semântico, pois se coordenam ideias sem relação: uma referência geográfica e um órgão objeto de cirurgia. Até o sentido de “operação” muda. A frase fica incoerente porque a lógica seria ligar dois lugares geográficos ou dois órgãos operados.
+<em>Embora haja paralelismo estrutural, não há paralelismo semântico</em>, pois se coordenam ideias sem relação: uma referência geográfica e um órgão objeto de cirurgia. Até o sentido de “operação” muda. A frase fica incoerente porque a lógica seria ligar dois lugares geográficos ou dois órgãos operados.
 
 Ex: Heber tem um carro <span class="pdf-hl">a</span> <span class="pdf-hl">diesel</span> e um <span class="pdf-hl-red">carro</span> <span class="pdf-hl-red">nacional</span>.
 
@@ -21727,7 +21727,7 @@ Veja que, do ponto de vista lógico e pragmático, fora de um contexto maior, ta
 
 “Marcela amou-me durante quinze dias e onze contos de réis.”
 
-“Gastei trinta dias para ir do Rócio Grande ao coração de Marcela.”
+“Gastei trinta dias para ir <em>do Rócio Grande</em> ao coração de Marcela.”
 
 No primeiro exemplo, causa estranhamento a correlação entre uma medida de tempo e uma quantia em dinheiro. Contudo, o sentido implícito é de que tempo e dinheiro são a mesma unidade, pois Marcela era interesseira e só amou enquanto duraram os onze contos de réis.
 
@@ -21737,7 +21737,7 @@ Por fim, deixo uma ressalva muito importante: **<span class="pdf-hl-red">pelo</s
 
 <span class="pdf-hl">(CGM</span> – <span class="pdf-hl">2018)</span>
 
-O paralelismo sintático e a correção gramatical do texto CG4A1CCC seriam preservados se o segmento “a perseguição política, racial ou religiosa” fosse substituído por a) a perseguição política, de raça, ou por religião.
+O paralelismo sintático e a correção gramatical do texto CG4A1CCC seriam preservados se o segmento “a <em>perseguição política, racial ou religiosa</em>” fosse substituído por a) a perseguição política, de raça, ou por religião.
 
 b) a perseguição por política, de raça ou pela religião.
 
@@ -21861,11 +21861,11 @@ Ex: É preciso que estudemos. = É preciso [<span class="pdf-hl-red">ISTO</span>
 
 Então, vamos ver melhor a análise sintática de uma oração substantiva, aquela introduzida por conjunção integrante e substituível por <span class="pdf-hl-red">ISTO</span>. Cai muuuito!
 
-Estava claro [que ele era preguiçoso.]
+Estava claro [que <em>ele era preguiçoso</em>.]
 
 Estava claro [ISTO]
 
-Isto estava claro. A oração tem função de <span class="pdf-hl">sujeito</span>.
+<em>Isto estava claro</em>. A oração tem função de <span class="pdf-hl">sujeito</span>.
 
 Quero [que você se exploda!]
 
@@ -21881,13 +21881,13 @@ Não sei [ISTO]
 
 (Quem sabe, sabe alguma coisa). A oração tem função de <span class="pdf-hl">objeto</span> <span class="pdf-hl">direto</span>.
 
-Discordo [de que eles aumentem impostos].
+Discordo [de que <em>eles aumentem impostos</em>].
 
 Discordo [DISTO]
 
 (Quem discorda, discorda de alguma coisa). A oração funciona como <span class="pdf-hl">objeto</span> <span class="pdf-hl">indireto</span>.
 
-A certeza [de que vou passar na prova] me alivia.
+A certeza [de que <em>vou passar na prova</em>] me alivia.
 
 A certeza [DISTO] me alivia.
 
@@ -21973,28 +21973,28 @@ A menina [<span class="pdf-hl-red">que</span> roubava livros] foi presa.
 
 “<span class="pdf-hl">que</span>” retoma “<span class="pdf-hl">a</span> <span class="pdf-hl">menina</span>”> “<span class="pdf-hl">que</span>” roubava = <span class="pdf-hl">a</span> <span class="pdf-hl">menina</span> roubava> menina seria sujeito, então“<span class="pdf-hl">que</span>” é sujeito.
 
-O filme a [<span class="pdf-hl-red">que</span> me referi] é meio chato.
+O filme a [<span class="pdf-hl-red">que</span> me referi] <em>é meio chato</em>.
 
 a [que me referi]
 
 a **[o filme** me referi]
 
-[me referi a**o filme]**
+[<em>me referi a</em>**o filme]**
 
 “<span class="pdf-hl">que</span>” retoma filme > Me referi a “<span class="pdf-hl">que</span>” = Me referi a “<span class="pdf-hl">o</span> <span class="pdf-hl">filme</span>”. O filme seria objeto indireto, então “<span class="pdf-hl">que</span>” é objeto indireto.
 
 Enfim, essa é a lógica aplicável aos outros pronomes relativos e às outras funções sintáticas. Vejamos:
 
 - Sujeito: Estes são **os atletas** que representarão o nosso país. (atletas representarão)
-- Objeto Direto: Comprei o fone que você queria. (queria o fone)
-- Objeto Indireto: Este é o **curso de que preciso**. (preciso do curso)
-- Complemento Nominal: Estas são as medicações de que ele tem necessidade. (necessidade de
+- <em>Objeto Direto</em>: Comprei o fone que você queria. (queria o fone)
+- <em>Objeto Indireto</em>: Este é o **curso de que preciso**. (preciso do curso)
+- <em>Complemento Nominal</em>: Estas são as medicações de que ele tem necessidade. (necessidade de
 
 medicações)
 
-- Predicativo do Sujeito: Ela era a esposa que muitas gostariam de ser. (ser a esposa)
+- <em>Predicativo do Sujeito</em>: Ela era a esposa que muitas gostariam de ser. (ser a esposa)
 - Agente da Passiva: Este é o animal por que **fui atacado**. (atacado pelo animal)
-- Adjunto Adverbial: O acidente ocorreu no dia em que eles chegaram. (chegaram no dia).
+- <em>Adjunto Adverbial</em>: O acidente ocorreu no dia em que eles chegaram. (chegaram no dia).
 
 <span class="pdf-hl">(PRF–Policial</span> – <span class="pdf-hl">2019)</span>
 
@@ -22102,7 +22102,7 @@ Ex: Sempre <span class="pdf-hl">se</span> está sujeito a erros.
 
 <span class="pdf-hl">Conjunção</span> <span class="pdf-hl">integrante:</span>
 
-Ex: Não quero saber <span class="pdf-hl">se</span> ele nasceu pobre. (não quero saber isso; introduz uma oração substantiva objetiva direta)
+Ex: Não quero saber <span class="pdf-hl">se</span> ele nasceu pobre. (não quero saber isso; introduz uma <em>oração substantiva objetiva direta</em>)
 
 **<span class="pdf-hl">Conjunção</span> <span class="pdf-hl">condicional:</span>**
 
@@ -22116,7 +22116,7 @@ Ex: Minha tia <span class="pdf-hl">se</span> barbeia.
 
 Ex: O menino feriu-<span class="pdf-hl">se</span> com a faca.
 
-Nesse caso, “se” tem função sintática de objeto direto, pois o sujeito e o objeto são a mesma pessoa. Acompanham verbos que indicam ações que podem ser praticadas na própria pessoa ou em outra.
+Nesse caso, “se” tem função sintática de objeto direto, pois <em>o sujeito e o objeto são a mesma pessoa</em>. Acompanham verbos que indicam ações que podem ser praticadas na própria pessoa ou em outra.
 
 **<span class="pdf-hl">Pronome</span> <span class="pdf-hl">recíproco:</span>**
 
@@ -22134,7 +22134,7 @@ Ex: Ele sempre <span class="pdf-hl">se</span> queixa da família.
 
 afogar-se, precaver-se, partir-se (quebrar)...
 
-Os verbos pronominais são quase sempre Intransitivos ou Transitivos Indiretos. Isso já ajuda a distinguir da vozes passiva e reflexiva. Além disso, o “SE” dos verbos pronominais não exerce função sintática alguma.
+Os verbos pronominais são quase sempre Intransitivos ou <em>Transitivos Indiretos</em>. Isso já ajuda a distinguir da vozes passiva e reflexiva. Além disso, o “SE” dos verbos pronominais não exerce função sintática alguma.
 
 **<span class="pdf-hl">Partícula</span> <span class="pdf-hl">expletiva</span> <span class="pdf-hl">de</span> <span class="pdf-hl">realce:</span>**
 
@@ -22152,7 +22152,7 @@ Fique atento, a banca vai te remeter a um trecho e dizer que o “se” destacad
 
 Neste momento, vou mergulhar numa questão que os livros e materiais de concurso costumam evitar, seja pela complexidade, seja pela divergência entre bancas e gramáticos. Mesmo assim, prefiro pecar pelo excesso, rs... Venham comigo!
 
-A classificação do “SE”, especialmente nos casos de Voz Passiva, Reflexiva e Verbo Pronominal, não é unânime nem mesmo entre os gramáticos, então não se desespere se você se deparar com uma situação em que mais de uma análise faça sentido. Isso ocorre também porque muitos verbos pronominais tinham historicamente sentido reflexivo e o foram perdendo, como “sentar-se”, “admirar-se”, “orgulhar-se” “candidatar-se”. Além disso, verbos com pronome são genericamente classificados como “pronominais”, o que acaba misturando casos de pronome reflexivo e parte integrante.
+A classificação do “SE”, especialmente nos casos de <em>Voz Passiva, Reflexiva e Verbo Pronominal</em>, não é unânime nem mesmo entre os gramáticos, então não se desespere se você se deparar com uma situação em que mais de uma análise faça sentido. Isso ocorre também porque muitos verbos pronominais tinham historicamente sentido reflexivo e o foram perdendo, como “sentar-se”, “admirar-se”, “orgulhar-se” “candidatar-se”. Além disso, verbos com pronome são genericamente classificados como “pronominais”, o que acaba misturando casos de pronome reflexivo e parte integrante.
 
 Se você estudar e revisar esta matéria, perceberá que a maior parte dos “SE” é bem fácil de distinguir. A “zona cinzenta” está mesmo nos casos em que ele se liga a verbos. Então, tentemos sempre nos guiar por alguns critérios semânticos gerais:
 
@@ -22188,13 +22188,13 @@ Observe que não faz sentido pensar que as nuvens “movimentam a si mesmas”, 
 
 Também não faz sentido pensar em voz passiva, pois não há nenhum ser exterior ao sujeito praticando a ação de mover as nuvens enquanto as nuvens “sofrem” essa ação. Portanto, a conversão “as nuvens são movimentadas rapidamente” é inviável, pois tem outro sentido. Essa “estranheza” e “artificialidade” na conversão indica que não havia mesmo voz passiva.
 
-3) Só existe dúvida entre voz passiva e reflexiva se houver logicamente a possibilidade de o sujeito praticar a ação em si mesmo. Portanto, em “Consertam-se relógios”, só podemos ter voz passiva, já que um relógio não pode consertar a si mesmo. Sabendo que é muitas vezes impossível distinguir PIV de Pronome Reflexivo, a banca quase sempre vai pedir mesmo a comparação com a voz passiva!
+3) Só existe dúvida entre voz passiva e reflexiva se houver logicamente a possibilidade de o sujeito praticar a ação em si mesmo. Portanto, em “Consertam-se relógios”, só podemos ter voz passiva, já que um relógio não pode consertar a si mesmo. Sabendo que é muitas vezes impossível distinguir PIV de <em>Pronome Reflexivo</em>, a banca quase sempre vai pedir mesmo a comparação com a voz passiva!
 
 4) Justamente por haver tantas análises possíveis, em alguns casos, há ambiguidade contextual:
 
 Ex: Após o primeiro ato, vestiram-se a moça e o rapaz.
 
-Podemos entender que eles foram vestidos por alguém (voz passiva), que vestiram a si mesmos (voz reflexiva) ou vestiram um ao outro, mutuamente (voz reflexiva recíproca).
+Podemos entender que eles foram vestidos por alguém (voz passiva), que vestiram a si mesmos (voz reflexiva) ou vestiram um ao outro, mutuamente (<em>voz reflexiva recíproca</em>).
 
 Como disse, esses critérios não são infalíveis e misturam análises semânticas e sintáticas alternadamente. Contudo, espero que ajudem justamente naqueles casos mais nebulosos.
 
@@ -22356,7 +22356,7 @@ Ex: Até agora, não se sabe **como ficarão as leis trabalhistas. <span class="
 
 Ex: Fui convencido **de como deveria agir para vencer. <span class="pdf-hl">(oração</span> <span class="pdf-hl">subordinada</span> <span class="pdf-hl">substantiva</span> <span class="pdf-hl">completiva</span> <span class="pdf-hl">nominal</span> <span class="pdf-hl">justaposta)</span>**
 
-Na oração substantiva que introduz, o “como” tem função de adjunto adverbial de modo.
+Na oração substantiva que introduz, o “como” tem função de <em>adjunto adverbial de modo</em>.
 
 **<span class="pdf-hl">Advérbio</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Intensidade:</span>**
 
@@ -22992,17 +22992,17 @@ Na ordem direta, **a vírgula não pode separar esses termos**. Qualquer termo q
 
 **<span class="pdf-hl">Sujeito</span> <span class="pdf-hl">e</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">verbo</span> -** Ex.: João, saiu ontem.
 
-**<span class="pdf-hl">Verbo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">complemento</span> -** Ex.: Ricardo comprou, uma empresa.
+**<span class="pdf-hl">Verbo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">complemento</span> -** Ex.: <em>Ricardo comprou</em>, uma empresa.
 
-**<span class="pdf-hl">Verbo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">predicativo</span> -** Ex.: Felipe é, professor de inglês.
+**<span class="pdf-hl">Verbo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">predicativo</span> -** Ex.: <em>Felipe é</em>, professor de inglês.
 
 Nome e seu complemento ou adjunto - Ex.: Tenho um carro, de corrida, mas tenho medo, do trânsito.
 
-**<span class="pdf-hl">Predicativo</span> <span class="pdf-hl">de</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">objeto</span> -** Ex.: Considerei, chato o livro.
+**<span class="pdf-hl">Predicativo</span> <span class="pdf-hl">de</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">objeto</span> -** Ex.: <em>Considerei</em>, chato o livro.
 
 Isso reflete a tendência geral de não “fatiar” termos que são lidos de maneira fluída, não “cortar” indevidamente estruturas que devem ser lidas de uma vez.
 
-Porém, se houver algum termo intercalado entre esses, ele deve estar isolado por pontuação: por vírgulas, parênteses, travessões.
+Porém, se houver algum termo intercalado entre esses, ele deve estar isolado por pontuação: <em>por vírgulas, parênteses, travessões</em>.
 
 **Pedro comprou um carro <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">corrida</span>.**
 
@@ -23036,7 +23036,7 @@ No entanto, esses casos cabem no segundo princípio, pois **<span class="pdf-hl"
 
 Veja esse outro exemplo:
 
-Quem compra, compra algo (sujeito separado do verbo? Com ou sem vírgula?)
+<em>Quem compra, compra algo</em> (sujeito separado do verbo? Com ou sem vírgula?)
 
 Segundo posicionamento da Academia Brasileira de Letras: “**<span class="pdf-hl">a</span> <span class="pdf-hl">vírgula</span> <span class="pdf-hl">é</span> <span class="pdf-hl">de</span> <span class="pdf-hl">regra</span>**. Não se estaria separando o sujeito do verbo, pois são duas orações, uma delas com o pronome relativo condensado. Eis a análise sugerida pelo Professor Rocha Lima para este tipo de período: (Aquele) compra algo=principal/que compra=subordinada adjetiva. Eis outros exemplos semelhantes: Quem tem boca, vai a Roma; Quem desdenha, quer comprar. Põe-se a vírgula quando se profere com pausa maior a segunda parte do enunciado.”
 
@@ -23094,9 +23094,9 @@ A vírgula é o sinal de pontuação mais cobrado em prova e o que tem mais regr
 
 Vamos comparar exemplos de mudança de sentido por uso da vírgula.
 
-João, o Auditor multou a empresa. (João é vocativo, Auditor é sujeito) João, o Auditor, multou a empresa. (João é sujeito, Auditor é aposto explicativo)
+João, <em>o Auditor multou a empresa</em>. (João é vocativo, Auditor é sujeito) João, o Auditor, multou a empresa. (João é sujeito, Auditor é aposto explicativo)
 
-Os servidores que fizeram greve levaram falta. (alguns levaram falta) Os servidores, que fizeram greve, levaram falta. (todos levaram falta)
+<em>Os servidores que fizeram greve levaram falta</em>. (alguns levaram falta) Os servidores, que fizeram greve, levaram falta. (todos levaram falta)
 
 Não espere por mim! (vá na frente)
 
@@ -23108,7 +23108,7 @@ Não, espere por mim! (vamos juntos)
 
 Se o homem soubesse o valor que tem, a mulher andaria de quatro à sua procura.
 
-(A mulher anda à procura do homem que sabe o próprio valor) Se o homem soubesse o valor que tem a mulher, andaria de quatro à sua procura.
+(A mulher anda à procura do homem que sabe o próprio valor) <em>Se o homem soubesse o valor que tem a mulher</em>, andaria de quatro à sua procura.
 
 (O homem anda à procura da mulher porque sabe o valor dela)
 
@@ -23915,7 +23915,7 @@ Então vamos ver os casos mais comuns de uso desse sinal.
 
 #### Antes de conectivos adversativos e conclusivos
 
-É comum o uso de ponto e vírgula para <span class="pdf-hl">separar</span> <span class="pdf-hl">orações</span> <span class="pdf-hl">coordenadas</span>. Ele ocorre especialmente antes de conjunções adversativas: entretanto; mas; porém; contudo; todavia; ou conclusivas: logo; portanto; por isso; por conseguinte.
+É comum o uso de ponto e vírgula para <span class="pdf-hl">separar</span> <span class="pdf-hl">orações</span> <span class="pdf-hl">coordenadas</span>. Ele ocorre especialmente antes de conjunções adversativas: entretanto; mas; porém; contudo; todavia; ou conclusivas: logo; portanto; por isso; <em>por conseguinte</em>.
 
 Nada impede que seja usada a vírgula também, pois sabemos que a vírgula deve ser usada para separar orações coordenadas. Ex.:
 
@@ -23987,11 +23987,11 @@ A vírgula é obrigatória, pois separa uma oração subordinada adverbial propo
 
 #### Ligar orações ou termos que tenham natureza de “explicação”
 
-Em essência, o sinal de dois pontos indica que há uma relação entre o que vem antes dele com o que vem depois. Essa relação geralmente é de explicação ou, de forma mais ampla, qualquer sentido que seja um desenvolvimento do que foi dito antes. Ex.:
+Em essência, o sinal de dois pontos indica que há uma relação entre o que vem antes dele com o que vem depois. <em>Essa relação geralmente é de explicação ou, de forma mais ampla, qualquer sentido que seja um desenvolvimento do que foi dito antes</em>. Ex.:
 
-O dólar estava muito alto: não viajei.
+O dólar estava muito alto: <em>não viajei</em>.
 
-Ele era difícil de conviver: nunca se casou.
+Ele era difícil de conviver: <em>nunca se casou</em>.
 
 Nesse caso, como são duas orações coordenadas, poderia também haver entre elas uma vírgula. Por isso, a banca muitas vezes pergunta se é possível trocar a vírgula por dois pontos. Nesse caso, seria até possível trocar por (;). Ex.:
 
@@ -24127,7 +24127,7 @@ Ex.: “Do mesmo modo que a frase não é uma simples sequência de palavras, o 
 
 <span class="pdf-hl">(EMSERH</span> / <span class="pdf-hl">2016)</span>
 
-A carta de amor
+<em>A carta de amor</em>
 
 No momento em que Malvina ia por a frigideira no fogo, entrou a cozinheira com um envelope na mão. Isso bastou para que ela se tornasse nervosa. Seu coração pôs-se a bater precipitadamente e seu rosto se afogueou. Abriu-o com gesto decisivo e extraiu um papel verde-mar, sobre o qual se liam, em caracteres energéticos, masculinos, estas palavras: “Você será amada...”.
 
@@ -24253,7 +24253,7 @@ Meus amigos —todos casados— não querem mais saber de carnaval.
 
 Podem aparecer outros sinais de pontuação após o travessão, mas eles serão justificados por suas próprias regras de uso. Veja:
 
-Minha filha — amor da minha vida—, não faça mais isso! (a vírgula depois do travessão está ali para isolar o vocativo minha filha, que tem dentro dele uma fala isolada por travessões. Basta ler sem o termo entre os travessões que fica claro o motivo da vírgula: Minha filha, não faça mais isso!)
+Minha filha — amor da minha vida—, não faça mais isso! (a vírgula depois do travessão está ali para isolar o vocativo <em>minha filha</em>, que tem dentro dele uma fala isolada por travessões. Basta ler sem o termo entre os travessões que fica claro o motivo da vírgula: Minha filha, não faça mais isso!)
 
 (PREF. RIO DE JANEIRO / 2019)
 
@@ -28148,7 +28148,7 @@ Para mim, um minuto, um ano, um século ainda **parece/<span class="pdf-hl">pare
 
 #### Concordância com sujeito composto formado por pessoas diferentes
 
-Pessoas diferentes, como Eu, tu e Ele, Você e eu, levam o verbo para a primeira do plural, pois Eu + tu + Ele = <span class="pdf-hl">Nós</span>; Ela e Eu = <span class="pdf-hl">Nós</span>. Isso ocorre porque há a presença da primeira pessoa entre os núcleos, gerando semanticamente um sujeito “nós”. Observe:
+Pessoas diferentes, como Eu, tu e Ele, Você e eu, levam o verbo para a primeira do plural, pois <em>Eu + tu + Ele</em> = <span class="pdf-hl">Nós</span>; Ela e Eu = <span class="pdf-hl">Nós</span>. Isso ocorre porque há a presença da primeira pessoa entre os núcleos, gerando semanticamente um sujeito “nós”. Observe:
 
 Porém, no caso de **<span class="pdf-hl">Tu</span> + <span class="pdf-hl">Ele</span>**, a concordância pode ser com a segunda pessoa do plural (vós) ou com a terceira (eles). Isso ocorre porque não há a presença da primeira pessoa (eu) entre os núcleos, não sendo possível formar semanticamente o sentido de “nós”. Havendo “tu” e “ele” entre os núcleos, também não se pode pensar no sentido de “nós”, que é inclusivo da pessoa que fala. Ex.:
 
@@ -28216,7 +28216,7 @@ O gênio e o idiota aprenderão a lição igualmente.
 
 Quando “ou” indicar uma situação **excludente**, uma retificação ou um caso de **sinonímia**, o verbo vai ficar no singular, já que só teremos um núcleo praticando a ação. Ex.:
 
-Ou o conservador ou o radical será eleito presidente. (Só um será) O homem ou homo sapiens descobriu o fogo cedo demais. (Retificação) A inteligência ou a dedicação predomina no sucesso. (Só uma pode predominar)
+Ou o conservador ou o radical será eleito presidente. (Só um será) O homem ou <em>homo sapiens</em> descobriu o fogo cedo demais. (Retificação) A inteligência ou a dedicação predomina no sucesso. (Só uma pode predominar)
 
 #### Núcleos unidos pela conjunção “Nem”
 
@@ -28460,7 +28460,7 @@ Na função de predicativo do objeto, o adjetivo concorda com ambos os substanti
 
 Encontrei cansados o aluno e aluna.
 
-Julgou culpados a esposa e o marido.
+<em>Julgou culpados a esposa e o marido</em>.
 
 Obs.: Cegalla e Bechara consideram que o adjetivo (como predicativo do objeto) anteposto aos substantivos pode concordar com o mais próximo: Julgou culpaldA a esposa e o marido.
 
@@ -28628,7 +28628,7 @@ Comprei várias camisas **<span class="pdf-hl">laranja</span>**.
 
 #### Mais... Possível
 
-Nas expressões superlativas com mais e possível a <span class="pdf-hl">concordância</span> <span class="pdf-hl">é</span> <span class="pdf-hl">feita</span> <span class="pdf-hl">com</span> <span class="pdf-hl">o</span> <span class="pdf-hl">artigo</span>. Ex.:
+Nas expressões superlativas com <em>mais e possível</em> a <span class="pdf-hl">concordância</span> <span class="pdf-hl">é</span> <span class="pdf-hl">feita</span> <span class="pdf-hl">com</span> <span class="pdf-hl">o</span> <span class="pdf-hl">artigo</span>. Ex.:
 
 As questões são <span class="pdf-hl">as</span> mais ambíguas <span class="pdf-hl">possíveis</span>.
 
@@ -30850,11 +30850,11 @@ João só fala verdades.
 
 João falou a verdade ao médico.
 
-O orador tratou de fatos literários.
+O orador tratou <em>de fatos literários</em>.
 
 A dissertação versou sobre história.
 
-Na aula, o professor falou de regência verbal.
+Na aula, o professor falou <em>de regência verbal</em>.
 
 Verbos com regências diferentes não devem dividir o mesmo complemento.
 
@@ -31616,7 +31616,7 @@ zangado com, por; zelo a, com, de, para com, por; zeloso com, para com; zombaria
 
 <span class="pdf-hl">(PF–Escrivão</span> – <span class="pdf-hl">2018)</span>
 
-A supressão da preposição “de” empregada logo após “ferocidade”, no trecho “acostumando os espectadores a uma ferocidade de que todos queriam vê-los afastados”, manteria a correção gramatical do texto.
+A supressão da preposição “de” empregada logo após “ferocidade”, no trecho “<em>acostumando os espectadores a uma ferocidade de que todos queriam vê-los afastados</em>”, manteria a correção gramatical do texto.
 
 Comentários:
 
@@ -31626,7 +31626,7 @@ a uma ferocidade de que todos queriam vê-los afastados. Questão incorreta.
 
 <span class="pdf-hl">(TCE</span> <span class="pdf-hl">PE</span> / <span class="pdf-hl">ASSISTENTE</span> <span class="pdf-hl">TÉCNICO)</span>
 
-A aceitação do princípio de que os direitos individuais não podem ser suspensos deslegitima o argumento e autoriza a resistência à desobediência.
+<em>A aceitação do princípio</em> de que os direitos individuais não podem ser suspensos deslegitima o argumento e autoriza a resistência à desobediência.
 
 Por estar iniciando oração subordinada, o emprego da preposição “de” é opcional; por isso, sua retirada não violaria as regras da norma culta e preservaria a coerência textual.
 
@@ -31644,7 +31644,7 @@ A oração “de que as desigualdades são, em sua maior parte, sociais ou hist�
 
 ### CRASE
 
-A crase é uma união de sons vocálicos iguais. O acento correspondente se chama acento grave. Na expressão: Ele e eu almoçamos ocorre crase, pela união do “e” final da palavra ele e do e conjunção, que são pronunciados como /i/. Leia em voz alta para você ouvir... Ouviu? Aqui usaremos crase como sinônimo do acento grave (à), para facilitar, ok?
+A crase é uma união de sons vocálicos iguais. O acento correspondente se chama acento grave. Na expressão: Ele e <em>eu almoçamos</em> ocorre crase, pela união do “e” final da palavra ele e do e conjunção, que são pronunciados como /i/. Leia em voz alta para você ouvir... Ouviu? Aqui usaremos crase como sinônimo do acento grave (à), para facilitar, ok?
 
 O caso que nos interessa é a **<span class="pdf-hl">crase</span> <span class="pdf-hl">que</span> <span class="pdf-hl">ocorre</span> <span class="pdf-hl">na</span> <span class="pdf-hl">contração</span> <span class="pdf-hl">da</span> <span class="pdf-hl">preposição</span> <span class="pdf-hl">“a”</span> <span class="pdf-hl">com</span> <span class="pdf-hl">artigos</span> <span class="pdf-hl">femininos</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">com</span> <span class="pdf-hl">o</span> <span class="pdf-hl">“a”</span> <span class="pdf-hl">em</span> <span class="pdf-hl">alguns</span> <span class="pdf-hl">pronomes</span> <span class="pdf-hl">demonstrativos</span> <span class="pdf-hl">e</span> <span class="pdf-hl">relativos:</span>**
 
@@ -31912,7 +31912,7 @@ Enviei a carta (enviar a + as) às senhoritas>> As senhoritas morreram.
 
 Enviei a carta (enviar a + <span class="pdf-hl-red">X</span>) a vocês>> <span class="pdf-hl-red">As</span> vocês morreram. (Não aceita artigo) Obs.: Também não cabe artigo antes de pronome pessoal.
 
-Pense se você escreveria: o ele morreu; a ela é bonita. Você certamente não usaria esse artigo, certo? Então não pode haver crase. A maioria dos pronomes não aceita artigo, pois já trazem em si mesmos sentido definido ou indefinido.
+Pense se você escreveria: <em>o ele morreu; a ela é bonita</em>. Você certamente não usaria esse artigo, certo? Então não pode haver crase. A maioria dos pronomes não aceita artigo, pois já trazem em si mesmos sentido definido ou indefinido.
 
 Também se repete muito por aí que não pode haver crase com pronomes indefinidos nem demonstrativos. Isso não é totalmente verdade, se o pronome aceitar artigo ou iniciar por “a”, a crase é possível. Portanto, pode haver crase antes de:
 
@@ -31944,9 +31944,9 @@ Ex.: A fragata retornou à terra prometida. (terra especificada) Ex.: Vou a casa
 
 #### Entre palavras repetidas
 
-Ex.: Vou ler uma a uma todas essas apostilas.
+Ex.: Vou ler <em>uma a uma</em> todas essas apostilas.
 
-Ex.: Nunca fiquei face a face com um escritor.
+Ex.: Nunca fiquei <em>face a face</em> com um escritor.
 
 #### Após preposição
 
@@ -37291,7 +37291,7 @@ Ex: paciente (substantivo) x paciente (adjetivo) Homonímia
 
 Olá, pessoal!
 
-Nesta aula, nosso foco são as **<span class="pdf-hl">Figuras</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Linguagem,</span>** que fazem parte do estudo da Estilística.
+Nesta aula, nosso foco são as **<span class="pdf-hl">Figuras</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Linguagem,</span>** que fazem parte do estudo da <em>Estilística</em>.
 
 Assim, podemos considerar as figuras de linguagem são os recursos estilísticos por excelência. Basicamente, são divididas entre de pensamento, palavras, sintaxe e som.
 
@@ -42486,7 +42486,7 @@ Por isso, cara Aluna e caro Aluno, sugiro que se aprofunde neste assunto e resol
 
 A Interpretação de Textos é um exercício gradativo. Não é necessário nem recomendável ler todos os textos de uma vez! Sugiro que você divida essa aula em duas e aproveite melhor a lista de questões!
 
-Uma boa interpretação de textos pressupõe uma série de conhecimentos e habilidades, anteriores ao texto em si.
+Uma boa <em>interpretação de texto</em>s pressupõe uma série de conhecimentos e habilidades, anteriores ao texto em si.
 
 O leitor precisa reconhecer:
 
@@ -42514,7 +42514,7 @@ Time de Português
 
 O **<span class="pdf-hl">texto</span> <span class="pdf-hl">verbal</span>** é aquele que se materializa em linguagem escrita ou falada. Vejamos um verbete de dicionário:
 
-Resiliência - substantivo feminino
+<em>Resiliência - substantivo feminino</em>
 
 1. FÍSICA: propriedade que alguns corpos apresentam de retornar à forma original após terem sido submetidos a uma deformação elástica.
 
@@ -42672,7 +42672,7 @@ Nessa informação temos um <span class="pdf-hl">pressuposto</span>, indicado no
 
 O advérbio ainda é um <span class="pdf-hl">pressuposto</span> e traz o sentido implícito de que há expectativa de que o filme já deveria ter saído.
 
-Ex: Minha <span class="pdf-hl">primeira</span> esposa <span class="pdf-hl">desistiu</span> de comprar aquele carro <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">polui</span> <span class="pdf-hl">o</span> <span class="pdf-hl">ambiente.</span>
+Ex: Minha <span class="pdf-hl">primeira</span> esposa <span class="pdf-hl">desistiu</span> <em>de comprar aquele carro</em> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">polui</span> <span class="pdf-hl">o</span> <span class="pdf-hl">ambiente.</span>
 
 Pode se <span class="pdf-hl">inferir</span> de “primeira esposa” que o interlocutor se casou mais de uma vez, e que a referida primeira esposa pretendia comprar um determinado carro, tanto que desistiu. A oração restritiva “que não polui o ambiente” indica que nem todos os carros têm essa característica de não poluir.
 
@@ -42680,7 +42680,7 @@ Pode se <span class="pdf-hl">inferir</span> de “primeira esposa” que o inter
 
 A conjunção “embora”, por ser concessiva, nos permite inferir que aquela oração é vista como um possível “obstáculo” ao que vai ser dito a seguir. Entende-se que o estudo constante deveria impedir a crítica, mas não impede. O verbo “tentasse” já sugere que ele ‘tentava’, mas não conseguia. A palavra denotativa “até” dá sentido de inclusão, mas com uma camada semântica de concessão. Podemos depreender que “até nos fins de semana” indica que estudar no fim de semana tem um valor diferente. A forma “continuou” implica um início anterior: só continua quem começou.
 
-Ex: A população <span class="pdf-hl">supõe</span> que os senadores <span class="pdf-hl">se</span> <span class="pdf-hl">tornarão</span> defensores da nova democracia.
+Ex: A população <span class="pdf-hl">supõe</span> <em>que os senadores</em> <span class="pdf-hl">se</span> <span class="pdf-hl">tornarão</span> defensores da nova democracia.
 
 O uso do verbo “supõe” <span class="pdf-hl">sugere</span> uma crença no que não é verdadeiro. A forma “se tornarão” indica mudança de estado, o que nos permite deduzir que o estado atual não é esse. Em outras palavras, os senadores não são defensores da nova democracia. A propósito, o adjetivo ‘nova’ permite presumir a existência de uma democracia “velha”.
 
@@ -48802,7 +48802,7 @@ Não se acentuam também hiatos com vogais repetidas: voo, enjoo, creem, leem, s
 
 Exceção1: “i” seguido de NH: rainha, bainha, tainha,
 
-Exceção2: “i” ou “u” antecedido de ditongo, se a palavra não for oxítona: bocaiuva, feiura, Sauipe, Piauí, tuiuiú. <span class="pdf-hl">Decore</span>: Guaíba e Guaíra são acentuados.
+Exceção2: “i” ou “u” antecedido de ditongo, se a palavra não for oxítona: bocaiuva, feiura, Sauipe, Piauí, tuiuiú. <span class="pdf-hl">Decore</span>: <em>Guaíba e Guaíra</em> são acentuados.
 
 Monossíla- bo Tônico
 
@@ -48864,7 +48864,7 @@ V<span class="pdf-hl-red">ê</span>m/T<span class="pdf-hl-red">ê</span>m (3ªpl
 
 <span class="pdf-hl">Forma</span> <span class="pdf-hl">(Verbo</span> <span class="pdf-hl">Formar)</span>
 
-helênico, pan-helenismo, semi-hospitalar
+<em>helênico, pan-helenismo, semi-hospitalar</em>
 
 <span class="pdf-hl">Prefixos</span> <span class="pdf-hl">“Sub”</span> <span class="pdf-hl">e</span> <span class="pdf-hl">“sob”</span> + <span class="pdf-hl">R/B:</span> <span class="pdf-hl">HÁ</span> <span class="pdf-hl">HÍFEN:</span> Sub-região, Sub-raça, Sub-reitor
 
@@ -48983,9 +48983,9 @@ A diferença entre “Senão x <span class="pdf-hl">Se</span> <span class="pdf-h
 
 <span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Conjunção Condicional) + Não (Adv. Negação). Ex.: Se não revisar regularmente, esquecerá o conteúdo.
 
-<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Conjunção Integrante) + Não (Adv. Negação). Ex.: João perguntou se não haveria aula. / “Pensei em fazer alguma coisa, se não para ajudar, ao menos para distraí-lo” (quando não ... ao menos)
+<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Conjunção Integrante) + Não (Adv. Negação). Ex.: João perguntou se não haveria aula. / “Pensei em fazer alguma coisa, se não para ajudar, ao menos para distraí-lo” (<em>quando não ... ao menos</em>)
 
-<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Pronome apassivador) + Não (Adv. Negação). Ex.: Há verdades que se não dizem. (que não são ditas- Essa colocação pronominal “estranha” é muito formal e se chama apossínclise)
+<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Pronome apassivador) + Não (Adv. Negação). Ex.: Há verdades que se não dizem. (que não são ditas- Essa colocação pronominal “estranha” é muito formal e se chama <em>apossínclise</em>)
 
 Senão: do contrário, mas, mas também, mas sim, a não ser, exceto... Ex.:
 
@@ -49134,11 +49134,11 @@ Atenção à palavra bastante, que pode ser confundida com um advérbio:
 
 Tenho bastante talento. Já temos bastantes aliados (modifica substantivo => pronome indefinido. Tem sentido de "muito").
 
-<span class="pdf-hl-red">X</span> Já temos aliados bastantes (modifica substantivo => adjetivo. Tem sentido de “suficientes”).
+<span class="pdf-hl-red">X</span> <em>Já temos aliados</em> bastantes (modifica substantivo => adjetivo. Tem sentido de “suficientes”).
 
 **NINGUÉM - NENHUM - ALGUÉM - ALGUM - ALGO - TODO - OUTRO** **TANTO - QUANTO - MUITO - BASTANTE - CERTO - CADA - VÁRIOS** **QUALQUER - TUDO - QUAL - OUTREM - NADA - MENOS - QUE - QUEM** **UM (<span class="pdf-hl">QUANDO</span> EM PAR COM "OUTRO")...**
 
-<span class="pdf-hl-red">X</span> Sou bastante talentoso (modifica adjetivo => advérbio)
+<span class="pdf-hl-red">X</span> Sou bastante <em>talentoso</em> (modifica adjetivo => advérbio)
 
 Estudei bastante
 
@@ -49695,7 +49695,7 @@ Semântica: Indica um fato que ocorre no momento em que se fala. Veja os sentido
 - **Fato permanente, verdade atemporal:** A água **ferve** a 100 graus Celsius.
 - **Hábito ou rotina:** Eu corro e nado todo dia.
 - **Fato pontual:** Ele está ranzinza hoje.
-- **Futuro próximo:** The Game of Thrones começa hoje à noite.
+- **Futuro próximo:** <em>The Game of Thrones</em> começa hoje à noite.
 - **Presente histórico:** Em 1908, nasce o mito. (dá caráter de atualidade)
 
 #### Pretérito perfeito do indicativo
@@ -49813,7 +49813,7 @@ você estudar mais português. / Quem **gostaria** de uma sobremesa?
 
 #### Presente do subjuntivo
 
-“Maria quer <span class="pdf-hl">que</span> <span class="pdf-hl">eu</span>______” (que eu faça, que eu fale, que eu mate, que eu caia, que eu suba, que eu beba...)
+“Maria quer <span class="pdf-hl">que</span> <span class="pdf-hl">eu</span>______” (<em>que eu faç</em>a, que eu fale, que eu mate, que eu caia, que eu suba, que eu beba...)
 
 |  | Levantar | Beber | Cair |
 |---|---|---|---|
@@ -49833,7 +49833,7 @@ Alunos que **estudam** passam mais rápido. (indicativo>certeza) Alunos que estu
 
 #### Pretérito imperfeito do subjuntivo
 
-"Se eu_______" (pudesse, fizesse, estudasse...)
+"Se eu<em>_______" (pude</em>sse, fizesse, estudasse...)
 
 **<span class="pdf-hl">Terminação</span> –SSE. <span class="pdf-hl">Muito</span> <span class="pdf-hl">utilizado</span> <span class="pdf-hl">relacionado</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">fut.</span> <span class="pdf-hl">do</span> <span class="pdf-hl">pretérito</span> (-ia)**
 
@@ -49976,11 +49976,11 @@ Em suma, **<span class="pdf-hl">“PROVER”</span> <span class="pdf-hl">é</spa
 
 Se conjugam como <span class="pdf-hl">vir.</span>
 
-(Acostume-se: ele conveio, ele interveio, se ele proviesse, se ele adviesse, quando ele interviesse...).
+(Acostume-se: ele conveio, ele interveio, se ele proviesse, se ele adviesse, <em>quando ele interviesse</em>...).
 
 Por exceção, se conjugam como **<span class="pdf-hl">passear/odiar.</span>**
 
-(Acostume-se: medeio, anseio, remedeio, incendeio, odeio).
+(Acostume-se: medeio, anseio, remedeio, <em>incendeio</em>, odeio).
 
 Se conjugam como <span class="pdf-hl">ver</span>
 
@@ -50020,7 +50020,7 @@ OBS: Abater não é derivado de “ter”: abateram/tiveram.
 
 ##### Verbo Pôr e derivados
 
-O verbo pôr (ainda acentuado) segue a forma da segunda conjugação (=beber): Eu ponho, tu pões, ele põe, nós pomos, vós po**ndes**, eles põem...
+O verbo pôr (ainda acentuado) segue a forma da segunda conjugação (=beber): Eu ponho, tu pões, ele põe, nós pomo<em>s, vós po</em>**ndes**, eles põem...
 
 **<span class="pdf-hl">E</span>ntrepor**
 
@@ -50062,7 +50062,7 @@ Vamos relembrar: **<span class="pdf-hl">Eu</span> <span class="pdf-hl">firo,</sp
 
 Também seguem essa conjugação os verbos **<span class="pdf-hl">advertir,</span> <span class="pdf-hl">competir,</span> <span class="pdf-hl">convergir,</span> <span class="pdf-hl">divergir,</span> <span class="pdf-hl">despir,</span> <span class="pdf-hl">digerir,</span> <span class="pdf-hl">gerir,</span> <span class="pdf-hl">mentir,</span> <span class="pdf-hl">perseguir,</span> <span class="pdf-hl">sugerir,</span> <span class="pdf-hl">vestir.</span>**
 
-Essas conjugações vão aparecer em geral quando o verbo vier conjugado no subjuntivo, em função de conjunções: se/que/quando/caso/embora/ainda que... Grave essas “bases”, pois nelas estarão as questões.
+Essas conjugações vão aparecer em geral quando o verbo vier conjugado no subjuntivo, em função de conjunções: <em>se/que/quando/caso/embora/ainda</em> que... Grave essas “bases”, pois nelas estarão as questões.
 
 **<span class="pdf-hl">Ter-</span> TIVE+DESINÊNCIA:** Se tivesse, quando tiver...
 
@@ -50265,7 +50265,7 @@ Veremos aqui as principais funções sintáticas e detalhes que são cobrados em
 
 **<span class="pdf-hl">Simples:</span>** 1 núcleo / <span class="pdf-hl">Composto:</span> + de 1 núcleo.
 
-**<span class="pdf-hl">Indeterminado:</span>** 3ª Pessoa do Plural (Dizem que ele morreu) ou **VI / VTI + SE** (Vive-se bem aqui/Gosta-se de cães na China).
+**<span class="pdf-hl">Indeterminado:</span>** 3ª Pessoa do Plural (Dizem que ele morreu) ou **VI / VTI + SE** (<em>Vive-se bem aqui/Gosta-se de cães na China</em>).
 
 **<span class="pdf-hl">Oculto/Desinencial:</span>** Pode ser determinado pelo contexto ou vem implícito na terminação do verbo: Estudamos hoje (nós).
 
@@ -50303,7 +50303,7 @@ Ex.: Deve haver mil pessoas aqui.
 
 #### Predicativo do Sujeito
 
-Indica estado/qualidade/característica do sujeito.
+Indica <em>estado/qualidade/característica</em> do sujeito.
 
 Ex.: Fulana é bonita (VL)
 
@@ -50329,7 +50329,7 @@ O pronome “quem” e os pronomes oblíquos tônicos são casos de OD preposici
 
 #### Objeto Indireto
 
-Complemento verbal com preposição. (a, de, em, para, com).
+Complemento verbal com preposição. (<em>a, de, em, para, com</em>).
 
 Pode ter forma de:
 
@@ -50341,9 +50341,9 @@ Pode ter forma de:
 
 Atribui característica ao complemento verbal.
 
-Considerei/Julguei o réu culpado. (predicativo do OD)
+Considerei/Julguei o réu culpado. (<em>predicativo do OD</em>)
 
-Chamei ao médico de mentiroso. (predicativo do OI)
+Chamei ao médico de mentiroso. (<em>predicativo do OI</em>)
 
 #### Adjunto Adverbial
 
@@ -50399,7 +50399,7 @@ Ex: **Os três** carros **populares <span class="pdf-hl-red">do</span> <span cla
 
 Núcleo
 
-Os termos destacados são adjuntos adnominais, pois ficam junto ao nome “carros” e atribuem a ele características como quantidade, qualidade, posse...
+Os termos destacados são adjuntos adnominais, pois ficam junto ao nome “carros” e atribuem a ele características como <em>quantidade, qualidade, posse</em>...
 
 #### Complemento nominal
 
@@ -50482,13 +50482,13 @@ transformado numa ação: Complemento Nominal. Isso ocorre porque o complemento 
 
 **<span class="pdf-hl">Partícula</span> <span class="pdf-hl">de</span> <span class="pdf-hl">indeterminação</span> <span class="pdf-hl">do</span> <span class="pdf-hl">sujeito</span> <span class="pdf-hl">(PIS):</span>** Vive-se bem aqui. Trata-se de uma exceção.
 
-<span class="pdf-hl">Conjunção</span> <span class="pdf-hl">integrante:</span> Não quero saber se ele nasceu pobre. (não quero saber isto; introduz uma oração substantiva objetiva direta).
+<span class="pdf-hl">Conjunção</span> <span class="pdf-hl">integrante:</span> Não quero saber se ele nasceu pobre. (não quero saber isto; introduz uma <em>oração substantiva objetiva direta</em>).
 
 **<span class="pdf-hl">Conjunção</span> <span class="pdf-hl">condicional:</span>** Se eu posso, todos podem.
 
-**<span class="pdf-hl">Pronome</span> <span class="pdf-hl">reflexivo:</span>** Minha tia se barbeia. Nesse caso, “se” tem função sintática de objeto direto, pois o sujeito e o objeto são a mesma pessoa. Acompanham verbos que indicam ações que podem ser praticadas na própria pessoa ou em outra. Não confunda com verbos pronominais, em que o “se” é parte integrante do verbo, como levantar-se, candidatar-se, suicidar-se, arrepender-se, materializar-se, reconhecer-se, formar-se, queixar-se...
+**<span class="pdf-hl">Pronome</span> <span class="pdf-hl">reflexivo:</span>** Minha tia se barbeia. Nesse caso, “se” tem função sintática de objeto direto, pois o sujeito e o objeto são a mesma pessoa. Acompanham verbos que indicam ações que podem ser praticadas na própria pessoa ou em outra. Não confunda com verbos pronominais, em que o “se” é parte integrante do verbo, como <em>levantar-se, candidatar-se, suicidar-se, arrepender-se, materializar-se, reconhecer-se, formar-se, queixar-se</em>...
 
-**<span class="pdf-hl">Pronome</span> <span class="pdf-hl">recíproco:</span>** Irmão e irmã se abraçaram. Nesse caso, equivale a abraçaram **um ao outro** e o “SE” terá função sintática de objeto direto.
+**<span class="pdf-hl">Pronome</span> <span class="pdf-hl">recíproco:</span>** Irmão e irmã se abraçaram. Nesse caso, equivale <em>a abraçaram</em> **um ao outro** e o “SE” terá função sintática de objeto direto.
 
 **<span class="pdf-hl">Parte</span> <span class="pdf-hl">integrante</span> <span class="pdf-hl">de</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">pronominal</span> <span class="pdf-hl">(PIV):</span>** Candidatou-se à presidência e se arrependeu/Certifique-se do horário. Esse “se” não tem função sintática, é parte integrante do verbo!
 
@@ -50516,7 +50516,7 @@ Frase é o enunciado que tem sentido completo, mesmo sem verbo. Ex: Fogo! Socorr
 
 Oração é a frase que tem verbo.
 
-Período simples é aquele com uma única oração; composto, aquele que tem mais de uma oração. Na coordenação, as orações são sintaticamente independentes. Na subordinação, a subordinada é dependente da oração principal, pois exerce função sintática em relação a ela.
+<em>Período simples</em> é aquele com uma única oração; composto, aquele que tem mais de uma oração. Na coordenação, as orações são sintaticamente independentes. Na subordinação, a subordinada é dependente da oração principal, pois exerce função sintática em relação a ela.
 
 As orações subordinadas podem estar coordenadas entre si.
 
@@ -50542,7 +50542,7 @@ As duas primeiras orações do período acima estão unidas por coordenação, *
 
 Ex: Acordei atrasado para o trabalho. (sentido completo)
 
-Ex: Saí. (sentido completo)
+Ex: <em>Saí</em>. (sentido completo)
 
 Ex: Sem tomar café. (**sentido incompleto**)
 
@@ -50568,7 +50568,7 @@ Tem orações subordinadas e coordenadas, misturadas.
 
 As orações coordenadas sindéticas podem ser <span class="pdf-hl">c</span>onclusivas, <span class="pdf-hl-red">e</span>xplicativas, aditivas, adversativas e alternativas. (Mnemônico **<span class="pdf-hl">C</span>&A).** Teremos:
 
-➢ Orações coordenadas <span class="pdf-hl">c</span>onclusivas, introduzidas pelas conjunções logo, pois (deslocado, depois do verbo), portanto, por conseguinte, por isso, assim, sendo assim, desse modo.
+➢ Orações coordenadas <span class="pdf-hl">c</span>onclusivas, introduzidas pelas conjunções <em>logo, pois (deslocado, depois do</em> verbo), portanto, por conseguinte, por isso, assim, sendo assim, desse modo.
 
 Ex: Estudei pouco, por conseguinte não passei. ➢ Orações coordenadas <span class="pdf-hl-red">e</span>xplicativas, introduzidas pelas conjunções que, porque, pois (antes do verbo), porquanto.
 
@@ -50666,7 +50666,7 @@ A oração tem função de <span class="pdf-hl">aposto</span> <span class="pdf-h
 
 ##### Orações subordinadas adjetivas:
 
-Funcionam como um adjetivo (menino <span class="pdf-hl">que</span> <span class="pdf-hl">estuda</span> = menino **<span class="pdf-hl">estudioso</span>**). São introduzidas por pronomes relativos (que, o qual, cujo, onde).
+Funcionam como um adjetivo (menino <span class="pdf-hl">que</span> <span class="pdf-hl">estuda</span> = menino **<span class="pdf-hl">estudioso</span>**). São introduzidas por pronomes relativos (<em>que, o qual, cujo, onde</em>).
 
 Podem ser **<span class="pdf-hl">restritivas</span>**, quando **<span class="pdf-hl">individualizam</span>** o nome em relação ao universo:
 
@@ -50676,7 +50676,7 @@ Podem ser <span class="pdf-hl">explicativas</span>, caso em que virão **<span c
 
 Meu amigo, que trabalha no tribunal, ligou. (não há outros amigos: é explicativa).
 
-A genética, **que já vinha sendo usada contra o câncer em diagnóstico e em avaliações de risco**, conseguiu, pela primeira vez, realizar o sonho das drogas "inteligentes": **impedir a formação de tumores.**
+<em>A genética</em>, **que já vinha sendo usada contra o câncer em diagnóstico e em avaliações de risco**, conseguiu, pela primeira vez, realizar o sonho das drogas "inteligentes": **impedir a formação de tumores.**
 
 **Oração subordinada Adjetiva Explicativa,**
 
@@ -50818,7 +50818,7 @@ Dizia ele: “estou indo para Brasília, neste país lugar melhor não há”.
 
 #### Reticências
 
-Sua função principal é marcar interrupções no fluxo da sentença ou do pensamento. Indicam ironia, malícia, hesitação, incerteza, prolongamento de uma ideia. Deixam “no ar” a continuidade do que foi interrompido.
+Sua função principal é marcar interrupções no fluxo da sentença ou do pensamento. Indicam <em>ironia, malícia, hesitação, incerteza, prolongamento de uma ideia</em>. Deixam “no ar” a continuidade do que foi interrompido.
 
 #### Travessões e Parênteses
 
@@ -50859,11 +50859,11 @@ Inclusivo>Plural: Mário ou Heber serão classificados.
 
 **<span class="pdf-hl">Oração</span> <span class="pdf-hl">sem</span> <span class="pdf-hl">sujeito:</span> <span class="pdf-hl">(Não</span> <span class="pdf-hl">tem</span> <span class="pdf-hl">sujeito,</span> <span class="pdf-hl">não</span> <span class="pdf-hl">há</span> <span class="pdf-hl">flexão:</span> verbo no singular)** **Fenômenos naturais:** Choveu muito/Amanheceu Nublado/Faz calor em Teresina
 
-Tempo decorrido: Faz 6 meses que não viajo/Vai para 2 anos que não fumo/Há 6 meses não saio. Verbos ficam no singular.
+Tempo decorrido: Faz 6 meses que não viajo/Vai para 2 anos que não fumo/Há <em>6 meses não saio</em>. Verbos ficam no singular.
 
 **Verbo haver com sentido de existir** (singular)> Trocou por sinônimo (ocorrer/acontecer/existir), o verbo sinônimo concorda com o sujeito.
 
-Há vários livros ali/Haverá novos conflitos/existem livros/ocorrerão novos conflitos/Poderá haver conflitos (na locução com haver, **auxiliar fica no singular** também).
+<em>Há vários livros ali/Haverá novos conflitos/existem livros/ocorrerão novos conflitos/Poderá haver conflitos</em> (na locução com haver, **auxiliar fica no singular** também).
 
 **Sujeito oracional:** (Verbo na **3ª P. singular**> orações substantivas subjetivas, iniciadas por “QUE” e substituíveis por [ISTO]; muitas vezes reduzidas de infinitivo)
 
@@ -50933,7 +50933,7 @@ Ex.: Esses **funcionários** são **tais <span class="pdf-hl">quais</span>** os 
 
 A cafeína é boa para os nervos./É proibida a presença de animais.
 
-**<span class="pdf-hl">Mais...possível:</span>** Nas expressões superlativas com mais e possível a **concordância é feita com o artigo**.
+**<span class="pdf-hl">Mais...possível:</span>** Nas expressões superlativas com <em>mais e possível</em> a **concordância é feita com o artigo**.
 
 As questões são as mais ambíguas **possíveis**./Estude o mais cedo possível.
 
