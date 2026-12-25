@@ -199,16 +199,31 @@ juntos e não rodar o gerador sem conferir.
   ensaio e idempotência verdes. Backup:
   `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/9aa99895/antes-235357.dump`
   (39.684.041 bytes; sha256 `a943d53bd659…`). Web segue `00197-tec`; API, `00172-yem`.
-- Levantamento para o próximo lote: a Aula 01 tem 224 blocos com cor no PDF (187 casados por bloco
-  único), 412 runs coloridos e 176 candidatos de negrito. Ainda faltam ênfase/cor/itálico,
-  limpeza formal e as tabelas das Aulas 02–14.
+- O levantamento de ênfase registrado neste lote foi executado no Lote 3; restam itálico e
+  limpeza formal, além das tabelas das Aulas 02–14.
+## Lote 3 — Português, Aula 01 (ênfase e cores, publicado em 24/12/2026)
+
+- 176 trechos do PDF restaurados em **negrito**.
+- 428 marcações de cor (387 no destaque principal e 41 no vermelho), inclusive letras dentro de
+  palavras e marcações aninhadas ao negrito; 428 `<span>` abertos e 428 fechados.
+- Corrigido o intervalo literal `***` em “Construção do muro = ***múrica...” e aplicado o
+  negrito/itálico/vermelho do PDF; nenhum parágrafo ficou com `**` ímpar.
+- 7 tabelas, 31 marcadores e 20.021 chaves preservados; 0 alterações em objetos de questão.
+  Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga idempotente: 321 aulas e 20.021 questões atualizadas, 0 criadas, 0 arquivadas, 0 trocas
+  de gabarito. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/1ed818f6/antes-003435.dump`
+  (39.634.434 bytes; sha256 `4fd3398dd428…`). Web segue `00197-tec`; API, `00172-yem`.
+- Pendente: itálico (102 candidatos únicos na Aula 01, além da Aula 00) e limpeza formal; tabelas
+  das Aulas 02–14.
+
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
-| — | Português — Aula 01 (parcial) | 7 tabelas restauradas e carregadas; falta ênfase/cor/itálico e linguagem formal |
+| — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos e 428 cores restaurados e carregados; falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
