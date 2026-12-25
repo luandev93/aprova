@@ -292,14 +292,30 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 - Pendente: comentários das questões da Aula 00, ênfase/cor dentro de tabelas e formalização das
   demais aulas de Português.
 
+## Lote 9 — Português, Aulas 01 e 02 (formalização da teoria, publicado em 25/12/2026)
+
+- Removida a voz conversacional do autor nas duas aulas: `Vamos`, `Vejamos/Veremos/Vimos`,
+  vocativos, `você` de fala do professor e formas de primeira pessoa do plural em trechos do
+  autor. Expressões como “Muito gramatiquês junto?!”, “Não se desespere!” e `ok` foram
+  eliminadas.
+- Exemplos gramaticais foram preservados: “Vem, vamos embora…”, “que vamos vencer”, “Somos da
+  mesma cidade”, “Nós usamos” e as formas conjugadas.
+- Preservados 20.021 chaves, 0 objetos de questão alterados, 31+45 marcadores, 7 tabelas,
+  428+209 marcações de cor e 58 itálicos. Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga única idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/d1e7a983/antes-053008.dump`
+  (39.969.918 bytes; sha256 `fbca927131ab…`). Web `00197-tec`; API `00172-yem`.
+- Pendente: comentários das questões, ênfase/cor dentro de tabelas e formalização das demais
+  aulas.
+
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito, cores e itálico restaurados; teoria com voz do autor formalizada (exemplos preservados); faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
-| — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos, 428 cores e itálico restaurados e carregados; falta ênfase/cor dentro de tabelas e linguagem formal |
-| — | Português — Aula 02 (parcial) | 106 negritos e 209 cores restaurados e carregados; sem tabelas de grade; falta ênfase/cor dentro de tabelas e linguagem formal |
+| — | Português — Aula 01 | 7 tabelas, 176 negritos, 428 cores e 58 itálicos restaurados; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
+| — | Português — Aula 02 | 106 negritos e 209 cores restaurados; sem tabelas de grade; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
