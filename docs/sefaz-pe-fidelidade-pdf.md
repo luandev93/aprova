@@ -185,11 +185,30 @@ juntos e não rodar o gerador sem conferir.
 - Pendente: itálico (extração/aplicação), limpeza formal e o remapeamento completo do gerador
   (incluindo marcadores de duplicatas).
 
+## Lote 2 — Português, Aula 01 (tabelas, publicado em 24/12/2026)
+
+- 7 tabelas de teoria restauradas: classificação dos substantivos (com a linha de coletivos),
+  biformes/uniformes, epicenos/sobrecomuns/comuns de dois gêneros, quadro de derivação, plurais
+  alternativos, classificação dos adjetivos e pares de ordem da expressão nominal.
+- Tabelas que continuavam de uma página para outra foram fundidas; “homem-bomba, pombo- correio”
+  virou “pombo-correio” e “Cirurgião: — cirurgiões — cirurgiães” foi normalizado. O texto ao
+  redor foi preservado.
+- Preservados 31 marcadores, 42 questões da aula, 20.021 chaves e 0 alterações de objeto de
+  questão. Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga: 321 aulas e 20.021 questões atualizadas, 0 criadas, 0 arquivadas, 0 trocas de gabarito;
+  ensaio e idempotência verdes. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/9aa99895/antes-235357.dump`
+  (39.684.041 bytes; sha256 `a943d53bd659…`). Web segue `00197-tec`; API, `00172-yem`.
+- Levantamento para o próximo lote: a Aula 01 tem 224 blocos com cor no PDF (187 casados por bloco
+  único), 412 runs coloridos e 176 candidatos de negrito. Ainda faltam ênfase/cor/itálico,
+  limpeza formal e as tabelas das Aulas 02–14.
+
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
+| — | Português — Aula 01 (parcial) | 7 tabelas restauradas e carregadas; falta ênfase/cor/itálico e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
