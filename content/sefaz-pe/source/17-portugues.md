@@ -3737,21 +3737,19 @@ E) O mau já estava feito, e só não prosperou por que o cronista soube como co
 
 ### NOÇÕES INICIAIS
 
-Olá, pessoal!
+Nesta aula, inicia-se o estudo das Classes de Palavras.
 
-Vamos dar início ao estudo das Classes de Palavras.
-
-Ressalto que essa aula é fundamental para entendermos análises sintáticas e semânticas mais elaboradas. Se você não entende o uso das classes de palavras, fica muito mais difícil aprender Sintaxe e Interpretar textos, por exemplo.
+O estudo é fundamental para a compreensão de análises sintáticas e semânticas mais elaboradas. Sem o entendimento das classes de palavras, torna-se mais difícil aprender Sintaxe e Interpretar textos.
 
 Atualmente, as palavras da Língua Portuguesa são classificadas dentro de dez classes gramaticais, conforme reconhecidas pela maioria dos gramáticos: Substantivo, Adjetivo, Advérbio, Verbo, Conjunção, Interjeição, Preposição, Artigo, Numeral e Pronome.
 
-Uma palavra é enquadrada numa classe pelas suas características, embora existam muitas palavras que não são enquadradas nas classes tradicionais, pois não funcionam exatamente como nenhuma delas. Um exemplo são o que denominamos de "palavras denotativas": parecem advérbios, mas não fazem o que o advérbio faz, isto é, não modificam verbo, adjetivos ou outro advérbio.
+Uma palavra é enquadrada numa classe pelas suas características, embora existam muitas palavras que não são enquadradas nas classes tradicionais, pois não funcionam exatamente como nenhuma delas. Um exemplo são o que se denomina "palavras denotativas": parecem advérbios, mas não fazem o que o advérbio faz, isto é, não modificam verbo, adjetivos ou outro advérbio.
 
 Há também uma estreita relação entre a classe da palavra e sua função sintática. Por exemplo, a palavra “hoje” é um advérbio de tempo, da classe dos advérbios. Qual é sua função sintática? É expressão de uma circunstância de tempo, um adjunto adverbial de tempo.
 
-Além disso, estudaremos que um conjunto de palavras pode equivaler a uma classe gramatical e, assim, substituir essa palavra sem prejuízo à correção ou ao sentido. Esses conjuntos são chamados de locuções e serão classificadas de acordo com a classe que substituem. Por exemplo, podemos ter uma pessoa “corajosa” (adjetivo) ou uma pessoa “com coragem” (locução adjetiva).
+Além disso, será examinado que um conjunto de palavras pode equivaler a uma classe gramatical e, assim, substituir essa palavra sem prejuízo à correção ou ao sentido. Esses conjuntos são chamados de locuções e serão classificadas de acordo com a classe que substituem. Por exemplo, pode-se ter uma pessoa “corajosa” (adjetivo) ou uma pessoa “com coragem” (locução adjetiva).
 
-Não se desespere! Traremos detalhes sobre isso e faremos muitas questões...
+Não há motivo para preocupação. Serão apresentados detalhes sobre isso e propostas muitas questões...
 
 Grande abraço e ótimos estudos!
 
@@ -3771,7 +3769,7 @@ Na primeira sentença há concordância de gênero e número. Isso porque “bon
 
 No segundo, o termo “lentamente” não varia, porque é advérbio, uma classe invariável.
 
-A diferença é simples, mas deve ser lembrada sempre que formos estudar cada uma das classes de palavras, ok?!
+A diferença é simples, mas deve ser lembrada sempre que se estudar cada uma das classes de palavras.
 
 Resumindo....
 
@@ -3791,13 +3789,13 @@ Classes invariáveis
 
 ### SUBSTANTIVOS
 
-O substantivo é a classe que dá nome a seres, coisas, sentimentos, qualidades, ações (homem, gato, carro, mesa, beleza, inteligência, estudo...). Em suma, é o nome das coisas em geral, é a palavra que nomeia tudo o que percebemos.
+O substantivo é a classe que dá nome a seres, coisas, sentimentos, qualidades, ações (homem, gato, carro, mesa, beleza, inteligência, estudo...). Em suma, é o nome das coisas em geral, é a palavra que nomeia tudo o que se percebe.
 
 É uma classe variável, pois se flexiona em gênero, número e grau: um gato, dois gatos, três gatas, quatro gatinhas, cinco gatonas...
 
 #### Classificação dos substantivos
 
-Relembremos rapidamente as classificações dos substantivos.
+Relembram-se rapidamente as classificações dos substantivos.
 
 | CLASSIFICAÇÃO | DEFINIÇÃO | EXEMPLOS |
 |---|---|---|
@@ -3870,7 +3868,7 @@ Há também o processo inverso, chamado derivação regressiva, em que um substa
 
 **ALMOÇAR ALMOÇO**
 
-Além disso, destaco que substantivos podem surgir por processos de **nominalização** de outras classes. Os verbos têm formas nominais:
+Além disso, destaca-se que substantivos podem surgir por processos de **nominalização** de outras classes. Os verbos têm formas nominais:
 
 Verbo <em>Fazer</em>: gerúndio (fazendo), infinitivo (fazer) e particípio (feito).
 
@@ -3886,7 +3884,7 @@ Conhecer esses mecanismos ajuda a ‘reconhecer’ os substantivos nas questões
 
 (CRMV-DF / AGENT ADMINISTRATIVO / 2022)
 
-É a infelicidade como algo real e concreto, alguma coisa que podemos acompanhar com os olhos ali, desfilando pelas ruas, um ser que podemos tocar ao estender a mão.
+É a infelicidade como algo real e concreto, alguma coisa que pode-se acompanhar com os olhos ali, desfilando pelas ruas, um ser que pode-se tocar ao estender a mão.
 
 Analise a afirmativa a seguir:
 
@@ -3920,7 +3918,7 @@ O verbo correr também foi substantivado pelo artigo, e, como substantivo, até 
 
 #### Flexão dos substantivos
 
-Como vimos, o substantivo é a palavra que se flexiona em gênero e número.
+Como visto, o substantivo é a palavra que se flexiona em gênero e número.
 
 Os substantivos podem ser simples, formados por apenas uma palavra, ou, mais tecnicamente, um só radical; ou compostos, formados por mais de uma palavra ou radical.
 
@@ -3962,7 +3960,7 @@ Advérbio + Adjetivo: Alto-falante => Alto-falantes
 
 Interjeição + <span class="pdf-hl">Substantivo:</span> Ave-maria => Ave-<span class="pdf-hl">marias</span>
 
-Essa é a regra geral. Contudo, há exceções quando falamos em plural de nomes compostos. Vamos ver as mais importantes e que caem com mais frequência em sua prova:
+Essa é a regra geral. Contudo, há exceções quando se fala em plural de nomes compostos. A seguir, as mais importantes e mais frequentes na prova:
 
 ##### Quando o segundo substantivo especifica o primeiro
 
@@ -3998,9 +3996,9 @@ Guarda (verbo) **x Guarda** (substantivo)
 
 Em "Guarda-chuva" e "Guarda-roupa", "guarda" é verbo e por isso somente o segundo item se flexiona: <span class="pdf-hl">Guarda</span>-chuvas e <span class="pdf-hl">Guarda</span>-roupas.
 
-Em "Guarda-noturno", "Guarda-florestal" e "Guarda-civil", “guarda” é substantivo, ou seja, o próprio sujeito, o homem. Por isso, nesse caso, como temos substantivo + adjetivo, os dois termos são flexionados: Guardas-florestais, Guardas-civis e Guardas-noturnos.
+Em "Guarda-noturno", "Guarda-florestal" e "Guarda-civil", “guarda” é substantivo, ou seja, o próprio sujeito, o homem. Por isso, nesse caso, como há substantivo + adjetivo, os dois termos são flexionados: Guardas-florestais, Guardas-civis e Guardas-noturnos.
 
-Lembre-se ainda que o plural de “mal-estar” é “mal-estares”, pois "estar", nesse caso, é sua forma substantivada (e não verbo). Assim, como temos a estrutura "advérbio + substantivo", o segundo termo é flexionado.
+Lembre-se ainda que o plural de “mal-estar” é “mal-estares”, pois "estar", nesse caso, é sua forma substantivada (e não verbo). Assim, como há a estrutura "advérbio + substantivo", o segundo termo é flexionado.
 
 Por outro lado, "louva-a-deus" <span class="pdf-hl-red">não</span> varia.
 
@@ -4022,7 +4020,7 @@ E) charlatão.
 
 Comentários:
 
-A questão pede o substantivo que admite plural de duas formas diferentes. De acordo com o VOLP (Vocabulário Ortográfico da Língua Portuguesa), capelão (capelães) possui apenas uma forma de plural; já ermitão (ermitãos, ermitões e ermitães), aldeão (aldeãos, aldeões e aldeães) e tabelião (tabeliães, tabeliões e tabeliãos) possuem três formas de plural. Assim, por exclusão, temos "charlatão", que apresenta apenas suas formas de plural (charlatães e charlatões). Portanto, gabarito Letra E.
+A questão pede o substantivo que admite plural de duas formas diferentes. De acordo com o VOLP (Vocabulário Ortográfico da Língua Portuguesa), capelão (capelães) possui apenas uma forma de plural; já ermitão (ermitãos, ermitões e ermitães), aldeão (aldeãos, aldeões e aldeães) e tabelião (tabeliães, tabeliões e tabeliãos) possuem três formas de plural. Assim, por exclusão, há "charlatão", que apresenta apenas suas formas de plural (charlatães e charlatões). Portanto, gabarito Letra E.
 
 (TRF 1ª REGIÃO / 2017)
 
@@ -4042,7 +4040,7 @@ Ex: Olha o cachorrinho que eu trouxe para você. (afetividade)
 
 Que sujeitinho descarado esse! (pejorativo; depreciativo; irônico) Queridinho, devolva o que roubou. (depreciativo; irônico)
 
-Há diversos outros sufixos de grau do substantivo. Vejamos também seus valores no discurso:
+Há diversos outros sufixos de grau do substantivo. Passa-se a examinar também seus valores no discurso:
 
 Ex: Então... O **sabichão** aí se enganou de novo? (ironia)
 
@@ -4096,19 +4094,19 @@ O diminutivo, aqui formado pelo sufixo “-inha”, pode ter valor afetivo, subj
 
 #### Papel Sintático do Substantivo
 
-A partir de agora, veremos como a “classe” da palavra e “função sintática” se comunicam. Veremos, inclusive, que são indissociáveis.
+A partir de agora, examina-se como a “classe” da palavra e “função sintática” se comunicam. Verifica-se, inclusive, que são indissociáveis.
 
-Para isso, será necessário fazer referência a algumas funções sintáticas. Se você por acaso não recordar em absoluto dessas funções, não se preocupe: aprofundaremos esse ponto em “Sintaxe”. Vejamos...
+Para isso, será necessário fazer referência a algumas funções sintáticas. Se o candidato por acaso não recordar em absoluto dessas funções, não há problema: esse ponto será aprofundado em “Sintaxe”. Passa-se a examinar...
 
-Para identificar o substantivo, devemos saber: quando tivermos uma função sintática nominal (centrada em um nome), como sujeito, objeto, adjunto adnominal e complemento nominal, o substantivo será normalmente o núcleo dessa função, o elemento central e principal, e será modificado por termos “satélites” (orbitam, ficam “em volta”), como artigos, numerais, adjetivos e pronomes.
+Para identificar o substantivo, deve-se saber: quando houver uma função sintática nominal (centrada em um nome), como sujeito, objeto, adjunto adnominal e complemento nominal, o substantivo será normalmente o núcleo dessa função, o elemento central e principal, e será modificado por termos “satélites” (orbitam, ficam “em volta”), como artigos, numerais, adjetivos e pronomes.
 
-Muito gramatiquês junto?! Vamos ver isso num exemplo:
+A seguir, um exemplo:
 
 **Os seus cinco patinhos amarelos nadam na lagoa**
 
 **<span class="pdf-hl">Sujeito</span> <span class="pdf-hl">Adj.</span> <span class="pdf-hl">Adv.</span>**
 
-Vejamos as classes de cada uma das palavras do exemplo acima:
+Passa-se a examinar as classes de cada uma das palavras do exemplo acima:
 
 Os: artigo, variável, se refere ao substantivo "patinhos" e concorda com ele em gênero (masculino) e número (plural).
 
@@ -4124,7 +4122,7 @@ Seus: pronome possessivo, variável, se refere ao substantivo "patinhos" e conco
 
 **Na lagoa**: locução adverbial de lugar. Exprime circunstância e equivale a um advérbio (classe), que é invariável e tem função sintática de adjunto adverbial de lugar.
 
-Vejamos agora um segundo exemplo
+Passa-se a examinar agora um segundo exemplo
 
 “O1 meu2 violão3 novo4 quebrou”.
 
@@ -4132,9 +4130,9 @@ Qual termo dá nome ao objeto? A resposta deverá ser: **Violão**.
 
 Se eu perguntar: “o que quebrou?”, a resposta será O1 meu2 violão3 novo4. Dessa expressão inteira, a palavra central é “violão”, que é especificada por termos acessórios (<em>o, meu, novo</em>). Por isso, “violão” é o núcleo do sujeito.
 
-O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de <span class="pdf-hl">bruxas</span>”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o <em>artigo, o numeral, o adjetivo e o pronome</em> (veremos essas classes adiante).
+O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de <span class="pdf-hl">bruxas</span>”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o <em>artigo, o numeral, o adjetivo e o pronome</em> (essas classes serão examinadas adiante).
 
-Então, já podemos perceber que o “substantivo” é o núcleo dos termos sintáticos sublinhados nos exemplos abaixo:
+Então, já pode-se perceber que o “substantivo” é o núcleo dos termos sintáticos sublinhados nos exemplos abaixo:
 
 <span class="pdf-hl">1</span>As <span class="pdf-hl">meninas</span> ricas do Leblon compraram <span class="pdf-hl">2</span>muitos <span class="pdf-hl">vestidos</span>.
 
@@ -4146,19 +4144,19 @@ Em 1, “meninas” é o núcleo do sujeito, que está sublinhado.
 
 Em 2, “vestidos” é núcleo do objeto de “compraram”, complemento desse verbo ("Quem compra, compra alguma coisa". Nesse caso, compra “muitos vestidos”).
 
-Em 3, o termo “de concreto” qualifica o substantivo “muro” e está “junto” a ele. Então, temos uma função chamada “adjunto adnominal” e seu núcleo é justamente o substantivo “concreto”.
+Em 3, o termo “de concreto” qualifica o substantivo “muro” e está “junto” a ele. Então, há uma função chamada “adjunto adnominal” e seu núcleo é justamente o substantivo “concreto”.
 
 Em 4, o termo “de meus defeitos” complementa o nome “consciência”, porque "quem tem consciência tem consciência de alguma coisa". No caso, consciência “de meus defeitos”. Observe novamente como o núcleo é um substantivo.
 
 Por outro lado, algumas classes de palavras também podem vir classificadas como “substantivas” (função ou **papel de substantivo**), se puderem substituir um nome, ou seja, se puderem vir <em>no lugar</em> de um substantivo, como “núcleo”.
 
-Vejamos o exemplo abaixo
+Passa-se a examinar o exemplo abaixo
 
 Minhas mãos estão limpas, lave as suas [mãos].
 
 Note que "suas" é pronome possessivo substantivo, pois substitui o substantivo “mãos”, que está implícito.
 
-Tranquilo?! Não se preocupe, aprofundaremos tais funções futuramente. Mas já fica registrada a relação básica entre a classe e a função sintática.
+Essas funções serão aprofundadas futuramente. Mas já fica registrada a relação básica entre a classe e a função sintática.
 
 ### ADJETIVO
 
@@ -4191,9 +4189,9 @@ Ex: “Cidadão <span class="pdf-hl">inglês</span>”x “Cidadão <span class=
 | GENTÍLICO | Relativos a povos e raças. | israelita |
 | PÁTRIO | Relativos a cidades, estados, países e continentes. | israelense |
 
-Vejamos alguns exemplos de adjetivos pátrios, atenção à formação.
+Passa-se a examinar alguns exemplos de adjetivos pátrios, atenção à formação.
 
-Vou destacar as terminações típicas dos adjetivos que indicam origem.
+Destacam-se as terminações típicas dos adjetivos que indicam origem.
 
 /ês/: <em>português, inglês, francês, camaronês, norueguês</em>
 
@@ -4207,7 +4205,7 @@ Ex: hipócrita, homicida, asteca, agrícola, cosmopolita árabe, breve, doce, co
 
 No plural dos adjetivos compostos, como <em>luso-americanos, afro-brasileiras</em>, obras político-sociais, a primeira parte do composto é reduzida e somente o segundo item da composição vai para o plural.
 
-Essa é a regra para o plural dos adjetivos compostos em geral. Contudo, vejamos algumas exceções que são recorrentes em sua prova:
+Essa é a regra para o plural dos adjetivos compostos em geral. Contudo, passa-se a examinar algumas exceções que são recorrentes em sua prova:
 
 ##### Adjetivo composto formado por “adjetivo + substantivo”
 
@@ -4219,7 +4217,7 @@ verde-oliva => parede verde-oliva; paredes verde-oliva vermelho-sangue => caneta
 
 ##### Adjetivos compostos invariáveis
 
-Alguns adjetivos, no entanto, são sempre invariáveis. Vejamos:
+Alguns adjetivos, no entanto, são sempre invariáveis. Passa-se a examinar:
 
 azul-marinho => camisa azul-marinho; camisas azul-marinho azul-celeste => parede azul-celeste; paredes azul-celeste furta-cor => calça furta-cor; calças furta-cor ultravioleta => raio ultravioleta; raios ultravioleta sem-terra => povo sem-terra; povos sem-terra verde-musgo => almofada verde-musgo; almofadas verde-musgo cor-de-rosa => jaqueta cor-de-rosa; jaquetas cor-de-rosa zero-quilômetro => caminhonete zero-quilômetro; caminhonetes zero-quilômetro
 
@@ -4247,7 +4245,7 @@ O gramático Celso Cunha dá os seguintes exemplos:
 
 <em>Movimento estudantil</em> => movimento feito por estudantes Casa paterna => casa onde habitam os pais Vinho português => vinho proveniente de Portugal
 
-Observe que não podemos escrever “português vinho” nem “vinho muito português”. Ser “português” é uma categorização objetiva do vinho, não expressa opinião.
+Observe que não se pode escrever “português vinho” nem “vinho muito português”. Ser “português” é uma categorização objetiva do vinho, não expressa opinião.
 
 Essas características vão nos ajudar em questões sobre a inversão da ordem “substantivo + adjetivo”, estudada adiante.
 
@@ -4321,21 +4319,21 @@ Observe:
 
 Os termos 1, 2 e 3 têm “papel” adjetivo, pois se referem ao substantivo “violão”.
 
-Podemos dizer também que tais termos são “adjuntos adnominais” de “violão”, palavra substantiva que tem função de núcleo.
+Pode-se dizer também que tais termos são “adjuntos adnominais” de “violão”, palavra substantiva que tem função de núcleo.
 
 Veja também que “papel” ou “função adjetiva” <span class="pdf-hl-red">NÃO</span> SIGNIFICA QUE A PALAVRA SEJA DA CLASSE DOS ADJETIVOS: os adjuntos "o", "meu" e "novo" são, respectivamente, artigo, pronome possessivo e adjetivo. Ou seja, somente “novo” é um adjetivo de fato.
 
 Portanto, lembre-se que “papel adjetivo” está diretamente ligado a “adjunto adnominal”.
 
-Vejamos outro exemplo:
+Passa-se a examinar outro exemplo:
 
 <em>Seus filhos são bonitos</em>
 
 Na frase acima, o pronome “seus” é classificado como pronome possessivo “adjetivo”, porque se refere ao substantivo “filhos”, como um adjetivo faria.
 
-Assim, temos que ter em mente que uma classe por exercer funções ou papéis de outras classes, a depender da sua ocorrência.
+Assim, deve-se ter em mente que uma classe por exercer funções ou papéis de outras classes, a depender da sua ocorrência.
 
-Vejamos o exemplo abaixo:
+Passa-se a examinar o exemplo abaixo:
 
 Ex: Minhas mãos estão limpas, lave as suas [mãos].
 
@@ -4347,7 +4345,7 @@ Da mesma forma, o primeiro "dois" é um numeral adjetivo (tem papel adjetivo), o
 
 Em algumas questões, a Banca pode pedir qual palavra tem “valor adjetivo” ou “exerce papel adjetivo”. Quando isso ocorrer, <span class="pdf-hl-red">não</span> se limite a procurar adjetivos propriamente ditos, pois a resposta pode estar em outra classe que modifique o substantivo, em função de adjunto adnominal.
 
-Esse tipo de análise também é fundamental para estudarmos a função sintática dos termos, já que uma mesma palavra pode ter diferentes funções sintáticas, dependendo do termo a que ela se refere ou de funcionar ou não como núcleo da expressão. Fique ligado!
+Esse tipo de análise também é fundamental para se estudar a função sintática dos termos, já que uma mesma palavra pode ter diferentes funções sintáticas, dependendo do termo a que ela se refere ou de funcionar ou não como núcleo da expressão. Fique ligado!
 
 (TCE-PB / AGENTE DE DOCUMENTAÇÃO / 2018)
 
@@ -4357,13 +4355,13 @@ Julgue o item. O vocábulo “constante” foi empregado para qualificar o termo
 
 Comentários:
 
-Aqui temos o adjetivo “constante” qualificando o substantivo “relação”, não aspecto. Questão incorreta.
+Aqui há o adjetivo “constante” qualificando o substantivo “relação”, não aspecto. Questão incorreta.
 
 ### ORDEM DA EXPRESSÃO NOMINAL “SUBSTANTIVO + ADJETIVO”
 
-Agora veremos o efeito da troca de ordem em algumas palavras.
+Agora, examina-se o efeito da troca de ordem em algumas palavras.
 
-Uma expressão formada por substantivo + adjetivo é uma expressão nominal (ou sintagma nominal), porque o núcleo é um nome (substantivo). A ordem “natural” do sintagma é essa. Quando trocamos essa ordem, poderemos ter 3 casos:
+Uma expressão formada por substantivo + adjetivo é uma expressão nominal (ou sintagma nominal), porque o núcleo é um nome (substantivo). A ordem “natural” do sintagma é essa. Quando se troca essa ordem, poderá haver 3 casos:
 
 1) Não muda nem a classe nem o sentido.
 
@@ -4381,13 +4379,13 @@ Vejam os pares principais que se encaixam nesse segundo caso.
 
 3) Muda a classe, e muda necessariamente o sentido.
 
-Ex: **<span class="pdf-hl">alemão</span> comunista x <span class="pdf-hl">comunista</span> alemão (Sub. + Adj.) (Sub. + Adj.) Mudança no sentido: "**Alemão", no segundo sintagma, se tornou característica, especificação, do substantivo comunista, ou seja, um comunista nascido na Alemanha. No primeiro caso, temos um alemão que é "comunista" (em oposição, por exemplo, a um alemão guitarrista, turista, generoso).
+Ex: **<span class="pdf-hl">alemão</span> comunista x <span class="pdf-hl">comunista</span> alemão (Sub. + Adj.) (Sub. + Adj.) Mudança no sentido: "**Alemão", no segundo sintagma, se tornou característica, especificação, do substantivo comunista, ou seja, um comunista nascido na Alemanha. No primeiro caso, há um alemão que é "comunista" (em oposição, por exemplo, a um alemão guitarrista, turista, generoso).
 
 Sempre que houver essa **alteração morfológica**, ou seja, troca de classes, haverá mudança de sentido, porque **<span class="pdf-hl">muda</span> <span class="pdf-hl">o</span> <span class="pdf-hl">foco</span>**, ainda que pareça coincidir bastante o sentido. Esse critério salva sua pele em questões em que fica difícil enxergar a sutil mudança semântica que ocorre. Lembre-se da famosa frase de Machado de Assis:
 
-“**não sou propriamente um autor defunto, mas um defunto autor**”. No primeiro caso, temos “um autor que veio a falecer”. No segundo, temos um “defunto que passou a escrever”.
+“**não sou propriamente um autor defunto, mas um defunto autor**”. No primeiro caso, há “um autor que veio a falecer”. No segundo, há um “defunto que passou a escrever”.
 
-Vejamos agora alguns pares desse tipo, para você reconhecer na hora da prova:
+Passa-se a examinar agora alguns pares desse tipo, para o candidato reconhecer na hora da prova:
 
 O presidente foi um preso político. (substantivo + adjetivo)
 
@@ -4419,11 +4417,11 @@ Porém, algumas expressões semelhantes, também formadas de preposição + subs
 
 Ex: Construção **<span class="pdf-hl-red"><em>do muro</em></span>** = * * *<span class="pdf-hl-red">**<em>múrica, murística, mural???</em>**</span>
 
-Por que falaremos disso agora?
+Por que se examina isso agora?
 
 Porque a Banca do seu concurso explora essa diferença entre adjunto adnominal (equivale a adjetivo) e complemento nominal justamente perguntando ao candidato <em>qual é o termo que exerce ou não papel de adjetivo</em>, ou seja, qual é adjunto adnominal (locução adjetiva) ou complemento nominal, respectivamente.
 
-Esse assunto será detalhado na aula de Sintaxe. Contudo, vamos logo acabar com sua ansiedade e ver a diferença entre os dois nesse contexto das locuções adjetivas.
+Esse assunto será detalhado na aula de Sintaxe. Contudo, examina-se a diferença entre os dois nesse contexto das locuções adjetivas.
 
 Seguem exemplos de <span class="pdf-hl">locuções</span> <span class="pdf-hl">adjetivas</span>, expressões preposicionadas que tem função de adjetivo (vêm adjuntas ao substantivo, com função de adjunto adnominal).
 
@@ -4495,23 +4493,23 @@ de aluno **discente**
 
 <em>de visão</em> **óptico**
 
-<span class="pdf-hl-red">Cuidado</span>: nem sempre teremos ou saberemos um adjetivo perfeito para substituir a expressão nominal. Por isso, atente-se à **relação ativa** ou de posse entre o termo preposicionado e o substantivo a que se refere.
+<span class="pdf-hl-red">Cuidado</span>: nem sempre haverá ou se saberá um adjetivo perfeito para substituir a expressão nominal. Por isso, atente-se à **relação ativa** ou de posse entre o termo preposicionado e o substantivo a que se refere.
 
 Ex: As músicas **<span class="pdf-hl">do</span> <span class="pdf-hl">pianista</span>** são lindas.
 
-Nesse exemplo, não podemos substituir propriamente por um adjetivo, mas observamos que temos uma locução adjetiva, pois temos termo com sentido **ativo/de posse:** o pianista toca/ tem as músicas). Além disso, músicas não pede complemento obrigatório, o que é acrescentado é apenas qualificação, determinante de valor adjetivo.
+Nesse exemplo, não se pode substituir propriamente por um adjetivo, mas se observa que há uma locução adjetiva, pois há termo com sentido **ativo/de posse:** o pianista toca/ tem as músicas). Além disso, músicas não pede complemento obrigatório, o que é acrescentado é apenas qualificação, determinante de valor adjetivo.
 
-Em outros casos, teremos uma expressão que “parecerá” uma locução adjetiva, mas será um termo de valor substantivo, complementando o sentido de um substantivo abstrato derivado de ação (Complemento Nominal), em vez de apenas dar a ele uma qualificação/especificação.
+Em outros casos, haverá uma expressão que “parecerá” uma locução adjetiva, mas será um termo de valor substantivo, complementando o sentido de um substantivo abstrato derivado de ação (Complemento Nominal), em vez de apenas dar a ele uma qualificação/especificação.
 
 Ex: A invenção do carro mudou o mundo.
 
-Nesse exemplo, a expressão “do carro” não é uma qualidade, é um complemento necessário de “invenção” (pois ficaríamos nos perguntando: “invenção do quê?”). O carro foi inventado, então temos sentido passivo e uma complementação de sentido. Portanto, <span class="pdf-hl-red">não</span> temos locução adjetiva e o termo <span class="pdf-hl-red">não</span> funciona como adjetivo.
+Nesse exemplo, a expressão “do carro” não é uma qualidade, é um complemento necessário de “invenção” (pois se ficaria perguntando: “invenção do quê?”). O carro foi inventado, então há sentido passivo e uma complementação de sentido. Portanto, <span class="pdf-hl-red">não</span> há locução adjetiva e o termo <span class="pdf-hl-red">não</span> funciona como adjetivo.
 
-Então, se o termo preposicionado tiver **valor de agente ou de posse**, teremos uma locução adjetiva e o termo funcionará sim como um adjetivo.
+Então, se o termo preposicionado tiver **valor de agente ou de posse**, haverá uma locução adjetiva e o termo funcionará sim como um adjetivo.
 
 Ex: O processamento **<span class="pdf-hl">do</span> <span class="pdf-hl">computador</span>** é muito rápido.
 
-Temos aqui novamente o sentido de **posse/agente**: o computador processa os dados, então temos uma locução adjetiva (uma expressão que funciona como adjetivo).
+Há aqui novamente o sentido de **posse/agente**: o computador processa os dados, então há uma locução adjetiva (uma expressão que funciona como adjetivo).
 
 Essa distinção separa o Complemento Nominal (passivo/completa sentido) do **Adjunto Adnominal** (ativo/posse).
 
@@ -4521,7 +4519,7 @@ Essa distinção separa o Complemento Nominal (passivo/completa sentido) do **Ad
 
 Basicamente, qualidades podem ser comparadas e intensificadas pela via da flexão de grau comparativo (<em>mais belo, menos belo ou tão belo quanto</em>) e superlativo (muito belo, tão belo, belíssimo).
 
-Vejamos a divisão que cai em prova:
+Passa-se a examinar a divisão que cai em prova:
 
 ##### Comparativo:
 
@@ -4533,7 +4531,7 @@ Perceba que o elemento **"do"** é facultativo nas estruturas comparativas.
 
 Algumas palavras têm sua forma comparativa terminada em /or/. No latim, essa terminação significava “mais”, por essa razão o “mais” <span class="pdf-hl-red">não</span> aparece nessas formas: “melhor”, “pior”, “maior”, “menor”, “superior”. Por suprimir essa palavra, a gramática o chama de <em>comparativo sintético</em>.
 
-Temos que conhecer também o **grau superlativo**, que expressa uma qualidade em grau muito elevado.
+Deve-se conhecer também o **grau superlativo**, que expressa uma qualidade em grau muito elevado.
 
 Divide-se em relativo e absoluto:
 
@@ -4565,7 +4563,7 @@ Assim, quando as Bancas falam em **variação do adjetivo em grau**, querem dize
 
 Há outros “**<span class="pdf-hl">recursos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">superlativação</span>**”, formas estilísticas que também conferem a ideia de uma qualidade em alto grau.
 
-Vejamos alguns deles:
+Passa-se a examinar alguns deles:
 
 <span class="pdf-hl">1.</span> Repetição: Maria é <span class="pdf-hl">linda,</span> <span class="pdf-hl">linda,</span> <span class="pdf-hl">linda</span>.
 
@@ -4583,7 +4581,7 @@ Esse é um pedreiro <span class="pdf-hl">de</span> <span class="pdf-hl">mão</sp
 
 <span class="pdf-hl">6.</span> Artigo definido indicativo de “notoriedade”: Ele não é um médico qualquer, ele é <span class="pdf-hl">o</span> médico.
 
-Para **esquematizar**, vejamos um quadro resumo:
+Para **esquematizar**, passa-se a examinar um quadro resumo:
 
 (TRT 9ª Região / 2022)
 
@@ -4695,7 +4693,7 @@ Quando ligado a adjetivo e advérbio, funciona como <span class="pdf-hl">intensi
 
 Usados em interrogativas, **<span class="pdf-hl">onde,</span> <span class="pdf-hl">como,</span> <span class="pdf-hl">quando,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">que</span>** são advérbios interrogativos, justamente porque expressam circunstâncias como <span class="pdf-hl">lugar,</span> <span class="pdf-hl">modo,</span> <span class="pdf-hl">tempo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">causa</span>, respectivamente.
 
-Vejamos esse uso nas interrogativas **<span class="pdf-hl">diretas</span> <span class="pdf-hl">(com</span> ?)** e **indiretas (sem ?).**
+Passa-se a examinar esse uso nas interrogativas **<span class="pdf-hl">diretas</span> <span class="pdf-hl">(com</span> ?)** e **indiretas (sem ?).**
 
 <span class="pdf-hl">Onde</span> você mora? => Ignoro onde você mora.
 
@@ -4729,11 +4727,11 @@ Como modificadora das palavras “prazer” e “engraçadinha”, a palavra “
 
 Comentários:
 
-Observe: “muito prazer”. Aqui “muito” se refere a substantivo, é pronome indefinido, indica quantidade vaga, imprecisa. Já em “muito engraçadinha”, “muito” se refere ao adjetivo “engraçadinha”. O advérbio é a única classe que modifica adjetivo. Portanto, somente nesta segunda ocorrência temos advérbio. Questão incorreta.
+Observe: “muito prazer”. Aqui “muito” se refere a substantivo, é pronome indefinido, indica quantidade vaga, imprecisa. Já em “muito engraçadinha”, “muito” se refere ao adjetivo “engraçadinha”. O advérbio é a única classe que modifica adjetivo. Portanto, somente nesta segunda ocorrência há advérbio. Questão incorreta.
 
 #### Circunstâncias adverbiais (valor semântico)
 
-Quando uma ação for praticada, ou melhor, quando um verbo for conjugado, podemos perguntar <span class="pdf-hl">como,</span> **<span class="pdf-hl">onde,</span> <span class="pdf-hl">quando,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">que</span>** aquele verbo foi praticado.
+Quando uma ação for praticada, ou melhor, quando um verbo for conjugado, pode-se perguntar <span class="pdf-hl">como,</span> **<span class="pdf-hl">onde,</span> <span class="pdf-hl">quando,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">que</span>** aquele verbo foi praticado.
 
 As respostas serão <span class="pdf-hl">circunstâncias</span> <span class="pdf-hl">adverbiais</span>, que podem ser expressas por advérbios, expressões com mais de uma palavra (as locuções adverbiais) e até orações (chamadas por isso de “orações adverbiais”).
 
@@ -4747,11 +4745,11 @@ Estudo **sempre que posso**. (“oração adverbial” de tempo).
 
 * Locuções são expressões que possuem mais de uma palavra e equivalem a uma determinada classe. Uma locução prepositiva é expressão com mais de uma palavra que funciona como se fosse uma preposição. Por exemplo, “a respeito de” é uma locução prepositiva e equivale à preposição “sobre”, com sentido de assunto; “a fim de” é locução prepositiva e equivale à preposição “para”, com sentido de finalidade. “Contanto que” é uma locução conjuntiva, equivale à conjunção “caso”. Na mesma lógica, as locuções adverbiais são expressões que possuem mais de uma palavra e funcionam como um advérbio, com valor circunstancial. Por exemplo, em “Estudo sempre”, “sempre” é um mero advérbio. Em “Estudo todo dia”, “todo dia” é uma locução adverbial, pois tem valor de um advérbio.
 
-Vejamos como essas circunstâncias adicionam “<span class="pdf-hl">sentidos</span>” ao ato representado pelo verbo:
+Passa-se a examinar como essas circunstâncias adicionam “<span class="pdf-hl">sentidos</span>” ao ato representado pelo verbo:
 
 Viram como as expressões dão uma circunstância de como a ação é praticada?
 
-Vejamos mais algumas, muito cobradas:
+Passa-se a examinar mais algumas, muito cobradas:
 
 **<span class="pdf-hl">Dúvida</span>:** talvez, porventura, possivelmente, provavelmente, quiçá, casualmente, mesmo, por certo.
 
@@ -4787,7 +4785,7 @@ Ex: Embora não queira, ainda <span class="pdf-hl">assim</span> devo estudar.
 
 Fui à Europa e <span class="pdf-hl">lá</span> percebi que somos felizes aqui.
 
-A terminação “-<span class="pdf-hl">mente</span>” é típica dos advérbios de modo, contudo pode ser omitida na primeira palavra quando temos dois advérbios modificando o mesmo verbo:
+A terminação “-<span class="pdf-hl">mente</span>” é típica dos advérbios de modo, contudo pode ser omitida na primeira palavra quando há dois advérbios modificando o mesmo verbo:
 
 Ex: Ele fala <span class="pdf-hl">rapidamente</span>. Ele fala **<span class="pdf-hl">claramente</span> =>** Ele fala <span class="pdf-hl">rápida</span> e <span class="pdf-hl">claramente</span>.
 
@@ -4795,13 +4793,13 @@ Ex: Ele fala <span class="pdf-hl">rapidamente</span>. Ele fala **<span class="pd
 
 #### Advérbio com “aparência” de adjetivo
 
-O adjetivo é classe variável, mas pode aparecer invariável se referindo a um verbo; nesse caso, dizemos que ele tem “valor ou função de advérbio”.
+O adjetivo é classe variável, mas pode aparecer invariável se referindo a um verbo; nesse caso, diz-se que ele tem “valor ou função de advérbio”.
 
 Ex: A cerveja que desce redondo...
 
 Ele fala grosso.
 
-Para você ter certeza de que se trata de um advérbio, tente mudar o gênero ou número do substantivo para ver se atrai alguma concordância...
+Para que se tenha certeza de que se trata de um advérbio, tente mudar o gênero ou número do substantivo para ver se atrai alguma concordância...
 
 Ex: As cervejas que desc**em <span class="pdf-hl">redondo</span>**...
 
@@ -4809,7 +4807,7 @@ Elas fala**m <span class="pdf-hl">grosso</span>**
 
 Confirmado, a palavra em negrito é um advérbio e, portanto, permanece invariável.
 
-(TCE-PB / AGENTE DOCUMENTAÇÃO / 2018) Quando nos referimos à supremacia de um fenômeno sobre outro, temos logo a impressão de que se está falando em superioridade. O vocábulo “logo” tem o sentido adverbial de imediatamente. Comentários: Exato. A impressão vem imediatamente após a referência à supremacia...Correta!
+(TCE-PB / AGENTE DOCUMENTAÇÃO / 2018) Quando se refere à supremacia de um fenômeno sobre outro, há logo a impressão de que se está falando em superioridade. O vocábulo “logo” tem o sentido adverbial de imediatamente. Comentários: Exato. A impressão vem imediatamente após a referência à supremacia...Correta!
 
 (IPHAN / CARGOS DE NÍVEL MÉDIO / 2018) Ainda que circunscritas a determinados limites, essas ações de resistência, aparentemente insignificantes, colocam em movimento as relações e podem alterar a realidade de uma ordem imposta ou dominante, em um jogo vivido cotidiana e mais ou menos silenciosamente. No período em que aparece, o vocábulo “cotidiana” (ℓ.4) expressa uma característica de “uma
 
@@ -4819,11 +4817,11 @@ ordem imposta ou dominante” (ℓ.3). Comentários: A banca quer que o candidat
 
 São palavras/expressões que <span class="pdf-hl">parecem</span> advérbios, muitas vezes até são classificadas como tal, mas não o são exatamente, porque **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">referem</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">verbo,</span> <span class="pdf-hl-red">advérbio</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">adjetivo</span>**.
 
-Adianto que é uma **polêmica gramatical**: as listas variam entre as gramáticas, alguns listam certas palavras denotativas como advérbios.... Porém, há algumas <span class="pdf-hl">informações</span> <span class="pdf-hl">claras</span> que precisamos saber e que caem em prova.
+Adianto que é uma **polêmica gramatical**: as listas variam entre as gramáticas, alguns listam certas palavras denotativas como advérbios.... Porém, há algumas <span class="pdf-hl">informações</span> <span class="pdf-hl">claras</span> que é necessário saber e que caem em prova.
 
 O sentido é a parte mais importante!
 
-Vamos aos exemplos:
+A seguir, os exemplos:
 
 **<span class="pdf-hl">Designação:</span>** eis
 
@@ -4943,9 +4941,9 @@ Ex: Não dou ouvidos ao político (com artigo definido: **político específico,
 
 Não dou ouvidos a político (sem artigo definido: **qualquer político, em geral**)
 
-O <span class="pdf-hl">artigo</span> <span class="pdf-hl">definido</span> diante de um substantivo indica que este é <span class="pdf-hl">familiar,</span> <span class="pdf-hl">conhecido</span> ou que <span class="pdf-hl">já</span> <span class="pdf-hl">foi</span> <span class="pdf-hl">mencionado</span>. Por essa razão, quando tratamos de um nome em sentido geral, sem especificar, não deve haver artigo e, consequentemente, <span class="pdf-hl-red">não</span> haverá crase (artigo “a”+ preposição “a”).
+O <span class="pdf-hl">artigo</span> <span class="pdf-hl">definido</span> diante de um substantivo indica que este é <span class="pdf-hl">familiar,</span> <span class="pdf-hl">conhecido</span> ou que <span class="pdf-hl">já</span> <span class="pdf-hl">foi</span> <span class="pdf-hl">mencionado</span>. Por essa razão, quando se trata de um nome em sentido geral, sem especificar, não deve haver artigo e, consequentemente, <span class="pdf-hl-red">não</span> haverá crase (artigo “a”+ preposição “a”).
 
-Por outro lado, se um termo já trouxer determinantes que o especifiquem, não poderemos considerá-lo genérico, então deve-se usar artigo definido.
+Por outro lado, se um termo já trouxer determinantes que o especifiquem, não se poderá considerá-lo genérico, então deve-se usar artigo definido.
 
 Esse fato explica várias regras de <span class="pdf-hl">crase</span>, como diante da palavra casa e de alguns nomes de lugares (topônimos) que não trazem artigo (Portugal, Roma, Atenas, Curitiba, Minas Gerais, Copacabana).
 
@@ -4955,7 +4953,7 @@ Ex: Estou em casa (sem artigo).
 
 Estou <span class="pdf-hl">na</span> casa de mamãe (a casa é determinada, então **deve ter artigo definido**).
 
-Pelo mesmo raciocínio, temos:
+Pelo mesmo raciocínio, há:
 
 Ex: Vou a Paris (sem artigo).
 
@@ -5019,7 +5017,7 @@ São artigos, os termos sublinhados:
 
 “As intervenções autorizadas são a minoria, apesar de a gravidez nessa idade apresentar alto risco à saúde da gestante e de o aborto legal ser previsto em lei nos casos de estupro, o que automaticamente inclui meninas engravidadas antes de completar 14 anos.”.
 
-Apenas um comentário sobre "à saúde": quando há o fenômeno da crase é porque temos um "a" preposição e um "a" artigo.
+Apenas um comentário sobre "à saúde": quando há o fenômeno da crase é porque há um "a" preposição e um "a" artigo.
 
 Gabarito: Letra (C).
 
@@ -5059,7 +5057,7 @@ como Bahia, Recife, Brasília. Fique esperto! Questão correta.
 
 O numeral é mais um termo variável que se refere ao substantivo, indicando quantidade, ordem, sequência e posição.
 
-Como sabemos, ter “papel adjetivo é referir-se a substantivo”. Então, podemos ter numerais <span class="pdf-hl">substantivos</span> e adjetivos.
+Como se sabe, ter “papel adjetivo é referir-se a substantivo”. Então, pode-se ter numerais <span class="pdf-hl">substantivos</span> e adjetivos.
 
 Ex: **Duas** <em>meninas chegaram</em> [numeral adjetivo, pois acompanha um substantivo], eu conheço as <span class="pdf-hl">duas</span> [<span class="pdf-hl">numeral</span> <span class="pdf-hl">substantivo</span>, pois substitui o substantivo "meninas"].
 
@@ -5167,7 +5165,7 @@ De fato, "oh" é uma interjeição, mas não exprime surpresa, apenas admiraçã
 
 ### PALAVRAS ESPECIAIS
 
-Como vimos ao longo dessa aula, certas palavras podem apresentar mais de uma classificação morfológica ou sentido. Sistematizaremos aqui as principais funções de algumas delas, muito cobradas em prova.
+Como visto ao longo dessa aula, certas palavras podem apresentar mais de uma classificação morfológica ou sentido. Sistematizam-se aqui as principais funções de algumas delas, muito cobradas em prova.
 
 Classes como pronomes e preposições serão estudadas nas próximas aulas, mas é importante que já se familiarizem com elas.
 
@@ -5213,7 +5211,7 @@ Faz compras <span class="pdf-hl">a</span> prazo.
 
 Comentários:
 
-Temos crase pela fusão entre “anterior A+A (época) dos dinossauros. Esse A foi considerado artigo diante de substantivo eliptico. Questão correta.
+Há crase pela fusão entre “anterior A+A (época) dos dinossauros. Esse A foi considerado artigo diante de substantivo eliptico. Questão correta.
 
 Só
 
@@ -5295,7 +5293,7 @@ E) um artigo, um artigo, um pronome e uma preposição.
 
 Comentário
 
-Vejamos cada uma das ocorrências em separado
+Passa-se a examinar cada uma das ocorrências em separado
 
 o homem ia = artigo
 
@@ -5341,7 +5339,7 @@ A palavra “ainda” expressa ideia de tempo.
 
 Comentários:
 
-Nesse caso, temos “ainda” com mero valor enfático, como em: chegou ainda agora (acabou de chegar), estudou mais ainda (mais e mais). Questão incorreta.
+Nesse caso, há “ainda” com mero valor enfático, como em: chegou ainda agora (acabou de chegar), estudou mais ainda (mais e mais). Questão incorreta.
 
 Evite usar “o mesmo” retomando pessoas/objetos, como se fosse “ele”, em construções como:
 
@@ -5737,7 +5735,7 @@ Comentários:
 
 Aqui, seguimos uma análise muito parecida com “mais”. “Muito” é advérbio quando modifica verbo (trabalho muito), adjetivo (muito bonita) ou advérbio (muito provavelmente). Quando
 
-acompanha um substantivo ou um termo de valor substantivo, indicando quantidade vaga, “muito” é apenas pronome indefinido: tenho muito tempo livre. Vejamos então a classificação nas alternativas:
+acompanha um substantivo ou um termo de valor substantivo, indicando quantidade vaga, “muito” é apenas pronome indefinido: tenho muito tempo livre. Passa-se a examinar então a classificação nas alternativas:
 
 A) Houve, durante a divulgação dos vencedores da prova de atletismo, muito alvoroço.
 
@@ -5779,7 +5777,7 @@ E) preposição −pronome −artigo
 
 Comentários:
 
-Em "pôs-se A pedir", temos preposição numa locução verbal. É o mesmo caso de "estou a cantar", "comecei a estudar"....
+Em "pôs-se A pedir", há preposição numa locução verbal. É o mesmo caso de "estou a cantar", "comecei a estudar"....
 
 O "o" é pronome oblíquo: Como não o convenceu (convenceu o credor)
 
@@ -5807,7 +5805,7 @@ Comentários:
 
 “Um” é artigo indefinido; “o” é artigo definido, ambos modificam um substantivo e concordam com ele em gênero e número, ambos pertencem à classe dos artigos. Gabarito letra E.
 
-Vejamos as demais:
+Passa-se a examinar as demais:
 
 A) muito (advérbio) aguado / de forma (substantivo) fingida.
 
@@ -5987,15 +5985,11 @@ E) um manteiga-derretida / lá corre o seguinte “agá”.
 
 ### NOÇÕES INICIAIS
 
-Olá, pessoal!!!
+Nesta aula, inicia-se o estudo de duas classes de palavras denominadas Conectivos: as preposições e as conjunções. Trata-se de um assunto dos mais cobrados no tema, em toda prova.
 
-Vamos dar início ao estudo de duas classes de palavras que denominamos de Conectivos.
+O estudo será direto. São assuntos muito simples: na parte das preposições, examina-se a diferença entre preposições relacionais e nocionais. Esse entendimento é essencial para uma correta análise sintática.
 
-Nesta aula, veremos o uso das preposições e das conjunções. Trata-se de um assunto dos mais cobrados dentro desse tema, em TODA PROVA.
-
-Vamos ser práticos. São assuntos muito simples: na parte das preposições, vamos entender a diferença entre preposições relacionais e nocionais. Esse entendimento é essencial para uma correta análise sintática.
-
-Em relação às conjunções, você vai decorar aquelas que sempre terão os mesmos sentidos e isso vai ser suficiente para acertar a maioria das questões; até porque a maioria são palavras bem conhecidas, exceto umas um pouco diferentes como conquanto, porquanto, destarte... Em alguns casos, as conjunções podem trazer sentidos diferentes do esperado, mas aí vamos apontar o detalhe para você ficar atento.
+Em relação às conjunções, o candidato vai memorizar aquelas que sempre terão os mesmos sentidos e isso vai ser suficiente para acertar a maioria das questões; até porque a maioria são palavras bem conhecidas, exceto umas um pouco diferentes como conquanto, porquanto, destarte... Em alguns casos, as conjunções podem trazer sentidos diferentes do esperado, mas aí o detalhe será apontado para que o candidato fique atento.
 
 Lembre-se: esta aula é vital para a compreensão das diversas orações subordinadas e coordenadas, pois são as conjunções que as iniciam.
 
@@ -6003,7 +5997,7 @@ Lembre-se: esta aula é vital para a compreensão das diversas orações subordi
 
 A preposição é uma classe de palavras invariável, ou seja, que não se flexiona. A função dessa classe é conectar palavras e iniciar orações reduzidas. Normalmente, as preposições vão compor locuções. Quando ligada a adjetivos, formará uma locução adjetiva (ou seja, um adjetivo formado por mais de uma palavra); quando ligada a um advérbio, formará uma locução adverbial (ou seja, um advérbio formado por mais de uma palavra); e assim por diante.
 
-Vamos relembrar as principais preposições: a, com, de, em, para, ante, até, após, contra, sem, sob, sobre, per, por, desde, trás, perante.
+Relembram-se as principais preposições: a, com, de, em, para, ante, até, após, contra, sem, sob, sobre, per, por, desde, trás, perante.
 
 Ex: Gosto de chocolate (a preposição liga a palavra "chocolate" ao verbo "gostar") Ex: Tenho medo de cobra (a preposição liga a palavra "cobra" ao nome "medo")
 
@@ -6027,13 +6021,13 @@ Ex: Salvo aquele capítulo, o livro inteiro é bom.
 
 Ex: O livro inteiro é bom, menos aquele capítulo.
 
-Usamos eu e tu após preposições acidentais ou palavras denotativas:
+Empregam-se eu e tu após preposições acidentais ou palavras denotativas:
 
 Ex: Fora tu, todos erraram (fora é preposição acidental)
 
 Ex: Até tu, Brutus! (até, nesse contexto, é palavra denotativa de inclusão)
 
-Com **preposições essenciais**, devemos usar as formas pronominais oblíquas:
+Com **preposições essenciais**, deve-se usar as formas pronominais oblíquas:
 
 Ex: Venha até mim e haverá bênçãos para ti.
 
@@ -6049,7 +6043,7 @@ As que não são exigidas obrigatoriamente, mas aparecem para estabelecer “rel
 
 Ex: Este é o carro de Ricardo. (“nocional” - introduz locução indicativa de posse) Ex: Tenho um violão de madeira. (“nocional” - indica qualidade/matéria) Ex: Estudo de noite. (“nocional” - introduz circunstância de tempo) Ex: Ele morreu de fome. (“nocional” - introduz circunstância de causa)
 
-Então vamos analisar um exemplo e ver qual preposição é exigida gramaticalmente por um termo anterior:
+Então, analisa-se um exemplo e ver qual preposição é exigida gramaticalmente por um termo anterior:
 
 Ex: Discordo de argumentos de direita.
 
@@ -6117,7 +6111,7 @@ em + este, esta, estes, estas, isto, esse, essa, esses, essas, isso, aquele, aqu
 
 ### Valor semântico da preposição (valor nocional)
 
-As preposições nocionais não são exigidas pela gramática, mas são usadas para trazer **<span class="pdf-hl">noções,</span> <span class="pdf-hl">circunstâncias,</span> <span class="pdf-hl">valores</span> <span class="pdf-hl">semânticos</span>**. Não há como decorar e antever todas as possibilidades. Olhe sempre para o **<span class="pdf-hl">termo</span> <span class="pdf-hl">que</span> <span class="pdf-hl">aparece</span> <span class="pdf-hl">depois</span>** da preposição e tente pensar no papel que aquele termo exerce; aí você terá pistas sobre o sentido da preposição. Vejamos as principais relações
+As preposições nocionais não são exigidas pela gramática, mas são usadas para trazer **<span class="pdf-hl">noções,</span> <span class="pdf-hl">circunstâncias,</span> <span class="pdf-hl">valores</span> <span class="pdf-hl">semânticos</span>**. Não há como decorar e antever todas as possibilidades. Olhe sempre para o **<span class="pdf-hl">termo</span> <span class="pdf-hl">que</span> <span class="pdf-hl">aparece</span> <span class="pdf-hl">depois</span>** da preposição e tente pensar no papel que aquele termo exerce; aí o candidato terá pistas sobre o sentido da preposição. Passa-se a examinar as principais relações
 
 de sentido que caem em prova.
 
@@ -6185,7 +6179,7 @@ e) uma preposição, uma preposição e um artigo.
 
 Comentário
 
-Aqui temos uma sequência:
+Aqui há uma sequência:
 
 "recusar-se a algo" => o "a" é uma preposição que rege o verbo “recusar”
 
@@ -6211,11 +6205,11 @@ Comentário
 
 Investir pede preposição “em”.
 
-os investidores investem nas empresas (em + as empresas) Trocando “as empresas” por um pronome relativo, temos “as quais”
+os investidores investem nas empresas (em + as empresas) Trocando “as empresas” por um pronome relativo, há “as quais”
 
 as empresas “nas quais investem” (em + as quais)
 
-Então, não cabe usar “aonde”, pois o verbo não pede preposição “a”. Mesmo o pronome “onde” não seria adequado, pois não temos lugar físico. Questão correta.
+Então, não cabe usar “aonde”, pois o verbo não pede preposição “a”. Mesmo o pronome “onde” não seria adequado, pois não há lugar físico. Questão correta.
 
 (PGE-PE / 2019)
 
@@ -6313,7 +6307,7 @@ Sonhamos muito “em” fazer essa viagem. Questão correta.
 
 Podem ser chamadas de síndeto, conectivos, elementos de coesão, operadores argumentativos... Assim como as preposições, as conjunções são conectores. Ligam orações diferentes ou termos de uma mesma oração. Também podem ligar parágrafos e traçar relações lógicas (adição, oposição, reafirmação, ressalva...) entre eles.
 
-Quando ligam **orações de sentido completo, sintaticamente independentes, são chamadas coordenativas**. Se ligarem orações <span class="pdf-hl">dependentes</span> umas das outras sintaticamente, são chamadas <span class="pdf-hl">subordinativas</span>. Então basicamente esta é a diferença: na subordinação, um termo ou oração exerce função sintática (sujeito, complemento, adjunto) em outro termo ou oração. Na relação de coordenação, os termos são independentes, são apenas colocados lado a lado sem uma relação necessária de dependência sintática. Vejamos:
+Quando ligam **orações de sentido completo, sintaticamente independentes, são chamadas coordenativas**. Se ligarem orações <span class="pdf-hl">dependentes</span> umas das outras sintaticamente, são chamadas <span class="pdf-hl">subordinativas</span>. Então basicamente esta é a diferença: na subordinação, um termo ou oração exerce função sintática (sujeito, complemento, adjunto) em outro termo ou oração. Na relação de coordenação, os termos são independentes, são apenas colocados lado a lado sem uma relação necessária de dependência sintática. Passa-se a examinar:
 
 Ex: Cães <span class="pdf-hl">e</span> gatos são fofinhos. (coordenação)
 
@@ -6321,7 +6315,7 @@ Ex: Acordei cedo <span class="pdf-hl">e</span> fui correr. (coordenação)
 
 Ex: O carro é bonito, <span class="pdf-hl">mas</span> caro. (coordenação)
 
-Ex: <span class="pdf-hl">Quando</span> eu chegar, todas as alegrias estarão completas. (subordinação) Ex: É necessário que haja mais compreensão. (subordinação) Ex.: João, que é filho único, vive solitário. (subordinação) Bem, pessoal, agora que já sabemos o conceito, vamos a elas:👇 👇
+Ex: <span class="pdf-hl">Quando</span> eu chegar, todas as alegrias estarão completas. (subordinação) Ex: É necessário que haja mais compreensão. (subordinação) Ex.: João, que é filho único, vive solitário. (subordinação) Agora que o conceito foi apresentado, passam-se a elas:
 
 #### CONJUNÇÕES COORDENATIVAS
 
@@ -6331,15 +6325,15 @@ Ex: Acordei tarde, mas fui correr.
 
 **Oração Independente1 Oração Independente2**
 
-Dizemos que as orações são independentes porque têm sentido completo. Se retirássemos a conjunção, ainda assim teríamos duas orações com pleno sentido.
+Diz-se que as orações são independentes porque têm sentido completo. Se se retirasse a conjunção, ainda assim haveria duas orações com pleno sentido.
 
 **Locuções conjuntivas** são conjuntos de palavras que equivalem a conjunções. “No entanto” é locução conjuntiva equivalente à conjunção “mas”; “Visto que” equivale a “porque”; “por isso” equivale a “portanto” e assim por diante.
 
-Algumas conjunções são formadas por um **par correlato**, como a correlação alternativa “**quer x...quer y”**, a correlação proporcional **“quanto mais x mais y”**, e assim por diante. As questões não cobram esse detalhe de nomenclatura, portanto trataremos aqui esses termos simplesmente
+Algumas conjunções são formadas por um **par correlato**, como a correlação alternativa “**quer x...quer y”**, a correlação proporcional **“quanto mais x mais y”**, e assim por diante. As questões não cobram esse detalhe de nomenclatura, portanto tratam-se aqui esses termos simplesmente
 
-por conjunção, isto é, chamaremos “mas” e “no entanto” de conjunção adversativa.
+por conjunção, isto é, chamam-se “mas” e “no entanto” de conjunção adversativa.
 
-Vamos agora aos tipos de conjunção coordenativa. São apenas 5 sentidos e temos que memorizá-los.
+Passa-se agora aos tipos de conjunção coordenativa. São apenas 5 sentidos e deve-se memorizá-los.
 
 #### Conjunções Coordenativas Aditivas
 
@@ -6351,7 +6345,7 @@ Ex: Não fiz exercícios nem revisei.
 
 Ex: Não só trabalho como também estudo.
 
-Observe que não devemos dizer “e nem”, pois seria redundante a repetição do “e” que já faz parte do sentido da conjunção.
+Observe que não deve-se dizer “e nem”, pois seria redundante a repetição do “e” que já faz parte do sentido da conjunção.
 
 Esses “pares” ──<span class="pdf-hl">não</span> <span class="pdf-hl">só...como</span> <span class="pdf-hl">também/mas</span> <span class="pdf-hl">também/mas</span> <span class="pdf-hl">ainda...</span> ──são mais enfáticos do que o mero E aditivo; por isso, chamam-se “**correlações aditivas enfáticas**”.
 
@@ -6417,7 +6411,7 @@ Quando chegou a prova, ainda não me sentia preparado. (até aquele momento) Dep
 
 (PF / 2018)
 
-Em graus diferentes, todos fazemos parte dessa aventura, todos podemos compartilhar o êxtase que surge a cada nova descoberta; se não por intermédio de nossas próprias atividades de pesquisa, ao menos ao estudarmos as ideias daqueles que expandiram e expandem as fronteiras do conhecimento com sua criatividade e coragem intelectual.
+Em graus diferentes, todos fazemos parte dessa aventura, todos pode-se compartilhar o êxtase que surge a cada nova descoberta; se não por intermédio de nossas próprias atividades de pesquisa, ao menos ao estudarmos as ideias daqueles que expandiram e expandem as fronteiras do conhecimento com sua criatividade e coragem intelectual.
 
 No trecho “se não por intermédio ... intelectual” (L.2-4) as expressões “se não” e “ao menos” poderiam ser substituídas, sem prejuízo para a correção gramatical e os sentidos do texto, por não só e mas também, respectivamente.
 
@@ -6455,7 +6449,7 @@ O “nem” é uma conjunção aditiva que “soma” unidades negativas, ou sej
 
 Sequer significa “ao menos, pelo menos”. Embora utilizada em frases negativas, não substitui o “não” ou “nem”, que devem aparecer antes de “sequer” em frases negativas.
 
-Como temos uma sentença que já é negativa (não), é possível suprimir o “nem”: não é condição obrigatória sequer para o tipo de cultura.
+Como há uma sentença que já é negativa (não), é possível suprimir o “nem”: não é condição obrigatória sequer para o tipo de cultura.
 
 Além disso, seria possível utilizar o “nem” sozinho, omitindo o “sequer”. Embora fosse deixar a negação menos enfática, não mudaria o sentido. Questão correta.
 
@@ -6473,7 +6467,7 @@ Ex: Não tenho um filho, mas dois. (relação de retificação, correção.)
 
 Ex: A culpa não foi da população, senão dos vereadores. (aqui, “senão” equivale a “mas sim”, com sentido adversativo)
 
-Obs: Veremos adiante que a conjunção “não obstante” também poderá ser concessiva, quando equivaler a “embora”.
+Obs: Será examinado adiante que a conjunção “não obstante” também poderá ser concessiva, quando equivaler a “embora”.
 
 ### Valor adversativo do “E”.
 
@@ -6501,7 +6495,7 @@ Embora seja gente boa, grita do nada!
 
 - Portanto, após a conjunção adversativa é que de fato vem a opinião relevante do falante.
 
-Veremos, adiante, que a conjunção adversativa constitui um operador argumentativo forte, enquanto a concessiva é um operador argumentativo fraco.
+Será examinado, adiante, que a conjunção adversativa constitui um operador argumentativo forte, enquanto a concessiva é um operador argumentativo fraco.
 
 (PGE-AM / 2022)
 
@@ -6537,7 +6531,7 @@ Comentários:
 
 (BNB / 2018)
 
-O sistema de aprendizagem de máquina diminui a ocorrência de falsos positivos e deve contribuir para cortes de gastos. Contudo, não podemos deixar de considerar uma pessoa que esteja por trás do sistema, pronta para lidar com casos realmente duvidosos, que mereçam ser mais bem avaliados.
+O sistema de aprendizagem de máquina diminui a ocorrência de falsos positivos e deve contribuir para cortes de gastos. Contudo, não se pode deixar de considerar uma pessoa que esteja por trás do sistema, pronta para lidar com casos realmente duvidosos, que mereçam ser mais bem avaliados.
 
 Na linha 2, o termo “Contudo” foi empregado com o mesmo sentido de Porquanto.
 
@@ -6605,7 +6599,7 @@ Ex: Edson Arantes do Nascimento, <span class="pdf-hl">ou</span> Pelé, é o rei 
 
 Atenção: A palavra “senão” pode funcionar como conjunção alternativa:
 
-Ex: Saia agora, <span class="pdf-hl">senão</span> chamarei os guardas. (poderíamos trocar por “ou”)
+Ex: Saia agora, <span class="pdf-hl">senão</span> chamarei os guardas. (seria possível trocar por “ou”)
 
 (SEFAZ-RS / 2019)
 
@@ -6651,7 +6645,7 @@ Comentários:
 
 A liberdade de expressão é particularmente valiosa em uma sociedade democrática, ao ponto de haver quem sustente que, na ausência de uma ampla liberdade de expressão, nenhum governo seria de todo legítimo e, por isso, não deveria ser denominado democrático.
 
-Aqui, temos uma relação conclusiva, indicativa de decorrência lógica:
+Aqui, há uma relação conclusiva, indicativa de decorrência lógica:
 
 sem liberdade de expressão, um governo não é democrático; portanto, não deve ser chamado de democrático. Questão correta.
 
@@ -6663,7 +6657,7 @@ Questão diretíssima. “Portanto” é o conectivo conclusivo mais conhecido. 
 
 (PC-MA / DELEGADO / 2018)
 
-Em “É, então, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que podemos vislumbrar a educação para a paz”, o vocábulo “então” expressa uma ideia de
+Em “É, então, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que pode-se vislumbrar a educação para a paz”, o vocábulo “então” expressa uma ideia de
 
 a) conclusão.
 
@@ -6679,9 +6673,9 @@ Comentários:
 
 “Então” é conjunção conclusiva:
 
-“É, então, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que podemos vislumbrar a educação para a paz”
+“É, então, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que pode-se vislumbrar a educação para a paz”
 
-“É, portanto, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que podemos vislumbrar a educação para a paz” Gabarito letra A.
+“É, portanto, no entrelaçamento ‘paz — desenvolvimento — direitos humanos — democracia’ que pode-se vislumbrar a educação para a paz” Gabarito letra A.
 
 #### Conjunções Coordenativas Explicativas
 
@@ -6721,7 +6715,7 @@ Comentários:
 
 O sentido é basicamente: O anonimato é benéfico, PORQUE as pessoas se sentem mais protegidas para falar.
 
-Então, temos uma relação explicativa da afirmação inicial de que “o anonimato ajuda”. Logo, podemos trocar “já que” por outro conectivo explicativo: “uma vez que”. Gabarito letra A.
+Então, há uma relação explicativa da afirmação inicial de que “o anonimato ajuda”. Logo, pode-se trocar “já que” por outro conectivo explicativo: “uma vez que”. Gabarito letra A.
 
 #### CONJUNÇÕES SUBORDINATIVAS
 
@@ -6789,7 +6783,7 @@ Exerce a função de aposto de algum termo da oração principal.
 
 Ex: João só queria uma coisa: **que fosse aprovado logo.**
 
-Observe que, se você trocar a oração por ISTO e fizer a análise, vai confirmar a função sintática que dá nome à oração. Nosso objetivo por ora é apenas reconhecer a conjunção integrante, o que se torna mais fácil quando percebemos que ela introduz uma oração com as funções acima.
+Observe que, se o candidato trocar a oração por ISTO e fizer a análise, vai confirmar a função sintática que dá nome à oração. O objetivo por ora é apenas reconhecer a conjunção integrante, o que se torna mais fácil quando se percebe que ela introduz uma oração com as funções acima.
 
 Não confunda: a estrutura **haver/ter + que/de + infinitivo** é uma locução verbal, com uma preposição acidental no meio:
 
@@ -6817,7 +6811,7 @@ As **conjunções adverbiais**, que vão introduzir as **orações subordinadas 
 
 Podem ser **temporais, causais, concessivas, condicionais, conformativas, finais, proporcionais, comparativas, consecutivas**.
 
-Vejamos um exemplo de uma oração subordinada adverbial, para entender a relação sintática entre a oração principal e a subordinada iniciada pela conjunção:
+Passa-se a examinar um exemplo de uma oração subordinada adverbial, para entender a relação sintática entre a oração principal e a subordinada iniciada pela conjunção:
 
 ### Visitei meus parentes maternos/quando viajei para Natal
 
@@ -6887,7 +6881,7 @@ E) condição, uma vez que a diminuição dos custos do referido setor dependeri
 
 Comentários:
 
-SE é a mais clássica conjunção condicional, então temos uma oração subordinada adverbial condicional, que traz uma premissa que deve ser atendida para ocorrer depois a redução dos custos.
+SE é a mais clássica conjunção condicional, então há uma oração subordinada adverbial condicional, que traz uma premissa que deve ser atendida para ocorrer depois a redução dos custos.
 
 Se a tributação diminuir, então diminuirão os custos. Gabarito letra E.
 
@@ -6997,7 +6991,7 @@ Comentários:
 
 (CAGE-RS / AUDITOR FISCAL / 2018)
 
-Quem me lê poderá objetar que basta a gente passar os olhos pelo jornal desta manhã para verificar que o mundo nunca teve tantas e tão dramáticas porteiras como em nossos dias... Mas que importa? Um dia as porteiras hão de cair, ou alguém as derrubará. “Para erguer outras ainda mais terríveis” — replicará o leitor cético. Ora, amigo, precisamos ter na vida um mínimo de otimismo e esperança para poder ir até ao fim da picada. Você não concorda? Ô mundo velho sem porteira!
+Quem me lê poderá objetar que basta a gente passar os olhos pelo jornal desta manhã para verificar que o mundo nunca teve tantas e tão dramáticas porteiras como em nossos dias... Mas que importa? Um dia as porteiras hão de cair, ou alguém as derrubará. “Para erguer outras ainda mais terríveis” — replicará o leitor cético. Ora, amigo, é necessário ter na vida um mínimo de otimismo e esperança para poder ir até ao fim da picada. Você não concorda? Ô mundo velho sem porteira!
 
 Em relação ao trecho “ou alguém as derrubará” no texto, a oração “Para erguer outras ainda mais terríveis” transmite uma ideia de
 
@@ -7083,7 +7077,7 @@ Não haveria erro nem o texto ficaria incoerente (absurdo, ilógico). A oração
 
 um discurso pode receber esse comentário se/quando considerado superficial em relação à expectativa
 
-Quanto ao sentido, podemos pensar que o “quando”, conjunção temporal, deixa o texto menos hipotético que o “se” condicional, mas isso é sutileza e não foi objeto da questão. Questão correta.
+Quanto ao sentido, pode-se pensar que o “quando”, conjunção temporal, deixa o texto menos hipotético que o “se” condicional, mas isso é sutileza e não foi objeto da questão. Questão correta.
 
 (SEFAZ-RS / 2018)
 
@@ -7137,7 +7131,7 @@ Ex: Não fiz a questão porque não sabia. (porque = conjunção causal)
 
 Ex: Não fiz a questão por não saber. (por = preposição com valor de causa) Observe que há mudança na forma do verbo e essa adaptação deve ser observada.
 
-A causa ocorre cronologicamente antes da consequência. Então, mesmo que na ordem do período a causa venha depois, devemos sempre atentar para a oração que a conjunção causal inicia. Essa será a causa. Isso será importante quando estudarmos as conjunções consecutivas, que possuem a mesma lógica de causa-efeito, mas introduzem a oração em que se encontra a consequência.
+A causa ocorre cronologicamente antes da consequência. Então, mesmo que na ordem do período a causa venha depois, deve-se sempre atentar para a oração que a conjunção causal inicia. Essa será a causa. Isso será importante quando se estudar as conjunções consecutivas, que possuem a mesma lógica de causa-efeito, mas introduzem a oração em que se encontra a consequência.
 
 Relações de Causa e Efeito
 
@@ -7155,7 +7149,7 @@ O chão estar molhado não causa chuva! É só uma explicação ou justificativa
 
 Não! Não perca seu tempo elucubrando sobre isso!
 
-Segundo os principais gramáticos, a distinção “não possui limites claros” (Bechara). É uma discussão acadêmica que foge ao estudo do candidato, isso porque a “causa” acaba por explicar também um fenômeno. Então, você não deve se preocupar com isso, trate os dois indistintamente com sentido amplo de “justificativa”, salvo se houver uma questão que traga “causa” numa alternativa e “explicação” em outra. Nesse caso, você aplica os critérios de diferenciação que foram mostrados no box sobre isso, ok?
+Segundo os principais gramáticos, a distinção “não possui limites claros” (Bechara). É uma discussão acadêmica que foge ao estudo do candidato, isso porque a “causa” acaba por explicar também um fenômeno. Então, o candidato não deve se preocupar com isso, trate os dois indistintamente com sentido amplo de “justificativa”, salvo se houver uma questão que traga “causa” numa alternativa e “explicação” em outra. Nesse caso, o candidato aplica os critérios de diferenciação que foram mostrados no box sobre isso, 
 
 (MP-CE / CARGOS DE NÍVEL MÉDIO / 2020)
 
@@ -7187,7 +7181,7 @@ A oração introduzida pela locução “visto que” explica o porquê de ser n
 
 Comentários:
 
-A questão é autoexplicativa. Simplificando a relação que está no texto, temos que:
+A questão é autoexplicativa. Simplificando a relação que está no texto, deve-se:
 
 é preciso considerar a concorrência no comércio internacional porque é a garantia de entrada, permanência ou saída do mercado (fatores essenciais de concorrência) que permite alcançar o preço eficiente (outro fator essencial de concorrência).
 
@@ -7285,7 +7279,7 @@ Comentários:
 
 #### Conjunções com mais de um sentido possível
 
-Agora vou sistematizar as conjunções que as bancas mais gostam de usar para confundir o candidato, visto que são aquelas que podem assumir diferentes valores semânticos.
+Agora, sistematizam-se as conjunções que as bancas mais gostam de usar para confundir o candidato, visto que são aquelas que podem assumir diferentes valores semânticos.
 
 Não confunda nem misture a conjunção causal “na medida em que” com a proporcional “à
 
@@ -7323,7 +7317,7 @@ D) preposição e pronome.
 
 E) artigo e pronome.
 
-Comentários: Em bacalhau a qualquer coisa, temos referência ao modo de preparação do prato, como "Bacalhau a Gomes de Sá". Então, temos mera preposição. Em "a pedida", temos artigo definido feminino singular modificando o substantivo "pedida" e concordando com ele. Relembro aqui que poderia ser pronome oblíquo átono: Ele comprou uma moto e a reformou. Gabarito letra B.
+Comentários: Em bacalhau a qualquer coisa, há referência ao modo de preparação do prato, como "Bacalhau a Gomes de Sá". Então, há mera preposição. Em "a pedida", há artigo definido feminino singular modificando o substantivo "pedida" e concordando com ele. Relembro aqui que poderia ser pronome oblíquo átono: Ele comprou uma moto e a reformou. Gabarito letra B.
 
 2. (QUESTÃO INÉDITA / ESTRATÉGIA CONCURSOS / 2021)
 
@@ -7361,7 +7355,7 @@ C) lugar indeterminado e meio.
 
 D) finalidade e de conformidade.
 
-E) modo e dependência. Comentários: Vejamos as expressões destacadas no que tange o uso da preposição "por": Na primeira ocorrência, o uso da preposição "por" expressa ideia de DURAÇÃO, uma vez refere-se a palavra "séculos" como tempo decorrido. Na segunda ocorrência, o uso da preposição "por" expressa ideia de CAUSA, uma vez que indica o motivo pela qual "muita gente viveu sob o pêndulo da censura e da condenação moral". Gabarito: letra A.
+E) modo e dependência. Comentários: Passa-se a examinar as expressões destacadas no que tange o uso da preposição "por": Na primeira ocorrência, o uso da preposição "por" expressa ideia de DURAÇÃO, uma vez refere-se a palavra "séculos" como tempo decorrido. Na segunda ocorrência, o uso da preposição "por" expressa ideia de CAUSA, uma vez que indica o motivo pela qual "muita gente viveu sob o pêndulo da censura e da condenação moral". Gabarito: letra A.
 
 4. (FCC / COMPANHIA DE SANEAMENTO BÁSICO DO ESTADO DE SÃO PAULO/ 2019) Uma águia perseguia uma lebre que estava longe de qualquer proteção. Mas, assim que a lebre avistou um escaravelho, o único protetor que a ocasião lhe oferecia, foi até ele e suplicou ajuda. O escaravelho a amparou e, quando viu a águia se aproximando, pôs-se a pedir-lhe que não levasse embora sua protegida. A águia, porém, esnobou a pequenez do escaravelho e devorou a
 
@@ -7407,7 +7401,7 @@ D) “Essa é a prática esportiva de que todos necessitam."
 
 E) “A prática de todos os esportes favorece a boa saúde." Comentários: A questão quer uma alternativa que apresente uma preposição exigida por uma palavra que aparece depois dela, como indicado no exemplo. a - Alternativa incorreta porque a preposição “de” é exigida pelo verbo transitivo indireto “necessita”, que vem antes dela. B - A alternativa está incorreta porque a preposição “de” não é exigida por uma palavra posterior. Ela integra a locução adjetiva "de fibra". C - A alternativa está incorreta porque a preposição “de” está em função de um termo anterior: gosto D - Alternativa correta. A preposição "de" é exigida pela forma verbal "necessitam" que aparece posteriormente. E - A alternativa está incorreta porque a preposição "de" é exigida por um termo anterior: prática. Gabarito: letra D.
 
-7. (FCC / SEPLAG RECIFE / ASS. DE GESTÃO PÚBLICA / 2019) Para cobrir o território nacional e cumprir o calendário, enfrentaram selvas, secas, tempestades. Preservando-se o sentido e a correção gramatical, a expressão sublinhada estará corretamente substituída por (A) A despeito de cobrir... (B) A fim de cobrir... (C) Em decorrência de cobrir... (D) Com vistas à cobrir... (E) No impeto a cobrir... Comentários: “Para cobrir” equivale a “para que cobrissem”, com ideia de propósito; temos oração subordinada final, não causal. A oração final em forma reduzida, introduzida pelo “para” é mais comum que a oração desenvolvida introduzida pela locução ‘para que’. Gabarito letra B.
+7. (FCC / SEPLAG RECIFE / ASS. DE GESTÃO PÚBLICA / 2019) Para cobrir o território nacional e cumprir o calendário, enfrentaram selvas, secas, tempestades. Preservando-se o sentido e a correção gramatical, a expressão sublinhada estará corretamente substituída por (A) A despeito de cobrir... (B) A fim de cobrir... (C) Em decorrência de cobrir... (D) Com vistas à cobrir... (E) No impeto a cobrir... Comentários: “Para cobrir” equivale a “para que cobrissem”, com ideia de propósito; há oração subordinada final, não causal. A oração final em forma reduzida, introduzida pelo “para” é mais comum que a oração desenvolvida introduzida pela locução ‘para que’. Gabarito letra B.
 
 8. (FCC / ISS MANAUS / ASS. TÉC. FAZENDÁRIO / 2019) Considerado o contexto, exprime noção de finalidade o segmento que se encontra em:
 
@@ -7509,7 +7503,7 @@ Comentário:
 
 “a menos que” e “a não ser que” são conectivos condicionais, especificamente indicam condições negativas.
 
-Vejamos as demais:
+Passa-se a examinar as demais:
 
 a) à medida que=proporção
 
@@ -7663,7 +7657,7 @@ Comentário:
 
 A única oração concessiva é “embora tão somente sons”
 
-Vejamos o sentido das demais:
+Passa-se a examinar o sentido das demais:
 
 a) adição
 
@@ -7705,7 +7699,7 @@ E) desde que.
 
 Comentário:
 
-“já que” expressa causa, assim como “pois”(=porque) . Vejamos o sentido dos demais conectivos:
+“já que” expressa causa, assim como “pois”(=porque) . Passa-se a examinar o sentido dos demais conectivos:
 
 a) ainda que (concessão)
 
@@ -7815,11 +7809,11 @@ E) E, sim, de quem dele ainda se lembra.
 
 Comentário:
 
-Na letra C, temos uma condicional, que é uma estrutura hipotética clássica:
+Na letra C, há uma condicional, que é uma estrutura hipotética clássica:
 
 c) Se ele fosse um bêbado (hipótese), compreenderia (evento incerto dependente de condição).
 
-Nas demais alternativas, temos sentenças categóricas, indicativas de fatos. Não há hipóteses.
+Nas demais alternativas, há sentenças categóricas, indicativas de fatos. Não há hipóteses.
 
 Gabarito: C
 
@@ -7841,7 +7835,7 @@ Comentários:
 
 Essa é clássica da FCC: "conquanto" é conjunção subordinativa adverbial concessiva, assim como "embora".
 
-Vejamos o sentido das demais:
+Passa-se a examinar o sentido das demais:
 
 B) Contanto que (condição)
 
@@ -7895,7 +7889,7 @@ Comentários:
 
 Interpelar é chamar, dirigir-se ao interlocutor...
 
-Por que a leal conviva (a freguesa) o interpelou? Interpelou-o porque este não se manifestava. Veja que podemos escrever com várias formas de oração causal:
+Por que a leal conviva (a freguesa) o interpelou? Interpelou-o porque este não se manifestava. Veja que pode-se escrever com várias formas de oração causal:
 
 Vendo que ele não se manifestava, sua leal conviva interpelou-o
 
@@ -8021,7 +8015,7 @@ A paráfrase adequada está em:
 
 D) Insista e não desanime nesta coisa que é a mais difícil de uma pessoa entender, porque parecerá óbvio.
 
-Vejamos o problema das demais:
+Passa-se a examinar o problema das demais:
 
 A) Esta é a coisa mais difícil de uma pessoa entender, então é óbvio insistir e desanimar.
 
@@ -8067,7 +8061,7 @@ C) No entanto, foi apelidado “o Santo Graal da computação”.
 
 D) Assim, apelidaram-no de “o Santo Graal da computação”.
 
-E) Conforme já se apelidou de “o Santo Graal da computação”. Comentários: A conjunção "mas" expressa "oposição", então podemos trocar por "porém", que apareceu na alternativa A deslocado, entre vírgulas: Já é, porém, apelidado de “o Santo Graal da computação”. A letra C, embora traga sentido de oposição também, suprimiu o "já" indicativo de tempo e está no pretérito, mudando o sentido original do verbo no presente. "Com isso" não possui sentido nenhum de oposição. "Assim" indica conclusão. "Conforme"
+E) Conforme já se apelidou de “o Santo Graal da computação”. Comentários: A conjunção "mas" expressa "oposição", então pode-se trocar por "porém", que apareceu na alternativa A deslocado, entre vírgulas: Já é, porém, apelidado de “o Santo Graal da computação”. A letra C, embora traga sentido de oposição também, suprimiu o "já" indicativo de tempo e está no pretérito, mudando o sentido original do verbo no presente. "Com isso" não possui sentido nenhum de oposição. "Assim" indica conclusão. "Conforme"
 
 indica conformidade. Gabarito letra A.
 
@@ -8081,7 +8075,7 @@ C) Máquinas similares às hoje existentes (as quais se fabrica atualmente) ser�
 
 D) Pela (De acordo com a) “Lei de Moore”, a cada dois anos, em média, o desempenho dos chips de computador dobra.
 
-E) Assim (Portanto), em um artigo de 1965, o empreendedor Gordon Moore, hoje com 90 anos de idade, apresentou sua célebre ideia. Comentários: (D) Pela (De acordo com a) “Lei de Moore”, a cada dois anos, em média, o desempenho dos chips de computador dobra. Aqui, a preposição "por" foi utilizada com valor conformativo: Pela (De acordo com a/Segundo a/ Consoante a) “Lei de Moore”, a cada dois anos, em média, o desempenho dos chips de computador dobra. Vejamos o problema das demais:
+E) Assim (Portanto), em um artigo de 1965, o empreendedor Gordon Moore, hoje com 90 anos de idade, apresentou sua célebre ideia. Comentários: (D) Pela (De acordo com a) “Lei de Moore”, a cada dois anos, em média, o desempenho dos chips de computador dobra. Aqui, a preposição "por" foi utilizada com valor conformativo: Pela (De acordo com a/Segundo a/ Consoante a) “Lei de Moore”, a cada dois anos, em média, o desempenho dos chips de computador dobra. Passa-se a examinar o problema das demais:
 
 A) "conquanto" equivale a "embora", conjunção concessiva; "pois" é conjunção explicativa.
 
@@ -8173,7 +8167,7 @@ C) à medida em que nossa vontade acaba expondo toda a sua beleza.
 
 D) até por que também se expõem o que há de belo na afirmação de nossa vontade.
 
-E) não fosse a beleza que também têm na quebra mesma da nossa vontade. Comentários: A conjunção “mas” indica oposição, quebra de expectativa. Então, de uma forma bem simples, já poderíamos achar o gabarito, pois temos uma conjunção concessiva, que também indica oposição na letra A. Isso significa que podemos trocar diretamente uma conjunção adversativa por uma concessiva? Não, para reescrever, há que se fazer uma adaptação e a banca respeitou isso na reescritura. A conjunção “mas” introduz a oração que traz a parte mais relevante do período, a parte “forte” do argumento. A oração concessiva é argumentativamente a parte mais fraca do período, pois é um obstáculo que será vencido. Por isso não podemos trocar diretamente uma pela outra. Contudo, se o que estava na oração adversativa virar oração principal, manteremos a mesma ideia: Um juramento expõe a beleza da vontade humana, como afirmação nossa (parte fraca), mas sua quebra mostra também nossos limites (parte “forte”, vai tornar-se a oração principal que acompanha a oração concessiva. A quebra de um juramento mostra nossos limites, embora não deixe de expor a beleza que está em afirmarmos nossa vontade. Gabarito letra A.
+E) não fosse a beleza que também têm na quebra mesma da nossa vontade. Comentários: A conjunção “mas” indica oposição, quebra de expectativa. Então, de uma forma bem simples, já poderíamos achar o gabarito, pois há uma conjunção concessiva, que também indica oposição na letra A. Isso significa que pode-se trocar diretamente uma conjunção adversativa por uma concessiva? Não, para reescrever, há que se fazer uma adaptação e a banca respeitou isso na reescritura. A conjunção “mas” introduz a oração que traz a parte mais relevante do período, a parte “forte” do argumento. A oração concessiva é argumentativamente a parte mais fraca do período, pois é um obstáculo que será vencido. Por isso não se pode trocar diretamente uma pela outra. Contudo, se o que estava na oração adversativa virar oração principal, manteremos a mesma ideia: Um juramento expõe a beleza da vontade humana, como afirmação nossa (parte fraca), mas sua quebra mostra também nossos limites (parte “forte”, vai tornar-se a oração principal que acompanha a oração concessiva. A quebra de um juramento mostra nossos limites, embora não deixe de expor a beleza que está em afirmarmos nossa vontade. Gabarito letra A.
 
 27.(FCC / SEPLAG RECIFE / ASS. DE GESTÃO PÚBLICA / 2019) Plataformas digitais possibilitam acesso, abertura e transparência às operações de governos locais / e provavelmente irão mudar a forma como os governos interagem com as pessoas. Entre as ideias separadas por barra nessa passagem do texto, se estabelece relação de, respectivamente,
 
@@ -8211,7 +8205,7 @@ C) Atemorizado pela infinitude do universo, deplora o homem a sua mortalidade.
 
 D) Sendo infinito o universo, eis por que o homem se atemoriza, quando deplora sua condição de mortal.
 
-E) O universo infinito atemoriza o homem, cuja condição é assim mortalmente deplorável. Comentários: Aqui, temos uma relação de causa-efeito. Não tem jeito, o candidato deveria ter percebido a seguinte relação: I. O universo é infinito. II. A infinitude do universo atemoriza o homem. III. O homem deplora sua condição de mortal. Por ser infinito (causa), o universo atemoriza o homem (consequência); por estar atemorizado pela
+E) O universo infinito atemoriza o homem, cuja condição é assim mortalmente deplorável. Comentários: Aqui, há uma relação de causa-efeito. Não tem jeito, o candidato deveria ter percebido a seguinte relação: I. O universo é infinito. II. A infinitude do universo atemoriza o homem. III. O homem deplora sua condição de mortal. Por ser infinito (causa), o universo atemoriza o homem (consequência); por estar atemorizado pela
 
 infitude do universo, o homem se sente insignificante e deplora sua condição de mero mortal. Isso estava reproduzido em: (C) (porque está) Atemorizado pela infinitude do universo, deplora o homem a sua mortalidade. Gabarito letra C.
 
@@ -8295,9 +8289,9 @@ C) Se bem que pode acontecer uma coisa que me humilha contar. (No entanto, segui
 
 D) Bem sei que uma das qualidades de um ator está nas mutações... (Por mais que)
 
-E) ... a cabeça ergue-se altiva como a de quem superou um obstáculo. (conforme) Comentários: Veja um exemplo do ‘se bem que’ com sentido de oposição: Dirigir na estrada é seguro, se bem que pode acontecer um acidente. Dirigir na estrada é seguro, no entanto, pode acontecer um acidente. A vírgula é recomendada porque, no texto, o conectivo está iniciando período. Esse é o caso que ocorre no texto. Gabarito letra C. Vejamos:
+E) ... a cabeça ergue-se altiva como a de quem superou um obstáculo. (conforme) Comentários: Veja um exemplo do ‘se bem que’ com sentido de oposição: Dirigir na estrada é seguro, se bem que pode acontecer um acidente. Dirigir na estrada é seguro, no entanto, pode acontecer um acidente. A vírgula é recomendada porque, no texto, o conectivo está iniciando período. Esse é o caso que ocorre no texto. Gabarito letra C. Passa-se a examinar:
 
-a) Aqui temos uma sutileza. “A menos que” tem um valor condicional negativo, trazendo uma hipótese excepcional. Este ser morrerá, exceto em uma hipótese: este ser morrerá. A menos que renasça até que dele se possa dizer “esta é uma pessoa”. este ser morrerá. Caso não renasça até que dele se possa dizer “esta é uma pessoa”. Se não renascer até que dele possa se dizer “esta é uma pessoa”, este ser morrerá Naturalmente, a escritura com “Se ou Caso” não apresenta nem sombra do valor enfático e do
+a) Aqui há uma sutileza. “A menos que” tem um valor condicional negativo, trazendo uma hipótese excepcional. Este ser morrerá, exceto em uma hipótese: este ser morrerá. A menos que renasça até que dele se possa dizer “esta é uma pessoa”. este ser morrerá. Caso não renasça até que dele se possa dizer “esta é uma pessoa”. Se não renascer até que dele possa se dizer “esta é uma pessoa”, este ser morrerá Naturalmente, a escritura com “Se ou Caso” não apresenta nem sombra do valor enfático e do
 
 sentido de “hipótese excepcional” que o “A menos que” apresenta. Por isso também, não é possível usar “sem que”, que não traria sentido condicional neste caso. Ao contrário, daria o sentido categórico de que o ser não renasce, morrerá com certeza. este ser morrerá. Sem que renasça até que dele se possa dizer “esta é uma pessoa”.
 
