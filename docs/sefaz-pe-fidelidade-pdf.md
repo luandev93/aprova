@@ -217,6 +217,35 @@ juntos e não rodar o gerador sem conferir.
 - Pendente: itálico (102 candidatos únicos na Aula 01, além da Aula 00) e limpeza formal; tabelas
   das Aulas 02–14.
 
+## Lote 4 — Português, Aula 02 (ênfase e cores, publicado em 24/12/2026)
+
+- A Aula 02 não tem tabelas de grade na teoria; as caixas/diagramas de uma coluna não são tabelas
+  e permanecem como texto.
+- Restaurados 106 trechos em negrito e 209 marcações de cor, com quatro cruzamentos de `**`
+  dentro de `<span>` corrigidos.
+- Preservados 45 marcadores e 20.021 chaves; 0 alterações em objetos de questão. Testes: leitor
+  20 cenários, impressão 12, tópicos 13.
+- Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/27ca678c/antes-011522.dump`
+  (39.774.682 bytes; sha256 `fca8950aae4f…`). Web segue `00197-tec`; API, `00172-yem`.
+
+## Lote 5 — Português, Aulas 03–14 (tabelas, ênfase e cores em bloco, publicado em 25/12/2026)
+
+- 61 tabelas no total (3 da Aula 03 restauradas à mão e 58 inseridas automaticamente nas Aulas
+  04–14), 1.739 trechos em negrito e 6.188 marcações de cor.
+- As tabelas foram localizadas por alinhamento automático (primeira/última célula + cobertura
+  das células) e as ênfase/cores por extração em bloco dos PDFs. Todos os 356 marcadores das
+  Aulas 03–14 e as 20.021 chaves foram preservados; 0 alterações em objetos de questão.
+- Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga única idempotente: 321 aulas e 20.021 questões atualizadas, 0 criadas, 0 arquivadas,
+  0 trocas de gabarito. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/ed385d82/antes-023902.dump`
+  (39.748.722 bytes; sha256 `73dc9c2dc626…`). Web segue `00197-tec`; API, `00172-yem`.
+- Pendente neste bloco: 4 tabelas teóricas não localizadas automaticamente — Aula 06, p. 36
+  (quadro de voz ativa/passiva), Aula 08, p. 30 (quadro-resumo da vírgula) e p. 34 (uso dos dois
+  pontos), e Aula 14, p. 50 (quadro de vírgula). As outras 10 tabelas não localizadas são de
+  sumário ou de questões. Também faltam itálico e limpeza formal.
+
 
 ## Progresso
 
@@ -224,13 +253,14 @@ juntos e não rodar o gerador sem conferir.
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
 | — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos e 428 cores restaurados e carregados; falta itálico e linguagem formal |
+| — | Português — Aula 02 (parcial) | 106 negritos e 209 cores restaurados e carregados; sem tabelas de grade; falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
-| 5 | Português (demais aulas) | pendente |
+| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas, 1.739 negritos e 6.188 cores restaurados e carregados; faltam 4 tabelas teóricas, itálico e linguagem formal |
 | 5 | Raciocínio Lógico Matemático | pendente |
 | 5 | Estatística | pendente |
 | 5 | Direito Constitucional | pendente |
