@@ -339,6 +339,20 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 - Corrigido no ensaio um bug de substituição de “temos” dentro de “levantemos”; a versão final
   mantém as tabelas de conjugação corretas.
 
+## Lote 12 — Português, Aulas 06 e 07 (formalização via DeepSeek, publicada em 25/12/2026)
+
+- Aulas reescritas pelo DeepSeek com remoção da voz do autor; Aula 06 com 25/25 marcadores e
+  1 tabela; Aula 07 com 31/31 marcadores. A Aula 07 precisou de duas continuações (“Continue”)
+  no DeepSeek porque a primeira resposta parou em 25.835 caracteres.
+- Preservados 20.021 chaves, 0 objetos de questão alterados e os exemplos/citações. Testes:
+  leitor 20 cenários, impressão 12, tópicos 13.
+- Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/e1a20802/antes-080733.dump`
+  (40.047.601 bytes; sha256 `27e34297a97a…`).
+- A Aula 08 foi gerada pelo DeepSeek e está pronta (48/48 marcadores), aguardando aplicação.
+  As Aulas 09–14 ficaram pendentes porque o DeepSeek passou a exigir verificação humana; o
+  ChatGPT está em “Um momento…” e o Qwen 4.0 está sem créditos semanais.
+
 
 ## Progresso
 
