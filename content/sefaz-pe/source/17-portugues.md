@@ -9301,11 +9301,11 @@ Quando acompanham um substantivo, são classificados como “**pronomes adjetivo
 
 Ex: **Estes livros** são do Mario, aqueles são do Ricardo.
 
-Verificamos que “estes” é um pronome adjetivo, pois modifica o substantivo “livros”.
+Verifica-se que “estes” é um pronome adjetivo, pois modifica o substantivo “livros”.
 
 Por outro lado, o pronome “aqueles” é classificado como pronome substantivo, pois não está ligado a um substantivo, mas sim “na própria posição” do substantivo “livros”, que <span class="pdf-hl-red">não</span> aparece na oração, estando apenas **implícito,** representado pelo pronome.
 
-Vamos aos apontamentos principais sobre essa importante classe que lhe garantirá mais pontos em sua prova.
+A seguir, os apontamentos principais sobre essa importante classe que lhe garantirá mais pontos em sua prova.
 
 #### Pronomes Interrogativos
 
@@ -9319,7 +9319,7 @@ Quem é ele?
 
 Qual a sua idade? / Quantos anos você tem?
 
-Nas **interrogativas indiretas**, não temos o (?), mas a frase tem uma intenção interrogativa e normalmente envolve verbos com sentido de dúvida “perguntar, indagar, desconhecer, ignorar”...
+Nas **interrogativas indiretas**, não há o (?), mas a frase tem uma intenção interrogativa e normalmente envolve verbos com sentido de dúvida “perguntar, indagar, desconhecer, ignorar”...
 
 Ex: Perguntei o que era aquilo. Indaguei quem era ele.
 
@@ -9459,7 +9459,7 @@ No segundo período do terceiro parágrafo, a forma pronominal “sua” tem com
 
 Comentários:
 
-Vejamos o trecho e seus elementos:
+Passa-se a examinar o trecho e seus elementos:
 
 a democracia talvez tenha tido sua época. Note que "sua", pronome pessoal, refere-se a "democracia" e está flexionado no feminino por causa do termo que o acompanha, "época". Questão incorreta.
 
@@ -9493,9 +9493,9 @@ Pronomes demonstrativos **apontam, demonstram** a posição dos elementos a que 
 
 ##### Função Textual do Pronome: anáfora e catáfora
 
-Como vimos, o pronome pode fazer referências dentro do texto.
+Como visto, o pronome pode fazer referências dentro do texto.
 
-Quando um pronome retoma algo que **já foi mencionado <span class="pdf-hl-red">an</span>tes**, dizemos que tem função <span class="pdf-hl-red">an</span>afórica.
+Quando um pronome retoma algo que **já foi mencionado <span class="pdf-hl-red">an</span>tes**, diz-se que tem função <span class="pdf-hl-red">an</span>afórica.
 
 Quando anuncia ou se refere a algo que **ainda está para ser dito**, tem função catafórica.
 
@@ -9507,9 +9507,9 @@ Eu só pensava n<span class="pdf-hl">isto</span>: <span class="pdf-hl">passar</s
 
 **AQUELOUTRO(S) - AQUELAOUTRA(S) - ISTO - ISSO - AQUILO - O - A -** **OS- AS - MESMO(S) - MESMA(S) - PRÓPRIO(S) - PRÓPRIA(S) - TAL -** **TAIS - SEMELHANTE(S)...**
 
-Nos casos acima, a referência é feita dentro do texto; então, podemos dizer que o pronome tem função **endofórica**. “Endo” significa “dentro”.
+Nos casos acima, a referência é feita dentro do texto; então, pode-se dizer que o pronome tem função **endofórica**. “Endo” significa “dentro”.
 
-Na Aula sobre Coesão e Coerência trabalharemos com mais detalhes sobre esse assunto, ok?!
+Na aula sobre Coesão e Coerência, esse assunto será examinado com mais detalhes.
 
 ##### Função Exofórica (Dêitica):
 
@@ -9517,9 +9517,9 @@ Quando pronomes se referem a elementos fora do texto, como tempo e espaço (cont
 
 Ex: Neste país, neste momento, este autor que vos fala está deprimido.
 
-A referência dos pronomes destacados dependerá de onde e quando a mensagem é lida. O pronome "este" também remete a informação fora do texto, pois precisamos saber quem escreveu a frase. Então, tais pronomes têm referência exofórica (“dêitica”).
+A referência dos pronomes destacados dependerá de onde e quando a mensagem é lida. O pronome "este" também remete a informação fora do texto, pois é necessário saber quem escreveu a frase. Então, tais pronomes têm referência exofórica (“dêitica”).
 
-Vejamos o uso dos demonstrativos indicando “**tempo" e "espaço**”:
+Passa-se a examinar o uso dos demonstrativos indicando “**tempo" e "espaço**”:
 
 **Tempo:**
 
@@ -9561,7 +9561,7 @@ Ex: Aquela pintura lá em cima é um afresco.
 
 Ex: Aquilo não é um pássaro, nem um avião; é só um balão caindo.
 
-Quando apontam para o <span class="pdf-hl">espaço</span>, o referente está fora do texto, então dizemos que o pronome tem uso “dêitico”.
+Quando apontam para o <span class="pdf-hl">espaço</span>, o referente está fora do texto, então diz-se que o pronome tem uso “dêitico”.
 
 **Texto:**
 
@@ -9585,11 +9585,11 @@ Ex: João e Maria são concursados, esta do Bacen, aquele do TCU.
 
 Ex: Aquilo não é um pássaro, nem um avião; é só um balão caindo.
 
-Podemos usar “este” para referência ao elemento anterior mais próximo, o que faz a oposição ao “esse” não ser tão rigorosa na prática:
+Pode-se usar “este” para referência ao elemento anterior mais próximo, o que faz a oposição ao “esse” não ser tão rigorosa na prática:
 
 Ex: Precisamos respeitar o professor, pois este é um grande formador moral.
 
-A **prescrição rigorosa** é que se use “este” para se referir ao ser mais próximo, em oposição ao “aquele”, usado para o mais distante, no caso específico em que tenhamos dois referentes já mencionados. Devemos também evitar usar “<span class="pdf-hl-red">esse</span>” ou ”<span class="pdf-hl-red">isso</span>” para algo que ainda vai ser dito.
+A **prescrição rigorosa** é que se use “este” para se referir ao ser mais próximo, em oposição ao “aquele”, usado para o mais distante, no caso específico em que haja dois referentes já mencionados. Deve-se também evitar usar “<span class="pdf-hl-red">esse</span>” ou ”<span class="pdf-hl-red">isso</span>” para algo que ainda vai ser dito.
 
 ##### Outros pronomes demonstrativos:
 
@@ -9625,7 +9625,7 @@ Mesmo sendo um entendimento minoritário, é importante trazer.
 
 Aproveito para ressaltar que os pronomes em geral têm essa função de **<span class="pdf-hl">retomada</span> <span class="pdf-hl">de</span> <span class="pdf-hl">elementos</span>** anteriores (função coesiva). Então, os pronomes pessoais, os possessivos, demonstrativos, os indefinidos se <span class="pdf-hl">referem</span> <span class="pdf-hl">a</span> <span class="pdf-hl">outras</span> <span class="pdf-hl">partes</span> <span class="pdf-hl">do</span> <span class="pdf-hl">texto</span>, substituindo informação apresentada.
 
-Além desses, há outros pronomes demonstrativos. Vejamos:
+Além desses, há outros pronomes demonstrativos. Passa-se a examinar:
 
 Não diga **<span class="pdf-hl">tais/semelhantes</span>** besteiras. (essas besteiras)
 
@@ -9691,7 +9691,7 @@ Esses pronomes <span class="pdf-hl">retomam</span> <span class="pdf-hl">substant
 
 Podem ser variáveis, quando se flexionam (gênero, número), ou invariáveis, quando trazem forma única.
 
-Vejamos:
+Passa-se a examinar:
 
 | VARIÁVEIS (MASCULINOS) | VARIÁVEIS (FEMININOS) | INVARIÁVEIS |
 |---|---|---|
@@ -9699,19 +9699,17 @@ Vejamos:
 
 Como disse, são ferramentas para evitar a repetição.
 
-Vejamos um parágrafo escrito num mundo <span class="pdf-hl-red">sem</span> pronomes relativos:
+Passa-se a examinar um parágrafo escrito num mundo <span class="pdf-hl-red">sem</span> pronomes relativos:
 
 O aluno foi aprovado. O aluno é primo de João. João tem mãe. A mãe de João é professora. A mãe do João foi professora da menina. A menina roubava livros. Os livros eram caríssimos. Os livros foram comprados numa loja distante. Havia muitos enfeites na loja. Perguntaram a várias pessoas a localização da loja. As pessoas não souberam responder.
 
 Vejam que tortura!! O texto não está articulado, não há elementos de coesão. A leitura fica truncada, sem fluidez.
 
-Agora vamos usar pronomes relativos para retomar os antecedentes e evitar toda essa repetição de termos:
+Agora, usam-se pronomes relativos para retomar os antecedentes e evitar toda essa repetição de termos:
 
 O aluno <span class="pdf-hl">que</span> foi aprovado é primo de João, <span class="pdf-hl">cuja</span> mãe foi professora daquela menina <span class="pdf-hl">que</span> roubava livros, <span class="pdf-hl">os</span> <span class="pdf-hl">quais</span> eram caríssimos e foram compradas numa loja <span class="pdf-hl">onde</span> havia muitos enfeites. As pessoas a <span class="pdf-hl">quem</span> perguntaram a localização da loja não souberam responder.
 
-Muito melhor, não acha?!
-
-Vamos aos pontos mais importantes, que você deve saber para sua prova:
+A seguir, os pontos mais importantes, que o candidato deve saber para a prova:
 
 <span class="pdf-hl">1-</span> Os pronomes relativos introduzem **<span class="pdf-hl">orações</span> <span class="pdf-hl">subordinadas</span> <span class="pdf-hl">adjetivas</span>**, que levam esse nome por terem a função de um adjetivo e, muitas vezes, podem ser substituídas diretamente por um adjetivo equivalente:
 
@@ -9719,13 +9717,13 @@ Ex: O menino <span class="pdf-hl"><em>estudioso</em></span> passa = O menino <sp
 
 Eu quero um carro potente = Eu quero um carro que seja potente.
 
-<span class="pdf-hl">2-</span> Como o “<span class="pdf-hl">que</span>” faz referência a um termo anterior, podemos dizer que tem função <span class="pdf-hl">anafórica</span>.
+<span class="pdf-hl">2-</span> Como o “<span class="pdf-hl">que</span>” faz referência a um termo anterior, pode-se dizer que tem função <span class="pdf-hl">anafórica</span>.
 
 <span class="pdf-hl">3-</span> Os pronomes “<span class="pdf-hl">que</span>”, “<span class="pdf-hl">o</span> <span class="pdf-hl">qual</span>”, “<span class="pdf-hl">os</span> <span class="pdf-hl">quais</span>”, “<span class="pdf-hl">a</span> <span class="pdf-hl">qual</span>”, “<span class="pdf-hl">as</span> <span class="pdf-hl">quais</span>” são utilizados quando o <span class="pdf-hl">antecedente</span> for <span class="pdf-hl">coisa</span> ou <span class="pdf-hl">pessoa</span>.
 
 Destaco também que o pronome relativo “<span class="pdf-hl">o</span> <span class="pdf-hl">qual</span>” e suas variações muitas vezes é usado para **<span class="pdf-hl">desfazer</span> <span class="pdf-hl">ambiguidades</span>**. Como ele varia, a concordância em gênero e número denuncia a que termo ele se refere.
 
-Vejamos o exemplo:
+Passa-se a examinar o exemplo:
 
 Ex: A representante do partido, <span class="pdf-hl">que</span> é popular, foi elogiada.
 
@@ -9735,9 +9733,9 @@ Agora, com a troca por um pronome relativo variável, a ambiguidade é desfeita:
 
 Ex: <span class="pdf-hl">A</span> representante do partido, <span class="pdf-hl">a</span> <span class="pdf-hl">qual</span> é popular, foi elogiada.
 
-Antes do relativo “<span class="pdf-hl">que</span>”, devemos usar <span class="pdf-hl">preposição</span> <span class="pdf-hl">monossilábica</span> (“a, com, de, em, por; exceto sem e sob”).
+Antes do relativo “<span class="pdf-hl">que</span>”, deve-se usar <span class="pdf-hl">preposição</span> <span class="pdf-hl">monossilábica</span> (“a, com, de, em, por; exceto sem e sob”).
 
-Com <span class="pdf-hl">preposições</span> <span class="pdf-hl">maiores</span> (ou locuções prepositivas), usaremos os pronomes variáveis (**<span class="pdf-hl">o</span> <span class="pdf-hl">qual,</span> <span class="pdf-hl">os</span> <span class="pdf-hl">quais,</span> <span class="pdf-hl">a</span> <span class="pdf-hl">qual,</span> <span class="pdf-hl">as</span> <span class="pdf-hl">quais</span>**).
+Com <span class="pdf-hl">preposições</span> <span class="pdf-hl">maiores</span> (ou locuções prepositivas), usam-se os pronomes variáveis (**<span class="pdf-hl">o</span> <span class="pdf-hl">qual,</span> <span class="pdf-hl">os</span> <span class="pdf-hl">quais,</span> <span class="pdf-hl">a</span> <span class="pdf-hl">qual,</span> <span class="pdf-hl">as</span> <span class="pdf-hl">quais</span>**).
 
 Compare:
 
@@ -9771,7 +9769,7 @@ Os pronomes sublinhados referem-se, respectivamente, a
 
 Comentários:
 
-O que o médico achou? Um grão de sandice. Em quem? No Quincas Borba. Então, podemos dizer que o pronome relativo "que" tem como antecedente o "grãozinho de sandice" e o "lhe" retoma "Quincas Borba".
+O que o médico achou? Um grão de sandice. Em quem? No Quincas Borba. Então, pode-se dizer que o pronome relativo "que" tem como antecedente o "grãozinho de sandice" e o "lhe" retoma "Quincas Borba".
 
 Gabarito letra E.
 
@@ -9842,7 +9840,7 @@ por cuja.
 
 Comentários:
 
-O pronome “cujo” e suas variações não admitem substituição direta por nenhum outro. Além disso, não admite artigo. Feita a substituição proposta pela banca, teríamos: “cuja o Brasil”, o que traz ainda erro de concordância no gênero. Questão incorreta.
+O pronome “cujo” e suas variações não admitem substituição direta por nenhum outro. Além disso, não admite artigo. Feita a substituição proposta pela banca, ter-se-ia: “cuja o Brasil”, o que traz ainda erro de concordância no gênero. Questão incorreta.
 
 (TJ-PA / 2020 - Adaptado)
 
@@ -9852,7 +9850,7 @@ Seria mantida a correção gramatical do texto CG1A1-I se o segmento “em que�
 
 Comentários:
 
-Retomando os trechos, temos que:
+Retomando os trechos, verifica-se que:
 
 Observa-se que a solidez dos lugares ocupados por cada uma das pessoas, nos moldes da família nuclear, <em>não se adéqua à realidade social do momento, em que/no qual</em> <span class="pdf-hl">(retoma</span> <span class="pdf-hl">“momento”)</span> as relações são caracterizadas por sua dinamicidade e pluralidade.
 
@@ -9870,7 +9868,7 @@ Comentários:
 
 Lembre-se que não há artigo após o pronome "cujo", ou seja, não é possível dizer cujas as ações. Por isso, Questão incorreta.
 
-<span class="pdf-hl">6-</span> O pronome relativo “onde” deve ser usado quando o antecedente indicar <span class="pdf-hl">lugar</span> <span class="pdf-hl">físico</span> <span class="pdf-hl">(ainda</span> <span class="pdf-hl">que</span> <span class="pdf-hl">virtual,</span> <span class="pdf-hl">figurativo)</span>, com sentido de “posicionamento em”. Como preposição “em” também indica uma referência locativa, podemos substituir “onde” por “em que” e por “no qual” e variações.
+<span class="pdf-hl">6-</span> O pronome relativo “onde” deve ser usado quando o antecedente indicar <span class="pdf-hl">lugar</span> <span class="pdf-hl">físico</span> <span class="pdf-hl">(ainda</span> <span class="pdf-hl">que</span> <span class="pdf-hl">virtual,</span> <span class="pdf-hl">figurativo)</span>, com sentido de “posicionamento em”. Como preposição “em” também indica uma referência locativa, pode-se substituir “onde” por “em que” e por “no qual” e variações.
 
 Ex: A academia <span class="pdf-hl">onde</span> treino não tem aulas de MMA.
 
@@ -9901,9 +9899,9 @@ Ex: Sinto saudade da época <span class="pdf-hl">quando</span> eu não tinha pre
 
 Ex: Consegui tudo/tanto <span class="pdf-hl">quanto</span> queria, exceto tempo para desfrutar.
 
-**Reforçando:** temos que ter atenção **<span class="pdf-hl">à</span> <span class="pdf-hl">preposição</span> <span class="pdf-hl">que</span> <span class="pdf-hl">o</span> <span class="pdf-hl">verbo/nome</span> <span class="pdf-hl">vai</span> <span class="pdf-hl">pedir</span>**, pois ela não deve ser suprimida e vai aparecer antes do pronome relativo.
+**Reforçando:** deve-se ter atenção **<span class="pdf-hl">à</span> <span class="pdf-hl">preposição</span> <span class="pdf-hl">que</span> <span class="pdf-hl">o</span> <span class="pdf-hl">verbo/nome</span> <span class="pdf-hl">vai</span> <span class="pdf-hl">pedir</span>**, pois ela não deve ser suprimida e vai aparecer antes do pronome relativo.
 
-Lembre-se: temos que enxergar sintaticamente o pronome relativo como se fosse o próprio termo a que se refere:
+Lembre-se: deve-se enxergar sintaticamente o pronome relativo como se fosse o próprio termo a que se refere:
 
 Ex: O menino a que me referi morreu. (referi-me “a” que => ao menino)
 
@@ -9951,9 +9949,9 @@ A cobrança normalmente se baseia no pronome adequado a cada autoridade ou aspec
 
 Abaixo, registro os principais pronomes de tratamento, com suas abreviaturas. Normalmente o plural da abreviatura é feito com acréscimo de um “s”.
 
-Se quiser estudar esse tema a fundo e ler as dezenas de outros pronomes, recomendo consultar os Manuais de Redação Oficial dos órgãos públicos, em especial da Presidência da República, do Senado Federal e do Superior Tribunal de Justiça. Aqui, focaremos nos mais incidentes em prova:
+Se quiser estudar esse tema a fundo e ler as dezenas de outros pronomes, recomendo consultar os Manuais de Redação Oficial dos órgãos públicos, em especial da Presidência da República, do Senado Federal e do Superior Tribunal de Justiça. Aqui, examinam-se os mais incidentes em prova:
 
-**<span class="pdf-hl">Vossa</span> <span class="pdf-hl">Senhoria</span> <span class="pdf-hl">(V.</span> <span class="pdf-hl">S.a</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">V.</span> <span class="pdf-hl">S.as):</span>** usado para pessoas com um grau de prestígio maior. Usualmente, os empregamos em textos escritos, como: correspondências, ofícios, requerimentos etc.
+**<span class="pdf-hl">Vossa</span> <span class="pdf-hl">Senhoria</span> <span class="pdf-hl">(V.</span> <span class="pdf-hl">S.a</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">V.</span> <span class="pdf-hl">S.as):</span>** usado para pessoas com um grau de prestígio maior. Usualmente, são empregados em textos escritos, como: correspondências, ofícios, requerimentos etc.
 
 **<span class="pdf-hl">Vossa</span> <span class="pdf-hl">Excelência</span> <span class="pdf-hl">(V.</span> <span class="pdf-hl">Ex.a</span> <span class="pdf-hl">V.</span> <span class="pdf-hl">Ex.as):</span>** <span class="pdf-hl">u</span>sado para autoridades de alto escalão:
 
@@ -9975,13 +9973,13 @@ Presidente da República, Senadores, Deputados, Embaixadores, Oficiais de Patent
 
 Aqui nos interessa principalmente saber sobre a <span class="pdf-hl">concordância</span>.
 
-Embora os pronomes de tratamento se refiram à segunda pessoa gramatical (pessoa com quem se fala: "vós"), a concordância é feita com a <span class="pdf-hl">terceira</span> <span class="pdf-hl">pessoa</span>, ou seja, com o núcleo sintático. Por essa razão, <span class="pdf-hl-red">não</span> usamos pronome possessivo “<span class="pdf-hl-red">vossa</span>” com Vossa Excelência, usamos apenas o possessivo “seu” ou “sua”, por exemplo.
+Embora os pronomes de tratamento se refiram à segunda pessoa gramatical (pessoa com quem se fala: "vós"), a concordância é feita com a <span class="pdf-hl">terceira</span> <span class="pdf-hl">pessoa</span>, ou seja, com o núcleo sintático. Por essa razão, <span class="pdf-hl-red">não</span> se usa pronome possessivo “<span class="pdf-hl-red">vossa</span>” com Vossa Excelência, usa-se apenas o possessivo “seu” ou “sua”, por exemplo.
 
 Como assim?
 
 O macete é pensar na concordância com o pronome **“Você”**.
 
-Vejamos o exemplo do próprio Manual de Redação da Presidência:
+Passa-se a examinar o exemplo do próprio Manual de Redação da Presidência:
 
 Vossa <span class="pdf-hl">senhoria</span> <em>nomeará</em> <span class="pdf-hl">seu</span> substituto.
 
@@ -9997,19 +9995,19 @@ Outro detalhe a ser lembrado:
 
 “<span class="pdf-hl">Sua</span> Excelência”:
 
-- usamos para nos referirmos a uma terceira pessoa (de quem se fala);
+- usa-se para se referir a uma terceira pessoa (de quem se fala);
 
 - em regra, não há crase antes de pronome de tratamento: A <span class="pdf-hl">Sua</span> Excelência.
 
 “<span class="pdf-hl">Vossa</span> Excelência”:
 
-- usamos para nos referirmos diretamente à autoridade (com quem se fala).
+- usa-se para se referir diretamente à autoridade (com quem se fala).
 
 Algumas formas de tratamento, como “**<span class="pdf-hl">Senhora</span>**”, “**<span class="pdf-hl">Dona</span>**”, “**<span class="pdf-hl">Senhorita</span>**”, “**<span class="pdf-hl">Madame</span>**”, “**<span class="pdf-hl">Doutora</span>**”, aceitam artigo.
 
 #### Pronomes Pessoais
 
-Vamos às principais informações relevantes:
+A seguir, as principais informações relevantes:
 
 | PESSOAS DO DISCURSO | PRONOMES RETOS | PRONOMES OBLÍQUOS |
 |---|---|---|
@@ -10054,11 +10052,11 @@ Encontrei eles dois na festa. / Ex: Encontrei apenas elas na festa.
 
 Esses exemplos acima devem ser vistos com cautela, pois **não são a regra**!
 
-<span class="pdf-hl">Após</span> a preposição **<span class="pdf-hl">“entre”</span>** em estrutura de <span class="pdf-hl">reciprocidade</span>, devemos usar <span class="pdf-hl">pronomes</span> <span class="pdf-hl">oblíquos</span> <span class="pdf-hl">tônicos</span>, não retos.
+<span class="pdf-hl">Após</span> a preposição **<span class="pdf-hl">“entre”</span>** em estrutura de <span class="pdf-hl">reciprocidade</span>, deve-se usar <span class="pdf-hl">pronomes</span> <span class="pdf-hl">oblíquos</span> <span class="pdf-hl">tônicos</span>, não retos.
 
-Ex: Entre mim e ela não há segredos. É melhor que não pairem dúvidas entre ti e ele. Se o pronome for <span class="pdf-hl">sujeito</span>, podemos usar pronome reto:
+Ex: Entre mim e ela não há segredos. É melhor que não pairem dúvidas entre ti e ele. Se o pronome for <span class="pdf-hl">sujeito</span>, pode-se usar pronome reto:
 
-Ex: Entre eu sair e você ficar, prefiro sair. Após **<span class="pdf-hl">preposições</span> <span class="pdf-hl">acidentais</span>** e **<span class="pdf-hl">palavras</span> <span class="pdf-hl">denotativas</span>**, podemos também usar <span class="pdf-hl">pronome</span> <span class="pdf-hl">reto</span>:
+Ex: Entre eu sair e você ficar, prefiro sair. Após **<span class="pdf-hl">preposições</span> <span class="pdf-hl">acidentais</span>** e **<span class="pdf-hl">palavras</span> <span class="pdf-hl">denotativas</span>**, pode-se também usar <span class="pdf-hl">pronome</span> <span class="pdf-hl">reto</span>:
 
 Ex: Com raiva, minha mãe maltrata até eu. (até: palavra denotativa de inclusão) A aprovação não virá até mim de graça. (até: preposição essencial)
 
@@ -10066,11 +10064,11 @@ Ex: Com raiva, minha mãe maltrata até eu. (até: palavra denotativa de inclus�
 
 Como substituem substantivos, os pronomes oblíquos poderão ser usados como complementos. Ao <span class="pdf-hl">unir</span> <span class="pdf-hl">o</span> <span class="pdf-hl">pronome</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">por</span> <span class="pdf-hl">hífen</span>, há alterações na grafia:
 
-Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las.
+Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, haverá: lo, los, la, las.
 
 Ex: Não pude dissuadir a menina = > dissuadi-<span class="pdf-hl">la</span> Felicitamos as aprovadas. => Felicitamo-<span class="pdf-hl">las</span> Fiz isso porque quis fazer isso => Fi-<span class="pdf-hl">lo</span> porque o quis. Vamos pôr o menino de castigo => pô-<span class="pdf-hl">lo</span> de castigo
 
-Quando os verbos são terminados em som nasal, como /m/, /ão/, /aos/, /õe/, /ões/ + o, os, a, as, teremos simples acréscimo de /n/: no, nos, na, nas.
+Quando os verbos são terminados em som nasal, como /m/, /ão/, /aos/, /õe/, /ões/ + o, os, a, as, haverá simples acréscimo de /n/: no, nos, na, nas.
 
 Ex: Viram a barata e mataram-<span class="pdf-hl">na</span> /
 
@@ -10090,9 +10088,9 @@ Ofereceu **<span class="pdf-hl">a</span> <span class="pdf-hl">oportunidade</span
 
 "Ofereceu" algo (OD: **<span class="pdf-hl">a</span> <span class="pdf-hl">oportunidade</span> => <span class="pdf-hl">a)</span>** a alguém (OI: **a mim => me**)
 
-Seguindo a mesma lógica, teremos contrações como: <span class="pdf-hl">mo,</span> <span class="pdf-hl">ma,</span> <span class="pdf-hl">mos,</span> <span class="pdf-hl">mas,</span> <span class="pdf-hl">to,</span> <span class="pdf-hl">ta,</span> <span class="pdf-hl">tos,</span> <span class="pdf-hl">tas,</span> <span class="pdf-hl">lho,</span> <span class="pdf-hl">lha,</span> <span class="pdf-hl">lhos,</span> <span class="pdf-hl">lhas,</span> <span class="pdf-hl">no-lo,</span> <span class="pdf-hl">no-los,</span> <span class="pdf-hl">no-la,</span> <span class="pdf-hl">nolas,</span> <span class="pdf-hl">vo-lo,</span> <span class="pdf-hl">vo-la,</span> <span class="pdf-hl">vo-los,</span> <span class="pdf-hl">vo-las</span>.
+Seguindo a mesma lógica, haverá contrações como: <span class="pdf-hl">mo,</span> <span class="pdf-hl">ma,</span> <span class="pdf-hl">mos,</span> <span class="pdf-hl">mas,</span> <span class="pdf-hl">to,</span> <span class="pdf-hl">ta,</span> <span class="pdf-hl">tos,</span> <span class="pdf-hl">tas,</span> <span class="pdf-hl">lho,</span> <span class="pdf-hl">lha,</span> <span class="pdf-hl">lhos,</span> <span class="pdf-hl">lhas,</span> <span class="pdf-hl">no-lo,</span> <span class="pdf-hl">no-los,</span> <span class="pdf-hl">no-la,</span> <span class="pdf-hl">nolas,</span> <span class="pdf-hl">vo-lo,</span> <span class="pdf-hl">vo-la,</span> <span class="pdf-hl">vo-los,</span> <span class="pdf-hl">vo-las</span>.
 
-Vejamos uma questão sobre isso.
+Passa-se a examinar uma questão sobre isso.
 
 (IBAMA / 2022)
 
@@ -10122,17 +10120,15 @@ se refere aos acidentes e foi contraído com a preposição “DE” (de + os ac
 
 ### NOÇÕES INICIAIS
 
-Olá, pessoal!
+Nesta aula, estuda-se mais um pouco de Classes de Palavras, com enfoque nos Pronomes e na **Colocação dos pronomes átonos**.
 
-Vamos estudar agora mais um pouco de Classes de Palavras. Nesta aula daremos enfoque aos Pronomes e à **Colocação dos pronomes átonos**.
+Normalmente, a maior dificuldade está na classificação dos Pronomes, em especial quando nos deparamos com Pronomes Relativos, Indefinidos, Demonstrativos.... mas não há motivo para preocupação; serão apresentadas questões que exemplificam seu uso.
 
-Normalmente, o que mais temos dificuldade é em relação à classificação dos Pronomes, em especial quando nos deparamos com Pronomes Relativos, Indefinidos, Demonstrativos.... mas não se preocupe, traremos questões que exemplificam seu uso.
-
-Em se tratando de Colocação pronominal, tenha em mente que a maioria das Gramáticas traz como parte do estudo da Sintaxe, mas, por uma questão didática, traremos nesta aula junto dos Pronomes.
+Em se tratando de Colocação pronominal, tenha em mente que a maioria das Gramáticas traz como parte do estudo da Sintaxe, mas, por uma questão didática, esse assunto será apresentado nesta aula junto dos Pronomes.
 
 Tenha em mente que Colocação Pronominal e refere-se diretamente à posição dos pronomes oblíquos na oração. Para já aquecer, são pronomes pessoais oblíquos átonos: <em>me, te, se, o, a, lhe, nos, vos, os, as, lhes</em>
 
-Nas provas de concurso, esses dois assuntos são bastante abordados pelas Bancas, por isso muito carinho e atenção a esta aula!
+Nas provas de concurso, esses dois assuntos são bastante abordados pelas bancas, por isso a aula exige considerável atenção.
 
 Grande abraço e ótimos estudos!
 
@@ -10140,13 +10136,13 @@ Grande abraço e ótimos estudos!
 
 Colocação pronominal é o tópico em que estudamos regras para posicionamento de pronomes pessoais e também do pronome demonstrativo “o”.
 
-Vamos finalmente aprender isso? Relembremos o básico:
+A seguir, o básico:
 
 As posições onde o pronome aparece recebem alguns nomes:
 
 Pronome <span class="pdf-hl">antes</span> do verbo: **<span class="pdf-hl">Próclise</span> <span class="pdf-hl">(Hoje</span> <span class="pdf-hl">me</span> <span class="pdf-hl">escondi</span> <span class="pdf-hl">na</span> <span class="pdf-hl">mata)</span>** Pronome depois do verbo: **Ênclise (Escondi-me na mata)** Pronome no meio dos verbos: **Mesóclise (Esconder-me-ia na mata)**
 
-**Regra geral**: palavra invariável (**advérbios, conjunções subordinativas, alguns pronomes**) antes do verbo geralmente atrai pronome proclítico. Não vou listar aqui todas as palavras invariáveis da galáxia. Basta lembrar que invariável significa que aquela palavra não se flexiona, não vai ao feminino, nem ao plural...
+**Regra geral**: palavra invariável (**advérbios, conjunções subordinativas, alguns pronomes**) antes do verbo geralmente atrai pronome proclítico. Não se listam aqui todas as palavras invariáveis. Basta lembrar que invariável significa que aquela palavra não se flexiona, não vai ao feminino, nem ao plural...
 
 Em suma, são palavras atrativas, exigindo pronome **ANTES DO VERBO:**
 
@@ -10251,7 +10247,7 @@ Na linha 2, a correção gramatical do texto seria comprometida se o termo “se
 
 Comentários:
 
-Seria comprometida sim, pois o “que” é pronome relativo, uma palavra atrativa, então devemos usar próclise, não ênclise.
+Seria comprometida sim, pois o “que” é pronome relativo, uma palavra atrativa, então deve-se usar próclise, não ênclise.
 
 como aqueles que se referem à igualdade de gênero. Questão correta.
 
@@ -10297,7 +10293,7 @@ Não temos início de oração nem temos verbo no futuro ou no particípio. Logo
 
 #### Regras especiais
 
-Por segurança, vamos ver aqui algumas “regrinhas” que fogem da lógica geral aplicável à maioria das questões.
+Por segurança, examinam-se aqui algumas regras que fogem da lógica geral aplicável à maioria das questões.
 
 Embora a preferência da língua portuguesa seja a próclise, para verbo no infinitivo e **verbos separados por conjunções coordenativas**, é livre a posição do pronome, antes ou depois.
 
@@ -10389,9 +10385,9 @@ Ex: **Posso** lhe dizer tudo. (locução com verbo no infinitivo – dizer) Ex: 
 
 **Todas as regras e probições continuam válidas**. Sem desrespeitar nenhuma das proibições anteriores, o pronome pode vir antes, depois ou no meio1 da locução. Porém, **<span class="pdf-hl-red">se</span> <span class="pdf-hl-red">houver</span> <span class="pdf-hl-red">palavra</span> <span class="pdf-hl-red">atrativa,</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">pronome</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">pode</span> <span class="pdf-hl-red">estar</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">meio</span> <span class="pdf-hl-red">com</span> <span class="pdf-hl-red">hífen</span>**, pois isso indicaria que estaria em ênclise com o verbo auxiliar, quando, na verdade, ele só pode estar no meio por estar em próclise ao verbo principal.
 
-Não entendeu? Grave que nas locuções, se o pronome vier no meio, não pode ter hífen.
+Nas locuções, se o pronome vier no meio, não pode ter hífen.
 
-Vamos elucidar essa regra com alguns exemplos:
+A seguir, a regra é ilustrada com exemplos:
 
 - Ex: Eu lhe estou emprestando dinheiro.
 - Ex: Eu estou lhe emprestando dinheiro.
@@ -10588,7 +10584,7 @@ B) Os valores a que tinham acesso as alunas daquele colégio eram tradicionais, 
 
 Acesso A alguma coisa... A regência do nome "acesso" exige preposição "A", que então aparece antes do relativo "que".
 
-Vejamos as demais...
+Passa-se a examinar as demais...
 
 A) O estabelecimento de ensino era conhecido como colégio da Tia Gracinha, nome próprio AO qual se recorreu para depois batizar um grupo escolar.
 
@@ -10660,7 +10656,7 @@ E) grãozinho de sandice e Quincas Borba
 
 Comentários:
 
-O que o médico achou? Um grão de sandice. Em quem? No Quincas Borba. Então, podemos dizer que o pronome relativo "que" tem como antecedente o "grãozinho de sandice" e o "lhe" retoma "Quincas Borba". Gabarito letra E.
+O que o médico achou? Um grão de sandice. Em quem? No Quincas Borba. Então, pode-se dizer que o pronome relativo "que" tem como antecedente o "grãozinho de sandice" e o "lhe" retoma "Quincas Borba". Gabarito letra E.
 
 7. (FCC / SEFAZ-SC / 2021)
 
@@ -10724,7 +10720,7 @@ E) no qual.
 
 Comentários:
 
-“que” é pronome relativo e retoma “o mundo”, substituindo-se “que” por “o qual”, pronome que relativo que concorda no masculino singular, teremos: em + o qual= no qual. Gabarito letra E.
+“que” é pronome relativo e retoma “o mundo”, substituindo-se “que” por “o qual”, pronome que relativo que concorda no masculino singular, haverá: em + o qual= no qual. Gabarito letra E.
 
 10. (FCC / ALAP / AUXILIAR LEGISLATIVO / 2020)
 
@@ -10748,7 +10744,7 @@ E) a – lhe – lhes
 
 Comentários:
 
-As lacunas serão preenchidas tomando como referente o eu-lírico do poema (voz que enuncia as estrofes). Na primeira lacuna, teremos o “<span class="pdf-hl">lhe</span>”: Suas mãos lhe pareceram paradas (pareceram <span class="pdf-hl">a</span> <span class="pdf-hl">ele</span>); na segunda: não tinha <span class="pdf-hl">o</span> <span class="pdf-hl">lábio</span>—não <span class="pdf-hl">o</span> tinha; na terceira: os olhos <span class="pdf-hl">lhe</span> <span class="pdf-hl">(a</span> <span class="pdf-hl">ele)</span> parecem vazios. Gabarito letra C.
+As lacunas serão preenchidas tomando como referente o eu-lírico do poema (voz que enuncia as estrofes). Na primeira lacuna, haverá o “<span class="pdf-hl">lhe</span>”: Suas mãos lhe pareceram paradas (pareceram <span class="pdf-hl">a</span> <span class="pdf-hl">ele</span>); na segunda: não tinha <span class="pdf-hl">o</span> <span class="pdf-hl">lábio</span>—não <span class="pdf-hl">o</span> tinha; na terceira: os olhos <span class="pdf-hl">lhe</span> <span class="pdf-hl">(a</span> <span class="pdf-hl">ele)</span> parecem vazios. Gabarito letra C.
 
 11. (FCC / PREF. SÃO JOSÉ DO RIO PRETO / AGENTE / 2019)
 
@@ -10774,7 +10770,7 @@ E) Roland Barthes −estudantes −cozinheiros
 
 Comentários:
 
-Vejamos os trechos de forma mais detalhada:
+Passa-se a examinar os trechos de forma mais detalhada:
 
 Suponho que Roland Barthes também tivesse uma secreta inveja dos cozinheiros. (...) Confessa que havia chegado para ele o momento do esquecimento de todos os saberes sedimentados pela tradição e que agora o que lhe interessava (...)
 
@@ -10814,7 +10810,7 @@ Portanto, ambos os pronomes fazem referência ao comprador. Gabarito letra D.
 
 13. (FCC / SEPLAG RECIFE / ANALISTA / 2019 - Adaptada) Está correto o emprego de ambos os elementos sublinhados na frase:
 
-Um juramento faz crer que é no tempo, onde podemos confiar, que daremos vazão a força das nossas vontades.
+Um juramento faz crer que é no tempo, onde pode-se confiar, que daremos vazão a força das nossas vontades.
 
 Comentários:
 
@@ -10866,7 +10862,7 @@ Comentários:
 
 17. (FCC / SEPLAG RECIFE / ANALISTA / 2019 - Adaptada) Está correto o emprego de ambos os elementos sublinhados na frase:
 
-Um juramento faz crer que é no tempo, onde podemos confiar, que daremos vazão a força das nossas vontades.
+Um juramento faz crer que é no tempo, onde pode-se confiar, que daremos vazão a força das nossas vontades.
 
 Comentários:
 
@@ -10950,11 +10946,11 @@ Comentários:
 
 Para resolver a questão, lembre-se que:
 
-Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las.
+Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, haverá: lo, los, la, las.
 
 Ex: fez uma bola −fê-la (Letra C)
 
-Quando os verbos são terminados em som nasal, como /m/, /ão/, /aos/, /õe/, /ões/ + o, os, a, as, teremos simples acréscimo de /n/: no, nos, na, nas.
+Quando os verbos são terminados em som nasal, como /m/, /ão/, /aos/, /õe/, /ões/ + o, os, a, as, haverá simples acréscimo de /n/: no, nos, na, nas.
 
 Após verbos na primeira pessoa do plural (nós: amamos, bebemos, cantamos), seguidos do pronome -nos, corta-se o /s/ final do verbo.
 
@@ -10982,7 +10978,7 @@ E) ao primo e ao amor, respectivamente.
 
 Comentários:
 
-Retomando o trecho original, podemos substituir as partes do enunciado por:
+Retomando o trecho original, pode-se substituir as partes do enunciado por:
 
 A mãe apaixonara por um primo / acabou o primo transformando no grande.".
 
@@ -11010,7 +11006,7 @@ E) desempregados −desigualdade econômica.
 
 Comentários:
 
-Retomando os trechos originais, temos que:
+Retomando os trechos originais, deve-se:
 
 "O filme opõe uma família de desempregados, condenados a viver como parasitas, a uma família de ricos frívolos, enredados em pequenas neuroses e ambições previsíveis, entre os muros que os separam da realidade"
 
@@ -11058,7 +11054,7 @@ C) Zeus teria designado uma medida apropriada e um justo limite para cada ser (1
 
 D) Impõe um limite ao “bocejante Caos”. (1º parágrafo) – o E) ela exprime a possibilidade [...] da irrupção do caos na beleza da harmonia (2º parágrafo) - lhe Comentários:
 
-Embora fosse perfeitamente possível resolver por eliminação, entendo que cabe recurso contra essa questão. Vejamos.
+Embora fosse perfeitamente possível resolver por eliminação, entendo que cabe recurso contra essa questão. Passa-se a examinar.
 
 (A) presumindo uma pacata contemplação
 
@@ -11092,7 +11088,7 @@ E) na primeira −do segundo −numa −noutra.
 
 Comentários:
 
-Temos dois termos discriminados: 1) o estado de solidão; 2) a necessidade de convívio. Então, devemos usar “esta” para o mais próximo: a necessidade de convívio e “aquele” para o mais distante: o estado de solidão. Então, contraindo com as preposições “em” e “de”, teremos: naquele −desta −nesta – naquele. Gabarito letra A.
+Temos dois termos discriminados: 1) o estado de solidão; 2) a necessidade de convívio. Então, deve-se usar “esta” para o mais próximo: a necessidade de convívio e “aquele” para o mais distante: o estado de solidão. Então, contraindo com as preposições “em” e “de”, haverá: naquele −desta −nesta – naquele. Gabarito letra A.
 
 31. (FCC / SABESP / NÍVEL MÉDIO / 2018)
 
@@ -11114,7 +11110,7 @@ Comentários:
 
 Lembre-se de que:
 
-Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las.
+Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, haverá: lo, los, la, las.
 
 Assim, ao substituir "bola" em "equilibrar a bola", o correto é "equilibrá-la". Gabarito letra A.
 
@@ -11501,7 +11497,7 @@ E) comprador e à porca, respectivamente
 
 13. (FCC / SEPLAG RECIFE / ANALISTA / 2019 - Adaptada) Está correto o emprego de ambos os elementos sublinhados na frase:
 
-Um juramento faz crer que é no tempo, onde podemos confiar, que daremos vazão a força das nossas vontades.
+Um juramento faz crer que é no tempo, onde pode-se confiar, que daremos vazão a força das nossas vontades.
 
 14. (FCC / AFAP / ASSISTENTE ADMINISTRATIVO / 2019) Considere os elementos sublinhados nas seguintes passagens do texto:
 
@@ -11531,7 +11527,7 @@ Sempre há alguma provocação nos contos machadianos, em cujos encontramos tese
 
 17. (FCC / SEPLAG RECIFE / ANALISTA / 2019 - Adaptada) Está correto o emprego de ambos os elementos sublinhados na frase:
 
-Um juramento faz crer que é no tempo, onde podemos confiar, que daremos vazão a força das nossas vontades.
+Um juramento faz crer que é no tempo, onde pode-se confiar, que daremos vazão a força das nossas vontades.
 
 18. (FCC / SEPLAG RECIFE / ANALISTA DE GESTÃO / 2019 - Adaptada)
 
@@ -11791,7 +11787,7 @@ Comentário:
 
 Basicamente, o -lhe equivale a “a ele”. O termo “a morte” não é preposicionado.
 
-Existe um macete que funciona há anos na prova da FCC. Se o termo sublinhado não é preposicionado, não pode ser usado o pronome -LHE, então podemos eliminar todas as alternativas com -LHE.
+Existe um macete que funciona há anos na prova da FCC. Se o termo sublinhado não é preposicionado, não pode ser usado o pronome -LHE, então pode-se eliminar todas as alternativas com -LHE.
 
 A) atribui-lhe −identificá-la −a temem
 
@@ -11923,7 +11919,7 @@ Evitam-se as viciosas repetições da frase acima substituindo-se os elementos s
 
 A) onde a gravidade −lhes solucionamos −as próprias consequências B) a gravidade de cujos −os solucionamos −as consequências em si mesmas C) em cuja gravidade −lhes solucionamos −suas consequências D) cuja gravidade −os solucionamos −suas consequências E) da qual gravidade −solucionamo-los −as consequências dos mesmos Comentários:
 
-O pronome "lhe" substitui termos preposicionados [a/para ele(A)(s)]. Nenhum termo é preposicionado, então já poderíamos então já poderíamos eliminar A e C. O primeiro termo possui sentido de posse (gravidade desses impasses), então faria sentido usar "cuja". O termo "impasses" é masculino e plural, então devemos trocar por "os". O "não" é palavra negativa e atrai próclise, de modo que teremos o pronome "os" antes do verbo. Assim, temos:
+O pronome "lhe" substitui termos preposicionados [a/para ele(A)(s)]. Nenhum termo é preposicionado, então já poderíamos então já poderíamos eliminar A e C. O primeiro termo possui sentido de posse (gravidade desses impasses), então faria sentido usar "cuja". O termo "impasses" é masculino e plural, então deve-se trocar por "os". O "não" é palavra negativa e atrai próclise, de modo que haverá o pronome "os" antes do verbo. Assim, temos:
 
 É inegável que o século XX deixou-nos um legado de impasses, cuja gravidade se faz sentir até hoje, uma vez que não os solucionamos nem mesmo amenizamos suas consequências.
 
@@ -12041,7 +12037,7 @@ A) É proibido o **uso do pronome após verbos no particípio** "escondido". A f
 
 B) Basicamente, existem três possibilidades no que se refere à colocação pronominal, sendo elas: próclise (**pronome ANTES do verbo**), **mesóclise** (**pronome no MEIO do verbo**) e ênclise (**pronome DEPOIS do verbo**). Entretanto, aqui temos o pronome antes da preposição "a" e não se relacionando diretamente com o verbo "esconder". Incorreta.
 
-C) Exatamente o mesmo caso do item B, ou seja, não devemos colocar o pronome antes da preposição "a". Incorreta.
+C) Exatamente o mesmo caso do item B, ou seja, não deve-se colocar o pronome antes da preposição "a". Incorreta.
 
 D) É **proibido iniciar a oração com pronome oblíquo átono** . Incorreta.
 
@@ -12065,7 +12061,7 @@ Comentários:
 
 A) Temos um caso no qual a colocação pronominal está perfeita, pois é **proibido posicionar o pronome oblíquo átono logo após a vírgula**, ou seja, a **ÊNCLISE** foi usada corretamente "**cheirando-O**". Alternativa correta.
 
-B) É proibido o **uso do pronome após verbos no futuro** "seria" e também não podemos usar a forma "**LHE seria**". A forma mais adequada é "**seria útil A ELE(A) ter...**". Incorreta.
+B) É proibido o **uso do pronome após verbos no futuro** "seria" e também não pode-se usar a forma "**LHE seria**". A forma mais adequada é "**seria útil A ELE(A) ter...**". Incorreta.
 
 C) É **proibido iniciar oração com pronome oblíquo átono**. A forma adequada é "**fascinou-ME**". Incorreta.
 
@@ -15925,27 +15921,27 @@ Em você sem dúvida faz o que quer de sua mulher, o verbo destacado está empre
 
 ### CORRELAÇÃO DOS TEMPOS VERBAIS
 
-Já vimos ao longo da aula a semântica dos tempos e modos verbais. Agora, esse conhecimento vai nos ajudar a observar a correlação entre eles num período.
+Como já visto ao longo da aula a semântica dos tempos e modos verbais. Agora, esse conhecimento vai nos ajudar a observar a correlação entre eles num período.
 
 Essa parte é muito intuitiva, pois diversas combinações são aceitas, com uma ligeira mudança de sentido. De modo geral, verbos do mesmo tempo e modo podem se relacionar: Sei que **<span class="pdf-hl">quero</span>** passar. **<span class="pdf-hl">Sabia</span>** que **<span class="pdf-hl">queria</span>** passar. **<span class="pdf-hl">Saberei</span>** se **<span class="pdf-hl">conseguirei</span>** passar. **<span class="pdf-hl">Jurava</span>** que você <span class="pdf-hl">era</span> <em>maluco</em>.
 
-Como regra geral, também temos que, se o verbo da oração principal estiver em algum tempo pretérito do indicativo, o verbo da subordinada substantiva (introduzida pela conjunção integrante QUE e substituível por ISSO) pode estar em qualquer tempo verbal do indicativo: Disse/dizia/dissera que o homem roubava/roubara/roubará/roubaria.
+Como regra geral, também se deve observar que, se o verbo da oração principal estiver em algum tempo pretérito do indicativo, o verbo da subordinada substantiva (introduzida pela conjunção integrante QUE e substituível por ISSO) pode estar em qualquer tempo verbal do indicativo: Disse/dizia/dissera que o homem roubava/roubara/roubará/roubaria.
 
-Há muitas combinações possíveis, vamos ver combinações mais “clássicas”, sem esquecer que a coerência entre os tempos é fundamental e está por trás de todas elas: <em>Se eu pudesse (hipótese), teria um cão (hipótese). Cantei (ação acabada) porque eu quis (ação acabada). Leio (hábito) porque estudo (hábito) lá</em>.
+Há muitas combinações possíveis, examinam-se combinações mais “clássicas”, sem esquecer que a coerência entre os tempos é fundamental e está por trás de todas elas: <em>Se eu pudesse (hipótese), teria um cão (hipótese). Cantei (ação acabada) porque eu quis (ação acabada). Leio (hábito) porque estudo (hábito) lá</em>.
 
 Antes de mais nada, se esse fosse seu último minuto para estudar para a prova, eu pediria que gravasse essas “correlações essenciais”:
 
 Se eu pudesse, faria/ Se eu puder, farei (ou Caso eu possa/farei)
 
-Esse é o exemplo simples. Na hora da prova você deve fazer as adaptações adequadas para os verbos e pessoas que virão nos itens. Vamos adiante!!
+Esse é o exemplo simples. Na hora da prova, o candidato deve fazer as adaptações adequadas para os verbos e pessoas que virão nos itens. Passa-se adiante.
 
 #### A regra mais importante
 
 - **O futuro do presente se correlaciona com tempo presente ou com tempo futuro.**
 
-Temos que respeitar o marco temporal da fala, o tempo de referência das ações. Se começarmos uma sentença com o presente, o futuro que se relaciona a ele é o futuro do presente.
+Deve-se respeitar o marco temporal da fala, o tempo de referência das ações. Se se começar uma sentença com o presente, o futuro que se relaciona a ele é o futuro do presente.
 
-Se iniciarmos com uma sentença no pretérito, o futuro que se correlaciona a ele é o futuro do pretérito. Ficou claro?
+Se se iniciar com uma sentença no pretérito, o futuro que se correlaciona a ele é o futuro do pretérito. Ficou claro?
 
 (pres.) (fut. pres.) Ex.: **<span class="pdf-hl">Prometo</span>** que **<span class="pdf-hl">estudarei</span>** mais.
 
@@ -15969,7 +15965,7 @@ Nunca é demais lembrar, atenção às correlações: Se eu pud<span class="pdf-
 
 Nos exemplos acima uma ação interrompe a outra ou ocorre simultaneamente à outra, respectivamente.
 
-Recapitulando: essas são **<span class="pdf-hl">as</span> <span class="pdf-hl">correlações</span> <span class="pdf-hl">que</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">caem</span>**, leiam-nas várias vezes! Ex.:
+Recapitulando: essas são **<span class="pdf-hl">as</span> <span class="pdf-hl">correlações</span> <span class="pdf-hl">que</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">caem</span>**, devem ser lidas várias vezes. Ex.:
 
 Vejo que você malha.
 
@@ -16118,14 +16114,14 @@ O particípio formador de tempo composto na voz ativa não se flexiona.
 
 Ex.: Elas **têm estudado** muito.
 
-Para ficar ainda mais claro, vamos fazer uma transposição da voz ativa com tempo composto para voz passiva. Observe que o tempo composto não muda:
+Para ficar ainda mais claro, faz-se uma transposição da voz ativa com tempo composto para voz passiva. Observe que o tempo composto não muda:
 
 - O homem **havia realizado** sua missão. (voz ativa com tempo composto)
 - A missão **havia sido realizada** pelo homem. (voz passiva com tempo composto)
 
 Na voz passiva analítica, observe que o particípio varia em gênero e número para concordar com seu referente.
 
-Ressaltamos que, para concurso, **<span class="pdf-hl">voz</span> <span class="pdf-hl">passiva</span> <span class="pdf-hl">sintética</span> <span class="pdf-hl">e</span> <span class="pdf-hl">voz</span> <span class="pdf-hl">passiva</span> <span class="pdf-hl">analítica</span> <span class="pdf-hl">são</span> <span class="pdf-hl">equivalentes</span>**, constituindo alternativas sintáticas para o mesmo enunciado.
+Ressalta-se que, para concurso, **<span class="pdf-hl">voz</span> <span class="pdf-hl">passiva</span> <span class="pdf-hl">sintética</span> <span class="pdf-hl">e</span> <span class="pdf-hl">voz</span> <span class="pdf-hl">passiva</span> <span class="pdf-hl">analítica</span> <span class="pdf-hl">são</span> <span class="pdf-hl">equivalentes</span>**, constituindo alternativas sintáticas para o mesmo enunciado.
 
 Entretanto, cuidado com a colocação pronominal na hora de substituir uma pela outra:
 
@@ -16274,7 +16270,7 @@ O sujeito — O próximo governo— virou agente da passiva:
 
 “O próximo governo não encontrará [<span class="pdf-hl">um</span> <span class="pdf-hl">ambiente</span> <span class="pdf-hl">econômico</span> <span class="pdf-hl">internacional</span> <span class="pdf-hl">sereno</span>]” (voz ativa) Não será encontrado [um ambiente econômico internacional sereno] pelo próximo governo. (voz passiva) Observem também a locução passiva— **será encontrado.**
 
-Agora vamos ver a segunda conversão:
+Agora passa-se a ver a segunda conversão:
 
 O objeto de “davam” —[ <span class="pdf-hl">sinais</span> <span class="pdf-hl">de</span> <span class="pdf-hl">vigor</span>]— vira sujeito.
 
@@ -16444,7 +16440,7 @@ A voz passiva pressupõe alguém praticando uma ação e um paciente recebendo s
 
 **GUARDE UMA INFORMAÇÃO**: a voz passiva está diretamente relacionada à existência de um objeto direto na voz ativa, pois ele vai virar sujeito paciente na voz passiva. Se não for possível transformar um objeto direto em sujeito paciente, não será possível fazer a transposição para a voz passiva. Por isso, **<span class="pdf-hl">verbos</span> <span class="pdf-hl">intransitivos</span> <span class="pdf-hl">e</span> <span class="pdf-hl">transitivos</span> <span class="pdf-hl">indiretos</span> <span class="pdf-hl">não</span> <span class="pdf-hl">aceitam</span> <span class="pdf-hl">voz</span> <span class="pdf-hl">passiva</span>**.
 
-Desafio: tente aí você em casa transpor estas sentenças para a voz passiva:
+Desafio: transpõem-se, em casa, estas sentenças para a voz passiva:
 
 Tenho 50 anos.
 
@@ -16462,7 +16458,7 @@ Havia um artista na minha cela.
 
 Levei um soco nos dentes da frente.
 
-Se você não conseguiu, parabéns! Essas sentenças não aceitam transposição por trazerem sentido passivo, de posse ou existência ou por trazerem verbos transitivos indiretos ou intransitivos.
+Caso não se consiga, não há problema: Essas sentenças não aceitam transposição por trazerem sentido passivo, de posse ou existência ou por trazerem verbos transitivos indiretos ou intransitivos.
 
 Ainda que haja um “OD” em “tive um cachorro”, o verbo “ter” não vai poder assumir um sentido passivo, por razões semânticas. Veja que incoerente: “um cachorro foi tido por mim”. Entendeu?
 
@@ -16512,19 +16508,19 @@ Os verbos “exaltar”, “celebrar”, “retirar” e “apresentar” são t
 
 #### Implicações sintáticas da voz passiva
 
-Aqui, pela estreita relação da voz passiva com diversos tópicos de sintaxe, especialmente do SE apassivador, precisaremos ver um pouco de análise sintática. Esse tema será retomado na aula de sintaxe, não se preocupem.
+Aqui, pela estreita relação da voz passiva com diversos tópicos de sintaxe, especialmente do SE apassivador, será necessário examinar um pouco de análise sintática. Esse tema será retomado na aula de sintaxe, .
 
-Fique ligado numa pegadinha clássica de prova. Ex.:
+Há uma pegadinha clássica de prova. Ex.:
 
 Não se espera [que o governo resolva tudo sozinho].
 
-Aí vem a banca e pergunta se a frase destacada é complemento verbal.
+A banca pergunta se a frase destacada é complemento verbal.
 
 O aluno pensa: “quem espera, espera alguma coisa, é objeto direto!!! É complemento verbal sim! Uhulllll! Essa foi mole!!”
 
-Dias depois, sai o gabarito **ERRADO** e o combalido candidato fica aos prantos: ”eu erreeeeei, concurso é impossível!!!!”
+Dias depois, o gabarito é **ERRADO**, e o candidato, desanimado, pode supor que o concurso é impossível.
 
-Calma: vejamos a voz passiva analítica correspondente:
+Examina-se a voz passiva analítica correspondente:
 
 Não se espera [que o governo resolva tudo sozinho].
 
@@ -16550,15 +16546,15 @@ Grave: a voz passiva depende de um objeto direto na ativa. Agora, compare:
 
 **<span class="pdf-hl">Deseja-se</span> <span class="pdf-hl">um</span> <span class="pdf-hl">futuro</span> <span class="pdf-hl">melhor</span>** x **Visa-se a um futuro melhor.**
 
-Como sabemos, somente VT<span class="pdf-hl">D</span> ou VT<span class="pdf-hl">D</span>I podem ter voz passiva, isso porque o objeto direto da voz ativa vira sujeito paciente na voz passiva e o sujeito não pode ser preposicionado.
+Como se sabe, somente VT<span class="pdf-hl">D</span> ou VT<span class="pdf-hl">D</span>I podem ter voz passiva, isso porque o objeto direto da voz ativa vira sujeito paciente na voz passiva e o sujeito não pode ser preposicionado.
 
-Então, VTI+SE é clássica estrutura de sujeito indeterminado. Verifique se o verbo pede preposição. Ex.:
+Então, VTI+SE é clássica estrutura de sujeito indeterminado. Deve-se verificar se o verbo pede preposição. Ex.:
 
 Precisa-se de médicos. (Não há OD, não há sujeito paciente)
 
 Acredita-se em deuses. (Não há OD, não há sujeito paciente)
 
-Não é disso que vamos falar: trata-se de outros assuntos. (VTI+SE, sujeito indeterminado, não há OD, não há sujeito paciente)
+Não é disso que se trata: trata-se de outros assuntos. (VTI+SE, sujeito indeterminado, não há OD, não há sujeito paciente)
 
 Verbos intransitivos (VI) e de ligação (VL) <span class="pdf-hl">não</span> pedem complemento, não têm objeto, por isso também não aceitam voz passiva. Se VIs vierem acompanhados de SE, pode apostar que é um sujeito indeterminado. Ex.:
 
@@ -16568,7 +16564,7 @@ Sempre se está sujeito a erros.
 
 **Não custa lembrar:** cuidado com a voz reflexiva, em que o agente pratica a ação e sofre seus efeitos ao mesmo tempo. Na dúvida, troque o “se” por a si mesmo e veja se a coerência se mantém.
 
-Na hora da análise, o tipo de verbo é uma fortíssima pista sintática sobre a presença de voz passiva ou sujeito indeterminado. Contudo, você deve sempre conferir o sentido do texto, verificar se há sentido passivo, reflexivo ou se há um verbo sem sujeito conhecido no texto.
+Na hora da análise, o tipo de verbo é uma fortíssima pista sintática sobre a presença de voz passiva ou sujeito indeterminado. Contudo, o candidato deve sempre conferir o sentido do texto, verificar se há sentido passivo, reflexivo ou se há um verbo sem sujeito conhecido no texto.
 
 ### QUESTÕES COMENTADAS - CORRELAÇÃO VERBAL - FCC
 
@@ -16702,7 +16698,7 @@ e) O conhecimento humano possui limitações, mas é função da ciência pôr e
 
 Comentários:
 
-Novamente, vamos usar como base as correlações clássicas:
+Novamente, passa-se a usar como base as correlações clássicas:
 
 Se eu pudesse, faria/ Se eu puder, farei (ou Caso eu possa/farei) Logo na letra A, temos essa primeira correlação:
 
@@ -16908,7 +16904,7 @@ E) Fossem menos otimistas as expectativas criadas pelo século XIX, possivelment
 
 Comentários:
 
-Como de costume, vamos aplicar as "correlações essenciais" aos verbos nas alternativas, fazendo comparações e correções.
+Como de costume, passa-se a aplicar as "correlações essenciais" aos verbos nas alternativas, fazendo comparações e correções.
 
 Se eu pudeSSE, faRIA / Se eu pudER, farEI
 
@@ -17148,7 +17144,7 @@ E) No caso de que viesse a encontrar quem lute por ele, o velho terá reconhecid
 
 Comentários:
 
-Novamente, vamos usar como base as correlações clássicas:
+Novamente, passa-se a usar como base as correlações clássicas:
 
 Se eu pudesse, faria/ Se eu puder, farei (ou Caso eu possa/farei)
 
