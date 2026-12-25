@@ -23889,69 +23889,21 @@ A primeira produz 39 compostos voláteis, a segunda <span class="pdf-hl">produz<
 
 **QUADRO RESUMO DO USO DA VÍRGULA**
 
-**Aplicação Exemplo**
-
-Adjuntos adverbiais deslocados
-
-**Expressam circunstância relacionada à ação verbal - referem-se ao modo como o** **verbo (ação) é praticado**
-
-Na casa de minha namorada, vou jogar xadrez.
-
-Vou jogar, em casa, xadrez até a madrugada.
-
-**Enumerar termos repetidos ou de mesma função sintática Elementos coordenados de uma série enumerativa: lista**
-
-Comprei frutas, legumes, cereais e carnes magras.
-
-Os líderes eram machistas, tirânicos e corruptos.
-
-Isolar conjunção coordenativa na ordem direta
-
-**Caso não estejam em posição** **inicial na oração, a conjunção** **deve ser isolada por vírgulas**
-
-Seu lugar, portanto, não é aqui.
-
-Tinha algumas qualidades; tinha, porém, muitos defeitos.
-
-**Separar oração coordenada** com ou sem conjunção
-
-**Semelhante à enumeração**
-
-Cheguei, tomei banho, me arrumei e saí de novo.
-
-Ela amava intensamente, mas por pouco tempo.
-
-Separar expressões explicativas, retificativas e palavras de situação
-
-As expressões explicativas se **diferenciam das orações explicativas pela ausência do** verbo e do pronome relativo
-
-Vários lutadores perderam, por exemplo, Aldo.
-
-Gosto muito de livros, isto é, de ler.
-
-Então, você vai mesmo desistir de estudar?
-
-**Separar orações interferentes Aquela que interrompe o**
-
-período
-
-Acontece que a donzela, isso era segredo dela, também tinha seus caprichos.
-
-Separar orações adjetivas explicativas
-
-**Explicações que aparecem em** forma de oração
-
-Minha mãe, que era uma mulher sábia, nunca fez faculdade.
-
-O livro, cuja capa era metálica, caiu no chão.
-
-Os meninos, já os levei para escola.
-
-| Separar objeto direto<br>pleonástico | Objeto direto que aparece duas<br>vezes | Títulos relevantes, não ganhei nenhum deles. |
+| Aplicação | Descrição | Exemplo |
 |---|---|---|
+| Adjuntos adverbiais<br>deslocados | Expressam circunstância<br>relacionada à ação verbal -<br>referem-se ao modo como o<br>verbo (ação) é praticado | Na casa de minha namorada, vou jogar<br>xadrez.<br>Vou jogar, em casa, xadrez até a madrugada. |
+| Enumerar termos repetidos<br>ou de mesma função sintática | Elementos coordenados de<br>uma série enumerativa: lista | Comprei frutas, legumes, cereais e carnes<br>magras.<br>Os líderes eram machistas, tirânicos e<br>corruptos. |
+| Isolar conjunção coordenativa<br>na ordem direta | Caso não estejam em posição<br>inicial na oração, a conjunção<br>deve ser isolada por vírgulas | Seu lugar, portanto, não é aqui.<br>Tinha algumas qualidades; tinha, porém,<br>muitos defeitos. |
+| Separar oração coordenada<br>com ou sem conjunção | Semelhante à enumeração | Cheguei, tomei banho, me arrumei e saí de<br>novo.<br>Ela amava intensamente, mas por pouco<br>tempo. |
+| Separar expressões<br>explicativas, retificativas e<br>palavras de situação | As expressões explicativas se<br>diferenciam das orações<br>explicativas pela ausência do<br>verbo e do pronome relativo | Vários lutadores perderam, por exemplo,<br>Aldo.<br>Gosto muito de livros, isto é, de ler.<br>Então, você vai mesmo desistir de estudar? |
+| Separar orações interferentes | Aquela que interrompe o<br>período | Acontece que a donzela, isso era segredo<br>dela, também tinha seus caprichos. |
+| Separar orações adjetivas<br>explicativas | Explicações que aparecem em<br>forma de oração | Minha mãe, que era uma mulher sábia, nunca<br>fez faculdade.<br>O livro, cuja capa era metálica, caiu no chão.<br>Os meninos, já os levei para escola. |
+| Separar objeto direto<br>pleonástico | Objeto direto que aparece duas<br>vezes | Títulos relevantes, não ganhei nenhum deles. |
 | Separar o aposto | Aposto: termo explicativo | Ares, o deus da guerra, inspirava os troianos.<br>O Presidente do Senado, Renan Calheiros,<br>jurou ser inocente. |
 | Separar o vocativo | Chamamento | Felipe, seja mais gentil com ela!<br>Olha aqui, meu querido, não há milagre: você<br>tem que estudar! |
 | Marcar omissão de palavra | Elipse: omissão de palavra não<br>mencionada<br>Zeugma: omissão de palavra já<br>expressa | Na casa de mamãe, roupa lavada; na minha,<br>contas embaixo da porta<br>O meu pai foi peão, minha mãe, solidão |
+
+
 
 ### USO DO PONTO E VÍRGULA
 
@@ -24049,27 +24001,11 @@ Essas orações introduzidas por (:) com sentido de **esclarecimento de um termo
 
 Além disso, os dois pontos são utilizados em outras situações:
 
-**USO EXEMPLOS**
-
-Isolar oração subordinada substantiva apositiva (introduzida por conjunção integrante)
-
-Ela queria apenas uma coisa: que a prova viesse logo.
-
-(O aposto pode vir na forma de uma oração desenvolvida.)
-
-Introduzir citação
-
-Dizia ele: “Estou indo pra Brasília, neste país lugar melhor não há”.
-
-- O uso mais clássico do sinal de dois pontos é marcar o discurso direto e inserir uma reprodução fiel, literal, da fala alheia. Nesse caso, é comum haver aspas na reprodução literal do comentário citado.
-
-Introduzir enumeração
-
-Eu aceito você de volta sob três condições: você vai pedir desculpas, devolver o dinheiro e nunca mais repetir esse comportamento.
-
-Encontrei na festa meus dois melhores amigos de infância: João e Pedro.
-
-- Utilizado para introduzir apostos distributivos e enumerativos, ou seja, enumerações.
+| USO | EXEMPLOS |
+|---|---|
+| Isolar oração subordinada<br>substantiva apositiva (introduzida<br>por conjunção integrante) | Ela queria apenas uma coisa: que a prova viesse logo.<br>(O aposto pode vir na forma de uma oração desenvolvida.) |
+| Introduzir citação | Dizia ele: “Estou indo pra Brasília, neste país lugar melhor não há”.<br>• O uso mais clássico do sinal de dois pontos é marcar o discurso direto e inserir<br>uma reprodução fiel, literal, da fala alheia. Nesse caso, é comum haver aspas na<br>reprodução literal do comentário citado. |
+| Introduzir enumeração | Eu aceito você de volta sob três condições: você vai pedir<br>desculpas, devolver o dinheiro e nunca mais repetir esse<br>comportamento.<br>Encontrei na festa meus dois melhores amigos de infância: João e<br>Pedro.<br>• Utilizado para introduzir apostos distributivos e enumerativos, ou seja,<br>enumerações. |
 
 <span class="pdf-hl">(PREF.</span> <span class="pdf-hl">MANAUS</span> / <span class="pdf-hl">2022)</span>
 
@@ -50844,52 +50780,23 @@ Qualquer termo que vier entre eles deve estar **<span class="pdf-hl">entre</span
 
 #### Usos da vírgula
 
-|  | QUADRO RESUMO DO USO DA VÍRGULA | QUADRO RESUMO DO USO DA VÍRGULA | QUADRO RESUMO DO USO DA VÍRGULA |
-|---|---|---|---|
-| Aplicação |  |  | Exemplo |
-| Adjuntos adverbiais<br>deslocados |  | Expressam circunstância<br>relacionada à ação verbal -<br>referem-se ao modo como o<br>verbo (ação) é praticado | Na casa de minha namorada, vou jogar<br>xadrez.<br>Vou jogar, em casa, xadrez até a madrugada. |
+**QUADRO RESUMO DO USO DA VÍRGULA**
 
-Enumerar termos repetidos ou de mesma função sintática
+| Aplicação | Descrição | Exemplo |
+|---|---|---|
+| Adjuntos adverbiais<br>deslocados | Expressam circunstância<br>relacionada à ação verbal -<br>referem-se ao modo como o<br>verbo (ação) é praticado | Na casa de minha namorada, vou jogar<br>xadrez.<br>Vou jogar, em casa, xadrez até a madrugada. |
+| Enumerar termos repetidos<br>ou de mesma função sintática | Elementos coordenados de uma<br>série enumerativa: lista | Comprei frutas, legumes, cereais e carnes<br>magras.<br>Os líderes eram machistas, tirânicos e<br>corruptos. |
+| Isolar conjunção coordenativa<br>na ordem direta | Caso não estejam em posição<br>inicial na oração, a conjunção<br>deve ser isolada por vírgulas | Seu lugar, portanto, não é aqui.<br>Tinha algumas qualidades; tinha, porém,<br>muitos defeitos. |
+| Separar oração coordenada<br>com ou sem conjunção | Semelhante à enumeração | Cheguei, tomei banho, me arrumei e saí de<br>novo.<br>Ela amava intensamente, mas por pouco<br>tempo. |
+| Separar expressões<br>explicativas, retificativas e<br>palavras de situação | As expressões explicativas se<br>diferenciam das orações<br>explicativas pela ausência do<br>verbo e do pronome relativo | Vários lutadores perderam, por exemplo,<br>Aldo.<br>Gosto muito de livros, isto é, de ler.<br>Então, você vai mesmo desistir de estudar? |
+| Separar orações interferentes | Aquela que interrompe o<br>período | Acontece que a donzela, isso era segredo<br>dela, também tinha seus caprichos. |
+| Separar orações adjetivas<br>explicativas | Explicações que aparecem em<br>forma de oração | Minha mãe, que era uma mulher sábia, nunca<br>fez faculdade.<br>O livro, cuja capa era metálica, caiu no chão |
+| Separar objeto direto<br>pleonástico | Objeto direto que aparece duas<br>vezes | Os meninos, já os levei para escola.<br>Títulos relevantes, não ganhei nenhum deles. |
+| Separar o aposto | Aposto: termo explicativo | Ares, o deus da guerra, inspirava os troianos.<br>O Presidente do Senado, Renan Calheiros,<br>jurou ser inocente. |
+| Separar o vocativo | Chamamento | Felipe, seja mais gentil com ela!<br>Olha aqui, meu querido, não há milagre: você<br>tem que estudar! |
+| Marcar omissão de palavra | Elipse: omissão de palavra não<br>mencionada<br>Zeugma: omissão de palavra já<br>expressa | Na casa de mamãe, roupa lavada; na minha,<br>contas embaixo da porta<br>O meu pai foi peão, minha mãe, solidão |
 
-Elementos coordenados de uma série enumerativa: lista
 
-Comprei **<span class="pdf-hl">frutas,</span> <span class="pdf-hl">legumes,</span> <span class="pdf-hl">cereais</span> <span class="pdf-hl">e</span> <span class="pdf-hl">carnes</span> <span class="pdf-hl">magras</span>**. Os líderes eram **<span class="pdf-hl">machistas,</span> <span class="pdf-hl">tirânicos</span> <span class="pdf-hl">e</span> <span class="pdf-hl">corruptos.</span>** Isolar conjunção coordenativa na ordem direta
-
-Caso não estejam em posição inicial na oração, a conjunção deve ser isolada por vírgulas
-
-Seu lugar, portanto, não é aqui. Tinha algumas qualidades; tinha, porém, muitos defeitos. Separar oração coordenada com ou sem conjunção
-
-Semelhante à enumeração
-
-Cheguei, tomei banho, me arrumei e saí de novo. Ela amava intensamente, mas por pouco tempo. Separar expressões explicativas, retificativas e palavras de situação
-
-As expressões explicativas se diferenciam das orações explicativas pela ausência do verbo e do pronome relativo
-
-Vários lutadores perderam**, <span class="pdf-hl">por</span> <span class="pdf-hl">exemplo,</span>** Aldo. Gosto muito de livros, <span class="pdf-hl">isto</span> <span class="pdf-hl">é,</span> de ler. <span class="pdf-hl">Então,</span> você vai mesmo desistir de estudar? Separar orações interferentes
-
-Aquela que interrompe o período
-
-Acontece que a donzela**, <span class="pdf-hl">isso</span> <span class="pdf-hl">era</span> <span class="pdf-hl">segredo</span> <span class="pdf-hl">dela,</span>** também tinha seus caprichos. Separar orações adjetivas explicativas
-
-Explicações que aparecem em forma de oração
-
-Minha mãe**, <span class="pdf-hl">que</span> <span class="pdf-hl">era</span> <span class="pdf-hl">uma</span> <span class="pdf-hl">mulher</span> <span class="pdf-hl">sábia,</span>** nunca fez faculdade. O livro**, <span class="pdf-hl">cuja</span> <span class="pdf-hl">capa</span> <span class="pdf-hl">era</span> <span class="pdf-hl">metálica</span>,** caiu no chão Separar objeto direto pleonástico
-
-Objeto direto que aparece duas vezes
-
-Os **<span class="pdf-hl">meninos</span>**, já <span class="pdf-hl">os</span> levei para escola. **<span class="pdf-hl">Títulos</span>** relevantes, não ganhei **<span class="pdf-hl">nenhum</span> <span class="pdf-hl">deles</span>**.
-
-Separar o aposto
-
-Aposto: termo explicativo
-
-Ares**, <span class="pdf-hl">o</span> <span class="pdf-hl">deus</span> <span class="pdf-hl">da</span> <span class="pdf-hl">guerra</span>**, inspirava os troianos. O Presidente do Senado**, <span class="pdf-hl">Renan</span> <span class="pdf-hl">Calheiros</span>,** jurou ser inocente. Separar o vocativo
-
-Chamamento Felipe, seja mais gentil com ela! Olha aqui, meu querido, não há milagre: você tem que estudar! Marcar omissão de palavra
-
-Elipse: omissão de palavra não mencionada Zeugma: omissão de palavra já expressa
-
-Na casa de mamãe, roupa lavada; na minha, contas embaixo da porta O meu pai foi peão, minha mãe, solidão
 
 #### Ponto e Vírgula
 
