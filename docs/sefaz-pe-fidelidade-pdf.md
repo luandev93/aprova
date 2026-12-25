@@ -308,6 +308,23 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 - Pendente: comentários das questões, ênfase/cor dentro de tabelas e formalização das demais
   aulas.
 
+## Lote 10 — Português, Aulas 03 e 05 (formalização da teoria, publicado em 25/12/2026)
+
+- Aula 03: removida a voz do autor (`Vamos/Vejamos/Vimos`, `você` de fala do professor,
+  primeira pessoa, “Muito melhor, não acha?!”, “Não vou listar a galáxia”, “ok”, “Não entendeu?”,
+  “regrinhas”, “muito carinho e atenção”). Exemplos com “Já temos aliados” e “Vamos pôr o
+  menino” preservados.
+- Aula 05: removida a voz direta e as expressões “Calma”, “Fique ligado”, “Se você não conseguiu,
+  parabéns!”, “não se preocupem”, “leiam-nas”, “Desafio: tente aí você”. Exemplos de correlação
+  verbal e conjugação preservados.
+- Preservados 20.021 chaves, 0 objetos de questão alterados, 31+18 marcadores, 3+1 tabelas,
+  427+107 marcações de cor e 20+3 itálicos. Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga única idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/abc9c67f/antes-060815.dump`
+  (40.002.857 bytes; sha256 `548348a20858…`). Web `00197-tec`; API `00172-yem`.
+- A Aula 04 ficou pendente por ser a maior (84 mil caracteres) e conter muitas formas conjugadas
+  que são exemplos. Faltam também comentários das questões e ênfase/cor dentro de tabelas.
+
 
 ## Progresso
 
