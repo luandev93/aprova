@@ -6033,13 +6033,13 @@ Ex: Fora tu, todos erraram (fora é preposição acidental)
 
 Ex: Até tu, Brutus! (até, nesse contexto, é palavra denotativa de inclusão)
 
-Com preposições essenciais, devemos usar as formas pronominais oblíquas:
+Com **preposições essenciais**, devemos usar as formas pronominais oblíquas:
 
 Ex: Venha até mim e haverá bênçãos para ti.
 
 ### Preposições Relacionais e Nocionais:
 
-As preposições que são exigidas por verbos e nomes, ou seja, que são regidas, têm “valor relacional”. São preposições eminentemente gramaticais e introduzem funções sintáticas de complemento, como objetos diretos, indiretos e complementos nominais. Em suma, são aquelas preposições obrigatórias, pedidas pela regência (exigidas pelas palavras que pedem um complemento).
+As preposições que são exigidas por verbos e nomes, ou seja, que são regidas, têm “valor relacional”. São preposições **eminentemente gramaticais** e introduzem funções sintáticas de complemento, como objetos diretos, indiretos e complementos nominais. Em suma, são aquelas preposições obrigatórias, pedidas pela regência (exigidas pelas palavras que pedem um complemento).
 
 Ex: Desconfio de um funcionário. (“relacional” - introduz complemento de verbo) Ex: Tenho medo de cobra. (“relacional” - introduz complemento de substantivo) Ex: Estou desconfiado de um funcionário. (“relacional” - introduz complemento de adjetivo) Ex: Fui favorável a suas escolhas. (“relacional” - introduz complemento de adjetivo)
 
@@ -6065,11 +6065,11 @@ As preposições podem ser contraídas com outras classes:
 
 - Preposição a + Artigos
 
-a + a, as, o, os = à, às, ao, aos
+a + a, as, o, os **= à, às, ao, aos**
 
 - Preposição a + Pronomes demonstrativos
 
-a + aquele, aquela, aqueles, aquelas, aquilo = àquele, àquela, àquelas, àquilo
+a + aquele, aquela, aqueles, aquelas, aquilo **= àquele, àquela, àquelas, àquilo**
 
 - A preposição a + Advérbios
 
@@ -6077,19 +6077,19 @@ a + onde = aonde
 
 - A preposição por + Artigos
 
-por + o, a, os, as = pelo, pela, pelos, pelas
+por + o, a, os, as **= pelo, pela, pelos, pelas**
 
 - Preposição de + Artigos
 
-de + o, a, as, um, uns, uma, umas = do, da, das, dum, duns, duma, dumas
+de + o, a, as, um, uns, uma, umas **= do, da, das, dum, duns, duma, dumas**
 
 - Preposição de + Pronomes pessoais
 
-de + ele, ela, eles, elas = dele, dela, deles, delas
+de + ele, ela, eles, elas **= dele, dela, deles, delas**
 
 - Preposição de + Pronomes demonstrativos
 
-de + este, esta, estes, estas, isto, esse, aquele, aquelas, aquilo =deste, desta, destes, destas, disto, desse, daquele, daquelas, daquilo
+de + este, esta, estes, estas, isto, esse, aquele, aquelas, aquilo **=deste, desta, destes, destas, disto, desse, daquele, daquelas, daquilo**
 
 - Preposição de + Pronome indefinido
 
@@ -6097,27 +6097,27 @@ de + outro, outras, = doutro, doutras
 
 - Preposição de + Advérbios
 
-de + aqui = daqui; de + aí = daí; de + ali = dali; de + além = dalém
+de + aqui **= daqui**; de + aí **= daí**; de + ali **= dali**; de + além **= dalém**
 
 - A preposição em + Artigos
 
 em + o, a, as, um, uns, uma, umas
 
-= no, na, nas, num, nuns, numa, numas
+**= no, na, nas, num, nuns, numa, numas**
 
 - A preposição em + Pronomes pessoais
 
-em + ele, ela, eles, elas = nele, nela, neles, nelas
+em + ele, ela, eles, elas **= nele, nela, neles, nelas**
 
 - A preposição em + Pronomes demonstrativos
 
 em + este, esta, estes, estas, isto, esse, essa, esses, essas, isso, aquele, aquela, aqueles, aquelas, aquilo
 
-= neste, nesta, nestes, nestas, nisto, nesse, nessa, nesses, nessas, nisso, naquele, naquela, naqueles, naquelas
+**= neste, nesta, nestes, nestas, nisto, nesse, nessa, nesses, nessas, nisso, naquele, naquela, naqueles, naquelas**
 
 ### Valor semântico da preposição (valor nocional)
 
-As preposições nocionais não são exigidas pela gramática, mas são usadas para trazer noções, circunstâncias, valores semânticos. Não há como decorar e antever todas as possibilidades. Olhe sempre para o termo que aparece depois da preposição e tente pensar no papel que aquele termo exerce; aí você terá pistas sobre o sentido da preposição. Vejamos as principais relações
+As preposições nocionais não são exigidas pela gramática, mas são usadas para trazer **<span class="pdf-hl">noções,</span> <span class="pdf-hl">circunstâncias,</span> <span class="pdf-hl">valores</span> <span class="pdf-hl">semânticos</span>**. Não há como decorar e antever todas as possibilidades. Olhe sempre para o **<span class="pdf-hl">termo</span> <span class="pdf-hl">que</span> <span class="pdf-hl">aparece</span> <span class="pdf-hl">depois</span>** da preposição e tente pensar no papel que aquele termo exerce; aí você terá pistas sobre o sentido da preposição. Vejamos as principais relações
 
 de sentido que caem em prova.
 
@@ -6139,7 +6139,7 @@ Após as preposições “ante” e “perante”, preposições indicativas de 
 
 ### Locuções prepositivas:
 
-São grupos de palavras que equivalem a uma preposição. Se eu disser “falei sobre o tema” ou “falei acerca do tema”, a locução substitui perfeitamente a preposição. As locuções prepositivas sempre terminam em uma preposição, exceto a locução com sentido concessivo/adversativo “não obstante”:
+São grupos de palavras que equivalem a uma preposição. Se eu disser “falei sobre o tema” ou “falei **acerca do** tema”, a locução substitui perfeitamente a preposição. As locuções prepositivas sempre terminam em uma preposição, exceto a locução com sentido concessivo/adversativo “não obstante”:
 
 Veja alguns pares importantes com alguns sentidos que podem assumir:
 
@@ -6155,19 +6155,19 @@ Veja alguns pares importantes com alguns sentidos que podem assumir:
 
 Rigorosamente, a gramática condena o uso de “através” com sentido de “meio” (Ex: fiquei rico através de investimentos) e limita essa preposição à ideia de “atravessar” (Ex: A luz passa através da janela.)
 
-Fique atento, pois as bancas gostam de pedir a substituição de uma preposição ou locução prepositiva por uma conjunção ou locução conjuntiva com mesmo valor semântico: Estudo a fim de/para passar = Estudo a fim de que passe. A substituição é possível, mas exige adaptações na estrutura da sentença.
+Fique atento, pois as bancas gostam de pedir a substituição de uma preposição ou locução prepositiva por uma conjunção ou locução conjuntiva com mesmo valor semântico: Estudo a fim de/para passar = Estudo a fim de que passe. **A substituição é possível, mas exige adaptações na estrutura da sentença.**
 
-A preposição “de” é expletiva, de realce, e pode ser retirada da frase sem prejuízo sintático e sem alteração relevante de sentido em:
+**A preposição “de” é expletiva, de realce, e pode ser retirada da frase sem prejuízo sintático e sem alteração relevante de sentido em:**
 
-Estruturas comparativas: Como mais (do) que você.
+**Estruturas comparativas: Como mais (do) que você.**
 
-Alguns apostos especificativos: O bairro (das) Laranjeiras satisfeito sorri.
+**Alguns apostos especificativos: O bairro (das) Laranjeiras satisfeito sorri.**
 
-Orações subordinadas predicativas: A sensação foi (de) que não mudou.
+**Orações subordinadas predicativas: A sensação foi (de) que não mudou.**
 
-Predicativo do objeto do verbo chamar ou denominar: Jonny me chamou (de) estúpido.
+**Predicativo do objeto do verbo chamar ou denominar: Jonny me chamou (de) estúpido.**
 
-Algumas estruturas do tipo artigo + adjetivo substantivado + de + substantivo: O maldito (do) gato foi atropelado 7 vezes!
+**Algumas estruturas do tipo artigo + adjetivo substantivado + de + substantivo: O maldito (do) gato foi atropelado 7 vezes!**
 
 (TRT-MT / 2022)
 
@@ -6313,15 +6313,15 @@ Sonhamos muito “em” fazer essa viagem. Questão correta.
 
 Podem ser chamadas de síndeto, conectivos, elementos de coesão, operadores argumentativos... Assim como as preposições, as conjunções são conectores. Ligam orações diferentes ou termos de uma mesma oração. Também podem ligar parágrafos e traçar relações lógicas (adição, oposição, reafirmação, ressalva...) entre eles.
 
-Quando ligam orações de sentido completo, sintaticamente independentes, são chamadas coordenativas. Se ligarem orações dependentes umas das outras sintaticamente, são chamadas subordinativas. Então basicamente esta é a diferença: na subordinação, um termo ou oração exerce função sintática (sujeito, complemento, adjunto) em outro termo ou oração. Na relação de coordenação, os termos são independentes, são apenas colocados lado a lado sem uma relação necessária de dependência sintática. Vejamos:
+Quando ligam **orações de sentido completo, sintaticamente independentes, são chamadas coordenativas**. Se ligarem orações <span class="pdf-hl">dependentes</span> umas das outras sintaticamente, são chamadas <span class="pdf-hl">subordinativas</span>. Então basicamente esta é a diferença: na subordinação, um termo ou oração exerce função sintática (sujeito, complemento, adjunto) em outro termo ou oração. Na relação de coordenação, os termos são independentes, são apenas colocados lado a lado sem uma relação necessária de dependência sintática. Vejamos:
 
-Ex: Cães e gatos são fofinhos. (coordenação)
+Ex: Cães <span class="pdf-hl">e</span> gatos são fofinhos. (coordenação)
 
-Ex: Acordei cedo e fui correr. (coordenação)
+Ex: Acordei cedo <span class="pdf-hl">e</span> fui correr. (coordenação)
 
-Ex: O carro é bonito, mas caro. (coordenação)
+Ex: O carro é bonito, <span class="pdf-hl">mas</span> caro. (coordenação)
 
-Ex: Quando eu chegar, todas as alegrias estarão completas. (subordinação) Ex: É necessário que haja mais compreensão. (subordinação) Ex.: João, que é filho único, vive solitário. (subordinação) Bem, pessoal, agora que já sabemos o conceito, vamos a elas:👇 👇
+Ex: <span class="pdf-hl">Quando</span> eu chegar, todas as alegrias estarão completas. (subordinação) Ex: É necessário que haja mais compreensão. (subordinação) Ex.: João, que é filho único, vive solitário. (subordinação) Bem, pessoal, agora que já sabemos o conceito, vamos a elas:👇 👇
 
 #### CONJUNÇÕES COORDENATIVAS
 
@@ -6329,13 +6329,13 @@ Ligam orações coordenadas, ou seja, independentes, estabelecendo uma relação
 
 Ex: Acordei tarde, mas fui correr.
 
-Oração Independente1 Oração Independente2
+**Oração Independente1 Oração Independente2**
 
 Dizemos que as orações são independentes porque têm sentido completo. Se retirássemos a conjunção, ainda assim teríamos duas orações com pleno sentido.
 
-Locuções conjuntivas são conjuntos de palavras que equivalem a conjunções. “No entanto” é locução conjuntiva equivalente à conjunção “mas”; “Visto que” equivale a “porque”; “por isso” equivale a “portanto” e assim por diante.
+**Locuções conjuntivas** são conjuntos de palavras que equivalem a conjunções. “No entanto” é locução conjuntiva equivalente à conjunção “mas”; “Visto que” equivale a “porque”; “por isso” equivale a “portanto” e assim por diante.
 
-Algumas conjunções são formadas por um par correlato, como a correlação alternativa “quer x...quer y”, a correlação proporcional “quanto mais x mais y”, e assim por diante. As questões não cobram esse detalhe de nomenclatura, portanto trataremos aqui esses termos simplesmente
+Algumas conjunções são formadas por um **par correlato**, como a correlação alternativa “**quer x...quer y”**, a correlação proporcional **“quanto mais x mais y”**, e assim por diante. As questões não cobram esse detalhe de nomenclatura, portanto trataremos aqui esses termos simplesmente
 
 por conjunção, isto é, chamaremos “mas” e “no entanto” de conjunção adversativa.
 
@@ -6343,7 +6343,7 @@ Vamos agora aos tipos de conjunção coordenativa. São apenas 5 sentidos e temo
 
 #### Conjunções Coordenativas Aditivas
 
-Ligam orações ou palavras, com sentido de adição: e, nem (e não), bem como, e as correlações não só...como também/mas também/mas ainda...
+Ligam orações ou palavras, com sentido de adição: **e, nem (e não), bem como,** e as correlações não só...como também/mas também/mas ainda...
 
 Ex: Estudei constitucional e administrativo.
 
@@ -6353,15 +6353,15 @@ Ex: Não só trabalho como também estudo.
 
 Observe que não devemos dizer “e nem”, pois seria redundante a repetição do “e” que já faz parte do sentido da conjunção.
 
-Esses “pares” ──não só...como também/mas também/mas ainda... ──são mais enfáticos do que o mero E aditivo; por isso, chamam-se “correlações aditivas enfáticas”.
+Esses “pares” ──<span class="pdf-hl">não</span> <span class="pdf-hl">só...como</span> <span class="pdf-hl">também/mas</span> <span class="pdf-hl">também/mas</span> <span class="pdf-hl">ainda...</span> ──são mais enfáticos do que o mero E aditivo; por isso, chamam-se “**correlações aditivas enfáticas**”.
 
 Observe também que a conjunção aditiva, quando liga fatos no tempo, pode indicar sequência cronológica: Vim e vi e venci.
 
-Atenção: A palavra “senão” pode ter sentido aditivo (normalmente usado após não só/não apenas/não somente, equivalente a “mas também”).
+Atenção: A palavra “senão” pode ter sentido aditivo (normalmente usado após não **só/não apenas/não somente**, equivalente a “mas também”).
 
 Ex: O labrador era o favorito, não só da mãe, senão de toda a família.
 
-A palavra tampouco é advérbio, mas pode vir a substituir uma conjunção aditiva, quando for equivalente a “nem”: Não malho, tampouco faço dieta!
+**<span class="pdf-hl">A</span> <span class="pdf-hl">palavra</span> tampouco <span class="pdf-hl">é</span> <span class="pdf-hl">advérbio,</span> <span class="pdf-hl">mas</span> <span class="pdf-hl">pode</span> <span class="pdf-hl">vir</span> <span class="pdf-hl">a</span> <span class="pdf-hl">substituir</span> <span class="pdf-hl">uma</span> <span class="pdf-hl">conjunção</span> <span class="pdf-hl">aditiva,</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">for</span> <span class="pdf-hl">equivalente</span> <span class="pdf-hl">a</span> “nem”: Não malho, tampouco faço dieta!**
 
 Também tem caído bastante nas provas a palavra “ainda”, com sentido aditivo:
 
@@ -6461,7 +6461,7 @@ Além disso, seria possível utilizar o “nem” sozinho, omitindo o “sequer�
 
 #### Conjunções Coordenativas Adversativas
 
-Ligam orações ou palavras com sentido de contraste, oposição, compensação, ressalva, quebra de expectativa, retificação: mas, porém, contudo, todavia, entretanto, não obstante, SENÃO (sentido de “mas”).
+Ligam orações ou palavras com sentido de contraste, oposição, compensação, ressalva, quebra de expectativa, retificação: **<span class="pdf-hl">mas,</span> <span class="pdf-hl">porém,</span> <span class="pdf-hl">contudo,</span> <span class="pdf-hl">todavia,</span> <span class="pdf-hl">entretanto,</span> <span class="pdf-hl">não</span> <span class="pdf-hl">obstante,</span> <span class="pdf-hl">SENÃO</span> <span class="pdf-hl">(sentido</span> <span class="pdf-hl">de</span> <span class="pdf-hl">“mas”)</span>**.
 
 Ex: Falou pouco, mas falou bonito. (relação de compensação, pois pouco não é o oposto de bonito.)
 
@@ -6483,13 +6483,13 @@ Uma pista que indica o valor adversativo do “e” é estar antecedido por vír
 
 ### Valor argumentativo da conjunção adversativa.
 
-Tenha em mente também que a adversidade é “prima” da concessão, ambas têm valor de contraste, oposição. A concessão é uma adversidade que não impede um resultado de se realizar.
+Tenha em mente também que **a adversidade é “prima” da concessão**, ambas têm valor de contraste, oposição. **A concessão é uma adversidade que não impede um resultado de se realizar**.
 
-Em muitas questões, vão ser pedidas reescrituras em que uma concessão será substituída por uma adversidade e vice-versa, com as devidas adaptações, já que conjunções concessivas levam o verbo para o subjuntivo: embora/caso eu possa...
+Em muitas questões, vão ser pedidas reescrituras em que uma concessão será substituída por uma adversidade e vice-versa, com as devidas adaptações, já que **conjunções concessivas levam o verbo para o subjuntivo: embora/caso eu possa...**
 
 Então, segue uma dica para interpretação:
 
-Em uma frase que conste uma conjunção adversativa, a informação mais importante é a que vem após a conjunção.
+Em uma frase que conste uma conjunção adversativa, **a informação mais importante é a que vem após a conjunção**.
 
 Ex: Ela grita do nada, mas é gente boa. (Ser gente boa é mais importante do que ela gritar do nada.)
 
@@ -6591,21 +6591,21 @@ A segunda vírgula isola o advérbio “excepcionalmente”, não está ligada a
 
 #### Conjunções Coordenativas Alternativas
 
-Ligam orações ou palavras com sentido de alternância ou escolha (exclusão): ou, ou...ou, quer...quer, ora...ora, já...já, seja...seja.
+Ligam orações ou palavras com sentido de alternância ou escolha (exclusão): **<span class="pdf-hl">ou,</span> <span class="pdf-hl">ou...ou,</span> <span class="pdf-hl">quer...quer,</span> <span class="pdf-hl">ora...ora,</span> <span class="pdf-hl">já...já,</span> <span class="pdf-hl">seja...seja</span>**.
 
 Ex: Estude ou vá para festa, não dá para ter tudo. (relação de escolha entre opções mutuamente excludentes).
 
 Ex: Fico motivado ora pelo salário ora pela realização. (relação de alternância)
 
-Ex: Seja por bem, seja por mal, vou convencê-lo de que estou certo! (Relação de exclusão)
+Ex: <span class="pdf-hl">Seja</span> por bem, <span class="pdf-hl">seja</span> por mal, vou convencê-lo de que estou certo! (Relação de exclusão)
 
-Ex: Fritura ou açúcar em excesso fazem mal à saúde (ambos fazem, por isso mesmo o verbo vem no plural, para atribuir o efeito aos dois!)
+Ex: Fritura <span class="pdf-hl">ou</span> açúcar em excesso fazem mal à saúde (ambos fazem, por isso mesmo o verbo vem no plural, para atribuir o efeito aos dois!)
 
-Ex: Edson Arantes do Nascimento, ou Pelé, é o rei do futebol (“ou” indicativo de sinonímia, de equivalência semântica: são a mesma pessoa!)
+Ex: Edson Arantes do Nascimento, <span class="pdf-hl">ou</span> Pelé, é o rei do futebol (“ou” indicativo de sinonímia, de equivalência semântica: são a mesma pessoa!)
 
 Atenção: A palavra “senão” pode funcionar como conjunção alternativa:
 
-Ex: Saia agora, senão chamarei os guardas. (poderíamos trocar por “ou”)
+Ex: Saia agora, <span class="pdf-hl">senão</span> chamarei os guardas. (poderíamos trocar por “ou”)
 
 (SEFAZ-RS / 2019)
 
@@ -6629,15 +6629,15 @@ Já o “E” tem sentido aditivo e expressa sequência temporal: primeiro você
 
 #### Conjunções Coordenativas Conclusivas
 
-Ligam orações ou palavras com sentido de conclusão ou consequência: logo, portanto, então, por isso, assim, por conseguinte, destarte, pois (quando vem deslocado).
+Ligam orações ou palavras com sentido de conclusão ou consequência: **<span class="pdf-hl">logo,</span> <span class="pdf-hl">portanto,</span> <span class="pdf-hl">então,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">isso,</span> <span class="pdf-hl">assim,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">conseguinte,</span> <span class="pdf-hl">destarte,</span> <span class="pdf-hl">pois</span> <span class="pdf-hl">(quando</span> <span class="pdf-hl">vem</span> <span class="pdf-hl">deslocado)</span>**.
 
-Ex: Estava preparado, portanto não me apavorei.
+Ex: Estava preparado, <span class="pdf-hl">portanto</span> não me apavorei.
 
-Ex: Estou tentando te ajudar, por isso quero que você me escute.
+Ex: Estou tentando te ajudar, <span class="pdf-hl">por</span> <span class="pdf-hl">isso</span> quero que você me escute.
 
-Ex: Estava despreparado, não foi, pois, aprovado.
+Ex: Estava despreparado, não foi, <span class="pdf-hl">pois,</span> aprovado.
 
-Se a conjunção vier deslocada, deve estar entre vírgulas!
+**Se a conjunção vier deslocada, deve estar entre vírgulas!**
 
 O pois no início da oração, isto é, não deslocado entre vírgulas, será explicativo ou causal.
 
@@ -6685,7 +6685,7 @@ Comentários:
 
 #### Conjunções Coordenativas Explicativas
 
-Ligam orações ou palavras com sentido de justificativa, explicação: que, porque, pois (se vier no início da oração), porquanto. Fique atento porque elas são fortemente sinalizadas pela presença de um verbo no imperativo anterior.
+Ligam orações ou palavras com sentido de justificativa, explicação: que, porque, pois (se vier no início da oração), porquanto. Fique atento porque elas são fortemente sinalizadas pela presença de um **verbo no imperativo** anterior.
 
 Ex: Fujam, porque a bruxa está à solta.
 
@@ -6695,11 +6695,11 @@ Ex: Fique em silêncio, pois o filme já começou.
 
 Ex: Vem, vamos embora, que esperar não é saber.
 
-Pois explicativo: inicia uma oração e justifica a outra:
+**Pois explicativo:** inicia uma oração e justifica a outra:
 
 Ex: Volte, pois tenho saudade.
 
-Pois conclusivo: após o verbo, deslocado entre vírgulas.
+**Pois conclusivo:** após o verbo, deslocado entre vírgulas.
 
 Ex: Há instabilidade; o dólar voltará, pois, a subir.
 
@@ -6725,77 +6725,77 @@ Então, temos uma relação explicativa da afirmação inicial de que “o anoni
 
 #### CONJUNÇÕES SUBORDINATIVAS
 
-Ligam orações subordinadas, ou seja, duas orações que dependem sintaticamente uma da outra. A oração que é introduzida (iniciada) por uma conjunção subordinativa é chamada de oração dependente/subordinada. A outra oração, que não é a introduzida pela conjunção, é chamada de oração principal. É muito importante saber essas noções, pois estas conjunções serão a base das orações subordinadas, que também terão sua influência no assunto pontuação.
+Ligam orações subordinadas, ou seja, duas orações que **dependem sintaticamente uma da outra**. A oração que é introduzida (iniciada) por uma conjunção subordinativa é chamada de oração **dependente/subordinada**. A outra oração, que não é a introduzida pela conjunção, é chamada de oração principal. É muito importante saber essas noções, pois estas conjunções serão a base das orações subordinadas, que também terão sua influência no assunto pontuação.
 
 As conjunções subordinadas podem ser integrantes ou adverbiais.
 
-CONJUNÇÃO INTEGRANTE
+**CONJUNÇÃO INTEGRANTE**
 
-As conjunções integrantes indicam que a oração subordinada que elas iniciam integra ou completa (complementa) o sentido da oração principal. Introduzem orações substantivas, aquelas que podem ser trocadas por “isto/disto” e desempenham funções sintáticas típicas dos substantivos, como sujeito, objeto direto, objeto indireto, complemento nominal, aposto, predicativo. As conjunções integrantes não possuem valor semântico próprio e são apenas duas: “que” e “se”.
+As conjunções integrantes indicam que a oração subordinada que elas iniciam integra ou completa (complementa) o sentido da oração principal. **Introduzem orações substantivas,** aquelas que podem ser trocadas por “isto/disto” e desempenham funções sintáticas típicas dos substantivos, como **sujeito, objeto direto, objeto indireto, complemento nominal, aposto, predicativo**. As conjunções integrantes não possuem valor semântico próprio e são apenas duas: “que” e “se”.
 
 ### só quero que você me aqueça nesse inverno
 
-Oração Principal Oração Subordinada substantiva Objetiva Direta
+**Oração Principal Oração Subordinada substantiva Objetiva Direta**
 
-Complementa o verbo da oração principal
+**Complementa o verbo da oração principal**
 
-Equivale a um objeto direto (só quero isto)
+**Equivale a um objeto direto (só quero isto)**
 
-Conjunção Integrante
+**Conjunção Integrante**
 
-Não se apavore! ESTUDAREMOS DETALHADAMENTE AS DIVERSAS ORAÇÕES SUBSTANTIVAS NA AULA DE SINTAXE, mas já adianto aqui alguns exemplos e suas funções sintáticas, para facilitar a familiarização:
+**Não se apavore! ESTUDAREMOS DETALHADAMENTE AS DIVERSAS ORAÇÕES SUBSTANTIVAS NA AULA DE SINTAXE**, mas já adianto aqui alguns exemplos e suas funções sintáticas, para facilitar a familiarização:
 
-Oração subordinada substantiva subjetiva:
+**Oração subordinada substantiva subjetiva:**
 
 Exerce a função de sujeito do verbo da oração principal.
 
 Ex: É necessário que você estude.
 
-Oração subordinada substantiva objetiva direta
+**Oração subordinada substantiva objetiva direta**
 
 Exerce a função de objeto direto do verbo da oração principal.
 
 Ex: Quero que você estude.
 
-Ex: Eles não sabiam se haveria aula.
+Ex: Eles não sabiam **se haveria aula.**
 
-Oração subordinada substantiva objetiva indireta
+**Oração subordinada substantiva objetiva indireta**
 
 Exerce a função de objeto indireto do verbo da oração principal, sendo sempre iniciada por uma preposição.
 
-Ex: O candidato necessita de que todos o apoiem agora.
+Ex: O candidato necessita de **que todos o apoiem agora.**
 
 Ex: Ela insistiu em que os alunos estudassem mais.
 
-Oração subordinada substantiva completiva nominal
+**Oração subordinada substantiva completiva nominal**
 
 Exerce a função de complemento nominal, completando o sentido de um nome pertencente à oração principal. É sempre iniciada por uma preposição.
 
-Ex: Tenho esperança de que vamos vencer.
+Ex: Tenho esperança de **que vamos vencer**.
 
-Ex: Sinto necessidade de que você fique ao meu lado.
+Ex: Sinto necessidade de **que você fique ao meu lado.**
 
-Oração subordinada substantiva predicativa
+**Oração subordinada substantiva predicativa**
 
 Exerce a função de predicativo do sujeito do verbo da oração principal. Aparece normalmente depois do verbo ser.
 
-Ex: O bom é que a prova foi adiada.
+Ex: O bom é **que a prova foi adiada.**
 
-Ex: A dúvida era se haveria mesmo prova.
+Ex: A dúvida era **se haveria mesmo prova.**
 
-Oração subordinada substantiva apositiva
+**Oração subordinada substantiva apositiva**
 
 Exerce a função de aposto de algum termo da oração principal.
 
-Ex: João só queria uma coisa: que fosse aprovado logo.
+Ex: João só queria uma coisa: **que fosse aprovado logo.**
 
 Observe que, se você trocar a oração por ISTO e fizer a análise, vai confirmar a função sintática que dá nome à oração. Nosso objetivo por ora é apenas reconhecer a conjunção integrante, o que se torna mais fácil quando percebemos que ela introduz uma oração com as funções acima.
 
-Não confunda: a estrutura haver/ter + que/de + infinitivo é uma locução verbal, com uma preposição acidental no meio:
+Não confunda: a estrutura **haver/ter + que/de + infinitivo** é uma locução verbal, com uma preposição acidental no meio:
 
 Ex: Tenho que estudar; Hei de passar.
 
-Repito: que/de, nesse caso, é uma preposição acidental, não é conjunção integrante.
+Repito: que/de, nesse caso, é uma preposição acidental, **não é conjunção integrante**.
 
 (SEDF / 2017)
 
@@ -6811,27 +6811,27 @@ Aqui, a conjunção “que” é integrante, introduz oração substantiva, subs
 
 Então, a oração tem função de sujeito, não de complemento. Questão incorreta.
 
-CONJUNÇÕES ADVERBIAIS
+**CONJUNÇÕES ADVERBIAIS**
 
-As conjunções adverbiais, que vão introduzir as orações subordinadas adverbiais, trarão uma relação semântica de circunstância, como um advérbio, com função sintática de adjunto adverbial da oração principal.
+As **conjunções adverbiais**, que vão introduzir as **orações subordinadas adverbiais**, trarão uma relação semântica de circunstância, como um advérbio, com função sintática de adjunto adverbial da oração principal.
 
-Podem ser temporais, causais, concessivas, condicionais, conformativas, finais, proporcionais, comparativas, consecutivas.
+Podem ser **temporais, causais, concessivas, condicionais, conformativas, finais, proporcionais, comparativas, consecutivas**.
 
 Vejamos um exemplo de uma oração subordinada adverbial, para entender a relação sintática entre a oração principal e a subordinada iniciada pela conjunção:
 
 ### Visitei meus parentes maternos/quando viajei para Natal
 
-Oração Principal Oração Subordinada Adv.
+**Oração Principal Oração Subordinada Adv.**
 
-Circunstância de tempo
+**Circunstância de tempo**
 
-Equivale a um advérbio de tempo (ex: hoje)
+**Equivale a um advérbio de tempo (ex: hoje)**
 
-Conjunção Subordinativa
+**Conjunção Subordinativa**
 
 #### Conjunções subordinativas adverbiais condicionais
 
-Iniciam oração subordinada de mesmo nome e indicam a hipótese ou a condição para a ocorrência da oração principal. Geralmente trazem verbo com sentido de hipótese e conjugado no modo subjuntivo, que é o tempo verbal com valor hipotético. São elas: se, caso, desde que, contanto que, quando, salvo se, a menos que, a não ser que, sem que.
+Iniciam oração subordinada de mesmo nome e indicam a hipótese ou a condição para a ocorrência da oração principal. **Geralmente trazem verbo com sentido de hipótese e conjugado no modo subjuntivo**, que é o tempo verbal com valor hipotético. São elas: **se, caso, desde que, contanto que, quando, salvo se, a menos que, a não ser que, sem que**.
 
 Ex: Se eu puder, ensinarei tudo.
 
@@ -6843,7 +6843,7 @@ Ex: Sem que invista em bons materiais, não vai aprender rápido.
 
 Ex: Qualquer renda, mesmo quando (se) for oriunda de ilícitos, será tributada.
 
-Cuidado, ao trocar “SE” por “CASO”, é preciso fazer um ajuste no verbo, como no exemplo:
+**Cuidado, ao trocar “SE” por “CASO”, é preciso fazer um ajuste no verbo, como no exemplo:**
 
 Se eu puder, viajarei. (verbo no futuro do subjuntivo)
 
@@ -6925,17 +6925,17 @@ Enquanto tem valor temporal de simultaneidade, ao passo que o “quando” indic
 
 #### Conjunções subordinativas adverbiais conformativas
 
-Indicam que uma ação ou fato se desenvolve de acordo com outro: como, conforme, consoante, segundo.
+Indicam que uma ação ou fato se desenvolve de acordo com outro: **<span class="pdf-hl">como,</span> <span class="pdf-hl">conforme,</span> <span class="pdf-hl">consoante,</span> <span class="pdf-hl">segundo.</span>**
 
-Ex: A prova se desenrolou como tínhamos treinado!
+Ex: A prova se desenrolou <span class="pdf-hl">como</span> tínhamos treinado!
 
-Ex: Tudo correu conforme o planejamos.
+Ex: Tudo correu <span class="pdf-hl">conforme</span> o planejamos.
 
-Ex: Conforme esclarece o livro, isso nunca aconteceu.
+Ex: <span class="pdf-hl">Conforme</span> esclarece o livro, isso nunca aconteceu.
 
-OBS: Quando não introduzem orações (em expressões sem verbo), conforme, consoante, segundo, não são consideradas conjunções, mas apenas preposições acidentais:
+OBS: Quando não introduzem orações (em expressões sem verbo), **conforme, consoante, segundo,** não são consideradas conjunções, mas apenas preposições acidentais:
 
-Ex: Conforme o livro, isso nunca aconteceu.
+Ex: **Conforme o livro**, isso nunca aconteceu.
 
 (PGE-PE / 2019)
 
@@ -6969,7 +6969,7 @@ Comentários:
 
 #### Conjunções subordinativas adverbiais finais
 
-Indicam propósito, objetivo, finalidade: para que, a fim de que, do modo que, de sorte que, porque (quando igual a para que), que.
+Indicam propósito, objetivo, finalidade: **para que, a fim de que, do modo que, de sorte que, porque (quando igual a para que), que**.
 
 Ex: Dou exemplos para que você entenda tudo.
 
@@ -7009,7 +7009,7 @@ Comentários:
 
 #### Conjunções subordinativas adverbiais proporcionais
 
-Introduzem uma oração que traz uma relação de proporcionalidade com a oração principal: à medida que, à proporção que, ao passo que e também as correlações quanto mais/menos...mais/menos...
+Introduzem uma oração que traz uma relação de proporcionalidade com a oração principal: **<span class="pdf-hl">à</span> <span class="pdf-hl">medida</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">à</span> <span class="pdf-hl">proporção</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">passo</span> <span class="pdf-hl">que</span> e também as correlações <span class="pdf-hl">quanto</span> <span class="pdf-hl">mais/menos...mais/menos...</span>**
 
 Ex: Quanto mais eu rezo, mais assombrações me aparecem.
 
@@ -7059,7 +7059,7 @@ O texto original traz uma ideia de “proporção”, então a locução correta
 
 #### Conjunções subordinativas adverbiais temporais
 
-Introduzem uma oração que traz uma noção de tempo para o fato ocorrido na oração principal: quando, enquanto, desde que, sempre que, toda vez que, assim que, logo que, mal (com sentido de assim que).
+Introduzem uma oração que traz uma noção de tempo para o fato ocorrido na oração principal: **<span class="pdf-hl">quando,</span> <span class="pdf-hl">enquanto,</span> <span class="pdf-hl">desde</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">sempre</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">toda</span> <span class="pdf-hl">vez</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">assim</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">logo</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">mal</span> <span class="pdf-hl">(com</span> <span class="pdf-hl">sentido</span> <span class="pdf-hl">de</span> <span class="pdf-hl">assim</span> <span class="pdf-hl">que)</span>**.
 
 Ex: Mal cheguei e já fui bombardeado de perguntas.
 
@@ -7109,7 +7109,7 @@ Assim que/logo que surgiu a moeda, surgiu também a ideia de substituir a contri
 
 #### Conjunções subordinativas adverbiais comparativas
 
-Introduzem uma oração que traz uma comparação ou contraste em relação à oração principal: como, assim como, tal qual, tal como, mais que, menos, tanto quanto. Nesses pares, as palavras tanto e quanto são correlatas. O mesmo vale para outros pares que possuem função de uma conjunção.
+Introduzem uma oração que traz uma comparação ou contraste em relação à oração principal: **<span class="pdf-hl">como,</span> <span class="pdf-hl">assim</span> <span class="pdf-hl">como,</span> <span class="pdf-hl">tal</span> <span class="pdf-hl">qual,</span> <span class="pdf-hl">tal</span> <span class="pdf-hl">como,</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">menos,</span> <span class="pdf-hl">tanto</span> <span class="pdf-hl">quanto</span>**. Nesses pares, as palavras tanto e quanto são correlatas. O mesmo vale para outros pares que possuem função de uma conjunção.
 
 Ex: Essa matéria é mais fácil do que a que estudamos ontem.
 
@@ -7117,21 +7117,21 @@ Ex: Corria como um touro.
 
 Ex: Ele estuda tanto quanto seu tio médico (estuda).
 
-Observe no exemplo acima que o verbo costuma vir implícito, porque é o mesmo verbo da outra oração.
+Observe no exemplo acima que o verbo costuma vir **implícito**, porque é o mesmo verbo da outra oração.
 
 #### Conjunções subordinativas adverbiais causais
 
-Iniciam uma oração subordinada que traz a causa da ocorrência da principal: porque, que, como (com sentido de porque), pois que, já que, uma vez que, visto que, na medida em que, porquanto, se (com sentido de já que).
+Iniciam uma oração subordinada que traz a causa da ocorrência da principal: **<span class="pdf-hl">porque,</span> <span class="pdf-hl">que,</span> como (com sentido de porque), <span class="pdf-hl">pois</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">já</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">uma</span> <span class="pdf-hl">vez</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">visto</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">na</span> <span class="pdf-hl">medida</span> <span class="pdf-hl">em</span> <span class="pdf-hl">que,</span> porquanto, se (com sentido de já que).**
 
-Ex: Não passei porque não estudei.
+Ex: Não passei <span class="pdf-hl">porque</span> não estudei.
 
-Ex: Como não era vaidoso, nunca fez dieta.
+Ex: <span class="pdf-hl">Como</span> não era vaidoso, nunca fez dieta.
 
-Ex: Se Marisa gosta de você, por que não a procura?” (Se = Já que)
+Ex: <span class="pdf-hl">Se</span> Marisa gosta de você, por que não a procura?” (Se = Já que)
 
 Para organizar a relação de causa e efeito no texto, pense assim: “o fato X fez com que Y acontecesse”. A causa é a origem de um evento, portanto ela precisa necessariamente ocorrer antes do evento.
 
-A banca também pode pedir a substituição de conjunções causais por preposições que também tenham sentido de causa, como “por”:
+A banca também pode pedir a **substituição de conjunções causais por preposições** que também tenham sentido de causa, como “por”:
 
 Ex: Não fiz a questão porque não sabia. (porque = conjunção causal)
 
@@ -7151,7 +7151,7 @@ Ex: Choveu, porque o chão está molhado. (Explicação)
 
 O chão estar molhado não causa chuva! É só uma explicação ou justificativa para afirmação “choveu”. A vírgula também denuncia essa relação de coordenação, acentuando que são duas orações independentes.
 
-Professor, devo ficar me descabelando tentando diferenciar “causa” e “explicação”?
+**Professor, devo ficar me descabelando tentando diferenciar “causa” e “explicação”?**
 
 Não! Não perca seu tempo elucubrando sobre isso!
 
@@ -7197,7 +7197,7 @@ essa discussão! Seja prático. Correta.
 
 #### Conjunções subordinativas adverbiais consecutivas
 
-Iniciam uma oração subordinada que é consequência da ocorrência da principal. Normalmente vem acompanhada de uma expressão “intensificadora” (como um advérbio de modo), que indica a causa. As principais são: De modo que, de sorte que, de forma que, de maneira que, sem que (com sentido de que não), que (quando aparece ligada a tal, tão, cada, tanto, tamanho).
+Iniciam uma oração subordinada que é consequência da ocorrência da principal. Normalmente vem acompanhada de uma expressão “intensificadora” (como um advérbio de modo), que indica a causa. As principais são: **<span class="pdf-hl">De</span> <span class="pdf-hl">modo</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">sorte</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">forma</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">maneira</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">sem</span> <span class="pdf-hl">que</span> <span class="pdf-hl">(com</span> <span class="pdf-hl">sentido</span> <span class="pdf-hl">de</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não),</span> <span class="pdf-hl">que</span> <span class="pdf-hl">(quando</span> <span class="pdf-hl">aparece</span> <span class="pdf-hl">ligada</span> <span class="pdf-hl">a</span> <span class="pdf-hl">tal,</span> <span class="pdf-hl">tão,</span> <span class="pdf-hl">cada,</span> <span class="pdf-hl">tanto,</span> <span class="pdf-hl">tamanho).</span>**
 
 Ex: Negligenciei meus estudos de tal forma que não passei.
 
@@ -7211,7 +7211,7 @@ Ex: Não pode ver uma mulher sem que assovie como um idiota. (...que assovia...)
 
 Ex: A menina era linda, que dava medo de olhar nos olhos. (observe que a expressão “intensificadora” pode vir implícita.)
 
-Não confunda consequência com causa, olhe para a conjunção ou locução conjuntiva e veja se aquela oração onde ela aparece ocorre antes ou depois. Se ocorrer antes, é causa; se depois, é consequência. A conjunção recebe a classificação de acordo com a ideia do que vem depois dela, não do que vem antes.
+Não confunda consequência com causa, olhe para a conjunção ou locução conjuntiva e veja se aquela oração onde ela aparece ocorre antes ou depois. **Se ocorrer antes, é causa; se depois, é consequência**. A conjunção recebe a classificação de acordo com a ideia do que vem depois dela, não do que vem antes.
 
 Além disso, a relação causa-efeito nem sempre vem com uma conjunção explícita, é preciso também saber observar a relação de decorrência e implicação entre as partes, mesmo que não haja um conector causal ou consecutivo.
 
@@ -7227,33 +7227,33 @@ Esta é a clássica questão de “que” consecutivo trabalhando com palavra in
 
 #### Conjunções subordinativas adverbiais concessivas
 
-Iniciam uma oração subordinada que é contrária à principal, mas sem impedir sua realização. A concessão também é uma adversidade, mas tem um sentido mais refinado de quebra de expectativa. O fato trazido na oração subordinada concessiva gera a expectativa de que o fato que ocorre na principal não devia se realizar; mesmo assim, ele ocorre. A concessão está no
+Iniciam uma oração subordinada que é contrária à principal, mas **sem impedir sua realização**. A concessão também é uma adversidade, mas tem um sentido mais refinado de quebra de expectativa. O fato trazido na oração subordinada concessiva gera a expectativa de que o fato que ocorre na principal não devia se realizar; mesmo assim, ele ocorre. A concessão está no
 
 campo semântico da exceção.
 
-As principais conjunções são: mesmo que, ainda que, embora, apesar de que, conquanto, por mais que, posto que, se bem que, não obstante.
+As principais conjunções são: **<span class="pdf-hl">mesmo</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">ainda</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">embora,</span> <span class="pdf-hl">apesar</span> <span class="pdf-hl">de</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">conquanto,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">posto</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">se</span> <span class="pdf-hl">bem</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">não</span> <span class="pdf-hl">obstante.</span>**
 
-Ex: Embora fosse gago e epilético, Machado de Assis fundou a Academia Brasileira de Letras.
+Ex: <span class="pdf-hl">Embora</span> fosse gago e epilético, Machado de Assis fundou a Academia Brasileira de Letras.
 
-Ex: Posto que estivessem grávidas, as mulheres vikings guerreavam.
+Ex: <span class="pdf-hl">Posto</span> <span class="pdf-hl">que</span> estivessem grávidas, as mulheres vikings guerreavam.
 
-Ex: Ainda que eu falasse a língua dos anjos, eu nada seria.
+Ex: <span class="pdf-hl">Ainda</span> <span class="pdf-hl">que</span> eu falasse a língua dos anjos, eu nada seria.
 
-Ex: Teve que aceitar a crítica, conquanto não tivesse gostado.
+Ex: Teve que aceitar a crítica, <span class="pdf-hl">conquanto</span> não tivesse gostado.
 
-Ex: Por mais que fosse engenheiro, errava todas as contas.
+Ex: <span class="pdf-hl">Por</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">que</span> fosse engenheiro, errava todas as contas.
 
-Nessas orações concessivas, o verbo VEM NO SUBJUNTIVO. Observe nos exemplos: estivessem, falasse, tivesse, fosse... Fique atento, pois, quando a banca pedir a substituição por outro termo, como uma conjunção adversativa, serão necessários ajustes nessa conjugação.
+Nessas orações concessivas, o verbo **VEM NO SUBJUNTIVO**. Observe nos exemplos: **estivessem, falasse, tivesse, fosse**... Fique atento, pois, quando a banca pedir a substituição por outro termo, como uma conjunção adversativa, serão necessários ajustes nessa conjugação.
 
 “Posto que” equivale a “embora”! Tem valor concessivo! Não pode ser usado com sentido de causa, embora isso seja comum no discurso jurídico.
 
 Fique atento também à locução prepositiva “apesar de”, pois tem valor concessivo e a banca pode pedir sua substituição por uma conjunção concessiva equivalente.
 
-Oração Concessiva X Adversativa.
+**Oração Concessiva X Adversativa.**
 
-Ambas trazem sentido de oposição ou ressalva. A conjunção adverbial concessiva inicia uma oração subordinada na qual se admite um fato que, CONTRÁRIO à ação expressa na oração principal, é, contudo, incapaz de impedir que tal ação se realize.
+**Ambas trazem sentido de oposição ou ressalva**. A conjunção adverbial concessiva inicia uma oração subordinada na qual se admite um fato que, CONTRÁRIO à ação expressa na oração principal, é, contudo, incapaz de impedir que tal ação se realize.
 
-Há também uma diferença argumentativa, de foco: Matou, mas em legítima defesa. (foco na oração adversativa; ênfase na legítima defesa) Matou, embora em legítima defesa. (foco na oração principal; ênfase no fato de matar) Essa diferença semântica é importante em reescrituras.
+Há também uma **<span class="pdf-hl">diferença</span> <span class="pdf-hl">argumentativa</span>**, de foco: Matou, **mas em legítima defesa**. (foco na oração adversativa; ênfase na legítima defesa) Matou, embora em legítima defesa. (foco na oração principal; ênfase no fato de matar) Essa diferença semântica é importante em reescrituras.
 
 (TCE-PB / AGENTE DE DOCUMENTAÇÃO / 2018)
 
@@ -7293,11 +7293,11 @@ medida que”. Expressões como na medida que e à medida em que estão equivoca
 
 #### Lembre-se!
 
-porquanto = porque
+**<span class="pdf-hl">porquanto</span> = <span class="pdf-hl">porque</span>**
 
-conquanto = embora
+**<span class="pdf-hl">conquanto</span> = <span class="pdf-hl">embora</span>**
 
-“quando” pode assumir valor condicional
+**<span class="pdf-hl">“quando”</span> <span class="pdf-hl">pode</span> <span class="pdf-hl">assumir</span> <span class="pdf-hl">valor</span> <span class="pdf-hl">condicional</span>**
 
 Veja abaixo os principais valores semânticos da conjunção “E”:
 
