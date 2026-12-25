@@ -353,6 +353,32 @@ As próximas matérias exigem extração por contexto ou reextração que preser
   As Aulas 09–14 ficaram pendentes porque o DeepSeek passou a exigir verificação humana; o
   ChatGPT está em “Um momento…” e o Qwen 4.0 está sem créditos semanais.
 
+## Lote 13 — Português, Aulas 08, 09, 10 e 12 (DeepSeek, publicado em 25/12/2026)
+
+- Aulas formalizadas com marcadores/tabelas preservados: A08 48 marcadores e 6 tabelas;
+  A09 55 e 4; A10 34 e 0; A12 28 e 2. Total de 165 marcadores no lote.
+- Preservados 20.021 chaves, 0 objetos de questão alterados; testes de leitor, impressão e
+  tópicos passando. Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/82f2dba7/antes-094741.dump`
+  (40.067.531 bytes; sha256 `6df54ce02b1c…`).
+
+## Lote 14 — Português, Aulas 13 e 14 (DeepSeek em blocos, publicado em 25/12/2026)
+
+- As respostas únicas foram truncadas no limite de saída; as duas aulas foram refeitas em blocos
+  (A13 em 2, A14 em 3), cortando em títulos de seção. A13 fechou com 115.773 caracteres,
+  13 marcadores, 32 títulos e 0 tabelas; A14 com 127.552 caracteres, 0 marcadores (a original não
+  tem nenhum), 102 títulos e 21 tabelas. Finais comparados com as originais.
+- Uma continuação da A14 acrescentou referências bibliográficas ausentes na original e foi
+  descartada; a versão em blocos não contém essas referências.
+- 0 objetos de questão alterados; carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/9b778716/antes-103107.dump`
+  (40.125.450 bytes; sha256 `471a677e4459…`).
+
+## Marco — Português
+
+As 15 aulas de Português (00–14) estão com a teoria formalizada e carregadas. Permanecem, na
+frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
+
 
 ## Progresso
 
@@ -367,7 +393,7 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
-| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas restauradas (quadros de pontuação das Aulas 08/14 concluídos no Lote 6), 1.739 negritos, 6.188 cores e itálico restaurado; faltam ênfase/cor dentro de tabelas e linguagem formal |
+| 5 | Português — Aulas 00–14 | teoria formalizada nas 15 aulas e carregada; 61 tabelas, 1.739 negritos, 6.188 cores e itálico restaurados; faltam comentários de questões e ênfase/cor dentro de tabelas |
 | 5 | Raciocínio Lógico Matemático | pendente |
 | 5 | Estatística | pendente |
 | 5 | Direito Constitucional | pendente |
