@@ -246,6 +246,20 @@ juntos e não rodar o gerador sem conferir.
   pontos), e Aula 14, p. 50 (quadro de vírgula). As outras 10 tabelas não localizadas são de
   sumário ou de questões. Também faltam itálico e limpeza formal.
 
+## Lote 6 — Português, quadros de pontuação das Aulas 08 e 14 (publicado em 25/12/2026)
+
+- Aula 08: fundidos os quadros de vírgula das páginas 30/31 e inserido o quadro de dois pontos
+  da página 34 (um único quadro de 3 colunas para vírgula e um de 2 colunas para dois pontos).
+- Aula 14: fundidos os quadros de vírgula das páginas 49/50.
+- A duplicação de “Utilizado para introduzir apostos…” foi removida; 48 marcadores, 20.021 chaves
+  e 0 objetos de questão preservados. O diagrama de voz passiva da Aula 06 permanece como
+  diagrama textual, não como tabela.
+- Carga idempotente: 321 aulas/20.021 questões; 0 arquivadas, 0 trocas de gabarito. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/e5a83d07/antes-031747.dump`
+  (39.867.191 bytes; sha256 `add433faa2af…`). Web `00197-tec`; API `00172-yem`.
+- Pendente: ênfase/cor dentro das células das tabelas restauradas (a extração em bloco ignora
+  tabelas), itálico e limpeza formal.
+
 
 ## Progresso
 
@@ -260,7 +274,7 @@ juntos e não rodar o gerador sem conferir.
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
-| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas, 1.739 negritos e 6.188 cores restaurados e carregados; faltam 4 tabelas teóricas, itálico e linguagem formal |
+| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas restauradas (quadros de pontuação das Aulas 08/14 concluídos no Lote 6), 1.739 negritos e 6.188 cores; faltam ênfase dentro de tabelas, itálico e linguagem formal |
 | 5 | Raciocínio Lógico Matemático | pendente |
 | 5 | Estatística | pendente |
 | 5 | Direito Constitucional | pendente |
