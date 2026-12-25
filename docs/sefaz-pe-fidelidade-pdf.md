@@ -379,6 +379,18 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 As 15 aulas de Português (00–14) estão com a teoria formalizada e carregadas. Permanecem, na
 frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 
+## Lote 15 — Legislação Tributária I (tabelas restauradas dos PDFs via DeepSeek, 25/12/2026)
+
+- As 4 aulas receberam 15 tabelas reais do PDF: A00 1, A01 6, A02 1, A03 7. Os 28 marcadores
+  foram preservados e não entraram questões/GABARITO extras.
+- Títulos que eram, na verdade, células de tabela (`AI`, `AA`, `Mercadorias`, `Irregular` etc.)
+  deixaram de aparecer como seções de menu; a A01 caiu de 39 para 28 títulos por essa correção.
+- 0 objetos de questão alterados; testes de leitor, impressão e tópicos passando; carga
+  idempotente. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/9fbadf0a/antes-112431.dump`
+  (40.107.870 bytes; sha256 `6fdd6063f70a…`).
+- Este lote restaurou tabelas; **destaques coloridos/ênfase e gráficos** seguem pendentes.
+
 
 ## Progresso
 
@@ -387,7 +399,7 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 | — | Português — Aula 00 (piloto) | tabelas, negrito, cores e itálico restaurados; teoria com voz do autor formalizada (exemplos preservados); faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | — | Português — Aula 01 | 7 tabelas, 176 negritos, 428 cores e 58 itálicos restaurados; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | — | Português — Aula 02 | 106 negritos e 209 cores restaurados; sem tabelas de grade; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
-| 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
+| 1 | Legislação Tributária I | 4 aulas com teoria formalizada e 15 tabelas restauradas dos PDFs; faltam destaques coloridos/ênfase/gráficos e comentários de questões |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
