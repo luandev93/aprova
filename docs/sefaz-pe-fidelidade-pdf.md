@@ -260,21 +260,39 @@ juntos e não rodar o gerador sem conferir.
 - Pendente: ênfase/cor dentro das células das tabelas restauradas (a extração em bloco ignora
   tabelas), itálico e limpeza formal.
 
+## Lote 7 — Português, itálico das 15 aulas (publicado em 25/12/2026)
+
+- Restaurados 273 trechos em itálico do PDF nas 15 aulas.
+- Corrigido o reconhecimento do cabeçalho da Aula 10, que estava quebrado por spans de cor na
+  fonte (o parser antigo não separava a aula).
+- Preservados 20.021 chaves, 489 marcadores e 85 tabelas; 0 objetos de questão alterados. Testes:
+  leitor 20 cenários, impressão 12, tópicos 13.
+- Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/a8fc03de/antes-040357.dump`
+  (39.872.193 bytes; sha256 `760228cf6808…`). Web `00197-tec`; API `00172-yem`.
+- Pendente em Português: ênfase/cor dentro das células das tabelas e limpeza formal.
+
+### Teste em Legislação Tributária I (não publicado)
+
+O PDF tem 4 tabelas nas 4 aulas, mas o texto já formalizado só alinhou 1 delas. Não publiquei a
+extração automática porque ela perderia 3 tabelas e não cobriria os destaques do texto reescrito.
+As próximas matérias exigem extração por contexto ou reextração que preserve a formalização.
+
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
-| — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
-| — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos e 428 cores restaurados e carregados; falta itálico e linguagem formal |
-| — | Português — Aula 02 (parcial) | 106 negritos e 209 cores restaurados e carregados; sem tabelas de grade; falta itálico e linguagem formal |
+| — | Português — Aula 00 (piloto) | tabelas, negrito, cores e itálico restaurados (16 tabelas; 94 negritos; 559 coloridos); falta ênfase/cor dentro de tabelas e linguagem formal |
+| — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos, 428 cores e itálico restaurados e carregados; falta ênfase/cor dentro de tabelas e linguagem formal |
+| — | Português — Aula 02 (parcial) | 106 negritos e 209 cores restaurados e carregados; sem tabelas de grade; falta ênfase/cor dentro de tabelas e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
-| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas restauradas (quadros de pontuação das Aulas 08/14 concluídos no Lote 6), 1.739 negritos e 6.188 cores; faltam ênfase dentro de tabelas, itálico e linguagem formal |
+| 5 | Português — Aulas 03–14 (bloco) | 61 tabelas restauradas (quadros de pontuação das Aulas 08/14 concluídos no Lote 6), 1.739 negritos, 6.188 cores e itálico restaurado; faltam ênfase/cor dentro de tabelas e linguagem formal |
 | 5 | Raciocínio Lógico Matemático | pendente |
 | 5 | Estatística | pendente |
 | 5 | Direito Constitucional | pendente |
