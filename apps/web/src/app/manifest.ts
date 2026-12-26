@@ -9,7 +9,8 @@ export default function manifest(): MetadataRoute.Manifest {
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: "#f5f8fc",
+    // Mesmo azul do ícone e do primeiro quadro de components/app-splash.
+    background_color: "#0b4ecb",
     theme_color: "#0055ed",
     icons: [
       { src: "/brand/icon-app-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
