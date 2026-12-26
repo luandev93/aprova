@@ -402,8 +402,32 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
   20.021 chaves preservadas, 0 objetos de questão alterados, testes de leitor/impressão/
   tópicos passando.
 - Faltam na matéria: tabelas/detalhes do PDF, destaques coloridos/ênfase e comentários de
-  questões. A Aula 06 de Direito Civil e o lote de Contabilidade de Custos ficaram sem
-  aplicar porque o DeepThink não retornou.
+  questões. A Aula 06 de Direito Civil (PR #88) e o lote de Contabilidade de Custos (PR #89)
+  foram formalizados depois, em lotes próprios.
+
+## Lote 17 — Raciocínio Lógico Matemático (teoria, tabelas e ênfase, 26/12/2026)
+
+- As 19 aulas tiveram a teoria formalizada (voz do autor, `você`, `Vamos`, `Veja`, primeira
+  pessoa e gírias), mantendo exemplos, números, títulos, listas e os 248 marcadores;
+  20.021 chaves e 0 objetos de questão preservados.
+- 5 tabelas restauradas dos PDFs: A03 p. 33, A06 p. 14, A12 p. 4 e A12 p. 24 (duas tabelas
+  lado a lado, agora sequenciais). O quadro de sinais da A12 p. 64 ficou em texto: o grupo de
+  células não cobre todo o texto ao redor e a validação de perda de conteúdo recusou a
+  substituição.
+- 1.211 negritos, 4.360 marcações `<span>` e 2 itálicos restaurados. Ficam pendentes
+  comentários de questões, ênfase/cor dentro de tabelas e o quadro p. 64.
+- Fonte sincronizada pelos trechos de teoria; os comentários das questões da fonte continuam
+  com a redação original. Carga idempotente em 26/12/2026: 321 aulas e 20.021 questões
+  regravadas, 0 criadas, 0 arquivadas, 0 trocas de gabarito e 0 alternativas reordenadas.
+  Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-26/cfc6bbe8/antes-080436.dump`
+  (40.210.264 bytes; sha256 `11420bb95e58…`). API/Web seguem `00172-yem`/`00197-tec`; o
+  importador foi reconstruído (build de US$ 0 pela franquia).
+- Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Novas ferramentas reutilizáveis: `content/tools/sefaz_formalize.py` (formalização com
+  validação de estrutura e sincronização da fonte) e `content/tools/sefaz_pdf_restore.py`
+  (tabelas, negrito, cor e itálico por aula, com recusa de perda de texto).
+
 
 ## Progresso
 
@@ -419,15 +443,15 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
 | 5 | Português — Aulas 00–14 | teoria formalizada nas 15 aulas e carregada; 61 tabelas, 1.739 negritos, 6.188 cores e itálico restaurados; faltam comentários de questões e ênfase/cor dentro de tabelas |
-| 5 | Raciocínio Lógico Matemático | pendente |
+| 5 | Raciocínio Lógico Matemático | 19 aulas com teoria formalizada, 5 tabelas, 1.211 negritos, 4.360 cores e 2 itálicos; faltam comentários de questões, 1 quadro de sinais e ênfase/cor dentro de tabelas |
 | 5 | Estatística | pendente |
 | 5 | Direito Constitucional | pendente |
 | 5 | Direito Administrativo | pendente |
 | 5 | Direito Empresarial | pendente |
 | 5 | Direito Penal | pendente |
-| 5 | Direito Civil | pendente |
+| 5 | Direito Civil | A06 formalizada via Gemini (PR #88); 12 aulas sem teoria (conteúdo nas questões); faltam tabelas/detalhes, destaques e comentários |
 | 5 | Contabilidade Geral — Parte 1 | pendente |
 | 5 | Contabilidade Geral — Parte 2 | pendente |
-| 5 | Contabilidade de Custos | pendente |
+| 5 | Contabilidade de Custos | 7 aulas formalizadas via Gemini e carregadas (PR #89); faltam tabelas/destaques e comentários |
 | 5 | Tecnologia da Informação | pendente |
 | 5 | Economia e Finanças Públicas | pendente |
