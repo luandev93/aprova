@@ -35,7 +35,7 @@ function useReveal(root: React.RefObject<HTMLElement | null>) {
     if (!container || typeof IntersectionObserver === "undefined") return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const fold = window.innerHeight;
-    const pending = Array.from(container.querySelectorAll<HTMLElement>("[data-reveal]")).filter((element) => element.getBoundingClientRect().top > fold * 0.92);
+    const pending = Array.from(container.querySelectorAll<HTMLElement>("[data-reveal]")).filter((element) => element.getBoundingClientRect().top > fold);
     if (!pending.length) return;
     pending.forEach((element) => element.classList.add("is-pending"));
     const observer = new IntersectionObserver((entries) => {
@@ -45,38 +45,10 @@ function useReveal(root: React.RefObject<HTMLElement | null>) {
         entry.target.classList.add("is-revealed");
         observer.unobserve(entry.target);
       }
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    }, { rootMargin: "0px 0px 120px 0px" });
     pending.forEach((element) => observer.observe(element));
     return () => observer.disconnect();
   }, [root]);
-}
-
-/** Contador que sobe até o valor real ao aparecer. Sem animação, mostra o número final. */
-function CountUp({ value }: { value: number }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const [shown, setShown] = useState(value);
-  useEffect(() => {
-    const element = ref.current;
-    if (!element || typeof IntersectionObserver === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let frame = 0;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry?.isIntersecting) return;
-      observer.disconnect();
-      const start = performance.now();
-      const duration = 900;
-      const tick = (now: number) => {
-        const progress = Math.min(1, (now - start) / duration);
-        setShown(Math.round(value * (1 - Math.pow(1 - progress, 3))));
-        if (progress < 1) frame = requestAnimationFrame(tick);
-      };
-      setShown(0);
-      frame = requestAnimationFrame(tick);
-    }, { threshold: 0.6 });
-    observer.observe(element);
-    return () => { observer.disconnect(); cancelAnimationFrame(frame); };
-  }, [value]);
-  return <span ref={ref} className="public-home__count">{shown.toLocaleString("pt-BR")}</span>;
 }
 
 export function PublicHome() {
@@ -105,15 +77,15 @@ export function PublicHome() {
       <main id="main-content" tabIndex={-1}>
         <section className="public-home__container public-home__hero" aria-labelledby="home-title">
           <div className="public-home__hero-copy">
-            <h1 id="home-title" className="public-home__enter public-home__enter--2">Questões de provas anteriores, <span>comentadas como uma aula.</span></h1>
-            <p className="public-home__lead public-home__enter public-home__enter--3">Preparação focada no seu cargo e na banca da sua prova. Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
-            <div className="public-home__actions public-home__enter public-home__enter--4"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href="#concursos" className="public-home__button public-home__button--secondary"><ListIcon/>Ver concursos 2027<ChevronRightIcon/></a></div>
-            <div className="public-home__hero-features public-home__enter public-home__enter--5" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Foco no cargo e na banca</span><span><CheckIcon size={16}/>Questões anteriores</span><span><CheckIcon size={16}/>Comentário em formato de aula</span><span><CheckIcon size={16}/>Progresso por assunto</span></div>
+            <h1 id="home-title">Questões de provas anteriores, <span>comentadas como uma aula.</span></h1>
+            <p className="public-home__lead">Preparação focada no seu cargo e na banca da sua prova. Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
+            <div className="public-home__actions"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href="#concursos" className="public-home__button public-home__button--secondary"><ListIcon/>Ver concursos 2027<ChevronRightIcon/></a></div>
+            <div className="public-home__hero-features" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Foco no cargo e na banca</span><span><CheckIcon size={16}/>Questões anteriores</span><span><CheckIcon size={16}/>Comentário em formato de aula</span><span><CheckIcon size={16}/>Progresso por assunto</span></div>
           </div>
           <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
         </section>
         <div className="public-home__container public-home__stats" aria-label="O APROVADO em números">
-          {stats.map(({ value, label, Icon }) => <div className="public-home__stat" key={label}><span className="public-home__icon"><Icon size={28}/></span><div><strong><CountUp value={value}/></strong><span>{label}</span></div></div>)}
+          {stats.map(({ value, label, Icon }) => <div className="public-home__stat" key={label}><span className="public-home__icon"><Icon size={28}/></span><div><strong>{value.toLocaleString("pt-BR")}</strong><span>{label}</span></div></div>)}
         </div>
 
         <section className="public-home__section public-home__journey" id="metodo" aria-labelledby="experience-title">
