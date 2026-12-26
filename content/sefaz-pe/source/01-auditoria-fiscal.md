@@ -32,7 +32,24 @@
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS 1) Quais são os objetivos gerais da Auditoria e do Auditor Independente? 2) O que é Estrutura de relatório financeiro aplicável? 3) O que são Evidências de auditoria? 4) Quais as características das Evidências de auditoria? 5) Diferencie suficiência de adequação. 6) Defina Risco de Auditoria. 7) Como é a composição do Risco de Auditoria? 8) O que é Risco de Distorção Relevante? 9) O que é Risco Inerente? 10) O que Risco de Detecção? 11) O que é Risco de Controle? 12) Defina Ceticismo Profissional. 13) Defina Julgamento Profissional. 14) O que é Asseguração Razoável? 15) O que é distorção? 16) O que são premissas?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1) Quais são os objetivos gerais da Auditoria e do Auditor Independente? |
+| 2) O que é Estrutura de relatório financeiro aplicável? |  |
+|  | 3) O que são Evidências de auditoria? |
+| 4) Quais as características das Evidências de auditoria? |  |
+|  | 5) Diferencie suficiência de adequação. |
+| 6) Defina Risco de Auditoria. |  |
+|  | 7) Como é a composição do Risco de Auditoria? |
+| 8) O que é Risco de Distorção Relevante? |  |
+|  | 9) O que é Risco Inerente? |
+| 10) O que Risco de Detecção? |  |
+|  | 11) O que é Risco de Controle? |
+| 12) Defina Ceticismo Profissional. |  |
+|  | 13) Defina Julgamento Profissional. |
+| 14) O que é Asseguração Razoável? |  |
+|  | 15) O que é distorção? |
+| 16) O que são premissas? |  |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -132,53 +149,31 @@ Letra E: ERRADA. Esse é o objetivo da auditoria interna.
 
 Segue um quadro comparativo, muito cobrado em provas, com as principais diferenças entre Auditoria Interna e Auditoria Externa.
 
-DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA
-
-Elementos Auditoria Interna Auditoria Externa
-
-Sujeito Funcionários da empresa (interno) – via de regra
-
-Profissional independente (externo)
-
-Ação e Objetivo Exames dos controles operacionais
-
-Exame das demonstrações financeiras
-
-Finalidade Promover melhorias nos controles operacionais
-
-Opinar sobre as demonstrações financeiras
-
-Relatório principal
-
-Recomendações de controle interno e eficiência administrativa
-
-Relatório (parecer)
-
-Grau de independência
-
-Menos amplo Mais amplo
-
-Interessados no trabalho
-
-Própria Empresa Empresa e público em geral
-
-Responsabilidade Trabalhista Profissional, civil e criminal
-
-Continuidade do trabalho
-
-Contínuo Periódico / Pontual
-
-Tipo de Auditoria Contábil e operacional Contábil
-
-Quem exerce a atividades
-
-2Contador com registro no CRC
-
-Documento que produz
-
-Relatório
-
-Fonte: Auditoria Contábil – Teoria e Prática – Crepaldi (2012) – Adaptado
+|  | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA |
+|---|---|---|---|---|---|
+|  | Elementos |  | Auditoria Interna |  | Auditoria Externa |
+| Sujeito | Sujeito |  | Funcionários da empresa |  | Profissional independente |
+|  |  |  | (interno) – via de regra |  | (externo) |
+| Ação e Objetivo |  |  | Exames dos controles |  | Exame das demonstrações |
+|  |  |  | operacionais |  | financeiras |
+| Finalidade |  |  | Promover melhorias nos |  | Opinar sobre as demonstrações |
+|  |  |  | controles operacionais |  | financeiras |
+| Relatório principal |  |  | Recomendações de controle | Relatório (parecer) | Relatório (parecer) |
+|  |  |  | interno e eficiência |  |  |
+|  |  |  | administrativa |  |  |
+|  | Grau de | Menos amplo | Menos amplo | Mais amplo |  |
+|  | independência |  |  |  |  |
+|  | Interessados no | Própria Empresa |  | Empresa e público em geral |  |
+|  | trabalho |  |  |  |  |
+|  | Responsabilidade |  | Trabalhista |  | Profissional, civil e criminal |
+|  | Continuidade do | Contínuo | Contínuo | Periódico / Pontual | Periódico / Pontual |
+|  | trabalho |  |  |  |  |
+|  | Tipo de Auditoria |  | Contábil e operacional |  | Contábil |
+|  | Quem exerce a | 2Contador com registro no CRC | 2Contador com registro no CRC |  |  |
+|  | atividades |  |  |  |  |
+|  | Documento que | Relatório |  |  |  |
+|  | produz |  |  |  |  |
+| Fonte: Auditoria Contábil – Teoria e Prática – Crepaldi (2012) – Adaptado |  |  |  |  |  |
 
 2Há um ponto polêmico em relação à formação exigida do auditor interno. Vejamos o que as normas mencionam sobre a formação desse profissional:
 
@@ -4840,49 +4835,30 @@ c. acesso irrestrito àqueles dentro da entidade que o auditor determina ser nec
 
 1.
 
-DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA
-
-Elementos Auditoria Interna Auditoria Externa
-
-Sujeito Funcionários da empresa – via de regra
-
-Profissional independente
-
-(externo)
-
-Ação e Objetivo Exames dos controles operacionais
-
-Exame das demonstrações financeiras
-
-Finalidade Promover melhorias nos controles operacionais
-
-Opinar sobre as demonstrações financeiras
-
-Relatório principal
-
-Recomendações de controle interno e eficiência administrativa
-
-Relatório (parecer)
-
-Grau de independência Menos amplo Mais amplo
-
-Interessados no
-
-trabalho Própria Empresa Empresa e público em geral
-
-Responsabilidade Trabalhista Profissional, civil e criminal
-
-Continuidade do
-
-trabalho Contínuo Periódico / Pontual
-
-Tipo de Auditoria Contábil e operacional Contábil
-
-Quem exerce a atividades
-
-2Contador com registro no CRC
-
-Documento que produz
+|  | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA | DIFERENÇAS ENTRE AUDITORIA INTERNA E EXTERNA |
+|---|---|---|---|---|---|
+|  | Elementos |  | Auditoria Interna |  | Auditoria Externa |
+| Sujeito | Sujeito | Funcionários da empresa – via de regra |  |  | Profissional independente |
+|  |  |  |  |  | (externo) |
+| Ação e Objetivo |  |  | Exames dos controles |  | Exame das demonstrações |
+|  |  |  | operacionais |  | financeiras |
+| Finalidade |  |  | Promover melhorias nos |  | Opinar sobre as demonstrações |
+|  |  |  | controles operacionais |  | financeiras |
+| Relatório principal |  |  | Recomendações de controle | Relatório (parecer) |  |
+|  |  |  | interno e eficiência |  |  |
+|  |  |  | administrativa |  |  |
+|  | Grau de | Menos amplo |  | Mais amplo |  |
+|  | independência |  |  |  |  |
+|  | Interessados no | Própria Empresa |  | Empresa e público em geral |  |
+|  | trabalho |  |  |  |  |
+|  | Responsabilidade |  | Trabalhista |  | Profissional, civil e criminal |
+|  | Continuidade do | Contínuo |  | Periódico / Pontual |  |
+|  | trabalho |  |  |  |  |
+|  | Tipo de Auditoria |  | Contábil e operacional |  | Contábil |
+|  | Quem exerce a | 2Contador com registro no CRC | 2Contador com registro no CRC |  |  |
+|  | atividades |  |  |  |  |
+|  | Documento que | Relatório |  |  |  |
+|  | produz |  |  |  |  |
 
 Relatório
 
@@ -7565,15 +7541,26 @@ Conclusões e recomendações efetuadas
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS 1) O que é planejamento de auditoria? 2) Quais as atividades que devem ser realizadas pelo auditor no início do trabalho de auditoria corrente? 3) Como o planejamento de auditoria está dividido? 4) Qual a relação existente entre plano de auditoria e estratégia global?
-
-5) Quais as obrigações do Auditor ao definir a estratégia global? 6) Quais as obrigações do Auditor ao definir o plano de auditoria? 7) O planejamento de auditoria é imutável? 8) Quais as obrigações do Auditor antes de começar os trabalhos de auditoria inicial? 9) O planejamento deve ser encerrado antes de iniciados os trabalhos?
-
-10) Cite aspectos que o planejamento deve considerar antes da identificação e avaliação pelo auditor dos riscos de distorções relevantes? 11) Caracterize o plano de auditoria.
-
-12) O que é Documentação de Auditoria? 13) Como (em que contexto) o auditor deve preparar a documentação de auditoria?
-
-14) A forma, o conteúdo e a extensão da documentação de auditoria dependem de quais fatores? 15) A documentação de auditoria substitui os registros contábeis da entidade? 16) Qual o período de retenção da documentação de auditoria? 17) Qual o limite de tempo apropriado para concluir a montagem do arquivo final de auditoria? 18) De quem é a propriedade da documentação de auditoria?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1) O que é planejamento de auditoria? |
+| 2) Quais as atividades que devem ser realizadas pelo auditor no início do trabalho de auditoria corrente? |  |
+|  | 3) Como o planejamento de auditoria está dividido? |
+| 4) Qual a relação existente entre plano de auditoria e estratégia global? |  |
+|  | 5) Quais as obrigações do Auditor ao definir a estratégia global? |
+| 6) Quais as obrigações do Auditor ao definir o plano de auditoria? |  |
+|  | 7) O planejamento de auditoria é imutável? |
+| 8) Quais as obrigações do Auditor antes de começar os trabalhos de auditoria inicial? |  |
+|  | 9) O planejamento deve ser encerrado antes de iniciados os trabalhos? |
+| 10) Cite aspectos que o planejamento deve considerar antes da identificação e avaliação pelo auditor dos riscos de distorções relevantes? |  |
+|  | 11) Caracterize o plano de auditoria. |
+| 12) O que é Documentação de Auditoria? |  |
+|  | 13) Como (em que contexto) o auditor deve preparar a documentação de auditoria? |
+| 14) A forma, o conteúdo e a extensão da documentação de auditoria dependem de quais fatores? |  |
+|  | 15) A documentação de auditoria substitui os registros contábeis da entidade? |
+| 16) Qual o período de retenção da documentação de auditoria? |  |
+|  | 17) Qual o limite de tempo apropriado para concluir a montagem do arquivo final de auditoria? |
+| 18) De quem é a propriedade da documentação de auditoria? |  |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -12066,37 +12053,25 @@ A capacidade e a competência dos membros individuais da equipe
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS
-
-1. O que é evidência de auditoria?
-
-2. Quais as principais características da evidência de auditoria?
-
-3. Como a suficiência e a adequação da evidência de auditoria se relacionam?
-
-4. Que fatores afetam a qualidade de toda evidência de auditoria?
-
-5. Como a evidência de auditoria é obtida?
-
-6. Que ações o auditor deve adotar se houver inconsistência ou dúvidas quanto à confiabilidade da evidência de auditoria?
-
-7. Em regra, obtém-se mais segurança com evidência de auditoria obtida a partir de fontes internas ou externas?
-
-8. Qual a relação entre evidências e procedimentos de auditoria?
-
-9. Quais as “categorias” (e “subcategorias”) de procedimentos de auditoria?
-
-10. O que são testes de controles?
-
-11. O que são procedimentos substantivos?
-
-12. Defina testes de observância.
-
-13. Defina testes substantivos.
-
-14. Quais os tipos específicos de procedimentos elencados nas normas?
-
-15. No contexto das normas de auditoria independente, existe correlação direta entre os tipos específicos de procedimentos e as suas categorias?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1. O que é evidência de auditoria? |
+| 2. Quais as principais características da evidência de auditoria? |  |
+|  | 3. Como a suficiência e a adequação da evidência de auditoria se relacionam? |
+| 4. Que fatores afetam a qualidade de toda evidência de auditoria? |  |
+|  | 5. Como a evidência de auditoria é obtida? |
+| 6. Que ações o auditor deve adotar se houver inconsistência ou dúvidas quanto à confiabilidade da evidência de auditoria? |  |
+|  | 7. Em regra, obtém-se mais segurança com evidência de auditoria obtida a partir de fontes |
+|  | internas ou externas? |
+| 8. Qual a relação entre evidências e procedimentos de auditoria? |  |
+|  | 9. Quais as “categorias” (e “subcategorias”) de procedimentos de auditoria? |
+| 10. O que são testes de controles? |  |
+|  | 11. O que são procedimentos substantivos? |
+| 12. Defina testes de observância. |  |
+|  | 13. Defina testes substantivos. |
+| 14. Quais os tipos específicos de procedimentos elencados nas normas? |  |
+|  | 15. No contexto das normas de auditoria independente, existe correlação direta entre os tipos |
+|  | específicos de procedimentos e as suas categorias? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -12424,11 +12399,15 @@ Fazem parte dos procedimentos substantivos os testes de detalhes (seriam um deta
 
 Como veremos na próxima seção, as Normas de Auditoria Interna utilizam nomenclatura própria ao elencar os procedimentos de auditoria interna. Nesse ponto específico da nossa disciplina, as bancas – muitas vezes – cobram de forma indistinta conceitos e institutos da Auditoria Independente e da Auditoria Interna. Podemos adiantar que é possível fazer uma associação entre as “subcategorias” acima apresentadas e os tipos de procedimentos previstos na NBC TI 01. Vejamos:
 
-NBC TA 330 NBC TI 01
+|  | NBC TA 330 | NBC TA 330 | NBC TI 01 |
+|---|---|---|---|
+|  | Testes de controle |  | Testes de observância |
+| Procedimentos Substantivos |  | Testes Substantivos |  |
 
-Testes de controle Testes de observância
-
-Procedimentos Substantivos Testes Substantivos
+| NBC TA 330 | NBC TI 01 |
+|---|---|
+| Testes de controle | Testes de observância |
+| Procedimentos Substantivos | Testes Substantivos |
 
 Veremos, mais à frente em nossa aula, as definições dos tipos de procedimentos de auditoria interna. Adiantamos que, assim como os testes de controle, os chamados testes de observância relacionam-se com a obtenção de segurança quanto ao efetivo funcionamento dos controles estabelecidos. Os testes substantivos, por sua vez, visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade (ou seja, afirmações, que representam as informações presentes nas demonstrações contábeis).
 
@@ -17238,25 +17217,17 @@ As normas de auditoria interna, por sua vez, “amarram” como espécies do gê
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-1) O que é amostragem em auditoria?
-
-2) A amostragem deve ser necessariamente estatística?
-
-3) O que é estratificação?
-
-4) O que o auditor deve considerar ao definir uma amostra de auditoria?
-
-5) O tamanho da amostra deve ser levado em consideração ao se decidir entre a abordagem estatística ou não estatística?
-
-6) O tamanho da amostra é afetado pelo risco de amostragem?
-
-7) Quais os principais métodos para seleção de itens para a amostra? Em que consiste cada um?
-
-8) Quais fatores têm relação direta com o tamanho da amostra?
-
-9) Quais fatores têm relação inversa com o tamanho da amostra?
-
-10) A quantidade de unidades de amostragem afeta o tamanho da amostra?
+| 1) O que é amostragem em auditoria? | 1) O que é amostragem em auditoria? |
+|---|---|
+|  | 2) A amostragem deve ser necessariamente estatística? |
+| 3) O que é estratificação? |  |
+|  | 4) O que o auditor deve considerar ao definir uma amostra de auditoria? |
+| 5) O tamanho da amostra deve ser levado em consideração ao se decidir entre a abordagem estatística ou não estatística? |  |
+|  | 6) O tamanho da amostra é afetado pelo risco de amostragem? |
+| 7) Quais os principais métodos para seleção de itens para a amostra? Em que consiste cada um? |  |
+|  | 8) Quais fatores têm relação direta com o tamanho da amostra? |
+| 9) Quais fatores têm relação inversa com o tamanho da amostra? |  |
+|  | 10) A quantidade de unidades de amostragem afeta o tamanho da amostra? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -17592,43 +17563,31 @@ Resumindo as informações relacionadas à seleção com base em valor:
 
 Vejamos, agora, o que nos ensinam os Apêndices 2 e 3 da norma – muito cobrados em provas!
 
-APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS TESTES DE CONTROLES E PARA OS TESTES DE DETALHES FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA
-
-Testes de Controle Testes de Detalhes
-
-Fator Relação Fator Relação
-
-Avaliação de riscos considera os controles relevantes
-
-Direta Avaliação do risco de distorção relevante
-
-Direta
-
-Taxa tolerável de desvio
-
-Inversa Distorção tolerável Inversa
-
-Taxa esperada de desvios
-
-Direta Valor da distorção que o auditor espera encontrar
-
-Direta
-
-Nível de segurança desejado de que a taxa tolerável não seja excedida pela taxa real de desvio na população
-
-Direta Nível de segurança desejado de que a distorção tolerável não é excedida pela distorção real na população
-
-Direta
-
--Uso de outros procedimentos substantivos
-
-Inversa
-
--Estratificação da população
-
-Inversa
-
-Quantidade de unidades de amostragem na população: efeito negligenciável
+| APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS | APÊNDICES 2 E 3 – FATORES QUE INFLUENCIAM O TAMANHO DA AMOSTRA PARA OS |
+|---|---|---|---|---|---|---|---|
+| TESTES DE CONTROLES E PARA OS TESTES DE DETALHES |  |  |  |  |  |  |  |
+|  | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA |  |  |  |  |  |  |
+|  | Testes de Controle |  |  |  | Testes de Detalhes |  |  |
+| Fator | Fator | Relação | Relação | Fator | Fator | Relação | Relação |
+|  | Avaliação de riscos | Direta |  |  | Avaliação do risco | Direta |  |
+|  | considera os |  |  |  | de distorção |  |  |
+|  | controles relevantes |  |  |  | relevante |  |  |
+| Taxa tolerável de desvio | Taxa tolerável de | Inversa |  | Distorção tolerável | Distorção tolerável | Inversa |  |
+|  | desvio |  |  |  |  |  |  |
+| Taxa esperada de desvios |  | Direta |  |  | Valor da distorção | Direta |  |
+|  |  |  |  |  | que o auditor espera |  |  |
+|  |  |  |  |  | encontrar |  |  |
+|  | Nível de segurança | Direta |  |  | Nível de segurança | Direta |  |
+|  | desejado de que a |  |  |  | desejado de que a |  |  |
+|  | taxa tolerável não |  |  |  | distorção tolerável |  |  |
+|  | seja excedida pela |  |  |  | não é excedida pela |  |  |
+|  | taxa real de desvio |  |  |  | distorção real na |  |  |
+|  | na população |  |  |  | população |  |  |
+| - | - |  |  | Uso de outros procedimentos substantivos | Uso de outros | Inversa |  |
+|  |  |  |  |  | procedimentos |  |  |
+|  |  |  |  |  | substantivos |  |  |
+| - |  |  |  | Estratificação da população |  | Inversa |  |
+| Quantidade de unidades de amostragem na população: efeito negligenciável |  |  |  |  |  |  |  |
 
 A memorização da relação entre os fatores acima apresentados e o tamanho da amostra é muito importante para provas. Esse processo é facilitado pela correta interpretação dessas relações. Vejamos exemplos de como raciocinar nesse sentido:
 
@@ -20002,51 +19961,25 @@ efeito, se houver, no tamanho da amostra. Já para pequenas populações, a amos
 
 4.
 
-FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA
-
-Testes de Controle Testes de Detalhes
-
-Fator Relação Fator Relação
-
-Avaliação de riscos considera os controles relevantes
-
-Direta
-
-Avaliação do risco de distorção relevante
-
-Direta
-
-Taxa tolerável de
-
-desvio Inversa Distorção
-
-tolerável Inversa
-
-Taxa esperada
-
-de desvios Direta
-
-Valor da distorção que o auditor espera encontrar
-
-Direta
-
-Nível de segurança desejado de que a taxa tolerável não seja excedida pela taxa real de desvio na população
-
-Direta
-
-Nível de segurança desejado de que a distorção tolerável não é excedida pela distorção real na população
-
-Direta
-
-Uso de outros procedimentos substantivos
-
-Inversa
-
--Estratificação da
-
-população Inversa
-
-Quantidade de unidades de amostragem na população: efeito negligenciável
+|  | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA | FATORES QUE INFLUENCIAM NO TAMANHO DA AMOSTRA |
+|---|---|---|---|---|---|
+|  | Testes de Controle |  |  | Testes de Detalhes |  |
+| Fator |  | Relação | Fator |  | Relação |
+|  | Avaliação de | Direta |  | Avaliação do | Direta |
+|  | riscos considera |  |  | risco de |  |
+|  | os controles |  |  | distorção |  |
+|  | relevantes |  |  | relevante |  |
+| Taxa tolerável de desvio |  | Inversa | Distorção tolerável |  | Inversa |
+| Taxa esperada de desvios |  | Direta |  | Valor da | Direta |
+|  |  |  |  | distorção que o |  |
+|  |  |  |  | auditor espera |  |
+|  |  |  |  | encontrar |  |
+| Nível de segurança desejado de que a taxa tolerável não seja excedida pela taxa real de desvio na população |  | Direta | Nível de segurança desejado de que a distorção tolerável não é excedida pela distorção real na população |  | Direta |
+| - |  |  |  | Uso de outros | Inversa |
+|  |  |  |  | procedimentos |  |
+|  |  |  |  | substantivos |  |
+| - |  |  | Estratificação da população |  | Inversa |
+| Quantidade de unidades de amostragem na população: efeito negligenciável |  |  |  |  |  |
 
 5.
 
@@ -21040,47 +20973,28 @@ Quando um auditor realiza uma seleção com base em valores em que o tamanho, a 
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS
-
-1. De quem é a responsabilidade principal pela prevenção e detecção de fraudes e erros?
-
-2. Qual a responsabilidade do auditor em relação à fraude?
-
-3. O que diferencia a fraude do erro?
-
-4. Com qual tipo de fraude o auditor deve se preocupar?
-
-5. Quais as três características presentes na fraude?
-
-6. O que é fator de risco de fraude?
-
-7. A quem o auditor deve comunicar a identificação de uma fraude ou suspeita de fraude?
-
-8. É possível o auditor se retirar do trabalho em função de fraude ou suspeita de fraude?
-
-9. O que define o Risco de Auditoria?
-
-10. O que é Risco de Detecção?
-
-11. O que é Risco de Distorção Relevante?
-
-12. O que é Risco Inerente?
-
-13. O que é Risco de Controle?
-
-14. Qual a relação entre o Risco de Detecção e o Risco de Distorção Relevante?
-
-15. O que significa relevância, no contexto das evidências de auditoria?
-
-16. Quando uma distorção é considerada relevante?
-
-17. O que é materialidade para execução de auditoria?
-
-18. Como se dá a determinação da materialidade em auditoria?
-
-19. É possível revisar a materialidade? Quando?
-
-20. Qual a relação entre risco e relevância?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1. De quem é a responsabilidade principal pela prevenção e detecção de fraudes e erros? |
+| 2. Qual a responsabilidade do auditor em relação à fraude? |  |
+|  | 3. O que diferencia a fraude do erro? |
+| 4. Com qual tipo de fraude o auditor deve se preocupar? |  |
+|  | 5. Quais as três características presentes na fraude? |
+| 6. O que é fator de risco de fraude? |  |
+|  | 7. A quem o auditor deve comunicar a identificação de uma fraude ou suspeita de fraude? |
+| 8. É possível o auditor se retirar do trabalho em função de fraude ou suspeita de fraude? |  |
+|  | 9. O que define o Risco de Auditoria? |
+| 10. O que é Risco de Detecção? |  |
+|  | 11. O que é Risco de Distorção Relevante? |
+| 12. O que é Risco Inerente? |  |
+|  | 13. O que é Risco de Controle? |
+| 14. Qual a relação entre o Risco de Detecção e o Risco de Distorção Relevante? |  |
+|  | 15. O que significa relevância, no contexto das evidências de auditoria? |
+| 16. Quando uma distorção é considerada relevante? |  |
+|  | 17. O que é materialidade para execução de auditoria? |
+| 18. Como se dá a determinação da materialidade em auditoria? |  |
+|  | 19. É possível revisar a materialidade? Quando? |
+| 20. Qual a relação entre risco e relevância? |  |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -26502,25 +26416,14 @@ Opinião Adversa
 
 Abstenção de opinião
 
-Natureza do assunto que gerou a modificação
-
-Julgamento do auditor sobre a disseminação de forma generalizada dos efeitos ou possíveis efeitos sobre as demonstrações contábeis
-
-Relevante, mas não generalizado
-
-Relevante e generalizado
-
-Demonstrações contábeis apresentam distorções relevantes
-
-Opinião com ressalva
-
-Opinião adversa
-
-Impossibilidade de se obter evidência de auditoria apropriada e suficiente
-
-Opinião com ressalva
-
-Abstenção de opinião
+| Natureza do assunto que gerou a modificação | Natureza do assunto que gerou a modificação | Natureza do assunto que gerou a modificação | Julgamento do auditor sobre a disseminação de | Julgamento do auditor sobre a disseminação de | Julgamento do auditor sobre a disseminação de |
+|---|---|---|---|---|---|
+|  |  |  | forma generalizada dos efeitos ou possíveis efeitos |  |  |
+|  |  |  | sobre as demonstrações contábeis |  |  |
+|  |  |  | Relevante, mas não |  | Relevante e |
+|  |  |  | generalizado |  | generalizado |
+|  | Demonstrações contábeis apresentam distorções relevantes | Opinião com ressalva |  | Opinião adversa |  |
+|  | Impossibilidade de se obter evidência de auditoria apropriada e suficiente | Opinião com ressalva |  | Abstenção de opinião |  |
 
 No sentido das linhas (horizontal), encontram-se as variáveis referentes à obtenção ou não de evidência de que as demonstrações apresentam distorções. Na primeira linha do quadrante, o auditor consegue obter evidências, e na segunda linha há impossibilidade de se obter evidência apropriada e suficiente.
 
@@ -27015,19 +26918,23 @@ As normas do Conselho Federal de Contabilidade (CFC), que determinam a emissão 
 
 Os tópicos relacionados à forma de apresentação do relatório não costumam ser muito cobrados em provas, no entanto achamos válido destacá-los – mais a título ilustrativo – por se tratarem de “novidades” normativas.
 
-Principais modificações na estrutura de relatório:
-
-a) Opinião deve vir no início do relatório (e não mais no final).
-
-b) Base para opinião, seja ela não modificada, com ressalva, opinião adversa ou abstenção de opinião: o parágrafo sobre essas circunstâncias deve vir logo após a opinião.
-
-c) Principais assuntos de auditoria: essa é outra grande mudança, mas somente será exigida para as empresas listadas em Bolsa de Valores, podendo ser adotada para outras sociedades, opcionalmente. Por ser um tema integralmente novo em relação ao relatório dos auditores, foi necessária a emissão de uma norma específica sobre isso, que é a NBC TA 701. Segundo essa norma:
-
-“O auditor deve descrever cada um dos principais assuntos de auditoria, utilizando um subtítulo adequado para cada um deles, em seção separada do relatório, sob o título de Principais assuntos de auditoria.”
-
-“O texto de introdução dessa seção do relatório deve afirmar que: os principais assuntos de auditoria são aqueles que, segundo o julgamento profissional do auditor, foram os mais significativos na auditoria das demonstrações contábeis do período corrente.”
-
-d) Outras informações que acompanham as Demonstrações Financeiras: via de regra, no Brasil, as informações adicionais contidas no conjunto de demonstrações contábeis estão contidas no Relatório da Administração, mas podem incluir outras informações além dessa. Atualmente, o auditor tem a obrigação de ler estes documentos e verificar
+| Principais modificações na estrutura de relatório: | Principais modificações na estrutura de relatório: |
+|---|---|
+| a) Opinião deve vir no início do relatório (e não mais no final). |  |
+| b) Base para opinião, seja ela não modificada, com ressalva, opinião adversa ou abstenção de opinião: o parágrafo sobre essas circunstâncias deve vir logo após a opinião. |  |
+|  | c) Principais assuntos de auditoria: essa é outra grande mudança, mas somente será |
+|  | exigida para as empresas listadas em Bolsa de Valores, podendo ser adotada para |
+|  | outras sociedades, opcionalmente. Por ser um tema integralmente novo em relação ao |
+|  | relatório dos auditores, foi necessária a emissão de uma norma específica sobre isso, |
+|  | que é a NBC TA 701. Segundo essa norma: |
+|  | “O auditor deve descrever cada um dos principais assuntos de auditoria, utilizando um |
+|  | subtítulo adequado para cada um deles, em seção separada do relatório, sob o título de |
+|  | Principais assuntos de auditoria.” |
+|  | “O texto de introdução dessa seção do relatório deve afirmar que: os principais |
+|  | assuntos de auditoria são aqueles que, segundo o julgamento profissional do auditor, |
+|  | foram os mais significativos na auditoria das demonstrações contábeis do período |
+|  | corrente.” |
+| d) Outras informações que acompanham as Demonstrações Financeiras: via de regra, no Brasil, as informações adicionais contidas no conjunto de demonstrações contábeis estão contidas no Relatório da Administração, mas podem incluir outras informações além dessa. Atualmente, o auditor tem a obrigação de ler estes documentos e verificar |  |
 
 se não há nenhuma inconsistência de dados em relação ao conteúdo do conjunto das demonstrações contábeis sobre a qual emite sua opinião. No novo formato, o auditor não emitirá opinião sobre estas “Outras Informações”, no entanto deverá revelar no seu relatório, que estas informações são de responsabilidade da Administração da Companhia, devendo incluir no seu relatório o seguinte texto:
 
@@ -31284,19 +31191,15 @@ BRASIL. Conselho Federal de Contabilidade. NBC TA – de Auditoria Independente 
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS
-
-1) O que é Controle interno?
-
-2) De que é composto o sistema contábil e de controles internos?
-
-3) Em que categorias se enquadra o controle interno?
-
-4) Quais os elementos ou componentes da estrutura de controle interno? 5) Quais os elementos do ambiente de controle?
-
-6) Que tipo de deficiências de controle interno devem ser comunicadas pelo auditor?
-
-7) A quem o auditor deve comunicar essas deficiências? Em qual formato?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1) O que é Controle interno? |
+| 2) De que é composto o sistema contábil e de controles internos? |  |
+|  | 3) Em que categorias se enquadra o controle interno? |
+| 4) Quais os elementos ou componentes da estrutura de controle interno? |  |
+|  | 5) Quais os elementos do ambiente de controle? |
+| 6) Que tipo de deficiências de controle interno devem ser comunicadas pelo auditor? |  |
+|  | 7) A quem o auditor deve comunicar essas deficiências? Em qual formato? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -31548,33 +31451,25 @@ COMUNICAÇÃO
 
 MONITORAMENTO
 
-Estrutura e Componentes do Controle interno (NBC T 16.8):
-
-Ambiente de controle: deve demonstrar o grau de comprometimento em todos os níveis da administração com a qualidade do controle interno em seu conjunto.
-
-Mapeamento de riscos: é a identificação dos eventos ou das condições que podem afetar a qualidade da informação contábil.
-
-Avaliação de riscos: corresponde à análise da relevância dos riscos identificados, incluindo:
-
-(a) a avaliação da probabilidade de sua ocorrência;
-
-(b) a forma como serão gerenciados;
-
-(c) a definição das ações a serem implementadas para prevenir a sua ocorrência ou minimizar seu potencial; e
-
-(d) a resposta ao risco, indicando a decisão gerencial para mitigar os riscos, a partir de uma abordagem geral e estratégica, considerando as hipóteses de eliminação, redução, aceitação ou compartilhamento.
-
-Procedimentos de controle: são medidas e ações estabelecidas para prevenir ou detectar os riscos inerentes ou potenciais à tempestividade, à fidedignidade e à precisão da informação contábil, classificando-se em:
-
-(a) procedimentos de prevenção – medidas que antecedem o processamento de um ato ou um fato, para prevenir a ocorrência de omissões, inadequações e intempestividade da informação contábil;
-
-(b) procedimentos de detecção – medidas que visem à identificação, concomitante ou a posteriori, de erros, omissões, inadequações e intempestividade da informação contábil.
-
-Monitoramento: compreende o acompanhamento dos pressupostos do controle interno, visando assegurar a sua adequação aos objetivos, ao ambiente, aos recursos e aos riscos.
-
-O sistema de informação e comunicação da entidade do setor público: deve identificar, armazenar e comunicar toda informação relevante, na forma e no período determinados, a fim de permitir a realização dos procedimentos estabelecidos e outras responsabilidades, orientar a tomada de decisão, permitir o monitoramento de ações e
-
-contribuir para a realização de todos os objetivos de controle interno.
+| Estrutura e Componentes do Controle interno (NBC T 16.8): | Estrutura e Componentes do Controle interno (NBC T 16.8): |
+|---|---|
+|  | Ambiente de controle: deve demonstrar o grau de comprometimento em todos os níveis |
+|  | da administração com a qualidade do controle interno em seu conjunto. |
+| Mapeamento de riscos: é a identificação dos eventos ou das condições que podem afetar a qualidade da informação contábil. Avaliação de riscos: corresponde à análise da relevância dos riscos identificados, incluindo: (a) a avaliação da probabilidade de sua ocorrência; (b) a forma como serão gerenciados; (c) a definição das ações a serem implementadas para prevenir a sua ocorrência ou minimizar seu potencial; e (d) a resposta ao risco, indicando a decisão gerencial para mitigar os riscos, a partir de uma abordagem geral e estratégica, considerando as hipóteses de eliminação, redução, aceitação ou compartilhamento. |  |
+|  | Procedimentos de controle: são medidas e ações estabelecidas para prevenir ou detectar |
+|  | os riscos inerentes ou potenciais à tempestividade, à fidedignidade e à precisão da |
+|  | informação contábil, classificando-se em: |
+|  | (a) procedimentos de prevenção – medidas que antecedem o processamento de um ato |
+|  | ou um fato, para prevenir a ocorrência de omissões, inadequações e intempestividade da |
+|  | informação contábil; |
+|  | (b) procedimentos de detecção – medidas que visem à identificação, concomitante ou a |
+|  | posteriori, de erros, omissões, inadequações e intempestividade da informação contábil. |
+| Monitoramento: compreende o acompanhamento dos pressupostos do controle interno, visando assegurar a sua adequação aos objetivos, ao ambiente, aos recursos e aos riscos. |  |
+|  | O sistema de informação e comunicação da entidade do setor público: deve identificar, |
+|  | armazenar e comunicar toda informação relevante, na forma e no período determinados, |
+|  | a fim de permitir a realização dos procedimentos estabelecidos e outras |
+|  | responsabilidades, orientar a tomada de decisão, permitir o monitoramento de ações e |
+|  | contribuir para a realização de todos os objetivos de controle interno. |
 
 Confira uma questão de prova:
 
@@ -32010,19 +31905,37 @@ Os princípios de controle interno administrativo, segundo a norma, constituem-s
 
 3 Auditoria: um curso moderno e completo. 8ª ed. São Paulo: Atlas, 2012, p. 79.
 
-Princípios de controle interno administrativo (IN SFC 01/2001)
-
-I. relação custo/benefício - consiste na avaliação do custo de um controle em relação aos benefícios que ele possa proporcionar; II. qualificação adequada, treinamento e rodízio de funcionários - a eficácia dos controles internos administrativos está diretamente relacionada com a competência, formação profissional e integridade do pessoal. É imprescindível haver uma política de pessoal que contemple:
-
-a) seleção e treinamento de forma criteriosa e sistematizada, buscando melhor rendimento e menores custos;
-
-b) rodízio de funções, com vistas a reduzir/eliminar possibilidades de fraudes; e
-
-c) obrigatoriedade de funcionários gozarem férias regularmente, como forma, inclusive, de evitar a dissimulação de irregularidades. III. delegação de poderes e definição de responsabilidades - a delegação de competência, conforme previsto em lei, será utilizada como instrumento de descentralização administrativa, com vistas a assegurar maior rapidez e objetividade às decisões. O ato de delegação deverá indicar, com precisão, a autoridade delegante, delegada e o objeto da delegação. Assim sendo, em qualquer unidade/entidade, devem ser observados:
-
-a) existência de regimento/estatuto e organograma adequados, onde a definição de autoridade e consequentes responsabilidades sejam claras e satisfaçam plenamente as necessidades da organização; e
-
-b) manuais de rotinas/procedimentos, claramente determinados, que considerem as funções de todos os setores do órgão/entidade. IV. segregação de funções (também conhecido como oposição de interesses) - a estrutura das unidades/entidades deve prever a separação entre as funções de autorização/aprovação de operações, execução, controle e contabilização, de tal forma que nenhuma pessoa detenha competências e atribuições em desacordo com este princípio; V. instruções devidamente formalizadas - para atingir um grau de segurança adequado é indispensável que as ações, procedimentos e instruções sejam disciplinados e
+| Princípios de controle interno administrativo (IN SFC 01/2001) | Princípios de controle interno administrativo (IN SFC 01/2001) |
+|---|---|
+|  | I. relação custo/benefício - consiste na avaliação do custo de um controle em relação aos |
+|  | benefícios que ele possa proporcionar; |
+|  | II. qualificação adequada, treinamento e rodízio de funcionários - a eficácia dos |
+|  | controles internos administrativos está diretamente relacionada com a competência, |
+|  | formação profissional e integridade do pessoal. É imprescindível haver uma política de |
+|  | pessoal que contemple: |
+|  | a) seleção e treinamento de forma criteriosa e sistematizada, buscando melhor |
+|  | rendimento e menores custos; |
+|  | b) rodízio de funções, com vistas a reduzir/eliminar possibilidades de fraudes; e |
+|  | c) obrigatoriedade de funcionários gozarem férias regularmente, como forma, inclusive, |
+|  | de evitar a dissimulação de irregularidades. |
+|  | III. delegação de poderes e definição de responsabilidades - a delegação de |
+|  | competência, conforme previsto em lei, será utilizada como instrumento de |
+|  | descentralização administrativa, com vistas a assegurar maior rapidez e objetividade às |
+|  | decisões. O ato de delegação deverá indicar, com precisão, a autoridade delegante, |
+|  | delegada e o objeto da delegação. Assim sendo, em qualquer unidade/entidade, devem |
+|  | ser observados: |
+|  | a) existência de regimento/estatuto e organograma adequados, onde a definição de |
+|  | autoridade e consequentes responsabilidades sejam claras e satisfaçam plenamente as |
+|  | necessidades da organização; e |
+|  | b) manuais de rotinas/procedimentos, claramente determinados, que considerem as |
+|  | funções de todos os setores do órgão/entidade. |
+|  | IV. segregação de funções (também conhecido como oposição de interesses) - a |
+|  | estrutura das unidades/entidades deve prever a separação entre as funções de |
+|  | autorização/aprovação de operações, execução, controle e contabilização, de tal forma |
+|  | que nenhuma pessoa detenha competências e atribuições em desacordo com este |
+|  | princípio; |
+|  | V. instruções devidamente formalizadas - para atingir um grau de segurança adequado é |
+|  | indispensável que as ações, procedimentos e instruções sejam disciplinados e |
 
 formalizados através de instrumentos eficazes e específicos; ou seja, claros e objetivos e emitidos por autoridade competente; VI. controles sobre as transações - é imprescindível estabelecer o acompanhamento dos fatos contábeis, financeiros e operacionais, objetivando que sejam efetuados mediante atos legítimos, relacionados com a finalidade da unidade/entidade e autorizados por quem de direito; e
 
@@ -34368,19 +34281,35 @@ Controles Contábeis
 
 12.
 
-Princípios de controle interno administrativo (IN SFC 01/2001)
-
-I. relação custo/benefício - consiste na avaliação do custo de um controle em relação aos benefícios que ele possa proporcionar; II. qualificação adequada, treinamento e rodízio de funcionários - a eficácia dos controles internos administrativos está diretamente relacionada com a competência, formação profissional e integridade do pessoal. É imprescindível haver uma política de pessoal que contemple:
-
-a) seleção e treinamento de forma criteriosa e sistematizada, buscando melhor rendimento e menores custos;
-
-b) rodízio de funções, com vistas a reduzir/eliminar possibilidades de fraudes; e
-
-c) obrigatoriedade de funcionários gozarem férias regularmente, como forma, inclusive, de evitar a dissimulação de irregularidades. III. delegação de poderes e definição de responsabilidades - a delegação de competência, conforme previsto em lei, será utilizada como instrumento de descentralização administrativa, com vistas a assegurar maior rapidez e objetividade às decisões. O ato de delegação deverá indicar, com precisão, a autoridade delegante, delegada e o objeto da delegação. Assim sendo, em qualquer unidade/entidade, devem ser observados:
-
-a) existência de regimento/estatuto e organograma adequados, onde a definição de autoridade e consequentes responsabilidades sejam claras e satisfaçam plenamente as necessidades da organização; e
-
-b) manuais de rotinas/procedimentos, claramente determinados, que considerem as funções de todos os setores do órgão/entidade. IV. segregação de funções - a estrutura das unidades/entidades deve prever a separação entre as funções de autorização/aprovação de operações, execução, controle e contabilização, de tal forma que nenhuma pessoa detenha competências e atribuições em desacordo com este princípio; V. instruções devidamente formalizadas - para atingir um grau de segurança adequado é
+| Princípios de controle interno administrativo (IN SFC 01/2001) | Princípios de controle interno administrativo (IN SFC 01/2001) |
+|---|---|
+|  | I. relação custo/benefício - consiste na avaliação do custo de um controle em relação aos |
+|  | benefícios que ele possa proporcionar; |
+|  | II. qualificação adequada, treinamento e rodízio de funcionários - a eficácia dos |
+|  | controles internos administrativos está diretamente relacionada com a competência, |
+|  | formação profissional e integridade do pessoal. É imprescindível haver uma política de |
+|  | pessoal que contemple: |
+|  | a) seleção e treinamento de forma criteriosa e sistematizada, buscando melhor |
+|  | rendimento e menores custos; |
+|  | b) rodízio de funções, com vistas a reduzir/eliminar possibilidades de fraudes; e |
+|  | c) obrigatoriedade de funcionários gozarem férias regularmente, como forma, inclusive, |
+|  | de evitar a dissimulação de irregularidades. |
+|  | III. delegação de poderes e definição de responsabilidades - a delegação de |
+|  | competência, conforme previsto em lei, será utilizada como instrumento de |
+|  | descentralização administrativa, com vistas a assegurar maior rapidez e objetividade às |
+|  | decisões. O ato de delegação deverá indicar, com precisão, a autoridade delegante, |
+|  | delegada e o objeto da delegação. Assim sendo, em qualquer unidade/entidade, devem |
+|  | ser observados: |
+|  | a) existência de regimento/estatuto e organograma adequados, onde a definição de |
+|  | autoridade e consequentes responsabilidades sejam claras e satisfaçam plenamente as |
+|  | necessidades da organização; e |
+|  | b) manuais de rotinas/procedimentos, claramente determinados, que considerem as |
+|  | funções de todos os setores do órgão/entidade. |
+|  | IV. segregação de funções - a estrutura das unidades/entidades deve prever a separação |
+|  | entre as funções de autorização/aprovação de operações, execução, controle e |
+|  | contabilização, de tal forma que nenhuma pessoa detenha competências e atribuições |
+|  | em desacordo com este princípio; |
+|  | V. instruções devidamente formalizadas - para atingir um grau de segurança adequado é |
 
 indispensável que as ações, procedimentos e instruções sejam disciplinados e formalizados através de instrumentos eficazes e específicos; ou seja, claros e objetivos e emitidos por autoridade competente; VI. controles sobre as transações - é imprescindível estabelecer o acompanhamento dos fatos contábeis, financeiros e operacionais, objetivando que sejam efetuados mediante atos legítimos, relacionados com a finalidade da unidade/entidade e autorizados por quem de direito; e
 
@@ -34392,37 +34321,24 @@ VII. aderência a diretrizes e normas legais – o controle interno administrati
 
 ### MOTIVAÇÃO DA AULA
 
-LISTA DE PERGUNTAS
-
-O que são eventos subsequentes?
-
-Até que momento o auditor tem obrigação de executar procedimentos de auditoria?
-
-O que o auditor deve fazer quando chega a seu conhecimento, após a data do relatório, fato relevante (que o teria feito modificar sua opinião)?
-
-Em relação às evidências obtidas, qual deve ser a data do relatório de auditoria?
-
-Explique o pressuposto (ou base contábil) da continuidade operacional.
-
-Que tipo de eventos podem levantar dúvida quanto à continuidade operacional?
-
-Como os aspectos da continuidade operacional podem influenciar o relatório do auditor?
-
-A avaliação sobre a capacidade operacional da entidade deve abranger qual período?
-
-O que é estimativa contábil?
-
-No escopo das estimativas contábeis, o que significa tendenciosidade da administração?
-
-Como deve agir o auditor diante da tendenciosidade da administração?
-
-Quem é o responsável por elaborar as estimativas contábeis?
-
-Qual o papel do auditor em relação às estimativas?
-
-O que o auditor deve fazer quando o desfecho (ou resultado) da estimativa feita em períodos anteriores é diferente do esperado?
-
-O que é parte relacionada?
+| LISTA DE PERGUNTAS | LISTA DE PERGUNTAS |
+|---|---|
+|  | O que são eventos subsequentes? |
+| Até que momento o auditor tem obrigação de executar procedimentos de auditoria? |  |
+|  | O que o auditor deve fazer quando chega a seu conhecimento, após a data do relatório, fato |
+|  | relevante (que o teria feito modificar sua opinião)? |
+| Em relação às evidências obtidas, qual deve ser a data do relatório de auditoria? |  |
+|  | Explique o pressuposto (ou base contábil) da continuidade operacional. |
+| Que tipo de eventos podem levantar dúvida quanto à continuidade operacional? |  |
+|  | Como os aspectos da continuidade operacional podem influenciar o relatório do auditor? |
+| A avaliação sobre a capacidade operacional da entidade deve abranger qual período? |  |
+|  | O que é estimativa contábil? |
+| No escopo das estimativas contábeis, o que significa tendenciosidade da administração? |  |
+|  | Como deve agir o auditor diante da tendenciosidade da administração? |
+| Quem é o responsável por elaborar as estimativas contábeis? |  |
+|  | Qual o papel do auditor em relação às estimativas? |
+| O que o auditor deve fazer quando o desfecho (ou resultado) da estimativa feita em períodos anteriores é diferente do esperado? |  |
+|  | O que é parte relacionada? |
 
 ### CONTINUIDADE NORMAL DOS NEGÓCIOS DA ENTIDADE
 
@@ -35449,9 +35365,18 @@ Mesmo que a estrutura de relatório aplicável não estabeleça nenhuma exigênc
 
 (b) não são enganosas (para estar de acordo com a estrutura de conformidade - compliance4).
 
-Fraude no contexto das partes relacionadas:
-
-O entendimento dos relacionamentos e das transações com partes relacionadas é relevante para que o auditor avalie se estão presentes um ou mais fatores de risco de fraude, uma vez que a fraude pode ser cometida mais facilmente por meio das partes relacionadas. Devido às limitações inerentes em uma auditoria, há um risco inevitável de que algumas distorções relevantes nas demonstrações contábeis possam não ser detectadas, apesar de a auditoria ser adequadamente planejada e executada, em conformidade com as normas. No contexto das partes relacionadas, os efeitos potenciais das limitações inerentes sobre a capacidade do auditor de detectar distorções relevantes são maiores pelas seguintes razões:
+| Fraude no contexto das partes relacionadas: | Fraude no contexto das partes relacionadas: |
+|---|---|
+|  | O entendimento dos relacionamentos e das transações com partes relacionadas é |
+|  | relevante para que o auditor avalie se estão presentes um ou mais fatores de risco de |
+|  | fraude, uma vez que a fraude pode ser cometida mais facilmente por meio das partes |
+|  | relacionadas. |
+|  | Devido às limitações inerentes em uma auditoria, há um risco inevitável de que algumas |
+|  | distorções relevantes nas demonstrações contábeis possam não ser detectadas, apesar |
+|  | de a auditoria ser adequadamente planejada e executada, em conformidade com as |
+|  | normas. No contexto das partes relacionadas, os efeitos potenciais das limitações |
+|  | inerentes sobre a capacidade do auditor de detectar distorções relevantes são maiores |
+|  | pelas seguintes razões: |
 
 4 Estrutura de conformidade (ou compliance) é uma espécie do gênero estrutura de relatório financeiro aplicável, e se configura como uma estrutura de relatório financeiro que exige conformidade com as exigências dessa estrutura, mas não reconhece aspectos previstos na chamada estrutura de apresentação adequada (a outra espécie do gênero estrutura de relatório financeiro aplicável).
 
@@ -37155,19 +37080,15 @@ Entidades que estão sob o controle comum de um estado que se envolvam em transa
 
 ### MOTIVAÇÃO DA AULA
 
-LISTA DE PERGUNTAS
-
-O que é representação formal?
-
-A quem o auditor deve solicitar as representações formais?
-
-Qual a data e o período abrangido pelas representações formais?
-
-Qual atitude o auditor deve tomar caso conclua que as representações formais não são confiáveis?
-
-O que o auditor deve fazer se a administração não fornecer uma ou mais das representações formais solicitadas?
-
-Que tipo de opinião o auditor deve emitir, caso conclua que as representações formais não são confiáveis ou no caso da administração não fornecer as representações formais?
+| LISTA DE PERGUNTAS | LISTA DE PERGUNTAS |
+|---|---|
+|  | O que é representação formal? |
+| A quem o auditor deve solicitar as representações formais? |  |
+|  | Qual a data e o período abrangido pelas representações formais? |
+| Qual atitude o auditor deve tomar caso conclua que as representações formais não são confiáveis? |  |
+|  | O que o auditor deve fazer se a administração não fornecer uma ou mais das representações |
+|  | formais solicitadas? |
+| Que tipo de opinião o auditor deve emitir, caso conclua que as representações formais não são confiáveis ou no caso da administração não fornecer as representações formais? |  |
 
 ### 1. CONTEXTUALIZAÇÃO
 
@@ -37676,23 +37597,17 @@ Resposta: O auditor deve abster-se de emitir opinião no relatório sobre as dem
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-O que é considerado distorção?
-
-A distorção pode decorrer de quais fatores?
-
-O que são distorções não corrigidas?
-
-O que é distorção factual?
-
-Diferencie distorções de julgamento de distorção projetada.
-
-O que são e para que se destinam os procedimentos substantivos?
-
-O que são e para que se destinam os testes de controle?
-
-O que o auditor faz para tratar o risco avaliado de distorção relevante no nível geral das demonstrações contábeis?
-
-Como o auditor deve responder aos riscos avaliados de distorção relevante no nível das afirmações?
+| O que é considerado distorção? | O que é considerado distorção? |
+|---|---|
+|  | A distorção pode decorrer de quais fatores? |
+| O que são distorções não corrigidas? |  |
+|  | O que é distorção factual? |
+| Diferencie distorções de julgamento de distorção projetada. |  |
+|  | O que são e para que se destinam os procedimentos substantivos? |
+| O que são e para que se destinam os testes de controle? |  |
+|  | O que o auditor faz para tratar o risco avaliado de distorção relevante no nível geral das |
+|  | demonstrações contábeis? |
+| Como o auditor deve responder aos riscos avaliados de distorção relevante no nível das afirmações? |  |
 
 ### AVALIAÇÃO DAS DISTORÇÕES IDENTIFICADAS
 
@@ -38518,17 +38433,14 @@ Procedimentos analíticos substantivos
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS
-
-1) Qual é a responsabilidade do auditor independente ao utilizar trabalhos de auditoria interna?
-
-2) Qual é a responsabilidade do auditor independente ao utilizar especialistas?
-
-3) O que é Especialista do auditor?
-
-4) O que é Especialista da Administração?
-
-6) Via de regra, o auditor independente deve fazer referência ao seu especialista no relatório de auditoria?
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1) Qual é a responsabilidade do auditor independente ao utilizar trabalhos de auditoria interna? |
+| 2) Qual é a responsabilidade do auditor independente ao utilizar especialistas? |  |
+|  | 3) O que é Especialista do auditor? |
+| 4) O que é Especialista da Administração? |  |
+|  | 6) Via de regra, o auditor independente deve fazer referência ao seu especialista no relatório |
+|  | de auditoria? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -39901,33 +39813,22 @@ Resposta: O auditor não deve fazer referência ao trabalho do especialista do a
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-1) Quais as demonstrações financeiras obrigatórias segundo a Lei nº 6.404/76?
-
-2) Quais os grupos de contas do Balanço Patrimonial previstos na Lei nº 6.404/76?
-
-3) Explicite o fluxograma utilizado pelo auditor para assegurar que ativos da entidade auditada estejam registrados contabilmente por valor que não exceda seus valores de recuperação (Teste de Recuperabilidade).
-
-4) Segundo a Lei 6.404/76, a diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente em quais contas?
-
-5) Como o passivo exigível está classificado, segundo a Lei nº 6.404/76?
-
-6) Diferencie os institutos Ativo Oculto, Ativo Fictício, Passivo Oculto e Passivo Fictício.
-
-7) Explique como se dá o teste para superavaliação.
-
-8) Explique como se dá o teste para subavaliação.
-
-9) Quais os procedimentos de auditoria utilizados para superavaliação e subavaliação?
-
-10) Em que se fundamenta a auditoria das contas do Ativo?
-
-11) Qual a finalidade da auditoria de Estoques?
-
-12) Qual a finalidade da auditoria dos Passivos?
-
-13) Qual a finalidade da auditoria do Patrimônio Líquido?
-
-14) Qual o objetivo da auditoria das contas de resultado?
+| 1) Quais as demonstrações financeiras obrigatórias segundo a Lei nº 6.404/76? | 1) Quais as demonstrações financeiras obrigatórias segundo a Lei nº 6.404/76? |
+|---|---|
+|  | 2) Quais os grupos de contas do Balanço Patrimonial previstos na Lei nº 6.404/76? |
+| 3) Explicite o fluxograma utilizado pelo auditor para assegurar que ativos da entidade auditada estejam registrados contabilmente por valor que não exceda seus valores de recuperação (Teste de Recuperabilidade). |  |
+|  | 4) Segundo a Lei 6.404/76, a diminuição do valor dos elementos dos ativos imobilizado e |
+|  | intangível será registrada periodicamente em quais contas? |
+| 5) Como o passivo exigível está classificado, segundo a Lei nº 6.404/76? |  |
+|  | 6) Diferencie os institutos Ativo Oculto, Ativo Fictício, Passivo Oculto e Passivo Fictício. |
+| 7) Explique como se dá o teste para superavaliação. |  |
+|  | 8) Explique como se dá o teste para subavaliação. |
+| 9) Quais os procedimentos de auditoria utilizados para superavaliação e subavaliação? |  |
+|  | 10) Em que se fundamenta a auditoria das contas do Ativo? |
+| 11) Qual a finalidade da auditoria de Estoques? |  |
+|  | 12) Qual a finalidade da auditoria dos Passivos? |
+| 13) Qual a finalidade da auditoria do Patrimônio Líquido? |  |
+|  | 14) Qual o objetivo da auditoria das contas de resultado? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -44444,11 +44345,28 @@ O objetivo dos procedimentos relatados é identificar subavaliação de crédito
 
 Resposta:
 
-##### TESTES ESPECÍFICOS UTILIZADOS PELO AUDITOR PARA SUBAVALIAÇÃO E SUPERAVALIAÇÃO, RESPECTIVAMENTE:
+#####
 
-Rastreamento: o auditor seleciona documentos criados quando transações são executadas e determina quais informações daqueles documentos encontram-se adequadamente registradas nos livros contábeis (diários e razões). A direção dos testes é dos documentos para os registros contábeis, refazendo o fluxo original dos dados do sistema contábil. Assim, constitui importante procedimento para obtenção de evidências relacionadas com afirmações de integridade. Sua eficácia aumenta quando o cliente utiliza documentos pré-numerados. Rastreamento fornece evidência ascendente, inicialmente, para dispor do contexto econômico para rastreamento e teste de afirmações de integridade.
-
-Vouching: envolve (1) seleção de lançamentos nos registros contábeis e (2) obtenção e inspeção da documentação com base na qual os lançamentos foram efetuados, para determinação da validade e exatidão das transações contabilizadas. A direção do teste é oposta à do rastreamento. É um procedimento muito utilizado para detectar lançamentos a maior nos registros contábeis. Assim, constitui procedimento importante para obtenção de evidências sobre afirmações de existência ou ocorrência. Vouching fornece evidência ascendente e como acontece com rastreamento e contagem, geralmente é precedido pela realização de procedimentos descendentes com os quais se obtêm evidências do contexto econômico com base no qual o vouching deve ser realizado.
+|  | TESTES ESPECÍFICOS UTILIZADOS PELO AUDITOR PARA |
+|---|---|
+|  | SUBAVALIAÇÃO E SUPERAVALIAÇÃO, RESPECTIVAMENTE: |
+| Rastreamento: o auditor seleciona documentos criados quando transações são executadas |  |
+| e determina quais informações daqueles documentos encontram-se adequadamente |  |
+| registradas nos livros contábeis (diários e razões). A direção dos testes é dos documentos |  |
+| para os registros contábeis, refazendo o fluxo original dos dados do sistema contábil. |  |
+| Assim, constitui importante procedimento para obtenção de evidências relacionadas com |  |
+| afirmações de integridade. Sua eficácia aumenta quando o cliente utiliza documentos pré- |  |
+| numerados. Rastreamento fornece evidência ascendente, inicialmente, para dispor do |  |
+| contexto econômico para rastreamento e teste de afirmações de integridade. |  |
+| Vouching: envolve (1) seleção de lançamentos nos registros contábeis e (2) obtenção e |  |
+| inspeção da documentação com base na qual os lançamentos foram efetuados, para |  |
+| determinação da validade e exatidão das transações contabilizadas. A direção do teste é |  |
+| oposta à do rastreamento. É um procedimento muito utilizado para detectar lançamentos |  |
+| a maior nos registros contábeis. Assim, constitui procedimento importante para obtenção |  |
+| de evidências sobre afirmações de existência ou ocorrência. Vouching fornece evidência |  |
+| ascendente e como acontece com rastreamento e contagem, geralmente é precedido pela |  |
+| realização de procedimentos descendentes com os quais se obtêm evidências do contexto |  |
+| econômico com base no qual o vouching deve ser realizado. |  |
 
 10) Em que se fundamenta a auditoria das contas do Ativo?
 
@@ -44556,11 +44474,28 @@ Bem registrado, mas não existe!
 
 8.
 
-##### TESTES ESPECÍFICOS UTILIZADOS PELO AUDITOR PARA SUPERAVALIAÇÃO E SUPERAVALIAÇÃO, RESPECTIVAMENTE:
+#####
 
-Rastreamento: o auditor seleciona documentos criados quando transações são executadas e determina quais informações daqueles documentos encontram-se adequadamente registradas nos livros contábeis (diários e razões). A direção dos testes é dos documentos para os registros contábeis, refazendo o fluxo original dos dados do sistema contábil. Assim, constitui importante procedimento para obtenção de evidências relacionadas com afirmações de integridade. Sua eficácia aumenta quando o cliente utiliza documentos pré-numerados. Rastreamento fornece evidência ascendente, inicialmente, para dispor do contexto econômico para rastreamento e teste de afirmações de integridade.
-
-Vouching: envolve (1) seleção de lançamentos nos registros contábeis e (2) obtenção e inspeção da documentação com base na qual os lançamentos foram efetuados, para determinação da validade e exatidão das transações contabilizadas. A direção do teste é oposta à do rastreamento. É um procedimento muito utilizado para detectar lançamentos a maior nos registros contábeis. Assim, constitui procedimento importante para obtenção de evidências sobre afirmações de existência ou ocorrência. Vouching fornece evidência ascendente e como acontece com rastreamento e contagem, geralmente é precedido pela realização de procedimentos descendentes com os quais se obtêm evidências do contexto econômico com base no qual o vouching deve ser realizado.
+|  | TESTES ESPECÍFICOS UTILIZADOS PELO AUDITOR PARA |
+|---|---|
+|  | SUPERAVALIAÇÃO E SUPERAVALIAÇÃO, RESPECTIVAMENTE: |
+| Rastreamento: o auditor seleciona documentos criados quando transações são executadas |  |
+| e determina quais informações daqueles documentos encontram-se adequadamente |  |
+| registradas nos livros contábeis (diários e razões). A direção dos testes é dos documentos |  |
+| para os registros contábeis, refazendo o fluxo original dos dados do sistema contábil. |  |
+| Assim, constitui importante procedimento para obtenção de evidências relacionadas com |  |
+| afirmações de integridade. Sua eficácia aumenta quando o cliente utiliza documentos pré- |  |
+| numerados. Rastreamento fornece evidência ascendente, inicialmente, para dispor do |  |
+| contexto econômico para rastreamento e teste de afirmações de integridade. |  |
+| Vouching: envolve (1) seleção de lançamentos nos registros contábeis e (2) obtenção e |  |
+| inspeção da documentação com base na qual os lançamentos foram efetuados, para |  |
+| determinação da validade e exatidão das transações contabilizadas. A direção do teste é |  |
+| oposta à do rastreamento. É um procedimento muito utilizado para detectar lançamentos |  |
+| a maior nos registros contábeis. Assim, constitui procedimento importante para obtenção |  |
+| de evidências sobre afirmações de existência ou ocorrência. Vouching fornece evidência |  |
+| ascendente e como acontece com rastreamento e contagem, geralmente é precedido pela |  |
+| realização de procedimentos descendentes com os quais se obtêm evidências do contexto |  |
+| econômico com base no qual o vouching deve ser realizado. |  |
 
 ---
 
@@ -44570,35 +44505,24 @@ Vouching: envolve (1) seleção de lançamentos nos registros contábeis e (2) o
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-LISTA DE PERGUNTAS
-
-1) O que são estoques?
-
-2) O que é Valor realizável líquido?
-
-3) Como os estoques devem ser mensurados?
-
-4) O que compõe o custo do estoque?
-
-5) O que compõe o custo de aquisição do estoque?
-
-6) O que compõe o custo de transformação do estoque?
-
-7) Dê exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são incorridos.
-
-8) Que tipo de evidência de auditoria deve ser obtida com relação a existência e as condições do estoque? Isso depende da relevância dos estoques para as demonstrações contábeis?
-
-9) Se a contagem física dos estoques for realizada em outra data que não a data das demonstrações contábeis, qual deve ser a atitude do auditor?
-
-10) E qual deve ser a atitude do auditor se ele não puder estar presente na contagem física dos estoques, devido a imprevistos?
-
-11) O que o acompanhamento da contagem física do estoque envolve?
-
-12) Em relação à verificação da existência e da propriedade dos estoques, como a Inspeção ajuda o auditor?
-
-13) Quais as condições para reconhecimento da subvenção governamental?
-
-14) Cite as principais informações referentes ao reconhecimento da uma subvenção governamental como receita.
+|  | LISTA DE PERGUNTAS |
+|---|---|
+|  | 1) O que são estoques? |
+| 2) O que é Valor realizável líquido? |  |
+|  | 3) Como os estoques devem ser mensurados? |
+| 4) O que compõe o custo do estoque? |  |
+|  | 5) O que compõe o custo de aquisição do estoque? |
+| 6) O que compõe o custo de transformação do estoque? |  |
+|  | 7) Dê exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do |
+|  | período em que são incorridos. |
+| 8) Que tipo de evidência de auditoria deve ser obtida com relação a existência e as condições do estoque? Isso depende da relevância dos estoques para as demonstrações contábeis? |  |
+|  | 9) Se a contagem física dos estoques for realizada em outra data que não a data das |
+|  | demonstrações contábeis, qual deve ser a atitude do auditor? |
+| 10) E qual deve ser a atitude do auditor se ele não puder estar presente na contagem física dos estoques, devido a imprevistos? |  |
+|  | 11) O que o acompanhamento da contagem física do estoque envolve? |
+| 12) Em relação à verificação da existência e da propriedade dos estoques, como a Inspeção ajuda o auditor? |  |
+|  | 13) Quais as condições para reconhecimento da subvenção governamental? |
+| 14) Cite as principais informações referentes ao reconhecimento da uma subvenção governamental como receita. |  |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -44628,37 +44552,44 @@ Segundo essa norma, o objetivo do auditor é obter evidência de auditoria aprop
 
 (c) apresentação e divulgação de informações por segmentos em conformidade com a estrutura de relatório financeiro aplicável.
 
-##### ATITUDES A SEREM TOMADAS PELO AUDITOR QUANTO AOS ASPECTOS ESPECÍFICOS DOS ESTOQUES:
+#####
 
-Primeira situação: Se o estoque for relevante para as demonstrações contábeis.
-
-Atitude: o auditor deve obter evidência de auditoria apropriada e suficiente com relação à existência e as condições do estoque mediante:
-
-(a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, para:
-
-(i) avaliar as instruções e os procedimentos da administração para registrar e controlar os resultados da contagem física dos estoques da entidade;
-
-(ii) observar a realização dos procedimentos de contagem pela administração;
-
-(iii) inspecionar o estoque; e
-
-(iv) executar testes de contagem; e
-
-(b) execução de procedimentos de auditoria nos registros finais de estoque da entidade para determinar se refletem com precisão os resultados reais da contagem de estoque.
-
-Esclarecendo: desde que os estoques sejam relevantes para as demonstrações contábeis da entidade, o auditor deve obter evidências quanto a sua existência (os itens presentes na contabilidade existem de fato?) e condições (estão em condições de uso?). Isso é feito mediante o acompanhamento da contagem física dos estoques – o que envolve inspeção do estoque, execução de teste de contagem, observação do cumprimento das instruções da administração e da execução de procedimentos para registrar e controlar os resultados da contagem física, dentre outros.
-
-Reparem, então, que o auditor deve executar – dentre outros – procedimentos de Inspeção (exame físico de um ativo), contagem e observação (exame de processo ou procedimento executado por outros).
-
-Segunda situação: Se a contagem física dos estoques for realizada em outra data que não a data das demonstrações contábeis,
-
-Atitude: o auditor deve executar procedimentos para obter evidência de auditoria de que as variações no estoque entre a data da contagem e a data das demonstrações contábeis estão adequadamente registradas.
-
-Terceira situação: Se o auditor não puder estar presente na contagem física dos estoques, devido a imprevistos,
-
-Atitude: o auditor deve efetuar ou observar algumas contagens físicas, em uma data alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas.
-
-Quarta situação: Se o acompanhamento da contagem física dos estoques for impraticável.
+|  | ATITUDES A SEREM TOMADAS PELO AUDITOR QUANTO AOS |
+|---|---|
+|  | ASPECTOS ESPECÍFICOS DOS ESTOQUES: |
+| Primeira situação: Se o estoque for relevante para as demonstrações contábeis. |  |
+| Atitude: o auditor deve obter evidência de auditoria apropriada e suficiente com relação |  |
+| à existência e as condições do estoque mediante: |  |
+| (a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, |  |
+| para: |  |
+| (i) avaliar as instruções e os procedimentos da administração para registrar e |  |
+| controlar os resultados da contagem física dos estoques da entidade; |  |
+| (ii) observar a realização dos procedimentos de contagem pela administração; |  |
+| (iii) inspecionar o estoque; e |  |
+| (iv) executar testes de contagem; e |  |
+| (b) execução de procedimentos de auditoria nos registros finais de estoque da entidade |  |
+| para determinar se refletem com precisão os resultados reais da contagem de estoque. |  |
+| Esclarecendo: desde que os estoques sejam relevantes para as demonstrações contábeis |  |
+| da entidade, o auditor deve obter evidências quanto a sua existência (os itens presentes na |  |
+| contabilidade existem de fato?) e condições (estão em condições de uso?). Isso é feito |  |
+| mediante o acompanhamento da contagem física dos estoques – o que envolve inspeção |  |
+| do estoque, execução de teste de contagem, observação do cumprimento das instruções |  |
+| da administração e da execução de procedimentos para registrar e controlar os resultados |  |
+| da contagem física, dentre outros. |  |
+| Reparem, então, que o auditor deve executar – dentre outros – procedimentos de |  |
+| Inspeção (exame físico de um ativo), contagem e observação (exame de processo ou |  |
+| procedimento executado por outros). |  |
+| Segunda situação: Se a contagem física dos estoques for realizada em outra data que não |  |
+| a data das demonstrações contábeis, |  |
+| Atitude: o auditor deve executar procedimentos para obter evidência de auditoria de que |  |
+| as variações no estoque entre a data da contagem e a data das demonstrações contábeis |  |
+| estão adequadamente registradas. |  |
+| Terceira situação: Se o auditor não puder estar presente na contagem física dos estoques, |  |
+| devido a imprevistos, |  |
+| Atitude: o auditor deve efetuar ou observar algumas contagens físicas, em uma data |  |
+| alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as |  |
+| duas datas. |  |
+| Quarta situação: Se o acompanhamento da contagem física dos estoques for impraticável. |  |
 
 Atitude: o auditor deve aplicar procedimentos alternativos de auditoria para obter evidência de auditoria apropriada e suficiente com relação à existência e às condições do estoque. Se isso não for possível, o auditor deve modificar a opinião no seu relatório de auditoria, de acordo com a NBC TA 705 que trata das modificações no relatório do auditor.
 
@@ -44835,37 +44766,43 @@ Informações por segmento
 
 Dependendo da estrutura de relatório financeiro aplicável, pode ser que a entidade deva ou tenha permissão de divulgar informações por segmento nas demonstrações contábeis. A responsabilidade do auditor com relação à apresentação e à divulgação das informações por segmento está relacionada às demonstrações contábeis como um todo. Consequentemente, não é exigida do auditor a execução de procedimentos de auditoria que seriam necessários para expressar uma opinião sobre as informações por segmento apresentadas isoladamente.
 
-##### CONCEITOS INERENTES À CONTABILIDADE DE CUSTOS, QUE ESTÃO CORRELACIONADOS AOS ESTOQUES:
+#####
 
-CUSTOS E DESPESAS SÃO CONCEITOS DISTINTOS.
-
-⇒ Custo: gasto relativo a bem ou serviço utilizado na produção de outros bens ou serviços, ou seja, é um gasto relacionado à atividade de produção (ex.: matéria-prima usada na fabricação de um produto).
-
-⇒ Despesa: bem ou serviço consumido direta ou indiretamente para a obtenção de receitas (ex.: comissão do vendedor).
-
-As empresas têm Despesas para gerar receitas e têm Custos para produzir seus bens e serviços.
-
-TIPOS DE CUSTOS:
-
-⇒ Custos Diretos: são os custos que podem ser apropriados diretamente aos produtos fabricados, pois podem ser identificados e diretamente apropriados a um produto, uma linha de produto, um centro de custo ou um departamento, no momento de sua ocorrência, pois há uma medida objetiva e precisa de seu consumo. Ex.: mão de obra direta.
-
-⇒ Custos Indiretos de Fabricação (CIF): são os custos que dependem de cálculos, rateios ou estimativas para serem apropriados a determinado produto; são custos apropriados indiretamente ao produto.
-
-Necessitam, portanto, de algum critério de rateio para a sua alocação. Exs.: mão de obra indireta, materiais indiretos.
-
-⇒ Custos Fixos: são aqueles cujos valores permanecem inalterados, independentemente do volume de produção da empresa (ex.: aluguel da fábrica).
-
-⇒ Custos Variáveis: são aqueles cujos valores são alterados em função do volume de produção da empresa (ex.: matéria-prima consumida por unidade de produto).
-
-⇒ Custos de Produção do Período (CPP) = MD + MOD + CIF.
-
-⇒ Custo Primário (CPrim) = MD + MOD.
-
-⇒ Custo de Transformação (CTransf) = MOD + CIF.
-
-⇒ Custo dos Produtos Vendidos (CPV): total dos gastos incorridos no processo de produção dos bens que foram sacrificados para que a empresa gerasse receita de vendas de produtos.
-
-⇒ Custo das Mercadorias Vendidas (CMV): valor dos gastos incorridos no processo de aquisição dos bens que foram sacrificados para que a empresa gerasse receitas de vendas de mercadorias.
+|  | CONCEITOS INERENTES À CONTABILIDADE DE CUSTOS, QUE |
+|---|---|
+|  | ESTÃO CORRELACIONADOS AOS ESTOQUES: |
+| CUSTOS E DESPESAS SÃO CONCEITOS DISTINTOS. |  |
+| ⇒ Custo: gasto relativo a bem ou serviço utilizado na produção de outros bens ou serviços, |  |
+| ou seja, é um gasto relacionado à atividade de produção (ex.: matéria-prima usada na |  |
+| fabricação de um produto). |  |
+| ⇒ Despesa: bem ou serviço consumido direta ou indiretamente para a obtenção de |  |
+| receitas (ex.: comissão do vendedor). |  |
+| As empresas têm Despesas para gerar receitas e têm Custos para produzir seus bens e |  |
+| serviços. |  |
+| TIPOS DE CUSTOS: |  |
+| ⇒ Custos Diretos: são os custos que podem ser apropriados diretamente aos produtos |  |
+| fabricados, pois podem ser identificados e diretamente apropriados a um produto, uma |  |
+| linha de produto, um centro de custo ou um departamento, no momento de sua |  |
+| ocorrência, pois há uma medida objetiva e precisa de seu consumo. Ex.: mão de obra |  |
+| direta. |  |
+| ⇒ Custos Indiretos de Fabricação (CIF): são os custos que dependem de cálculos, rateios |  |
+| ou estimativas para serem apropriados a determinado produto; são custos apropriados |  |
+| indiretamente ao produto. |  |
+| Necessitam, portanto, de algum critério de rateio para a sua alocação. Exs.: mão de obra |  |
+| indireta, materiais indiretos. |  |
+| ⇒ Custos Fixos: são aqueles cujos valores permanecem inalterados, independentemente |  |
+| do volume de produção da empresa (ex.: aluguel da fábrica). |  |
+| ⇒ Custos Variáveis: são aqueles cujos valores são alterados em função do volume de |  |
+| produção da empresa (ex.: matéria-prima consumida por unidade de produto). |  |
+| ⇒ Custos de Produção do Período (CPP) = MD + MOD + CIF. |  |
+| ⇒ Custo Primário (CPrim) = MD + MOD. |  |
+| ⇒ Custo de Transformação (CTransf) = MOD + CIF. |  |
+| ⇒ Custo dos Produtos Vendidos (CPV): total dos gastos incorridos no processo de |  |
+| produção dos bens que foram sacrificados para que a empresa gerasse receita de vendas |  |
+| de produtos. |  |
+| ⇒ Custo das Mercadorias Vendidas (CMV): valor dos gastos incorridos no processo de |  |
+| aquisição dos bens que foram sacrificados para que a empresa gerasse receitas de vendas |  |
+| de mercadorias. |  |
 
 ⇒ Custo dos Serviços Prestados (CSP): valor dos gastos incorridos no processo de prestação dos serviços para que a empresa gerasse receita de prestação de serviços.
 
@@ -45755,35 +45692,37 @@ subvenção na demonstração do resultado, a contrapartida da subvenção gover
 
 1.
 
-##### ATITUDES A SEREM TOMADAS PELO AUDITOR QUANTO AOS ASPECTOS ESPECÍFICOS DOS ESTOQUES:
+#####
 
-Primeira situação: Se o estoque for relevante para as demonstrações contábeis.
-
-Atitude: o auditor deve obter evidência de auditoria apropriada e suficiente com relação a existência e as condições do estoque mediante:
-
-(a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, para:
-
-(i) avaliar as instruções e os procedimentos da administração para registrar e controlar os resultados da contagem física dos estoques da entidade (ver item A4);
-
-(ii) observar a realização dos procedimentos de contagem pela administração (ver item A5);
-
-(iii) inspecionar o estoque; e
-
-(iv) executar testes de contagem; e
-
-(b) execução de procedimentos de auditoria nos registros finais de estoque da entidade para determinar se refletem com precisão os resultados reais da contagem de estoque.
-
-Segunda situação: Se a contagem física dos estoques for realizada em outra data que não a data das demonstrações contábeis,
-
-Atitude: o auditor deve executar procedimentos para obter evidência de auditoria de que as variações no estoque entre a data da contagem e a data das demonstrações contábeis estão adequadamente registradas.
-
-Terceira situação: Se o auditor não puder estar presente na contagem física dos estoques, devido a imprevistos,
-
-Atitude: o auditor deve efetuar ou observar algumas contagens físicas, em uma data alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas.
-
-Quarta situação: Se o acompanhamento da contagem física dos estoques for impraticável.
-
-Atitude: o auditor deve aplicar procedimentos alternativos de auditoria para obter evidência de auditoria apropriada e suficiente com relação à existência e às condições do
+|  | ATITUDES A SEREM TOMADAS PELO AUDITOR QUANTO AOS |
+|---|---|
+|  | ASPECTOS ESPECÍFICOS DOS ESTOQUES: |
+| Primeira situação: Se o estoque for relevante para as demonstrações contábeis. |  |
+| Atitude: o auditor deve obter evidência de auditoria apropriada e suficiente com relação |  |
+| a existência e as condições do estoque mediante: |  |
+| (a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, |  |
+| para: |  |
+| (i) avaliar as instruções e os procedimentos da administração para registrar e controlar os |  |
+| resultados da contagem física dos estoques da entidade (ver item A4); |  |
+| (ii) observar a realização dos procedimentos de contagem pela administração (ver item |  |
+| A5); |  |
+| (iii) inspecionar o estoque; e |  |
+| (iv) executar testes de contagem; e |  |
+| (b) execução de procedimentos de auditoria nos registros finais de estoque da entidade |  |
+| para determinar se refletem com precisão os resultados reais da contagem de estoque. |  |
+| Segunda situação: Se a contagem física dos estoques for realizada em outra data que não |  |
+| a data das demonstrações contábeis, |  |
+| Atitude: o auditor deve executar procedimentos para obter evidência de auditoria de que |  |
+| as variações no estoque entre a data da contagem e a data das demonstrações contábeis |  |
+| estão adequadamente registradas. |  |
+| Terceira situação: Se o auditor não puder estar presente na contagem física dos estoques, |  |
+| devido a imprevistos, |  |
+| Atitude: o auditor deve efetuar ou observar algumas contagens físicas, em uma data |  |
+| alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as |  |
+| duas datas. |  |
+| Quarta situação: Se o acompanhamento da contagem física dos estoques for impraticável. |  |
+| Atitude: o auditor deve aplicar procedimentos alternativos de auditoria para obter |  |
+| evidência de auditoria apropriada e suficiente com relação à existência e às condições do |  |
 
 estoque. Se isso não for possível, o auditor deve modificar a opinião no seu relatório de auditoria, de acordo com a NBC TA 705 que trata das modificações no relatório do auditor.
 
@@ -45895,25 +45834,17 @@ Condições para reconhecimento da subvenção governamental:
 
 Vamos pensar um pouco no tema da aula de hoje? Tente responder as perguntas a seguir.
 
-1) O que é SPED?
-
-2) Quais os objetivos do SPED?
-
-3) Como é composto o SPED?
-
-4) O que é Escrituração Fiscal Digital?
-
-5) Quais blocos compõem a EFD ICMS/IPI?
-
-6) Quais livros foram substituídos pela EFD?
-
-7) Qual o objetivo da Escrituração Contábil Digital (ECD)?
-
-8) Quais livros compõem a ECD?
-
-9) Quais são as empresas obrigadas a entregar a ECD?
-
-10) O que é Nota Fiscal Eletrônica (NF-e)?
+| 1) O que é SPED? | 1) O que é SPED? |
+|---|---|
+|  | 2) Quais os objetivos do SPED? |
+| 3) Como é composto o SPED? |  |
+|  | 4) O que é Escrituração Fiscal Digital? |
+| 5) Quais blocos compõem a EFD ICMS/IPI? |  |
+|  | 6) Quais livros foram substituídos pela EFD? |
+| 7) Qual o objetivo da Escrituração Contábil Digital (ECD)? |  |
+|  | 8) Quais livros compõem a ECD? |
+| 9) Quais são as empresas obrigadas a entregar a ECD? |  |
+|  | 10) O que é Nota Fiscal Eletrônica (NF-e)? |
 
 Se você não tem certeza de uma ou algumas das respostas a esses questionamentos, não se preocupe. Fique atento que esses temas serão abordados ao longo da aula de hoje!
 
@@ -45989,53 +45920,52 @@ A legislação tributária federal exige que, além do Livro Diário, o contribu
 
 A legislação previdenciária federal também exige a apresentação de arquivos que representem a Contabilidade, mas em formato diferente do previsto na legislação fiscal.
 
-#### SPED Contábil - Principais pontos da Instrução Normativa RFB Nº 1774/2017:
+####
 
-ECD compreenderá a versão digital dos seguintes livros:
-
-I - Livro Diário e seus auxiliares, se houver;
-
-II - Livro Razão e seus auxiliares, se houver; e
-
-III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos assentamentos neles transcritos.
-
-Os livros contábeis e documentos mencionados acima devem ser assinados digitalmente, com certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), a fim de garantir a autoria, a autenticidade, a integridade e a validade jurídica do documento digital.
-
-PESSOAS JURÍDICAS OBRIGADAS A ENTREGAR O SPED CONTÁBIL
-
-Deverão apresentar a ECD as pessoas jurídicas e equiparadas obrigadas a manter escrituração contábil nos termos da legislação comercial, inclusive entidades imunes e isentas.
-
-A obrigação supracitada não se aplica:
-
-I - Às pessoas jurídicas optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), instituído pela Lei Complementar nº 123, de 14 de dezembro de 2006;
-
-II - Aos órgãos públicos, às autarquias e às fundações públicas;
-
-III - às pessoas jurídicas inativas, assim consideradas aquelas que não tenham realizado, durante o ano-calendário, atividade operacional, não operacional, patrimonial ou financeira, inclusive aplicação no mercado financeiro ou de capitais as quais devem cumprir as obrigações acessórias previstas na legislação específica;
-
-IV - às pessoas jurídicas imunes e isentas que auferiram, no ano-calendário, receitas, doações, incentivos, subvenções, contribuições, auxílios, convênios e ingressos assemelhados cuja soma seja inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) ou ao valor proporcional ao período a que se refere a escrituração contábil; e
-
-V - às pessoas jurídicas tributadas com base no lucro presumido que cumprirem o disposto no parágrafo único do art. 45 da Lei nº 8.981, de 20 de janeiro de 1995.
-
-As pessoas jurídicas não obrigadas a apresentar a ECD podem apresentá-la de forma facultativa.
+| SPED Contábil - Principais pontos da Instrução Normativa RFB Nº 1774/2017: | SPED Contábil - Principais pontos da Instrução Normativa RFB Nº 1774/2017: |
+|---|---|
+|  | ECD compreenderá a versão digital dos seguintes livros: |
+|  | I - Livro Diário e seus auxiliares, se houver; |
+|  | II - Livro Razão e seus auxiliares, se houver; e |
+|  | III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos |
+|  | assentamentos neles transcritos. |
+|  | Os livros contábeis e documentos mencionados acima devem ser assinados digitalmente, |
+|  | com certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves |
+|  | Públicas Brasileira (ICP-Brasil), a fim de garantir a autoria, a autenticidade, a integridade e |
+|  | a validade jurídica do documento digital. |
+|  | PESSOAS JURÍDICAS OBRIGADAS A ENTREGAR O SPED CONTÁBIL |
+|  | Deverão apresentar a ECD as pessoas jurídicas e equiparadas obrigadas a manter |
+|  | escrituração contábil nos termos da legislação comercial, inclusive entidades imunes e |
+|  | isentas. |
+|  | A obrigação supracitada não se aplica: |
+|  | I - Às pessoas jurídicas optantes pelo Regime Especial Unificado de Arrecadação de Tributos |
+|  | e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples |
+|  | Nacional), instituído pela Lei Complementar nº 123, de 14 de dezembro de 2006; |
+|  | II - Aos órgãos públicos, às autarquias e às fundações públicas; |
+|  | III - às pessoas jurídicas inativas, assim consideradas aquelas que não tenham realizado, |
+|  | durante o ano-calendário, atividade operacional, não operacional, patrimonial ou |
+|  | financeira, inclusive aplicação no mercado financeiro ou de capitais as quais devem cumprir |
+|  | as obrigações acessórias previstas na legislação específica; |
+|  | IV - às pessoas jurídicas imunes e isentas que auferiram, no ano-calendário, receitas, |
+|  | doações, incentivos, subvenções, contribuições, auxílios, convênios e ingressos |
+|  | assemelhados cuja soma seja inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil |
+|  | reais) ou ao valor proporcional ao período a que se refere a escrituração contábil; e |
+|  | V - às pessoas jurídicas tributadas com base no lucro presumido que cumprirem o disposto |
+|  | no parágrafo único do art. 45 da Lei nº 8.981, de 20 de janeiro de 1995. |
+|  | As pessoas jurídicas não obrigadas a apresentar a ECD podem apresentá-la de forma |
+|  | facultativa. |
 
 Obrigatoriedade de Entrega da ECD:
 
-Lucro Real Todas.
+| Lucro Real | Todas. |
+|---|---|
+| Lucro Presumido | Obriga-se àquela que não optou pelo livro caixa (parágrafo único do art. 45 da Lei nº 8.981/1995). ou Àquela que distribui parcela de lucros ou dividendos sem incidência do Imposto sobre a Renda Retido na Fonte (IRRF) em montante superior ao valor da base de cálculo do imposto sobre a renda apurado diminuída dos impostos e contribuições a que estiver sujeita, independentemente se optou ou não pelo livro caixa. |
+| Imunes/Isentas | Obriga-se àquela que auferiu receitas, doações, incentivos, subvenções, contribuições, auxílios, convênios e ingressos assemelhados, cuja soma seja igual ou maior R$ 4.800.000,00. |
+| Demais | Entrega facultativa (não há multa por atraso na entrega). |
 
-Lucro Presumido
-
-Obriga-se àquela que não optou pelo livro caixa (parágrafo único do art. 45 da Lei nº 8.981/1995).
-
-ou
-
-Àquela que distribui parcela de lucros ou dividendos sem incidência do Imposto sobre a Renda Retido na Fonte (IRRF) em montante superior ao valor da base de cálculo do imposto sobre a renda apurado diminuída dos impostos e contribuições a que estiver sujeita, independentemente se optou ou não pelo livro caixa.
-
-Imunes/Isentas
-
-Obriga-se àquela que auferiu receitas, doações, incentivos, subvenções, contribuições, auxílios, convênios e ingressos assemelhados, cuja soma seja igual ou maior R$ 4.800.000,00.
-
-Demais Entrega facultativa (não há multa por atraso na entrega).
+| Lucro Real | Todas. |
+|---|---|
+| Lucro Presumido | Obriga-se àquela que não optou pelo livro caixa (parágrafo único do art. 45 da Lei nº 8.981/1995). |
 
 No caso de transmissão da escrituração via SPED Contábil, há uma dispensa implícita: a impressão dos livros. É o que se entende da leitura do Art. 8º da IN nº 1774/2017. Veja:
 
@@ -46713,7 +46643,12 @@ A numeração da NF-e deve ser sequencial, por estabelecimento e por série. Iss
 
 O código numérico de cada NF-e comporá o código (ou chave) de acesso, juntamente com outras informações importantes. O código numérico é uma chave de segurança a ser gerada pelo emissor, e que não se confunde com o número da NF-e. A chave de acesso é o “DNA” do documento fiscal
 
-2 Ato COTEPE publicará o “Manual de Orientação do Contribuinte - MOC”, disciplinando a definição das especificações e critérios técnicos necessários para a integração entre os Portais das Secretarias de Fazendas dos Estados e os sistemas de informações das empresas emissoras de NF-e.
+2
+
+|  | Ato COTEPE publicará o “Manual de Orientação do Contribuinte - MOC”, disciplinando a definição das especificações |
+|---|---|
+| e critérios técnicos necessários para a integração entre os Portais das Secretarias de Fazendas dos Estados e os |  |
+| sistemas de informações das empresas emissoras de NF-e. |  |
 
 eletrônico. Até a versão 1.10 do layout da NF-e, a Chave de Acesso da Nota Fiscal Eletrônica foi representada por uma sequência de 44 caracteres numéricos, representados da seguinte forma:
 
@@ -48500,7 +48435,15 @@ A reconstituição do livro caixa é um trabalho moroso e detalhado, em que o vo
 
 Finalmente, podemos considerar que o “estouro de caixa” (saldo credor) é uma consequência imediata da omissão de receitas, ou seja, quando o contribuinte omite receitas tributáveis, ele gera um “furo” em seus registros contábeis. Posteriormente, quando ele precisa utilizar os recursos provenientes das receitas omitidas nas atividades normais da empresa (pagamento fornecedores, aquisição de mercadorias, máquinas etc.) ele se depara com dificuldades. Por esse
 
-Data Saldo do Caixa 1-Jan 10,000.00 2-Jan 15,000.00 3-Jan (3,000.00) 4-Jan 8,000.00 5-Jan (7,000.00) 6-Jan 1,000.00 7-Jan 2,500.00
+| Data | Saldo do Caixa |
+|---|---|
+| 1-Jan | 10,000.00 |
+| 2-Jan | 15,000.00 |
+| 3-Jan | (3,000.00) |
+| 4-Jan | 8,000.00 |
+| 5-Jan | (7,000.00) |
+| 6-Jan | 1,000.00 |
+| 7-Jan | 2,500.00 |
 
 motivo, alguns dos outros indícios que geram a presunção legal de omissão de receitas são tentativas de “maquiar” o “estouro de caixa”, conforme veremos a seguir.
 
@@ -48989,27 +48932,30 @@ valores originais das transações, expressos em moeda nacional;
 
 ao longo do tempo, de diferentes formas:
 
-Bases de Mensuração
+|  | Bases de Mensuração | Bases de Mensuração | Bases de Mensuração | Bases de Mensuração |
+|---|---|---|---|---|
+|  |  |  | ATIVO | PASSIVO |
+| Custo Histórico |  | Valor pago na data da aquisição |  | Valores recebidos ou aqueles necessários para |
+|  |  |  |  | liquidação no curso normal das operações |
+| Custo Corrente |  |  | Valores pagos para aquisição na data | Valor para liquidar a obrigação na data do |
+|  |  |  | do balanço/demonstrações contábeis | balanço/demonstrações contábeis |
+| Valor Realizável |  |  | Valores obtidos pela venda de forma | Valor para liquidar a obrigação no curso |
+|  |  |  | ordenada | normal das operações da Entidade |
+| Valor Presente |  |  | Valor presente do fluxo futuro de | Valor presente do fluxo futuro de saídas |
+|  |  |  | entradas esperado no curso normal | esperado para liquidação no curso normal |
+| Valor Justo |  | Valor pelo qual um ativo pode ser trocado, ou um passivo liquidado, entre partes conhecedoras, dispostas a isso, em uma transação sem favorecimentos |  |  |
 
-ATIVO PASSIVO
-
-Custo Histórico Valor pago na data da aquisição Valores recebidos ou aqueles necessários para liquidação no curso normal das operações
-
-Custo Corrente Valores pagos para aquisição na data do balanço/demonstrações contábeis
-
-Valor para liquidar a obrigação na data do balanço/demonstrações contábeis
-
-Valor Realizável Valores obtidos pela venda de forma ordenada
-
-Valor para liquidar a obrigação no curso normal das operações da Entidade
-
-Valor Presente Valor presente do fluxo futuro de entradas esperado no curso normal
-
-Valor presente do fluxo futuro de saídas esperado para liquidação no curso normal
-
-Valor Justo Valor pelo qual um ativo pode ser trocado, ou um passivo liquidado, entre partes
-
-conhecedoras, dispostas a isso, em uma transação sem favorecimentos
+|  | Bases de Mensuração | Bases de Mensuração | Bases de Mensuração | Bases de Mensuração | Bases de Mensuração |
+|---|---|---|---|---|---|
+|  |  |  | ATIVO |  | PASSIVO |
+| Custo Histórico |  | Valor pago na data da aquisição |  | Valores recebidos ou aqueles necessários para liquidação no curso normal das operações | Valores recebidos ou aqueles necessários para |
+| Custo Corrente |  |  | Valores pagos para aquisição na data |  | Valor para liquidar a obrigação na data do |
+|  |  |  | do balanço/demonstrações contábeis |  | balanço/demonstrações contábeis |
+| Valor Realizável |  |  | Valores obtidos pela venda de forma |  | Valor para liquidar a obrigação no curso |
+|  |  |  | ordenada |  | normal das operações da Entidade |
+| Valor Presente |  |  | Valor presente do fluxo futuro de |  | Valor presente do fluxo futuro de saídas |
+|  |  |  | entradas esperado no curso normal |  | esperado para liquidação no curso normal |
+| Valor Justo |  | Valor pelo qual um ativo pode ser trocado, ou um passivo liquidado, entre partes conhecedoras, dispostas a isso, em uma transação sem favorecimentos |  |  |  |
 
 Além das mencionadas anteriormente, uma das bases de mensuração previstas no escopo do Princípio do Registro pelo Valor Original é a Atualização Monetária (antes considerada um Princípio “autônomo”).
 
@@ -49271,15 +49217,26 @@ que atendam às suas necessidades específicas. Os membros do poder Legislativo 
 
 Os cidadãos recebem os serviços do governo e de outras entidades do setor público e proveem parte dos recursos para esse fim. Assim, eles são usuários primários dos RCPGs. Alguns usuários dos serviços e alguns provedores de recursos que dependem dos RCPGs para obter informações que eles necessitam para os propósitos de prestação de contas e responsabilização (accountability) e tomada de decisão podem não ser cidadãos, como, por exemplo: indivíduos que pagam tributos e recebem benefícios e não são considerados cidadãos; agências bilaterais ou multilaterais; provedores de recursos e corporações que realizam transações com o governo; bem como aqueles que financiam e/ou se beneficiam dos serviços fornecidos por organizações governamentais internacionais. Na maioria dos casos, os governos que proveem recursos para as organizações governamentais internacionais são dependentes dos RCPGs daquelas organizações para fins de prestação de contas e responsabilização (accountability) e tomada de decisão.
 
-#### NBC TSP ESTRUTURA CONCEITUAL
+####
 
-Função: estabelece os conceitos que fundamentam a elaboração e a divulgação dos Relatórios Contábeis de Propósito Geral das Entidades.
-
-Relatório Contábil de Propósito Geral das Entidades do Setor Público (RCPG): são relatórios contábeis elaborados para atender às necessidades dos usuários em geral, não tendo o propósito de atender a finalidades ou necessidades específicas de determinados grupos de usuários.
-
-Alcance da estrutura conceitual e das NBCs TSP: aplicam-se, obrigatoriamente, às entidades do setor público quanto à elaboração e divulgação dos RCPGs. Estão compreendidos no conceito de entidades do setor público: os governos nacionais, estaduais, distrital e municipais e seus respectivos poderes (abrangidos os tribunais de contas, as defensorias e o Ministério Público), órgãos, secretarias, departamentos, agências, autarquias, fundações (instituídas e mantidas pelo poder público), fundos, consórcios públicos e outras repartições públicas congêneres das administrações direta e indireta (inclusive as empresas estatais dependentes).
-
-Objetivos da elaboração e divulgação da informação contábil: estão relacionados ao fornecimento de informações sobre a entidade do setor público que são úteis aos
+| NBC TSP ESTRUTURA CONCEITUAL | NBC TSP ESTRUTURA CONCEITUAL |
+|---|---|
+|  | Função: estabelece os conceitos que fundamentam a elaboração e a divulgação dos |
+|  | Relatórios Contábeis de Propósito Geral das Entidades. |
+|  | Relatório Contábil de Propósito Geral das Entidades do Setor Público (RCPG): são |
+|  | relatórios contábeis elaborados para atender às necessidades dos usuários em geral, não |
+|  | tendo o propósito de atender a finalidades ou necessidades específicas de determinados |
+|  | grupos de usuários. |
+|  | Alcance da estrutura conceitual e das NBCs TSP: aplicam-se, obrigatoriamente, às |
+|  | entidades do setor público quanto à elaboração e divulgação dos RCPGs. Estão |
+|  | compreendidos no conceito de entidades do setor público: os governos nacionais, |
+|  | estaduais, distrital e municipais e seus respectivos poderes (abrangidos os tribunais de |
+|  | contas, as defensorias e o Ministério Público), órgãos, secretarias, departamentos, |
+|  | agências, autarquias, fundações (instituídas e mantidas pelo poder público), fundos, |
+|  | consórcios públicos e outras repartições públicas congêneres das administrações direta e |
+|  | indireta (inclusive as empresas estatais dependentes). |
+|  | Objetivos da elaboração e divulgação da informação contábil: estão relacionados ao |
+|  | fornecimento de informações sobre a entidade do setor público que são úteis aos |
 
 usuários dos RCPGs para a prestação de contas e responsabilização (accountability) e tomada de decisão.
 
@@ -49439,9 +49396,14 @@ Para avaliar as perspectivas da entidade em termos de entrada de fluxos de caixa
 
 (b) a eficiência e eficácia da administração e do órgão de administração da entidade no cumprimento de suas responsabilidades sobre o uso dos recursos econômicos da entidade
 
-#### NBC TG ESTRUTURA CONCEITUAL
+####
 
-O objetivo do relatório financeiro para fins gerais é fornecer informações financeiras sobre a entidade que reporta que sejam úteis para investidores, credores por empréstimos e outros credores, existentes e potenciais, na tomada de decisões referente à oferta de recursos à entidade.
+| NBC TG ESTRUTURA CONCEITUAL | NBC TG ESTRUTURA CONCEITUAL |
+|---|---|
+|  | O objetivo do relatório financeiro para fins gerais é fornecer informações financeiras |
+|  | sobre a entidade que reporta que sejam úteis para investidores, credores por |
+|  | empréstimos e outros credores, existentes e potenciais, na tomada de decisões referente |
+|  | à oferta de recursos à entidade. |
 
 ##### 4.2 – Características qualitativas de informações financeiras úteis
 
@@ -49597,13 +49559,33 @@ Os elementos reconhecidos nas demonstrações contábeis são quantificados em t
 
 Um número variado de bases de mensuração é empregado em diferentes graus e em variadas combinações nas demonstrações contábeis. Essas bases incluem o que segue:
 
-#### BASES DE MENSURAÇÃO (NBC TG Estrutura Conceitual):
+####
 
-(a) Custo histórico. O custo histórico de ativo quando é adquirido ou criado é o valor dos custos incorridos na aquisição ou criação do ativo, compreendendo a contraprestação paga para adquirir ou criar o ativo mais custos de transação. O custo histórico de passivo quando é incorrido ou assumido é o valor da contraprestação recebida para incorrer ou assumir o passivo menos custos de transação. (b) Custo atual. As mensurações ao valor atual fornecem informações monetárias sobre ativos, passivos e respectivas receitas e despesas, utilizando informações atualizadas para refletir condições na data de mensuração. (c) Valor justo. Valor justo é o preço que seria recebido pela venda de ativo ou que seria pago pela transferência de passivo em transação ordenada entre participantes do mercado na data de mensuração.
-
-(d) Valor em uso e valor de cumprimento. Valor em uso é o valor presente dos fluxos de caixa, ou outros benefícios econômicos, que a entidade espera obter do uso de ativo e de sua alienação final. Valor de cumprimento é o valor presente do caixa, ou de outros recursos econômicos, que a entidade espera ser obrigada a transferir para cumprir a obrigação. Esses valores de caixa ou outros recursos econômicos incluem não somente os valores a serem transferidos à contraparte do passivo, mas também os valores que a entidade espera ser obrigada a transferir a outras partes de modo a permitir que ela cumpra a obrigação.
-
-(e) Custo histórico. As informações fornecidas mensurando o ativo ou passivo ao custo histórico podem ser relevantes para os usuários das demonstrações contábeis, pois o custo histórico utiliza informações derivadas, pelo menos em parte, do preço da transação ou outro evento que deu origem ao ativo ou passivo.
+| BASES DE MENSURAÇÃO (NBC TG Estrutura Conceitual): | BASES DE MENSURAÇÃO (NBC TG Estrutura Conceitual): |
+|---|---|
+|  | (a) Custo histórico. O custo histórico de ativo quando é adquirido ou criado é o valor dos |
+|  | custos incorridos na aquisição ou criação do ativo, compreendendo a contraprestação |
+|  | paga para adquirir ou criar o ativo mais custos de transação. O custo histórico de passivo |
+|  | quando é incorrido ou assumido é o valor da contraprestação recebida para incorrer ou |
+|  | assumir o passivo menos custos de transação. |
+|  | (b) Custo atual. As mensurações ao valor atual fornecem informações monetárias sobre |
+|  | ativos, passivos e respectivas receitas e despesas, utilizando informações atualizadas |
+|  | para refletir condições na data de mensuração. |
+|  | (c) Valor justo. Valor justo é o preço que seria recebido pela venda de ativo ou que seria |
+|  | pago pela transferência de passivo em transação ordenada entre participantes do |
+|  | mercado na data de mensuração. |
+|  | (d) Valor em uso e valor de cumprimento. Valor em uso é o valor presente dos fluxos de |
+|  | caixa, ou outros benefícios econômicos, que a entidade espera obter do uso de ativo e |
+|  | de sua alienação final. Valor de cumprimento é o valor presente do caixa, ou de outros |
+|  | recursos econômicos, que a entidade espera ser obrigada a transferir para cumprir a |
+|  | obrigação. Esses valores de caixa ou outros recursos econômicos incluem não somente |
+|  | os valores a serem transferidos à contraparte do passivo, mas também os valores que a |
+|  | entidade espera ser obrigada a transferir a outras partes de modo a permitir que ela |
+|  | cumpra a obrigação. |
+|  | (e) Custo histórico. As informações fornecidas mensurando o ativo ou passivo ao custo |
+|  | histórico podem ser relevantes para os usuários das demonstrações contábeis, pois o |
+|  | custo histórico utiliza informações derivadas, pelo menos em parte, do preço da |
+|  | transação ou outro evento que deu origem ao ativo ou passivo. |
 
 (CESPE - Analista Judiciário (TRE PE)/Administrativa/Contabilidade - 2017) De acordo com a NBC TG Estrutura Conceitual, assinale a opção correta, acerca das características qualitativas da informação contábil.
 
