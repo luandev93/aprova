@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """Formaliza a teoria SEFAZ-PE com um LLM, preservando a estrutura.
 
-O texto é enviado em blocos ao Claude Code em modo restrito (sem ferramentas).
+O texto é enviado em blocos ao Claude Code (modo restrito) ou à Gemini API.
 A resposta só é aceita se preservar, na ordem, todos os marcadores
-`[[questao:...]]`, a contagem de títulos/listas/tabelas, os números e os
-trechos entre aspas. Nada é gravado sem `--apply`.
+`[[questao:...]]`, a contagem de títulos/listas/tabelas, os números, as tags e
+as linhas de tabela. Nada é gravado sem `--apply`.
 
 Uso:
   python content/tools/sefaz_formalize.py --subject "Raciocínio Lógico Matemático" --lesson 0
   python content/tools/sefaz_formalize.py --subject "Raciocínio Lógico Matemático" --apply
+  GEMINI_API_KEY=... python content/tools/sefaz_formalize.py --subject "Auditoria Fiscal" --backend gemini --apply
 """
 from __future__ import annotations
 
 import argparse
 import difflib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -120,6 +122,27 @@ def clean_output(text):
     return text
 
 
+def call_gemini(text, model, timeout):
+    """Chama a Gemini API (google-genai ou google-generativeai)."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY não definido")
+    prompt = PROMPT + "\n\n---\n\n" + text
+    try:
+        from google import genai  # pacote google-genai
+    except ImportError:
+        import google.generativeai as genai  # pacote google-generativeai
+        genai.configure(api_key=api_key)
+        response = genai.GenerativeModel(model).generate_content(prompt)
+    else:
+        client = genai.Client(api_key=api_key)
+        response = client.models.generate_content(model=model, contents=prompt)
+    result = getattr(response, "text", None)
+    if not result:
+        raise RuntimeError("Gemini não retornou texto")
+    return clean_output(result)
+
+
 def call_claude(text, model, timeout):
     executable = shutil.which("claude") or "/home/luandev/.local/bin/claude"
     prompt = PROMPT + "\n\n---\n\n" + text
@@ -164,6 +187,12 @@ def validate_chunk(old, new):
     return problems, ratio, b["voice"]
 
 
+def call_model(text, args):
+    if args.backend == "gemini":
+        return call_gemini(text, args.gemini_model, args.timeout)
+    return call_claude(text, args.model, args.timeout)
+
+
 def formalize_lesson(content, args, label):
     chunks = split_chunks(content, args.max_chars)
     out = []
@@ -171,7 +200,7 @@ def formalize_lesson(content, args, label):
         print(f"  {label} bloco {ci}/{len(chunks)} ({len(chunk)} chars)", file=sys.stderr)
         for attempt in range(1, args.attempts + 1):
             try:
-                new = call_claude(chunk, args.model, args.timeout)
+                new = call_model(chunk, args)
             except Exception as exc:
                 print(f"    tentativa {attempt}: {type(exc).__name__}: {exc}", file=sys.stderr)
                 continue
@@ -295,10 +324,17 @@ def main():
     parser.add_argument("--subject", required=True)
     parser.add_argument("--lesson", type=int, action="append", default=[])
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--backend", choices=("claude", "gemini"), default="claude")
     parser.add_argument("--model", default="sonnet")
+    parser.add_argument("--gemini-model", default="gemini-2.5-pro")
     parser.add_argument("--max-chars", type=int, default=60000)
     parser.add_argument("--attempts", type=int, default=2)
     parser.add_argument("--timeout", type=int, default=900)
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="sai com erro se alguma aula não for formalizada",
+    )
     parser.add_argument(
         "--sync-source-ref",
         help="não chama o LLM; reaplica na fonte as diferenças contra este ref Git",
@@ -334,8 +370,12 @@ def main():
         )
         return
 
+    if args.backend == "gemini" and not os.environ.get("GEMINI_API_KEY", "").strip():
+        parser.error("--backend gemini exige a variável GEMINI_API_KEY")
+
     source = source_path.read_text()
     source_changes = source_skips = 0
+    failed = 0
 
     for idx in targets:
         lesson = subject["lessons"][idx]
@@ -345,6 +385,7 @@ def main():
             new = formalize_lesson(original, args, f"A{idx:02d}")
         except Exception as exc:
             print(f"  ERRO: {exc}", file=sys.stderr)
+            failed += 1
             continue
         problems, ratio, voice = validate_chunk(original, new)
         print(
@@ -354,6 +395,7 @@ def main():
             file=sys.stderr,
         )
         if problems:
+            failed += 1
             continue
         source, changed, skipped = propagate_to_source(source, original, new)
         source_changes += changed
@@ -372,7 +414,19 @@ def main():
         f"fonte: {source_changes} trechos transferidos, {source_skips} não transferidos",
         file=sys.stderr,
     )
-    print(json.dumps({"subject": args.subject, "lessons": len(targets), "applied": args.apply}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "subject": args.subject,
+                "lessons": len(targets),
+                "applied": args.apply,
+                "failed": failed,
+            },
+            ensure_ascii=False,
+        )
+    )
+    if args.strict and failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
