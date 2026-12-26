@@ -568,13 +568,25 @@ Digamos que a indústria venda seus produtos pelo preço de R$ 100,00 ao distrib
 
 Vejamos como seria a incidência cumulativa do ICMS:
 
-INCIDÊNCIA CUMULATIVA INCIDÊNCIA ALÍQUOTA PREÇO DE VENDA IMPOSTO DEVIDO Incidência 1 10% R$ 100,00 R$ 10,00 Incidência 2 10% R$ 200,00 R$ 20,00 Incidência 3 10% R$ 300,00 R$ 30,00 TOTAL: R$ 60,00
+|  | INCIDÊNCIA CUMULATIVA | INCIDÊNCIA CUMULATIVA | INCIDÊNCIA CUMULATIVA | INCIDÊNCIA CUMULATIVA |
+|---|---|---|---|---|
+| INCIDÊNCIA |  | ALÍQUOTA | PREÇO DE VENDA | IMPOSTO DEVIDO |
+| Incidência 1 |  | 10% | R$ 100,00 | R$ 10,00 |
+| Incidência 2 |  | 10% | R$ 200,00 | R$ 20,00 |
+| Incidência 3 |  | 10% | R$ 300,00 | R$ 30,00 |
+|  |  |  | TOTAL: | R$ 60,00 |
 
 Perceba que no total foi recolhido R$ 60,00 de IBS, pois nada do que foi pago nas etapas anteriores pôde ser compensado.
 
 Bom, vejamos, então, como funciona a incidência não cumulativa:
 
-INCIDÊNCIA NÃO CUMULATIVA INCIDÊNCIA ALÍQUOTA PREÇO DE VENDA IMPOSTO DEVIDO Incidência 1 10% R$ 100,00 R$ 10,00 Incidência 2 10% R$ 200,00 20,00 – 10,00 = R$ 10,00 Incidência 3 10% R$ 300,00 30,00 – 20,00 = R$ 10,00 TOTAL: R$ 30,00
+|  | INCIDÊNCIA NÃO CUMULATIVA | INCIDÊNCIA NÃO CUMULATIVA | INCIDÊNCIA NÃO CUMULATIVA | INCIDÊNCIA NÃO CUMULATIVA |
+|---|---|---|---|---|
+| INCIDÊNCIA |  | ALÍQUOTA | PREÇO DE VENDA | IMPOSTO DEVIDO |
+| Incidência 1 |  | 10% | R$ 100,00 | R$ 10,00 |
+| Incidência 2 |  | 10% | R$ 200,00 | 20,00 – 10,00 = R$ 10,00 |
+| Incidência 3 |  | 10% | R$ 300,00 | 30,00 – 20,00 = R$ 10,00 |
+|  |  |  | TOTAL: | R$ 30,00 |
 
 Percebe-se que, o que foi tributado na etapa anterior, pôde ser compensado na etapa seguinte da cadeia, produzindo, ao final, o mesmo imposto que incidiria caso houvesse apenas uma única etapa (a última), pois R$ 300 x 10% = 30,00. Entendido?
 
@@ -1540,25 +1552,15 @@ XIII - bens e serviços relacionados a soberania e segurança nacional, seguran�
 
 Comentário: A lista dos bens e serviços que podem ter a tributação reduzida no âmbito do regime diferenciado é grande, mas uma coisa é fato: tais operações serão beneficiadas operações beneficiadas com redução de 60% nas alíquotas do IBS e da CBS.
 
-Regimes Diferenciados de Tributação Serviços de educação Alimentos destinados ao consumo humano
-
-Serviços de saúde
-
-Produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda
-
-Dispositivos médicos Produtos agropecuários, aquícolas, pesqueiros,
-
-florestais e extrativistas vegetais in natura Dispositivos de acessibilidade para pessoas com
-
-deficiência Insumos agropecuários e aquícolas
-
-Medicamentos
-
-Produções artísticas, culturais, de eventos, jornalísticas e audiovisuais nacionais, atividades desportivas e comunicação institucional
-
-Produtos de cuidados básicos à saúde menstrual
-
-Bens e serviços relacionados a soberania e segurança nacional, segurança da informação e segurança cibernética Serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano
+|  | Regimes Diferenciados de Tributação | Regimes Diferenciados de Tributação |
+|---|---|---|
+| Serviços de educação |  | Alimentos destinados ao consumo humano |
+| Serviços de saúde |  | Produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda |
+| Dispositivos médicos |  | Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura |
+| Dispositivos de acessibilidade para pessoas com deficiência |  | Insumos agropecuários e aquícolas |
+| Medicamentos |  | Produções artísticas, culturais, de eventos, jornalísticas e audiovisuais nacionais, atividades desportivas e comunicação institucional |
+| Produtos de cuidados básicos à saúde menstrual |  | Bens e serviços relacionados a soberania e segurança nacional, segurança da informação e segurança cibernética |
+| Serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano |  |  |
 
 Observações importantes previstas no art. 9º, § 13:
 
@@ -1596,27 +1598,19 @@ IV - isenção ou redução em até 100% (cem por cento) das alíquotas dos trib
 
 Comentário: Vamos esquematizar as situações descritas no § 3º, da seguinte forma:
 
-Bem/Serviço Benefício Fiscal Serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano;
-
-Isenção de IBS e CBS
-
-Dispositivos médicos; Redução em 100% de IBS e CBS Dispositivos de acessibilidade para pessoas com deficiência; Redução em 100% de IBS e CBS
-
-Medicamentos; Redução em 100% de IBS e CBS Produtos de cuidados básicos à saúde menstrual; Redução em 100% de IBS e CBS Produtos hortícolas, frutas e ovos; Redução em 100% de IBS e CBS Serviços prestados por Instituição Científica, Tecnológica e de Inovação (ICT) sem fins lucrativos; Redução em 100% de IBS e CBS
-
-Automóveis de passageiros, quando adquiridos por pessoas com deficiência e pessoas com transtorno do espectro autista, diretamente ou por intermédio de seu representante legal
-
-Redução em 100% de IBS e CBS
-
-Automóveis de passageiros, quando adquiridos por pessoas que destinem o automóvel à utilização na categoria de aluguel (táxi)
-
-Redução em 100% de IBS e CBS
-
-Serviços de educação de ensino superior nos termos do Programa Universidade para Todos (Prouni) Redução em 100% da CBS
-
-Atividades de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística
-
-Isenção ou redução em até 100% de IBS e CBS
+|  | Bem/Serviço | Bem/Serviço | Benefício Fiscal |
+|---|---|---|---|
+| Serviços de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano; |  | Isenção de IBS e CBS |  |
+| Dispositivos médicos; |  | Redução em 100% de IBS e CBS |  |
+| Dispositivos de acessibilidade para pessoas com deficiência; |  | Redução em 100% de IBS e CBS |  |
+| Medicamentos; |  | Redução em 100% de IBS e CBS |  |
+| Produtos de cuidados básicos à saúde menstrual; |  | Redução em 100% de IBS e CBS |  |
+| Produtos hortícolas, frutas e ovos; |  | Redução em 100% de IBS e CBS |  |
+| Serviços prestados por Instituição Científica, Tecnológica e de Inovação (ICT) sem fins lucrativos; |  | Redução em 100% de IBS e CBS |  |
+| Automóveis de passageiros, quando adquiridos por pessoas com deficiência e pessoas com transtorno do espectro autista, diretamente ou por intermédio de seu representante legal |  | Redução em 100% de IBS e CBS |  |
+| Automóveis de passageiros, quando adquiridos por pessoas que destinem o automóvel à utilização na categoria de aluguel (táxi) |  | Redução em 100% de IBS e CBS |  |
+| Serviços de educação de ensino superior nos termos do Programa Universidade para Todos (Prouni) |  | Redução em 100% da CBS |  |
+| Atividades de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística |  | Isenção ou redução em até 100% de IBS e CBS |  |
 
 Art. 9º
 
@@ -1890,7 +1884,10 @@ II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscai
 
 Comentário: No ano de 2026 começará o IBS-Teste e a CBS-Teste, ou seja, tais tributos serão cobrados, para fins de teste, mas o montante recolhido pelos contribuintes poderá ser compensado com o valor devido das contribuições PIS/COFINS, inclusive sobre importação. Neste ano, as alíquotas de teste seriam 0,1% para o IBS e 0,9% para a CBS.
 
-Tributo Fase da Transição IBS Teste CBS Teste
+|  | Tributo | Tributo | Fase da Transição |
+|---|---|---|---|
+| IBS |  | Teste |  |
+| CBS |  | Teste |  |
 
 ##### Transição em 2027-2028:
 
@@ -1916,7 +1913,13 @@ Comentário: A partir de 2027, a CBS passa realmente a ser cobrada, mas o IBS co
 
 Ademais, o IPI terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar, e não poderá incidir de forma cumulativa com o IS.
 
-Tributo Fase da Transição IBS Teste CBS Implementada IS Implementado IPI Alíquotas Zeradas (com exceção) PIS/COFINS Extintas
+|  | Tributo | Tributo | Fase da Transição |
+|---|---|---|---|
+| IBS |  | Teste |  |
+| CBS |  | Implementada |  |
+| IS |  | Implementado |  |
+| IPI |  | Alíquotas Zeradas (com exceção) |  |
+| PIS/COFINS |  | Extintas |  |
 
 ##### Transição em 2029-2032:
 
@@ -1938,7 +1941,13 @@ IV - 6/10 (seis décimos), em 2032.
 
 Comentário: No período 2029-2032, o IBS terá o seu aumento escalonado ao longo dos anos, e o ICMS e ISS terão as suas alíquotas reduzidas de forma escalonada também.
 
-Tributo Fase da Transição IBS Aumento Escalonado ICMS/ISS Redução Escalonada CBS Implementada IS Implementado IPI Alíquotas Zeradas (com exceção)
+|  | Tributo | Tributo | Fase da Transição |
+|---|---|---|---|
+| IBS |  | Aumento Escalonado |  |
+| ICMS/ISS |  | Redução Escalonada |  |
+| CBS |  | Implementada |  |
+| IS |  | Implementado |  |
+| IPI |  | Alíquotas Zeradas (com exceção) |  |
 
 ##### Regra a partir de 2033:
 
@@ -1946,7 +1955,13 @@ Tributo Fase da Transição IBS Aumento Escalonado ICMS/ISS Redução Escalonada
 
 Comentário: A partir de 2033, o IBS será integralmente implementado, ao passo que o ICMS e o ISS serão definitivamente extintos.
 
-Tributo Fase da Transição IBS Implementado ICMS/ISS Extintos CBS Implementada IS Implementado IPI Alíquotas Zeradas (com exceção)
+|  | Tributo | Tributo | Fase da Transição |
+|---|---|---|---|
+| IBS |  | Implementado |  |
+| ICMS/ISS |  | Extintos |  |
+| CBS |  | Implementada |  |
+| IS |  | Implementado |  |
+| IPI |  | Alíquotas Zeradas (com exceção) |  |
 
 #### Alíquotas de Referência Fixadas pelo Senado Federal (CBS e IBS)
 
@@ -2156,17 +2171,14 @@ Conforme o que descrevemos acima, podemos perceber que os tributos são típicas
 
 Segue um quadro que resume as principais características das receitas públicas.
 
-RECEITAS PÚBLICAS ORIGINÁRIAS RECEITAS PÚBLICAS DERIVADAS
+| RECEITAS PÚBLICAS ORIGINÁRIAS | RECEITAS PÚBLICAS ORIGINÁRIAS | RECEITAS PÚBLICAS DERIVADAS |
+|---|---|---|
+| Exploração do patrimônio do Estado | Oriunda do patrimônio do particular (coação) |  |
+| Sujeitas predominantemente ao reg. de direito privado | Sujeitas ao reg. de direito público |  |
+| Não há poder de império | Há o poder de império |  |
+| Sua fonte é o contrato | Sua fonte é a lei |  |
 
-Exploração do patrimônio do Estado Oriunda do patrimônio do particular (coação)
-
-Sujeitas predominantemente ao reg. de direito
-
-privado Sujeitas ao reg. de direito público
-
-Não há poder de império Há o poder de império
-
-Sua fonte é o contrato Sua fonte é a lei Para encerrar esse assunto, vamos citar exemplos de receitas originárias: multas contratuais, preços públicos obtidos pelo comércio ou industrialização realizados por empresa pública ou sociedade de economia, tarifas, etc.
+Para encerrar esse assunto, vamos citar exemplos de receitas originárias: multas contratuais, preços públicos obtidos pelo comércio ou industrialização realizados por empresa pública ou sociedade de economia, tarifas, etc.
 
 Como exemplo de receitas derivadas, podemos citar os tributos, as multas pecuniárias e as reparações de guerra. Ok?
 
@@ -3484,23 +3496,12 @@ O que importa é que você saiba que a competência para instituir contribuiçõ
 
 Então, com o conhecimento que já temos podemos fazer o seguinte esquema:
 
-CONTRIBUIÇÕES ESPECIAIS COMPETÊNCIA PARA INSTITUIR
-
-Contribuições Sociais
-
-União (Exceção: todos os demais entes podem instituir contribuição previdenciária a ser cobrada de seus servidores)
-
-Contribuição de Intervenção no Domínio
-
-Econômico (CIDE) Somente a União
-
-Contribuições de interesse das categorias
-
-profissionais Somente a União
-
-Contribuição para Custeio, Expansão e Melhoria do Serviço de Iluminação Pública e de Sistemas de Monitoramento para Segurança e Preservação de Logradouros Públicos (COSIP)
-
-Somente Distrito Federal e Municípios
+|  | CONTRIBUIÇÕES ESPECIAIS | CONTRIBUIÇÕES ESPECIAIS | COMPETÊNCIA PARA INSTITUIR |
+|---|---|---|---|
+| Contribuições Sociais |  | União (Exceção: todos os demais entes podem instituir contribuição previdenciária a ser cobrada de seus servidores) |  |
+| Contribuição de Intervenção no Domínio Econômico (CIDE) |  | Somente a União |  |
+| Contribuições de interesse das categorias profissionais |  | Somente a União |  |
+| Contribuição para Custeio, Expansão e Melhoria do Serviço de Iluminação Pública e de Sistemas de Monitoramento para Segurança e Preservação de Logradouros Públicos (COSIP) |  | Somente Distrito Federal e Municípios |  |
 
 É de se destacar também que, de acordo com o STF (RE 138.284-8/CE), as contribuições sociais são divididas da seguinte forma: contribuições de seguridade social, outras contribuições sociais e contribuições sociais gerais. Ainda nesta aula, estudaremos todas elas.
 
@@ -13268,31 +13269,13 @@ Vamos esquematizar em uma tabela o que vimos até o momento:
 
 CLASSIFICAÇÃO DA COMPETÊNCIA TRIBUTOS ENTES FEDERADOS
 
-Privativa
-
-Impostos, Empréstimos Compulsórios e Contrib. Especiais
-
-(com exceções)
-
-União (E.C. e, em regra, contrib. Especiais), Estados, DF e Municípios
-
-Comum Taxas e Contribuições de Melhoria União, Estados, DF e Municípios
-
-Cumulativa Tributos (embora o art. 147
-
-mencione impostos) Apenas União e DF
-
-Residual
-
-Novos Impostos e Novas Contribuições para Seguridade
-
-Social
-
-Apenas União
-
-Extraordinária IEG União
-
-Compartilhada IBS Estados/DF/Municípios
+| Privativa | Impostos, Empréstimos Compulsórios e Contrib. Especiais (com exceções) | União (E.C. e, em regra, contrib. Especiais), Estados, DF e Municípios |
+|---|---|---|
+| Comum | Taxas e Contribuições de Melhoria | União, Estados, DF e Municípios |
+| Cumulativa | Tributos (embora o art. 147 mencione impostos) | Apenas União e DF |
+| Residual | Novos Impostos e Novas Contribuições para Seguridade Social | Apenas União |
+| Extraordinária | IEG | União |
+| Compartilhada | IBS | Estados/DF/Municípios |
 
 #### Competência Tributária, Bitributação e Bis in idem
 
@@ -13346,49 +13329,32 @@ Diante do que já estudamos até o momento, podemos sintetizar a competência tr
 
 União Estados e Distrito Federal Municípios e Distrito Federal
 
-Imposto de Importação ICMS ISS
-
-Imposto de Exportação ITCMD ITBI
-
-Imposto de Renda IPVA IPTU
-
-IPI IBS (Competência Compartilhada)
-
-IOF - -
-
-ITR - -
-
-IGF - -
-
-Impostos Residuais
-
-Impostos Extraordinários
-
-Imposto Seletivo
+| Imposto de Importação | ICMS | ISS |
+|---|---|---|
+| Imposto de Exportação | ITCMD | ITBI |
+| Imposto de Renda | IPVA | IPTU |
+| IPI | IBS (Competência Compartilhada) |  |
+| IOF | - | - |
+| ITR | - | - |
+| IGF | - | - |
+| Impostos Residuais |  |  |
+| Impostos Extraordinários |  |  |
+| Imposto Seletivo |  |  |
 
 ##### Taxas
 
-União Estados e Distrito Federal Municípios e Distrito Federal
-
-Taxas pelo exercício regular do poder de polícia
-
-Taxas pelo exercício regular do poder de polícia
-
-Taxas pelo exercício regular do poder de polícia
-
-Taxa pela utilização de serviços públicos específicos e divisíveis
+|  | União | União | Estados e Distrito Federal | Estados e Distrito Federal | Municípios e Distrito Federal |
+|---|---|---|---|---|---|
+| Taxas pelo exercício regular do poder de polícia |  | Taxas pelo exercício regular do poder de polícia |  | Taxas pelo exercício regular do poder de polícia |  |
+| Taxa pela utilização de serviços públicos específicos e divisíveis |  | Taxa pela utilização de serviços públicos específicos e divisíveis |  | Taxa pela utilização de serviços públicos específicos e divisíveis |  |
 
 Taxa pela utilização de serviços públicos específicos e divisíveis
 
 Taxa pela utilização de serviços públicos específicos e divisíveis Contribuições de Melhoria
 
-União Estados e Distrito Federal Municípios e Distrito Federal
-
-Instituição em face de obras públicas federais que gerem valorização imobiliária
-
-Instituição em face de obras públicas estaduais/distritais que gerem valorização imobiliária
-
-Instituição em face de obras públicas municipais/distritais que gerem valorização imobiliária
+|  | União | União | Estados e Distrito Federal | Estados e Distrito Federal | Municípios e Distrito Federal |
+|---|---|---|---|---|---|
+| Instituição em face de obras públicas federais que gerem valorização imobiliária |  | Instituição em face de obras públicas estaduais/distritais que gerem valorização imobiliária |  | Instituição em face de obras públicas municipais/distritais que gerem valorização imobiliária |  |
 
 ##### Empréstimos Compulsórios
 
@@ -13400,13 +13366,9 @@ Instituição em razão de investimento público urgente e de relevante interess
 
 ##### Contribuições Especiais
 
-União Estados e Distrito Federal Municípios e Distrito Federal
-
-Contribuições Sociais (Regra)
-
-Contribuições para Custeio do regime previdenciário dos servidores estaduais/distritais
-
-Contribuições para Custeio do regime previdenciário dos servidores municipais/distritais
+|  | União | União | Estados e Distrito Federal | Estados e Distrito Federal | Municípios e Distrito Federal |
+|---|---|---|---|---|---|
+| Contribuições Sociais (Regra) |  | Contribuições para Custeio do regime previdenciário dos servidores estaduais/distritais |  | Contribuições para Custeio do regime previdenciário dos servidores municipais/distritais |  |
 
 Contribuição de Intervenção no
 
@@ -13750,17 +13712,15 @@ O lançamento do II ocorre por homologação. Conforme aprendemos, trata-se de m
 
 ##### Síntese do II
 
-IMPOSTO DE IMPORTAÇÃO
-
-Competência: União
-
-Finalidade: Extrafiscal
-
-Fato Gerador: Entrada de produtos estrangeiros em território nacional Base de Cálculo: Se alíquota específica: unidade de medida adotada pela lei;
-
-Se alíquota ad valorem: Valor Aduaneiro (preço normal).
-
-Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção aos princípios Anterioridade Anual/Nonagesimal Contribuinte: Importador ou quem a ele a lei equiparar Lançamento: Por homologação
+|  | IMPOSTO DE IMPORTAÇÃO |
+|---|---|
+| Competência: União |  |
+| Finalidade: Extrafiscal |  |
+| Fato Gerador: Entrada de produtos estrangeiros em território nacional |  |
+| Base de Cálculo: Se alíquota específica: unidade de medida adotada pela lei; Se alíquota ad valorem: Valor Aduaneiro (preço normal). |  |
+| Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção aos princípios Anterioridade Anual/Nonagesimal |  |
+| Contribuinte: Importador ou quem a ele a lei equiparar |  |
+| Lançamento: Por homologação |  |
 
 #### Imposto de Exportação
 
@@ -13828,17 +13788,15 @@ O IE segue a mesmo procedimento de lançamento do II, que é feito por homologa�
 
 ##### Síntese do IE
 
-IMPOSTO DE EXPORTAÇÃO
-
-Competência: União
-
-Finalidade: Extrafiscal
-
-Fato Gerador: Saída de produtos nacionais ou nacionalizados do território nacional Base de Cálculo: Se alíquota específica: unidade de medida adotada pela lei;
-
-Se alíquota ad valorem: Preço normal.
-
-Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção aos princípios Anterioridade Anual/Nonagesimal Contribuinte: Exportador ou quem a ele a lei equiparar Lançamento: Por homologação
+|  | IMPOSTO DE EXPORTAÇÃO |
+|---|---|
+| Competência: União |  |
+| Finalidade: Extrafiscal |  |
+| Fato Gerador: Saída de produtos nacionais ou nacionalizados do território nacional |  |
+| Base de Cálculo: Se alíquota específica: unidade de medida adotada pela lei; Se alíquota ad valorem: Preço normal. |  |
+| Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção aos princípios Anterioridade Anual/Nonagesimal |  |
+| Contribuinte: Exportador ou quem a ele a lei equiparar |  |
+| Lançamento: Por homologação |  |
 
 #### Imposto sobre renda e proventos de qualquer natureza (IR)
 
@@ -13931,23 +13889,15 @@ No entanto, destaque-se que o IR é lançado por homologação, pois o contribui
 
 ##### Síntese do IR
 
-IMPOSTO DE RENDA
-
-Competência: União
-
-Finalidade: Fiscal
-
-Fato Gerador: Renda: produto do capital, trabalho ou ambos
-
-Proventos de qualquer natureza: demais acréscimos patrimoniais
-
-Base de Cálculo: Montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis.
-
-Alíquota: Reduzida/Majorada por lei.
-
-Obs.: Constitui exceção ao princípio da Anterioridade Nonagesimal Contribuinte: Titular da renda e dos proventos ou seu possuidor.
-
-Lançamento: Por homologação
+|  | IMPOSTO DE RENDA |
+|---|---|
+| Competência: União |  |
+| Finalidade: Fiscal |  |
+| Fato Gerador: Renda: produto do capital, trabalho ou ambos Proventos de qualquer natureza: demais acréscimos patrimoniais |  |
+| Base de Cálculo: Montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis. |  |
+| Alíquota: Reduzida/Majorada por lei. Obs.: Constitui exceção ao princípio da Anterioridade Nonagesimal |  |
+| Contribuinte: Titular da renda e dos proventos ou seu possuidor. |  |
+| Lançamento: Por homologação |  |
 
 #### Imposto sobre Produtos Industrializados (IPI)
 
@@ -14117,33 +14067,15 @@ Da mesma forma como a grande maioria dos impostos, o IPI é lançado por homolog
 
 ##### Síntese do IPI
 
-IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS
-
-Competência: União
-
-Finalidade: Extrafiscal
-
-Fato Gerador: I) desembaraço aduaneiro
-
-II) saída dos estabelecimentos contribuintes do imposto
-
-III) arrematação em leilão
-
-Base de Cálculo: I) preço normal + II + taxas + encargos cambiais
-
-II) valor da operação
-
-III) preço da arrematação
-
-Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção ao princípio Anterioridade Anual Contribuinte: Importador ou a ele equiparado;
-
-Industrial ou a ele equiparado;
-
-Comerciante de produtos sujeitos ao IPI, destinados aos industriais;
-
-Arrematante de produtos apreendidos ou abandonados.
-
-Lançamento: Por homologação
+|  | IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS |
+|---|---|
+| Competência: União |  |
+| Finalidade: Extrafiscal |  |
+| Fato Gerador: I) desembaraço aduaneiro II) saída dos estabelecimentos contribuintes do imposto III) arrematação em leilão |  |
+| Base de Cálculo: I) preço normal + II + taxas + encargos cambiais II) valor da operação III) preço da arrematação |  |
+| Alíquota: Reduzida/Majorada por ato do Poder Executivo (condições/limites legais) Obs.: Constitui exceção ao princípio Anterioridade Anual |  |
+| Contribuinte: Importador ou a ele equiparado; Industrial ou a ele equiparado; Comerciante de produtos sujeitos ao IPI, destinados aos industriais; Arrematante de produtos apreendidos ou abandonados. |  |
+| Lançamento: Por homologação |  |
 
 #### Imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários (IOF)
 
@@ -14258,11 +14190,10 @@ O lançamento do IOF também é realizado por homologação.
 
 ##### Síntese do IOF
 
-IOF
-
-Competência: União
-
-Finalidade: Extrafiscal
+|  | IOF |
+|---|---|
+| Competência: União |  |
+| Finalidade: Extrafiscal |  |
 
 Fato Gerador: Crédito e câmbio: valor entregue ou posto à disposição;
 
@@ -21392,9 +21323,15 @@ Súmula STJ 397 - O contribuinte do IPTU é notificado do lançamento pelo envio
 
 ##### Síntese do IPTU
 
-IMPOSTO SOBRE PROPRIEDADE TERRITORIAL URBANA Competência: Município Finalidade: Fiscal/Extrafiscal Fato Gerador: Propriedade, domínio útil ou posse de imóvel por natureza ou acessão física Base de Cálculo: Valor venal do imóvel
-
-Obs.: Constitui exceção ao princípio Anterioridade Nonagesimal Alíquota: Reduzida/Majorada por lei Contribuinte: Proprietário do imóvel, titular do seu domínio útil ou o seu possuidor Lançamento: De ofício
+|  | IMPOSTO SOBRE PROPRIEDADE TERRITORIAL URBANA |
+|---|---|
+| Competência: Município |  |
+| Finalidade: Fiscal/Extrafiscal |  |
+| Fato Gerador: Propriedade, domínio útil ou posse de imóvel por natureza ou acessão física |  |
+| Base de Cálculo: Valor venal do imóvel Obs.: Constitui exceção ao princípio Anterioridade Nonagesimal |  |
+| Alíquota: Reduzida/Majorada por lei |  |
+| Contribuinte: Proprietário do imóvel, titular do seu domínio útil ou o seu possuidor |  |
+| Lançamento: De ofício |  |
 
 #### Imposto sobre a Transmissão de Bens Imóveis (ITBI)
 
@@ -21506,7 +21443,15 @@ De acordo com a jurisprudência do STJ (REsp n. 1.937.821/SP), o ITBI pode ser l
 
 ##### Síntese do ITBI
 
-IMPOSTO SOBRE TRANSMISSÃO DE BENS IMÓVEIS Competência: Município Finalidade: Fiscal Fato Gerador: Transmissão de bens imóveis, e direitos reais sobre imóveis, exceto os de garantia, bem como cessão dos direito a sua aquisição. Base de Cálculo: Valor venal do imóvel Alíquota: Reduzida/Majorada por lei Contribuinte: Qualquer uma das partes na operação tributada Lançamento: Por declaração/Homologação
+|  | IMPOSTO SOBRE TRANSMISSÃO DE BENS IMÓVEIS |
+|---|---|
+| Competência: Município |  |
+| Finalidade: Fiscal |  |
+| Fato Gerador: Transmissão de bens imóveis, e direitos reais sobre imóveis, exceto os de garantia, bem como cessão dos direito a sua aquisição. |  |
+| Base de Cálculo: Valor venal do imóvel |  |
+| Alíquota: Reduzida/Majorada por lei |  |
+| Contribuinte: Qualquer uma das partes na operação tributada |  |
+| Lançamento: Por declaração/Homologação |  |
 
 #### Imposto sobre Serviços de Qualquer Natureza (ISS)
 
@@ -21805,7 +21750,15 @@ A modalidade de lançamento a que está sujeito o ISS é por homologação, pois
 
 ##### Síntese do ISS
 
-IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA Competência: Município Finalidade: Fiscal Fato Gerador: Prestação de serviços previstos na LC 116/03 Base de Cálculo: Preço do serviço Alíquota: Reduzida/Majorada por lei Contribuinte: Prestador do serviço Lançamento: Por homologação
+|  | IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA |
+|---|---|
+| Competência: Município |  |
+| Finalidade: Fiscal |  |
+| Fato Gerador: Prestação de serviços previstos na LC 116/03 |  |
+| Base de Cálculo: Preço do serviço |  |
+| Alíquota: Reduzida/Majorada por lei |  |
+| Contribuinte: Prestador do serviço |  |
+| Lançamento: Por homologação |  |
 
 (Questão Inédita/2024) A CF autoriza que o IPTU tenha sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
 
@@ -22021,57 +21974,22 @@ Vamos, então, verificar quais são os casos de repartição das receitas tribut
 
 A maneira mais didática e simplificada que encontramos para ensiná-lo todas as repartições tributárias previstas na CF/88 foi por meio de um quadro esquemático de autoria do professor Cláudio Borba, com algumas adaptações que julgamos necessárias para torná-lo mais didático:
 
-Item União Estados e DF Municípios
-
-IRRF 100% 100%
-
-2 IOF sobre ouro 30% 70%
-
-3 Impostos Residuais 20%
-
-4 CIDE-Combustíveis 29% 25% (ou 7,25%)
-
-5 ITR
-
-Cobrado p/ União
-
-Cobrado p/ Município
-
-50%
-
-100%
-
-6 IPVA
-
-50%
-
-7 ICMS 25%
-
-8
-
-IR (Excluído 1*)
-
-+ IPI + IS
-
-21,5% - FPE 22,5% - FPM
-
-9 3% para as Regiões Norte, Nordeste e Centro-oeste
-
-1% - FPM
-
-(Julho)
-
-1% - FPM
-
-(Setembro)
-
-1% - FPM
-
-(Dezembro)
-
-11 IPI + IS 10% FPEx 25% (ou 2,5%)
-
-12 IBS (Imposto de Competência Compartilhada entre E/DF/M) 25%
+|  | Item | Item | União | União | Estados e DF | Estados e DF | Municípios |
+|---|---|---|---|---|---|---|---|
+| 1 |  | IRRF |  | 100% |  | 100% |  |
+| 2 |  | IOF sobre ouro |  | 30% |  | 70% |  |
+| 3 |  | Impostos Residuais |  | 20% |  |  |  |
+| 4 |  | CIDE-Combustíveis |  | 29% |  | 25% (ou 7,25%) |  |
+| 5 |  | ITR |  | Cobrado p/ União Cobrado p/ Município |  | 50% 100% |  |
+| 6 |  |  |  | IPVA |  | 50% |  |
+| 7 |  |  |  | ICMS |  | 25% |  |
+| 8 |  | IR (Excluído 1*) + IPI + IS |  | 21,5% - FPE |  | 22,5% - FPM |  |
+| 9 |  |  |  | 3% para as Regiões Norte, Nordeste e Centro-oeste |  |  |  |
+| 10 |  |  |  |  |  | 1% - FPM (Julho) |  |
+|  |  |  |  |  |  | 1% - FPM (Setembro) |  |
+|  |  |  |  |  |  | 1% - FPM (Dezembro) |  |
+| 11 |  | IPI + IS |  | 10% FPEx |  | 25% (ou 2,5%) |  |
+| 12 |  |  |  | IBS (Imposto de Competência Compartilhada entre E/DF/M) |  | 25% |  |
 
 Observação: Quanto ao item 10, há que se destacar que o montante entregue no mês de dezembro de cada ano foi incluído pela EC 55/2007, o montante entregue no mês de julho de cada ano constitui regra constitucional com o advento da EC 84/2014, e o montante a ser entregue em setembro de cada ano foi instituído pela EC 112/2021.
 
@@ -24818,35 +24736,19 @@ Em matéria especificamente tributária, toma relevância as resoluções do Sen
 
 Neste momento julgo necessário apenas esquematizarmos o assunto:
 
-#### RESOLUÇÕES DO SENADO FEDERAL
+####
 
-TRIBUTO ALÍQUOTA FACUL/OBRIG INICIATIVA APROVAÇÃO
+|  | RESOLUÇÕES DO SENADO FEDERAL | RESOLUÇÕES DO SENADO FEDERAL | RESOLUÇÕES DO SENADO FEDERAL | RESOLUÇÕES DO SENADO FEDERAL | RESOLUÇÕES DO SENADO FEDERAL |
+|---|---|---|---|---|---|
+| TRIBUTO |  | ALÍQUOTA | FACUL/OBRIG | INICIATIVA | APROVAÇÃO |
+| ITCMD |  | Alíquota Máx. | OBRIGATÓRIO | - | - |
+| IPVA |  | Alíquota Mín. | OBRIGATÓRIO | - | - |
+| ICMS |  | Alíq. Máx. Oper. Internas | FACULTATIVO | MAIORIA ABSOLUTA | 2/3 Senado |
+| ICMS |  | Alíq. Mín. Oper. Internas | FACULTATIVO | 1/3 Senado | MAIORIA ABSOLUTA |
+| ICMS |  | Alíq. Interest. ou exportação | OBRIGATÓRIO | Pres. Rep. ou 1/3 Senado | MAIORIA ABSOLUTA |
+| IBS/CBS |  | Alíquotas de Referência | OBRIGATÓRIO | - | - |
 
-ITCMD Alíquota Máx. OBRIGATÓRIO - -
-
-IPVA Alíquota Mín. OBRIGATÓRIO - -
-
-ICMS Alíq. Máx. Oper.
-
-Internas FACULTATIVO
-
-MAIORIA ABSOLUTA 2/3 Senado
-
-ICMS Alíq. Mín. Oper.
-
-Internas FACULTATIVO
-
-1/3 Senado MAIORIA ABSOLUTA
-
-ICMS Alíq. Interest. ou
-
-exportação OBRIGATÓRIO Pres. Rep. ou
-
-1/3 Senado MAIORIA ABSOLUTA
-
-IBS/CBS Alíquotas de
-
-Referência OBRIGATÓRIO - -
+-
 
 Observe as setas, pois elas indicam um “esquema” para memorizar. As alíquotas mínimas exigem quórum menor para iniciativa, aumentando para aprovação, elevando ainda mais na aprovação das alíquotas máximas, cujo quórum é o maior.
 
@@ -37414,9 +37316,11 @@ Além disso, o parcelamento, salvo disposição de lei em contrário (SDC), não
 
 Segue abaixo um quadro que sintetiza o que acabamos de ver:
 
-MORATÓRIA PARCELADA PARCELAMENTO Medida Excepcional Medida comum Beneficia aqueles que sofrem com os efeitos de algum fenômeno natural, econômico ou social.
-
-Beneficia contribuintes inadimplentes, com objetivo de receber as dívidas, ainda que parceladamente. Não há incidência de juros e multas SDC, não exclui juros e multas
+|  | MORATÓRIA PARCELADA | MORATÓRIA PARCELADA | PARCELAMENTO |
+|---|---|---|---|
+| Medida Excepcional |  | Medida comum |  |
+| Beneficia aqueles que sofrem com os efeitos de algum fenômeno natural, econômico ou social. |  | Beneficia contribuintes inadimplentes, com objetivo de receber as dívidas, ainda que parceladamente. |  |
+| Não há incidência de juros e multas |  | SDC, não exclui juros e multas |  |
 
 ##### Moratória individual
 
@@ -40108,7 +40012,12 @@ Deve-se, então, seguir essa ordem, avançando para o próximo critério apenas 
 
 Vamos esquematizar:
 
-CRITÉRIO PRIORIDADE + → - Pessoal Contribuinte/Responsável Vinculação do Fato Gerador Contribuição de Melhoria/Taxas/Impostos Prescrição Prazo mais curto/mais longo Valor do Crédito Valor maior/Valor menor
+|  | CRITÉRIO | CRITÉRIO | PRIORIDADE + → - |
+|---|---|---|---|
+| Pessoal |  | Contribuinte/Responsável |  |
+| Vinculação do Fato Gerador |  | Contribuição de Melhoria/Taxas/Impostos |  |
+| Prescrição |  | Prazo mais curto/mais longo |  |
+| Valor do Crédito |  | Valor maior/Valor menor |  |
 
 ##### Pagamento indevido e restituição
 
@@ -42765,39 +42674,16 @@ Ademais, prescreve o art. 186, III, do CTN, que, na falência, a multa tributár
 
 Vamos resumir a ordem de pagamento dos créditos na falência:
 
-ORDEM CRÉDITOS OBSERVAÇÕES
-
-1º Créditos Extraconcursais
-
-Podem ser tributários ou não (até mesmo trabalhistas)
-
-2º Créditos derivados da legislação trabalhista e decorrentes
-
-de acidente de trabalho
-
-Limite p/ créd. Leg. Trab.:
-
-150 salários-mínimos
-
-3º Créditos gravados com direito real de garantia Até o limite do bem gravado
-
-4º Créditos tributários, seja qual for sua natureza ou tempo
-
-de constituição
-
-1ª Obs.: Não são extraconcursais.
-
-2ª Obs.: As multas não se incluem nesta classe
-
-5º Créditos quirografários -
-
-6º Multas contratuais e as penas pecuniárias por infração
-
-das leis penais ou administrativas, incluídas as multas tributárias
-
-7º Créditos subordinados -
-
-8º Os juros vencidos após a decretação da falência -
+|  | ORDEM | ORDEM | CRÉDITOS | CRÉDITOS | OBSERVAÇÕES |
+|---|---|---|---|---|---|
+| 1º |  | Créditos Extraconcursais |  | Podem ser tributários ou não (até mesmo trabalhistas) |  |
+| 2º |  | Créditos derivados da legislação trabalhista e decorrentes de acidente de trabalho |  | Limite p/ créd. Leg. Trab.: 150 salários-mínimos |  |
+| 3º |  | Créditos gravados com direito real de garantia |  | Até o limite do bem gravado |  |
+| 4º |  | Créditos tributários, seja qual for sua natureza ou tempo de constituição |  | 1ª Obs.: Não são extraconcursais. 2ª Obs.: As multas não se incluem nesta classe |  |
+| 5º |  | Créditos quirografários |  | - |  |
+| 6º |  | Multas contratuais e as penas pecuniárias por infração das leis penais ou administrativas, incluídas as multas tributárias |  | - |  |
+| 7º |  | Créditos subordinados |  | - |  |
+| 8º |  | Os juros vencidos após a decretação da falência |  | - |  |
 
 Observação:
 

@@ -155,6 +155,17 @@ def _md_table(rows):
     )
 
 
+def _looks_like_prose_table(rows):
+    """Caixas de texto de leis viram "tabelas" de 2 colunas no extrator.
+
+    O primeiro parágrafo, quando é uma frase corrida em minúsculas e sem
+    rótulo, não é cabeçalho de tabela. Isso evita dividir palavras e texto
+    jurídico (ex.: "que | onstitui ato de improbidade...").
+    """
+    first = [cell for cell in rows[0] if cell]
+    return len(first) == 1 and len(first[0]) >= 40 and first[0][:1].islower()
+
+
 def _extract_tables(pdf_path):
     tables = []
     with pdfplumber.open(pdf_path) as pdf:
@@ -170,6 +181,8 @@ def _extract_tables(pdf_path):
                 rows = [[row[i] for i in keep] for row in rows]
                 rows = [row for row in rows if any(row)]
                 if len(rows) < 2 or len(rows[0]) < 2:
+                    continue
+                if _looks_like_prose_table(rows):
                     continue
                 flat = " ".join(c for row in rows for c in row if c)
                 if TOC_LINE_RE.search(flat):
@@ -193,6 +206,18 @@ def _table_matches(text_norm, rows):
     for a in starts[:80]:
         for b in ends[:80]:
             if b + len(last) <= a:
+                continue
+            if (
+                first[:1].isalnum()
+                and a > 0
+                and text_norm[a - 1].isalnum()
+            ):
+                continue
+            if (
+                last[-1:].isalnum()
+                and b + len(last) < len(text_norm)
+                and text_norm[b + len(last)].isalnum()
+            ):
                 continue
             region = text_norm[a:b + len(last)]
             if all(c in region for c in cells):
@@ -666,7 +691,7 @@ def _pdf_for_section(folder, section):
             return exact[0]
         candidates = [
             p for p in folder.glob("**/*.pdf")
-            if not re.search(r"Somente|Aula Extra|\bII\b", p.name, re.I)
+            if not re.search(r"Aula Extra|\bII\b", p.name, re.I)
             and (p.stem.startswith(f"Aula {idx}") or any(part == f"Aula {idx}" for part in p.parts))
         ]
         return sorted(candidates)[0] if candidates else None
