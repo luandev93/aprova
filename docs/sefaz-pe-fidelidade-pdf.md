@@ -429,6 +429,27 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
   (tabelas, negrito, cor e itálico por aula, com recusa de perda de texto).
 
 
+## Lote 18 — Direito Tributário (tabelas, teoria e ênfase, 26/12/2026)
+
+- As 17 aulas tiveram a teoria formalizada (A00–A15 via Claude; A16 Simples Nacional via Gemini,
+  após o limite do Claude). Foram preservados 280 marcadores e 20.021 chaves; 0 objetos de
+  questão alterados. A limpeza final removeu `Veja-se`, `Vejamos`, `grifo nosso`, `nosso texto
+  constitucional`, `Vamos imaginar`, `aqui` e outras marcas de exposição; restaram apenas termos
+  técnicos (`pessoal`, `fala`), citações legais e três ocorrências de `você` em citações
+  externas.
+- 28 tabelas restauradas dos PDFs (A00 8, A01 2, A04 10, A06 4, A07 1, A11 1, A12 1, A13 1).
+  O extrator passou a recusar caixas de texto jurídico confundidas com tabelas e a exigir limite
+  de palavra nas células; o quadro A15 p. 7 e as tabelas detectadas na A16 ficaram sem
+  substituição para não perder texto. A extração de tabelas não perdeu tokens de teoria.
+- 3.649 negritos, 23.672 marcações `<span>` e 105 itálicos restaurados. Ficam pendentes
+  comentários de questões, ênfase/cor/negrito dentro de tabelas e os quadros não restaurados.
+- Carga idempotente em 26/12/2026: 321 aulas e 20.021 questões regravadas, 0 criadas,
+  0 arquivadas, 0 trocas de gabarito e 0 alternativas reordenadas. Backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-26/e573806f/antes-110437.dump`
+  (40.248.805 bytes; sha256 `1acb30824d6d…`). API/Web seguem `00172-yem`/`00197-tec`.
+- Testes: leitor 20 cenários, impressão 12, tópicos 13.
+
+
 ## Progresso
 
 | Ordem | Matéria | Estado |
@@ -438,7 +459,7 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 | — | Português — Aula 02 | 106 negritos e 209 cores restaurados; sem tabelas de grade; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | 1 | Legislação Tributária I | 4 aulas com teoria formalizada e 15 tabelas restauradas dos PDFs; faltam destaques coloridos/ênfase/gráficos e comentários de questões |
 | 1 | Legislação Tributária II | teoria formalizada nas 14 aulas e carregada; faltam tabelas/detalhes do PDF, destaques coloridos/ênfase e comentários de questões |
-| 2 | Direito Tributário | pendente |
+| 2 | Direito Tributário | 17 aulas com teoria formalizada, 28 tabelas, 3.649 negritos, 23.672 cores e 105 itálicos; faltam comentários de questões, ênfase/cor dentro de tabelas e alguns quadros (A15 p. 7 e A16) |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
 | 4 | Direito Financeiro | pendente |
