@@ -47819,13 +47819,13 @@ E) É abusiva a conduta do Fisco, pois embora a lei tributária procedimental po
 
 Em decorrência do princípio da isonomia, cuja essência consiste em tratar desigualmente os desiguais, não seria justo que as pequenas empresas, ao iniciar suas atividades, se submetessem à mesma carga tributária das grandes empresas.
 
-O mesmo raciocínio se aplica em relação ao cumprimento das obrigações acessórias, já que não se compara a estrutura administrativa de uma multinacional com o boteco do Seu João, correto?
+O mesmo raciocínio se aplica em relação ao cumprimento das obrigações acessórias, já que não se compara a estrutura administrativa de uma multinacional com um pequeno estabelecimento comercial.
 
-Desse modo, existe previsão constitucional (desde a sua promulgação em 1988) para que se institua tratamento diferenciado às microempresas (ME) e às empresas de pequeno porte (EPP), em seu art. 179 (no capítulo que cuida dos princípios gerais da atividade econômica):
+Desse modo, existe previsão constitucional (**desde a sua promulgação em 1988**) para que se institua tratamento diferenciado às microempresas (ME) e às empresas de pequeno porte (EPP), em seu art. 179 (no capítulo que cuida dos princípios gerais da atividade econômica):
 
 Art. 179. A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
 
-De acordo com o STF (ADI 1.643/UF), “não há ofensa ao princípio da isonomia tributária se a lei, por motivos extrafiscais, imprime tratamento desigual a microempresas e empresas de pequeno porte de capacidade contributiva distinta (...)”. Percebe-se, portanto, que o tratamento diferenciado para as ME e EPPs já foi chancelado pelo STF.
+De acordo com o STF (ADI 1.643/UF), “não há ofensa ao princípio da isonomia tributária se a lei, por motivos extrafiscais, imprime tratamento desigual a microempresas e empresas de pequeno porte de capacidade contributiva distinta (...)”. Verifica-se, portanto, que **o tratamento diferenciado para as ME e EPPs já foi chancelado pelo STF**.
 
 Vamos sintetizar isso para fins de concurso público? Esquema:
 
@@ -47833,9 +47833,9 @@ Vamos sintetizar isso para fins de concurso público? Esquema:
 - A lei definirá o conceito de ME e EPP;
 - Tratamento jurídico diferenciado: simplificação, eliminação ou redução.
 
-Palavras-chave: simplificação, eliminação ou redução.
+**<span class="pdf-hl-red">Palavras-chave:</span>** simplificação, eliminação ou redução.
 
-O problema é que cada ente federativo criou um sistema próprio, concedendo tratamento diferenciado às MEs e EPPs, de forma que não havia qualquer uniformidade nas normas. Ou seja, a simplificação acabou se tornando uma “bagunça”.
+O problema era que cada ente federativo criou um sistema próprio, concedendo tratamento diferenciado às MEs e EPPs, de forma que não havia qualquer uniformidade nas normas. Ou seja, a simplificação acabou gerando falta de padronização.
 
 Diante disso, o legislador constituinte providenciou alteração no texto constitucional, por intermédio da Emenda Constitucional 42/2003 e alterado pela EC 132/2023 (Reforma Tributária), incluindo a alínea “d” ao art. 146, III, cuja redação é a seguinte:
 
@@ -47843,9 +47843,9 @@ Art. 146. Cabe à lei complementar:
 
 III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
 
-d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+d) <span class="pdf-hl-red">definição</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">tratamento</span> <span class="pdf-hl-red">diferenciado</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">favorecido</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">microempresas</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">empresas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">porte</span>, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-Observação: os tributos a que se refere esse dispositivo são os seguintes:
+<span class="pdf-hl">Observação:</span> os tributos a que se refere esse dispositivo são os seguintes:
 
 🡪ICMS;
 
@@ -47857,41 +47857,41 @@ Observação: os tributos a que se refere esse dispositivo são os seguintes:
 
 🡪Contribuição para o PIS/Pasep;
 
-Veja que a situação mudou completamente de figura. A partir da EC 42/03, cabe à lei complementar estabelecer normas gerais sobre o tratamento diferenciado e favorecido às MEs e EPPs, da mesma forma como o CTN cuidou da decadência e da prescrição, por exemplo. Isso significa que o objetivo do art. 179 da CF/88 será cumprido, mas terá que seguir os parâmetros definidos na lei complementar.
+A situação foi substancialmente alterada. A partir da EC 42/03, **cabe à lei complementar estabelecer normas gerais sobre o tratamento diferenciado e favorecido às MEs e EPPs**, da mesma forma como o CTN cuidou da decadência e da prescrição, por exemplo. Isso significa que o objetivo do art. 179 da CF/88 será cumprido, **mas terá que seguir os parâmetros definidos na lei complementar**.
 
-Não satisfeito, ainda foram acrescentados alguns parágrafos ao art. 146. Vejamos o que prevê o § 1º:
+Além disso, foram acrescentados alguns parágrafos ao art. 146. O § 1º prevê o seguinte:
 
-§ 1º A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
+§ 1º A lei complementar de que trata o inciso III, d, tam**bém poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios**, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-I - será opcional para o contribuinte;
+I - será <span class="pdf-hl">opcional</span> <span class="pdf-hl">para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">contribuinte</span>;
 
-II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado;
+II - <span class="pdf-hl-red">poderão</span> ser estabelecidas <span class="pdf-hl">condições</span> <span class="pdf-hl">de</span> <span class="pdf-hl">enquadramento</span> <span class="pdf-hl">diferenciadas</span> <span class="pdf-hl">por</span> <span class="pdf-hl">Estado</span>;
 
-III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento;
+III - <span class="pdf-hl">o</span> <span class="pdf-hl">recolhimento</span> <span class="pdf-hl">será</span> <span class="pdf-hl">unificado</span> <span class="pdf-hl">e</span> <span class="pdf-hl">centralizado</span> e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, <span class="pdf-hl-red">vedada</span> <span class="pdf-hl-red">qualquer</span> <span class="pdf-hl-red">retenção</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">condicionamento</span>;
 
-IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes.
+IV - <span class="pdf-hl">a</span> <span class="pdf-hl">arrecadação,</span> <span class="pdf-hl">a</span> <span class="pdf-hl">fiscalização</span> <span class="pdf-hl">e</span> <span class="pdf-hl">a</span> <span class="pdf-hl">cobrança</span> <span class="pdf-hl">poderão</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">compartilhadas</span> <span class="pdf-hl">pelos</span> <span class="pdf-hl">entes</span> <span class="pdf-hl">federados</span>, adotado <span class="pdf-hl-red">cadastro</span> <span class="pdf-hl-red">nacional</span> <span class="pdf-hl-red">único</span> de contribuintes.
 
-Agora deve ter ficado bastante simples de entender qual é a real intenção do legislador, em relação ao tratamento diferenciado a ser conferido às MEs e EPPs.
+Dessa forma, fica clara a real intenção do legislador em relação ao tratamento diferenciado a ser conferido às MEs e EPPs.
 
-Diante do exposto, é possível concluir também que o Simples Nacional é um regime único de arrecadação de diversos tributos (federais, estaduais e municipais), o que não se confunde com imposto único.
+Diante do exposto, é possível concluir também que o Simples Nacional é um **<span class="pdf-hl-red">regime</span> <span class="pdf-hl-red">único</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">arrecadação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">diversos</span> <span class="pdf-hl-red">tributos</span>** (federais, estaduais e municipais), **<span class="pdf-hl">o</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">se</span> <span class="pdf-hl">confunde</span> <span class="pdf-hl">com</span> <span class="pdf-hl">imposto</span> <span class="pdf-hl">único</span>**.
 
-Nessa linha, também podemos dizer que o objetivo da criação desse mecanismo é reduzir a burocracia e também a carga tributária a que estão sujeitas as empresas menores.
+Nessa linha, também é possível afirmar que o objetivo da criação desse mecanismo é reduzir a burocracia e também a carga tributária a que estão sujeitas as empresas menores.
 
 A sistemática do Simples Nacional não se confunde com a cobrança de imposto único.
 
-Objetivo do Simples Nacional: redução de burocracia e carga tributária.
+**<span class="pdf-hl-red">Objetivo</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional:</span>** redução de burocracia e carga tributária.
 
-Outro aspecto interessante é que o legislador também acrescentou o art.94 no ADCT (ao final da CF/88), estabelecendo que, a partir do momento em que a lei complementar definida no art. 146, III, d, da CF/88 entrar em vigor, cessarão todos os regimes especiais criados pelos entes para as MEs e EPPs. Surge, então, a eminente Lei Complementar 123/2006, já tendo sido modificada diversas vezes a partir de então.
+Outro aspecto relevante é que o legislador também acrescentou o art. 94 no ADCT (ao final da CF/88), estabelecendo que, a partir do momento em que a lei complementar definida no art. 146, III, d, da CF/88 entrar em vigor, **cessarão todos os regimes especiais criados pelos entes para as MEs e EPPs**. Surge, então, a Lei Complementar 123/2006, já tendo sido modificada diversas vezes a partir de então.
 
-Observação: Com o advento da LC 123/2006, o Simples Federal, existente até então pela Lei 9.317/1996, foi extinto, com base no art. 94 do ADCT, surgindo o Simples Nacional. Atualmente, considere errada qualquer questão que fale na vigência do Simples Federal.
+Observação: Com o advento da LC 123/2006, o Simples Federal, existente até então pela Lei 9.317/1996, foi extinto, com base no art. 94 do ADCT, surgindo o Simples Nacional. Atualmente, deve ser considerada incorreta qualquer questão que mencione a vigência do Simples Federal.
 
-O mais interessante é que, com o que vimos até o momento, você já é capaz de acertar mais de 50% das questões que versam sobre o Simples Nacional. Portanto, grave tudo, caro aluno(a)!!!
+Com os pontos expostos até o momento, já é possível resolver **mais de 50%** das questões que versam sobre o Simples Nacional.
 
-Em suma, o Simples Nacional é o regime único de arrecadação dos impostos e contribuições da União, dos Estados, do DF e dos Municípios.
+Em suma, **o Simples Nacional é o regime único de arrecadação dos impostos e contribuições da União, dos Estados, do DF e dos Municípios.**
 
-Embora se trate de um sistema de recolhimento único, a alíquota total consiste na soma das alíquotas dos respectivos tributos que compõem a sistemática do Simples Nacional. Tais alíquotas são escalonadas de forma progressiva com base no faturamento da empresa, dentro dos limites por nós estudados.
+Embora se trate de um sistema de recolhimento único, a alíquota total consiste na soma das alíquotas dos respectivos tributos que compõem a sistemática do Simples Nacional. Tais alíquotas são escalonadas de forma progressiva com base no faturamento da empresa, dentro dos limites legais.
 
-Antes de avançarmos, é fundamental esclarecermos a abrangência do Simples Nacional: você precisa entender que a LC 123/2006 vai muito além de um regime tributário diferenciado. A referida norma envolve aspectos relativos a licitações públicas, relações de trabalho, estímulo ao crédito, capitalização, inovação e acesso à justiça, investidores-anjo, entre outros.
+Antes de prosseguir, é fundamental esclarecer a abrangência do Simples Nacional: a LC 123/2006 vai muito além de um regime tributário diferenciado. A referida norma envolve aspectos relativos a licitações públicas, relações de trabalho, estímulo ao crédito, capitalização, inovação e acesso à justiça, investidores-anjo, entre outros.
 
 Seguem alguns detalhes adicionais acrescentados à CF/88 pela EC 132/2023:
 
@@ -47909,7 +47909,7 @@ II - será permitida a apropriação de créditos dos tributos previstos nos art
 
 A Reforma Tributária acrescentou os §§ 2º e 3º ao art. 146, relativamente ao Simples Nacional, para adequá-lo à tributação pelo IBS e CBS.
 
-A primeira regra a saber é que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
+A primeira regra estabelece que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
 
 Por outro lado, se o contribuinte fizer opção pelo recolhimento por meio do regime único (Simples), enquanto mantiver tal opção, se sujeitará às seguintes regras:
 
@@ -47925,11 +47925,11 @@ Neste caso, extraem-se as seguintes conclusões:
 
 - A empresa Beta pode se apropriar de créditos da aquisição realizada, desde que nos mesmos montantes recolhidos pela empresa Alfa.
 
-Vistos os conceitos constitucionais acerca do Simples Nacional, passemos ao estudo específico da LC 123/2006.
+Apresentados os conceitos constitucionais acerca do Simples Nacional, passa-se ao estudo específico da LC 123/2006.
 
 #### Escopo da Lei Complementar 123/2006
 
-Estudamos que o art. 179 da CF/88 previa algo bem abrangente para as microempresas e empresas de pequeno porte, isto é, algo que fosse além simplesmente do recolhimento diferenciado dos tributos. Vamos relemebrar:
+Conforme exposto anteriormente, o art. 179 da CF/88 previa algo bem abrangente para as microempresas e empresas de pequeno porte, isto é, algo que fosse além simplesmente do recolhimento diferenciado dos tributos. Retomando a redação do dispositivo:
 
 Art. 179. A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
 
@@ -47945,69 +47945,69 @@ III - ao acesso a crédito e ao mercado, inclusive quanto à preferência nas aq
 
 IV - ao cadastro nacional único de contribuintes a que se refere o inciso IV do parágrafo único do art. 146, in fine, da Constituição Federal. (Incluído pela Lei Complementar nº 147, de 2014)
 
-Então, veja que a LC 123/06 fala da apuração e recolhimento dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, conforme exigido pelo art. 146, da CF/88. Além disso, também aborda a previsão de obrigações acessórias distintas.
+Desse modo, a LC 123/06 trata da apuração e recolhimento dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, conforme exigido pelo art. 146, da CF/88. Além disso, também aborda a previsão de **obrigações acessórias distintas**.
 
-Outro ponto de suma importância para as pequenas empresas é o tratamento diferenciado e favorecido em relação ao cumprimento de obrigações trabalhistas e previdenciárias (inclusive obrigações acessórias decorrentes).
+Outro ponto de suma importância para as pequenas empresas é o **<span class="pdf-hl">tratamento</span> <span class="pdf-hl">diferenciado</span> <span class="pdf-hl">e</span> <span class="pdf-hl">favorecido</span> <span class="pdf-hl">em</span> <span class="pdf-hl">relação</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">cumprimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">obrigações</span> <span class="pdf-hl">trabalhistas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">previdenciárias</span>** (inclusive obrigações acessórias decorrentes).
 
-As empresas que estão iniciando suas atividades naturalmente possuem maior dificuldade para ganharem participação no competitivo mercado. Portanto, a LC 123/06 também foi editada com vistas a fornecer acesso a crédito e ao mercado, inclusive quanto à preferência nas aquisições de bens e serviços pelos Poderes Públicos, à tecnologia, ao associativismo e às regras de inclusão.
+As empresas que estão iniciando suas atividades naturalmente possuem maior dificuldade para ganharem participação no competitivo mercado. Portanto, a LC 123/06 também foi editada com vistas a fornecer acesso a crédito e ao mercado, inclusive quanto à <span class="pdf-hl">preferência</span> <span class="pdf-hl">nas</span> <span class="pdf-hl">aquisições</span> <span class="pdf-hl">de</span> <span class="pdf-hl">bens</span> <span class="pdf-hl">e</span> <span class="pdf-hl">serviços</span> <span class="pdf-hl">pelos</span> <span class="pdf-hl">Poderes</span> <span class="pdf-hl">Públicos,</span> <span class="pdf-hl">à</span> <span class="pdf-hl">tecnologia,</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">associativismo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">às</span> <span class="pdf-hl">regras</span> <span class="pdf-hl">de</span> <span class="pdf-hl">inclusão.</span>
 
-Por último, cumprindo o art. 146, par. único, da CF/88, o referido dispositivo também cita o cadastro nacional único de contribuintes.
+Por último, cumprindo o art. 146, par. único, da CF/88, o referido dispositivo também cita o <span class="pdf-hl">cadastro</span> <span class="pdf-hl">nacional</span> <span class="pdf-hl">único</span> <span class="pdf-hl">de</span> <span class="pdf-hl">contribuintes.</span>
 
-O § 3º, do art. 1º também prevê que toda nova obrigação que atinja as microempresas e empresas de pequeno porte deverá apresentar, no instrumento que a instituiu, especificação do tratamento diferenciado, simplificado e favorecido para cumprimento.
+O § 3º, do art. 1º também prevê que toda nova obrigação que atinja as microempresas e empresas de pequeno porte deverá apresentar, no instrumento que a instituiu, **<span class="pdf-hl-red">especificação</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">tratamento</span> <span class="pdf-hl-red">diferenciado,</span> <span class="pdf-hl-red">simplificado</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">favorecido</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">cumprimento.</span>**
 
 Em tal situação, deverá constar prazo máximo, quando forem necessários procedimentos adicionais, para que os órgãos fiscalizadores cumpram as medidas necessárias à emissão de documentos, realização de vistorias e atendimento das demandas realizadas pelas microempresas e empresas de pequeno porte com o objetivo de cumprir a nova obrigação.
 
-Caso o órgão fiscalizador descumpra os prazos estabelecidos na especificação do tratamento diferenciado e favorecido, a nova obrigação será inexigível até que seja realizada visita para fiscalização orientadora e seja reiniciado o prazo para regularização.
+Caso o órgão fiscalizador descumpra os prazos estabelecidos na especificação do tratamento diferenciado e favorecido, **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">nova</span> <span class="pdf-hl-red">obrigação</span> <span class="pdf-hl-red">será</span> <span class="pdf-hl-red">inexigível</span> <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">seja</span> <span class="pdf-hl-red">realizada</span> <span class="pdf-hl-red">visita</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">fiscalização</span> <span class="pdf-hl-red">orientadora</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">seja</span> <span class="pdf-hl-red">reiniciado</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">prazo</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">regularização.</span>**
 
-Ademais, a ausência de especificação do tratamento diferenciado, simplificado e favorecido ou da determinação de prazos máximos, tornará a nova obrigação inexigível para as microempresas e empresas de pequeno porte.
+Ademais, a ausência de especificação do tratamento diferenciado, simplificado e favorecido ou da determinação de prazos máximos, **<span class="pdf-hl-red">tornará</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">nova</span> <span class="pdf-hl-red">obrigação</span> <span class="pdf-hl-red">inexigível</span>** para as microempresas e empresas de pequeno porte.
 
 #### Definição de Microempresa (ME) e Empresa de Pequeno Porte (EPP)
 
 ##### Conceito de Receita Bruta
 
-A definição de ME e EPP foi realizada pelo art. 3º, da LC 123/2006, com base no volume da receita bruta das empresas. Antes de partirmos para os números, é necessário entender o que vem a ser receita bruta, de acordo com a LC 123/06 (e isso é muito importante para nossa prova!!!):
+A definição de ME e EPP foi realizada pelo art. 3º, da LC 123/2006, com base no volume da **receita bruta das empresas**. Antes de apresentar os valores, é necessário compreender o conceito de receita bruta, de acordo com a LC 123/06 (ponto relevante para provas):
 
 Art. 3º - (...):
 
-§ 1º Considera-se receita bruta, para fins do disposto no caput deste artigo, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados e o resultado nas operações em conta alheia, não incluídas as vendas canceladas e os descontos incondicionais concedidos.
+§ 1º Considera-se receita bruta, para fins do disposto no caput deste artigo, **o produto da venda de bens e serviços nas operações de conta própria**, **<span class="pdf-hl">o</span> <span class="pdf-hl">preço</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">serviços</span> <span class="pdf-hl">prestados</span> <span class="pdf-hl">e</span> <span class="pdf-hl">o</span> <span class="pdf-hl">resultado</span> <span class="pdf-hl">nas</span> <span class="pdf-hl">operações</span> <span class="pdf-hl">em</span> <span class="pdf-hl">conta</span> <span class="pdf-hl">alheia</span>**, **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">incluídas</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">vendas</span> <span class="pdf-hl-red">canceladas</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">descontos</span> <span class="pdf-hl-red">incondicionais</span> <span class="pdf-hl-red">concedidos</span>**.
 
-Vamos esmiuçar o conceito de receita bruta previsto na LC 123/2006!
+Detalhando o conceito de receita bruta previsto na LC 123/2006:
 
-Operações de conta própria 🡪é o caso da empresa que vende suas próprias mercadorias e presta seus serviços, como uma loja de roupas, por exemplo.
+**<span class="pdf-hl">Operações</span> <span class="pdf-hl">de</span> <span class="pdf-hl">conta</span> <span class="pdf-hl">própria</span>** 🡪é o caso da empresa que vende suas próprias mercadorias e presta seus serviços, como uma loja de roupas, por exemplo.
 
-Operações em conta alheia 🡪é o caso da empresa que vende produtos consignados em seu estabelecimento, por meio de contratos de comissão como, por exemplo, uma loja de carros.
+**<span class="pdf-hl">Operações</span> <span class="pdf-hl">em</span> <span class="pdf-hl">conta</span> <span class="pdf-hl">alheia</span>** 🡪é o caso da empresa que vende produtos consignados em seu estabelecimento, por meio de contratos de comissão como, por exemplo, uma loja de carros.
 
-É importante considerarmos que, ao mencionar produto da venda, preço dos serviços, resultados de operações em conta alheia, o legislador se refere ao valor total da receita de vendas, e não o lucro. Admite-se, porém, a exclusão das vendas canceladas e dos descontos incondicionais concedidos.
+É importante considerar que, ao mencionar produto da venda, preço dos serviços, resultados de operações em conta alheia, **o legislador se refere ao valor total da receita de vendas, e não o lucro.** Admite-se, porém, a exclusão das vendas canceladas e dos descontos incondicionais concedidos.
 
-Neste ponto, vale observar que o desconto incondicional é aquele concedido independentemente de qualquer evento posterior à emissão da nota fiscal de venda, ou seja, eles já constam na própria nota fiscal. Por exemplo, quando você pede um desconto e o lojista imediatamente concede 5%, é um desconto incondicional. Porém, se o vendedor oferece 10% de desconto na próxima compra, trata-se de um desconto condicional.
+Neste ponto, vale observar que o desconto incondicional é aquele concedido independentemente de qualquer evento posterior à emissão da nota fiscal de venda, ou seja, eles já constam na própria nota fiscal. Por exemplo, quando o comprador solicita um desconto e o lojista imediatamente concede 5%, trata-se de desconto incondicional. Porém, se o vendedor oferece 10% de desconto na próxima compra, trata-se de um desconto condicional.
 
-Vamos fechar este tópico com alguns detalhamentos constantes da Resolução CGSN 140/2018, com algumas parcelas que estão compreendidas no conceito de receita bruta:
+A Resolução CGSN 140/2018 apresenta detalhamentos sobre parcelas que estão compreendidas no conceito de receita bruta:
 
-Parcelas Compreendidas no Conceito de Receita Bruta o custo do financiamento nas vendas a prazo, contido no valor dos bens ou serviços ou destacado no documento fiscal as gorjetas, sejam elas compulsórias ou não os royalties, aluguéis e demais receitas decorrentes de cessão de direito de uso ou gozo as verbas de patrocínio
+**Parcelas Compreendidas no Conceito de Receita Bruta** o custo do financiamento nas vendas a prazo, contido no valor dos bens ou serviços ou destacado no documento fiscal as gorjetas, sejam elas compulsórias ou não os royalties, aluguéis e demais receitas decorrentes de cessão de direito de uso ou gozo as verbas de patrocínio
 
-Agora trarei alguns casos de parcelas não compreendidas no conceito de receita bruta:
+Abaixo constam casos de parcelas **não compreendidas** no conceito de receita bruta:
 
-Parcelas Não Compreendidas no Conceito de Receita Bruta a venda de bens do ativo imobilizado; os juros moratórios, as multas e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações; a remessa de mercadorias a título de bonificação, doação ou brinde, desde que seja incondicional e não haja contraprestação por parte do destinatário;
+**Parcelas Não Compreendidas no Conceito de Receita Bruta** a venda de bens do ativo imobilizado; os juros moratórios, as multas e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações; a remessa de mercadorias a título de bonificação, doação ou brinde, desde que seja incondicional e não haja contraprestação por parte do destinatário;
 
 a remessa de amostra grátis; os valores recebidos a título de multa ou indenização por rescisão contratual, desde que não corresponda à parte executada do contrato; para o salão-parceiro, os valores repassados ao profissional-parceiro, desde que este esteja devidamente inscrito no CNPJ; os rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável.
 
-Se as vendas do ativo imobilizado não integram a receita bruta, é fundamental sabermos que também são assim considerados (e logicamente excluídos) os ativos intangíveis:
+Se as vendas do ativo imobilizado não integram a receita bruta, é fundamental registrar que também são assim considerados (e logicamente excluídos) os **ativos intangíveis**:
 
-I - que sejam disponibilizados para uso na produção ou fornecimento de bens ou serviços, ou para locação por outros, para investimento, ou para fins administrativos; e
+<span class="pdf-hl">I</span> - que sejam disponibilizados para uso na produção ou fornecimento de bens ou serviços, ou para locação por outros, para investimento, ou para fins administrativos; e
 
-II – cuja desincorporação ocorra a partir do décimo terceiro mês contado da respectiva entrada.
+<span class="pdf-hl">II</span> – cuja desincorporação ocorra a partir do décimo terceiro mês contado da respectiva entrada.
 
-Para fecharmos, é importante saber ainda que o adimplemento das obrigações comerciais por meio de troca de mercadorias, prestação de serviços, compensação de créditos ou qualquer outra forma de contraprestação é considerado receita bruta para as partes envolvidas. Ou seja, permuta de mercadoria, sem ingresso de caixa também configura receita bruta.
+Por fim, o adimplemento das obrigações comerciais por meio de troca de mercadorias, prestação de serviços, compensação de créditos ou qualquer outra forma de contraprestação é **considerado receita bruta para as partes envolvidas**. Ou seja, **permuta de mercadoria, sem ingresso de caixa também configura receita bruta.**
 
-Em relação ao fato gerador, para fins de recolhimento de tributos, as receitas decorrentes da venda de bens ou direitos ou da prestação de serviços devem ser reconhecidas quando do faturamento, da entrega do bem ou do direito ou à proporção em que os serviços forem efetivamente prestados, o que primeiro ocorrer. Esta regra também se aplica na hipótese de valores recebidos adiantadamente, ainda que no regime de caixa, e às vendas para entrega futura. Conceito de ME e EPP
+Em relação ao fato gerador, para fins de recolhimento de tributos, as receitas decorrentes da venda de bens ou direitos ou da prestação de serviços **<span class="pdf-hl">devem</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">reconhecidas</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">do</span> <span class="pdf-hl">faturamento,</span> <span class="pdf-hl">da</span> <span class="pdf-hl">entrega</span> <span class="pdf-hl">do</span> <span class="pdf-hl">bem</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">do</span> <span class="pdf-hl">direito</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">à</span> <span class="pdf-hl">proporção</span> <span class="pdf-hl">em</span> <span class="pdf-hl">que</span> <span class="pdf-hl">os</span> <span class="pdf-hl">serviços</span> <span class="pdf-hl">forem</span> <span class="pdf-hl">efetivamente</span> <span class="pdf-hl">prestados</span>**, o que primeiro ocorrer. Esta regra também se aplica na hipótese de valores recebidos adiantadamente, ainda que no regime de caixa, e às vendas para entrega futura. Conceito de ME e EPP
 
-Agora sim, você está pronto para ver os valores estipulados pelo legislador para definir o conceito de ME e EPP:
+Os valores estipulados pelo legislador para definir o conceito de ME e EPP são os seguintes:
 
 Art. 3º Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei no 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
 
 I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
 
-II - no caso da empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais).
+II - no caso da empresa de pequeno porte, aufira, em cada ano-calendário, <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span> <span class="pdf-hl">superior</span> <span class="pdf-hl">a</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">360.000,00</span> (trezentos e sessenta mil reais) <span class="pdf-hl">e</span> <span class="pdf-hl">igual</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">inferior</span> <span class="pdf-hl">a</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">4.800.000,00</span> (quatro milhões e oitocentos mil reais).
 
 Podem ser consideradas ME ou EPP:
 
@@ -48017,81 +48017,77 @@ Podem ser consideradas ME ou EPP:
 
 -Empresa individual de responsabilidade limitada (EIRELI);
 
-Atenção! Atualmente, a EIRELI foi substituída pela Sociedade Limitada Unipessoal (SLU).
+Atenção: Atualmente, a EIRELI foi substituída pela Sociedade Limitada Unipessoal (SLU).
 
 -Empresário.
 
-Observação: Se as atividades da empresa se iniciaram no próprio ano-calendário, os valores são proporcionais ao número de meses (inclusive as frações de meses) em que a ME ou EPP houver exercido a atividade (LC 123/06, art. 3º, § 2º).
+<span class="pdf-hl">Observação:</span> Se as atividades da empresa se iniciaram no próprio ano-calendário, os valores são **proporcionais ao número de meses <span class="pdf-hl">(inclusive</span> <span class="pdf-hl">as</span> <span class="pdf-hl">frações</span> <span class="pdf-hl">de</span> <span class="pdf-hl">meses)</span>** em que a ME ou EPP houver exercido a atividade (LC 123/06, art. 3º, § 2º).
 
-Exemplo: A empresa Alpha quer iniciar suas atividades em 20 de setembro de 2022. Como setembro deve ser considerado um mês inteiro, de setembro a dezembro são 4 meses. Então, seus limites proporcionais de receita bruta para 2022 serão de: 4 × R$ 400.000,00 = R$ 1.600.000,00.
+**<span class="pdf-hl">Exemplo:</span>** A empresa Alpha quer iniciar suas atividades em 20 de setembro de 2022. Como setembro deve ser considerado um mês inteiro, de setembro a dezembro são 4 meses. Então, seus limites proporcionais de receita bruta para 2022 serão de: 4 × R$ 400.000,00 = R$ 1.600.000,00.
 
-Observação: Quanto ao prazo para opção pelo Simples Nacional, guarde o seguinte:
+Observação: Quanto ao prazo para opção pelo Simples Nacional:
 
-Para empresas em início de atividade 🡪o prazo para solicitação de opção é de 30 dias contados do último deferimento de inscrição (municipal ou estadual, caso exigíveis), desde que não tenham decorridos 60 dias da inscrição do CNPJ. Se deferida, a opção produz efeitos a partir da data da abertura do CNPJ. Após esse prazo, a opção somente será possível no mês de janeiro do ano-calendário seguinte.
+**<span class="pdf-hl">Para</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">em</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atividade</span> 🡪**o prazo para solicitação de opção é de 30 dias contados do último deferimento de inscrição (municipal ou estadual, caso exigíveis), desde que não tenham decorridos 60 dias da inscrição do CNPJ. Se deferida, a opção produz efeitos a partir da data da abertura do CNPJ. Após esse prazo, a opção somente será possível no mês de janeiro do ano-calendário seguinte.
 
-Para empresa que não está em início de atividade 🡪a opção pelo Simples Nacional somente poderá ser realizada no mês de janeiro, até o seu último dia útil, produzindo efeitos a partir do primeiro dia do ano-calendário da opção.
+**<span class="pdf-hl">Para</span> <span class="pdf-hl">empresa</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">está</span> <span class="pdf-hl">em</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atividade</span> 🡪**a opção pelo Simples Nacional somente poderá ser realizada no mês de janeiro, até o seu último dia útil, produzindo efeitos a partir do primeiro dia do ano-calendário da opção.
 
-Com base nisso, se uma empresa quiser se enquadrar como EPP, iniciando suas atividades em Outubro (ignoremos as frações de meses), o limite da receita bruta a ser auferida até o término do ano-calendário do início das atividades é de R$ 1.200.000,00 (3 x R$ 400.000,00).
+Com base nisso, se uma empresa quiser se enquadrar como EPP, iniciando suas atividades em Outubro (desconsiderando frações de meses), o limite da receita bruta a ser auferida até o término do ano-calendário do início das atividades é de R$ 1.200.000,00 (3 x R$ 400.000,00).
 
-No caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de receita bruta anual de R$ 360.000,00 passa, no ano-calendário seguinte, à condição de empresa de pequeno porte. E regra semelhante também se aplica à empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual de R$ 360.000,00, no ano-calendário seguinte, à condição de microempresa.
+No caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de receita bruta anual de R$ 360.000,00 passa, no ano-calendário seguinte, à condição de empresa de pequeno porte. Regra semelhante também se aplica à empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual de R$ 360.000,00, passando, no ano-calendário seguinte, à condição de microempresa.
 
 ##### Exclusão por Excesso de Faturamento
 
-“E se a receita bruta exceder o valor de R$ 4.800.000,00 ou o valor proporcional ao número de meses (R$ 1.200.000,00 no nosso exemplo)?”
+Quando a receita bruta excede o valor de R$ 4.800.000,00 ou o valor proporcional ao número de meses (R$ 1.200.000,00 no exemplo anterior), é importante analisar se isso ocorreu no ano de início das atividades da empresa ou não.
 
-Bom, nesse caso, é importante analisar se isso ocorreu no ano de início das atividades da empresa ou não.
+Se tiver ocorrido no ano de início das atividades da empresa, e a receita bruta anual ou proporcional a esta tiver superado mais de 20% do limite (R$ 400.000,00 x nº de meses), ou seja, acima de R$ 480.000,00 x nº de meses, **a empresa fica excluída do Simples Nacional**, **<span class="pdf-hl-red">com</span> <span class="pdf-hl-red">efeitos</span> <span class="pdf-hl-red">retroativos</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">início</span> <span class="pdf-hl-red">das</span> <span class="pdf-hl-red">atividades</span>**.
 
-Se tiver ocorrido no ano de início das atividades da empresa, e a receita bruta anual ou proporcional a esta tiver superado mais de 20% do limite (R$ 400.000,00 x nº de meses), ou seja, acima de R$ 480.000,00 x nº de meses, a empresa fica excluída do Simples Nacional, com efeitos retroativos ao início das atividades.
+Se, por outro lado, a receita bruta anual tiver excedido o limite <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">20%</span> deste, **ficará excluída do Simples Nacional <span class="pdf-hl">sem,</span> <span class="pdf-hl">contudo,</span> <span class="pdf-hl">haver</span> <span class="pdf-hl">efeitos</span> <span class="pdf-hl">retroativos</span> <span class="pdf-hl">sobre</span> <span class="pdf-hl">os</span> <span class="pdf-hl">meses</span> <span class="pdf-hl">anteriores</span>**.
 
-Se, por outro lado, a receita bruta anual tiver excedido o limite em até 20% deste, ficará excluída do Simples Nacional sem, contudo, haver efeitos retroativos sobre os meses anteriores.
-
-Vamos supor, agora, que a empresa tenha excedido o limite fora do ano de início das suas atividades. Neste caso, em qualquer caso, não há que se falar em efeitos retroativos. Sendo assim, se o valor exceder o limite em até 20%, a exclusão só produzirá efeitos a partir do próximo ano-calendário. Por outro lado, se a receita bruta exceder mais do que 20% do limite, a exclusão ocorre a partir do mês seguinte.
+Na hipótese de a empresa ter excedido o limite fora do ano de início das suas atividades, em qualquer caso, **não há que se falar em efeitos retroativos**. Sendo assim, se o valor exceder o limite em até 20%, a exclusão só produzirá efeitos a partir do próximo ano-calendário. Por outro lado, se a receita bruta exceder mais do que 20% do limite, a exclusão ocorre a partir do mês seguinte.
 
 A título de ilustração do último caso apresentado, se no mês de Junho a empresa já tiver acumulado receita bruta superior a R$ 5.760.000,00 (R$ 4.800.000,00 + 20%), a exclusão ocorrerá a partir do mês de Julho. Caso contrário, a empresa deixará de participar do Simples Nacional, no ano subsequente.
 
-E se a situação for inversa, ou seja, se a EPP faturar menos de R$ 360.000,00 no ano calendário? Passa, a partir do ano seguinte, à condição de ME. Semelhantemente, se a ME se desenvolver e superar o
+Na situação inversa, em que a EPP fatura menos de R$ 360.000,00 no ano-calendário, passa, a partir do ano seguinte, à condição de ME. Semelhantemente, se a ME se desenvolver e superar o teto previsto para a sua categoria, passa à condição de EPP, a partir do ano seguinte, salvo se ultrapassar o teto de R$ 4.800.000,00, hipótese em que se aplicam as regras expostas acima.
 
-teto previsto para a sua categoria, passa à condição de EPP, a partir do ano seguinte, salvo se ultrapassar o teto de R$ 4.800.000,00, hipótese em que se aplicam as regras expostas acima.
+Destaque-se que, para fins de enquadramento como EPP, a empresa pode auferir receitas de R$ 4.800.000,00 no mercado interno e, adicionalmente, **receitas decorrentes de exportação de mercadorias**, dentro do mesmo limite. Ou seja, **são dois limites iguais**: R$ 4.800.000,00 para o mercado interno somado a R$ 4.800.000,00 para exportação.
 
-Destaque-se que, para fins de enquadramento como EPP, a empresa pode auferir receitas de R$ 4.800.000,00 no mercado interno e, adicionalmente, receitas decorrentes de exportação de mercadorias, dentro do mesmo limite. Ou seja, são dois limites iguais: R$ 4.800.000,00 para o mercado interno somado a R$ 4.800.000,00 para exportação.
+A LC 147/2014 promoveu alterações na LC 123/2006, de modo que, a partir de janeiro de 2015, o limite extra também passou a ser aplicável às receitas decorrentes de exportação de serviços. Antes, o limite só se aplicava à exportação de mercadorias.
 
-A LC 147/2014 promoveu alterações na LC 123/2006, de modo que, a partir de janeiro de 2015, o limite extra também será aplicável às receitas decorrentes de exportação de serviços. Antes, o limite só se aplicava à exportação de mercadorias.
+Considera-se exportação, ainda que realizada por meio de empresa comercial exportadora ou da sociedade de propósito específico, prevista no art. 56 da LC 123/2006 (art. 3º, § 14).
 
-Ressaltamos que se considera exportação, ainda que realizada por meio de empresa comercial exportadora ou da sociedade de propósito específico, prevista no art. 56 da LC 123/2006 (art. 3º, § 14).
+Outro ponto digno de nota é que, em caso de empresa que venda internamente e exporte mercadorias, <span class="pdf-hl">para</span> <span class="pdf-hl">fins</span> <span class="pdf-hl">de</span> <span class="pdf-hl">definição</span> <span class="pdf-hl">da</span> <span class="pdf-hl">base</span> <span class="pdf-hl">de</span> <span class="pdf-hl">cálculo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">da</span> <span class="pdf-hl">alíquota</span> <span class="pdf-hl">aplicável,</span> <span class="pdf-hl">serão</span> <span class="pdf-hl">consideradas</span> <span class="pdf-hl-red">separadamente</span> <span class="pdf-hl">as</span> <span class="pdf-hl">receitas</span> <span class="pdf-hl">brutas</span> <span class="pdf-hl">auferidas</span> <span class="pdf-hl">no</span> <span class="pdf-hl">mercado</span> <span class="pdf-hl">interno</span> <span class="pdf-hl">e</span> <span class="pdf-hl">aquelas</span> <span class="pdf-hl">decorrentes</span> <span class="pdf-hl">da</span> <span class="pdf-hl">exportação</span> (art. 3°, § 15, com redação dada pela LC 147/2014).
 
-Outro ponto digno de nota é que, em caso de empresa que venda internamente e exporte mercadorias, para fins de definição da base de cálculo e da alíquota aplicável, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação (art. 3°, § 15, com redação dada pela LC 147/2014).
+Ademais, cabe destacar também que, na hipótese de a ME ou EPP **auferir receitas sujeitas a substituição tributária, ou decorrentes de exportação**, **<span class="pdf-hl">deverá</span> <span class="pdf-hl">informar</span> <span class="pdf-hl">essas</span> <span class="pdf-hl">receitas</span> <span class="pdf-hl">destacadamente,</span>** de modo que o aplicativo de cálculo (PGDAS-D) as desconsidere da base de cálculo dos tributos objeto de substituição (no caso de a ME ou EPP se encontrar na condição de substituída tributária) ou exportação. Ressalte-se, porém, que essas receitas **<span class="pdf-hl-red">continuam</span> <span class="pdf-hl-red">fazendo</span> <span class="pdf-hl-red">parte</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">base</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">cálculo</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">demais</span> <span class="pdf-hl-red">tributos</span> <span class="pdf-hl-red">abrangidos</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span>**.
 
-Ademais, cabe destacar também que, na hipótese de a ME ou EPP auferir receitas sujeitas a substituição tributária, ou decorrentes de exportação, deverá informar essas receitas destacadamente, de modo que o aplicativo de cálculo (PGDAS-D) as desconsidere da base de cálculo dos tributos objeto de substituição (no caso de a ME ou EPP se encontrar na condição de substituída tributária) ou exportação. Ressalte-se, porém, que essas receitas continuam fazendo parte da base de cálculo dos demais tributos abrangidos pelo Simples Nacional.
-
-Observação: O Programa Gerador do Documento de Arrecadação do Simples Nacional - Declaratório (PGDAS-D) é um sistema eletrônico para a realização do cálculo do Simples Nacional para os períodos de apuração a partir de janeiro de 2012, conforme determinam a Lei Complementar nº 123, de 14 de dezembro de 2006 (e alterações) e a Resolução CGSN nº 94, de 29 de novembro de 2011.
+<span class="pdf-hl">Observação:</span> O Programa Gerador do Documento de Arrecadação do Simples Nacional - Declaratório (PGDAS-D) é um sistema eletrônico para a realização do cálculo do Simples Nacional para os períodos de apuração a partir de janeiro de 2012, conforme determinam a Lei Complementar nº 123, de 14 de dezembro de 2006 (e alterações) e a Resolução CGSN nº 94, de 29 de novembro de 2011.
 
 É também muito relevante citar o que foi previsto no § 3º, do art. 3º, da LC 123/2006:
 
-O enquadramento do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu desenquadramento não implicarão alteração, denúncia ou qualquer restrição em relação a contratos por elas anteriormente firmados.
+O <span class="pdf-hl">enquadramento</span> do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu **<span class="pdf-hl">desenquadramento</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">implicarão</span> <span class="pdf-hl-red">alteração,</span> <span class="pdf-hl-red">denúncia</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">qualquer</span> <span class="pdf-hl-red">restrição</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">relação</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">contratos</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">elas</span> <span class="pdf-hl-red">anteriormente</span> <span class="pdf-hl-red">firmados</span>.**
 
-Enquadramento e desenquadramento de ME ou EPP não influenciam nos contratos por elas já firmados.
+**Enquadramento e desenquadramento de ME ou EPP não influenciam nos contratos por elas já firmados.**
 
-Por fim, e, não menos importante, é o fato de que a LC 155/2016, ao aumentar o limite da receita bruta da EPP para R$ 4.800.000,00, incluiu o art. 13-A na LC 123/2006, mantendo o teto antigo (R$ 3.600.000,00) para os tributos ICMS e ISS. Como assim? Vamos entender melhor!
+Por fim, e não menos importante, é o fato de que a LC 155/2016, ao aumentar o limite da receita bruta da EPP para R$ 4.800.000,00, incluiu o art. 13-A na LC 123/2006, **mantendo o teto antigo (R$ 3.600.000,00) para os tributos ICMS e ISS**.
 
-Você aprenderá, ainda nesta aula, que existem diversos tributos incluídos na sistemática do Simples Nacional, como o IRPJ, a CSLL, PIS/Pasep e Cofins, ICMS, ISS etc. A maior parte dos tributos é, sem dúvida, de competência da União. Quanto a esses tributos, o limite para recolhimento com base nas alíquotas diferenciadas do Simples Nacional é realmente de R$ 4.800.000,00.
+Existem diversos tributos incluídos na sistemática do Simples Nacional, como o IRPJ, a CSLL, PIS/Pasep e Cofins, ICMS, ISS etc. A maior parte dos tributos é de competência da União. Quanto a esses tributos, o limite para recolhimento com base nas alíquotas diferenciadas do Simples Nacional é realmente de R$ 4.800.000,00.
 
-Porém, no tocante aos tributos de competência dos Estados e DF (ICMS) e dos Municípios e DF (ISS), foi mantido o limite anterior de R$ 3.600.000,00. Assim, uma empresa que fature algo entre R$ 3.600.000,00 e R$ 4.800.000,00, poderá calcular os tributos federais incluídos no Simples por essa sistemática, mas o ICMS, caso seja devido, será calculado conforme ocorre com as demais empresas não incluídas no Simples Nacional. O mesmo raciocínio se estende ao ISS. Ok?
+Porém, **no tocante aos tributos de competência dos Estados e DF (ICMS) e dos Municípios e DF (ISS), foi mantido o limite anterior de R$ 3.600.000,00.** Assim, uma empresa que fature algo entre R$ 3.600.000,00 e R$ 4.800.000,00, poderá calcular os tributos federais incluídos no Simples por essa sistemática, mas o ICMS, caso seja devido, **será calculado conforme ocorre com as demais empresas não incluídas no Simples Nacional**. O mesmo raciocínio se estende ao ISS.
 
-LIMITES NO SIMPLES NACIONAL
+**LIMITES NO SIMPLES NACIONAL**
 
-Limite de receita bruta para microempresas: R$ 360.000,00
+**<span class="pdf-hl">Limite</span> <span class="pdf-hl">de</span> <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span> <span class="pdf-hl">para</span> <span class="pdf-hl">microempresas:</span>** R$ 360.000,00
 
-Limite de receita bruta para empresas de pequeno porte: R$ 4.800.000,00
+**<span class="pdf-hl">Limite</span> <span class="pdf-hl">de</span> <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span> <span class="pdf-hl">para</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte:</span>** R$ 4.800.000,00
 
-Limite extra de faturamento decorrentes de receitas de exportação de mercadorias/serviços: + R$ 4.800.000,00
+**<span class="pdf-hl">Limite</span> <span class="pdf-hl">extra</span> <span class="pdf-hl">de</span> <span class="pdf-hl">faturamento</span> <span class="pdf-hl">decorrentes</span> <span class="pdf-hl">de</span> <span class="pdf-hl">receitas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">exportação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">mercadorias/serviços:</span>** + R$ 4.800.000,00
 
-Obs.: para fins de definição da base de cálculo e da alíquota aplicável, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação.
+**Obs.: para fins de definição da base de cálculo e da alíquota aplicável, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação.**
 
-Limite para recolhimento dos tributos federais dentro do Simples Nacional: R$ 4.800.000,00
+**<span class="pdf-hl">Limite</span> <span class="pdf-hl">para</span> <span class="pdf-hl">recolhimento</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">tributos</span> <span class="pdf-hl">federais</span> <span class="pdf-hl">dentro</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional:</span>** R$ 4.800.000,00
 
-Limite para recolhimento dos tributos estaduais/municipais dentro do Simples Nacional: R$ 3.600.000,00*
+**<span class="pdf-hl">Limite</span> <span class="pdf-hl">para</span> <span class="pdf-hl">recolhimento</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">tributos</span> <span class="pdf-hl">estaduais/municipais</span> <span class="pdf-hl">dentro</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional:</span>** R$ 3.600.000,00*
 
-* Este limite é válido, exceto se houver enquadramento diferenciado, conforme será explicado.
+* Este limite é válido, exceto se houver enquadramento diferenciado, conforme explicado adiante.
 
 EXCLUSÕES POR EXCESSO DE FATURAMENTO NO SIMPLES NACIONAL
 
@@ -48105,7 +48101,7 @@ Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário.
 
 3. Fora do Ano de Início de Atividades: Receita Bruta superar mais de 20% do limite (acima de R$ 5.760.000,00)
 
-Regra de Exclusão: Produzirá efeitos a partir do a partir do mês seguinte.
+Regra de Exclusão: Produzirá efeitos a partir do mês seguinte.
 
 4. Fora do Ano de Início de Atividades: Receita Bruta superar em até 20% do limite (até de R$ 5.760.000,00)
 
@@ -48113,63 +48109,63 @@ Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário
 
 #### Enquadramento diferenciado por Estado, Distrito Federal ou Município
 
-O primeiro e mais importante ponto é saber que o Simples Nacional não é facultativo para os Estados, DF ou Municípios. Isto é, necessariamente o ICMS e o ISS estarão incluídos na sistemática do Simples. É uma garantia prevista na LC 123/06. A única facultatividade é adesão ao sublimite, caso o Estado se enquadre na situação que iremos explicar a partir de agora.
+O primeiro e mais importante ponto é **que o Simples Nacional não é facultativo para os Estados, DF ou Municípios.** Isto é, necessariamente o ICMS e o ISS estarão incluídos na sistemática do Simples. É uma garantia prevista na LC 123/06. A única facultatividade é a adesão ao sublimite, caso o Estado se enquadre na situação explicada a seguir.
 
-Você se lembra de que uma das características estabelecidas pelo legislador constituinte, no art. 146, par. único, II, é que poderão ser estabelecidas condições de enquadramento diferenciadas por Estado?
+Uma das características estabelecidas pelo legislador constituinte, no art. 146, par. único, II, é que poderão ser estabelecidas condições de enquadramento diferenciadas por Estado.
 
-Em cumprimento a este preceito constitucional, a LC 123/2006 estabeleceu algumas regras que iremos sintetizar na tabela abaixo, a fim de facilitar a sua compreensão:
+Em cumprimento a este preceito constitucional, a LC 123/2006 estabeleceu algumas regras sintetizadas na tabela abaixo:
 
 % de Participação no PIB Nacional Limite da EPP
 
-% de Partic. PIB ≤1% Até R$ 1.800.000,00
+**% de Partic. PIB ≤1%** Até R$ 1.800.000,00
 
 % de Partic. PIB > 1% Até R$ 3.600.000,00
 
-Vamos entender! Para os Estados que não tenham adotado sublimite na forma explicada acima (R$ 1,8 milhão) e, para aqueles cuja participação no PIB seja superior a 1%, para efeito de recolhimento do ICMS e do ISS, observar-se-á obrigatoriamente o sublimite no valor de R$ 3.600.000,00. Afinal, já sabemos que, quanto ao ICMS e ISS, não vale o limite 4,8 milhões, não é mesmo? ☺
+Para os Estados que não tenham adotado sublimite na forma explicada acima (R$ 1,8 milhão) e, para aqueles cuja participação no PIB seja superior a 1%, para efeito de recolhimento do ICMS e do ISS, observar-se-á obrigatoriamente o sublimite no valor de R$ 3.600.000,00, tendo em vista que, quanto ao ICMS e ISS, não se aplica o limite de 4,8 milhões.
 
-As empresas localizadas nos Estados que optarem pelo sublimite, quando excederem o teto, passarão a contribuir com o ICMS e o ISS (sim, o ISS também!) do mesmo modo que as demais empresas que não se enquadram no Simples Nacional.
+As empresas localizadas nos Estados que optarem pelo sublimite, quando excederem o teto, passarão a contribuir com o ICMS e o ISS do mesmo modo que as demais empresas que não se enquadram no Simples Nacional.
 
-Quando um Estado opta pelo sublimite, TODOS os Municípios nele localizados adotam, obrigatoriamente, o mesmo limite estadual.
+Quando um Estado opta pelo sublimite, <span class="pdf-hl-red">TODOS</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">Municípios</span> <span class="pdf-hl-red">nele</span> <span class="pdf-hl-red">localizados</span> <span class="pdf-hl-red">adotam,</span> <span class="pdf-hl-red">obrigatoriamente,</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">mesmo</span> <span class="pdf-hl-red">limite</span> <span class="pdf-hl-red">estadual.</span>
 
-Daí o fato de dizer que o ISS também é recolhido por “fora”.
+Daí o fato de o ISS também ser recolhido por “fora”.
 
-Como sabemos que existe limite extra para exportação, aqui não seria diferente, ou seja, o Distrito Federal e os Estados cuja participação no PIB brasileiro seja de até 1% poderão optar pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
+Assim como existe limite extra para exportação no teto nacional, o Distrito Federal e os Estados cuja participação no PIB brasileiro seja de até 1% poderão optar pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
 
-Por outro lado, para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput e para aqueles cuja participação no PIB brasileiro seja superior a 1%, deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de R$ 3.600.000,00 no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior.
+Por outro lado, para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput e para aqueles cuja participação no PIB brasileiro seja superior a 1%, deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de R$ 3.600.000,00 no mercado interno e, adicionalmente, <span class="pdf-hl">igual</span> <span class="pdf-hl">sublimite</span> <span class="pdf-hl">para</span> <span class="pdf-hl">exportação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">mercadorias</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">serviços</span> <span class="pdf-hl">para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">exterior</span>.
 
-Agora vamos a alguns detalhes mais específicos constantes do art. 20, da LC 123/06:
+Quanto aos detalhes mais específicos constantes do art. 20 da LC 123/06:
 
-A participação do ente federado no PIB brasileiro será apurada levando-se em conta o último resultado anual divulgado pelo IBGE até o último dia útil de setembro de cada ano-calendário.
+A participação do ente federado no PIB brasileiro será apurada levando-se em conta **o último resultado anual divulgado pelo IBGE** até o último dia útil de setembro de cada ano-calendário.
 
-Ademais, a opção e a obrigatoriedade do sublimite produzirão efeitos a partir do ano-calendário subsequente, salvo se outro termo inicial for determinado mediante deliberação do CGSN. Portanto, se o Estado optar pelo sublimite neste ano, os contribuinte se obrigarão ao sublimite a partir do ano seguinte.
+Ademais, a opção e a obrigatoriedade do sublimite produzirão efeitos a partir do ano-calendário subsequente, salvo se outro termo inicial for determinado mediante deliberação do CGSN. Portanto, se o Estado optar pelo sublimite em determinado ano, os contribuintes se obrigarão ao sublimite a partir do ano seguinte.
 
-Os Estados e o Distrito Federal deverão manifestar-se, mediante publicação de Decreto do respectivo Poder Executivo, sobre a adoção de sublimite de receita bruta acumulada para efeito de recolhimento do ICMS em seus territórios até o último dia útil do mês de outubro.
+Os Estados e o Distrito Federal deverão manifestar-se, **<span class="pdf-hl">mediante</span> <span class="pdf-hl">publicação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Decreto</span> <span class="pdf-hl">do</span> <span class="pdf-hl">respectivo</span> <span class="pdf-hl">Poder</span> <span class="pdf-hl">Executivo</span>**, sobre a adoção de sublimite de receita bruta acumulada para efeito de recolhimento do ICMS em seus territórios até o último dia útil do mês de outubro.
 
-- O limite da EPP para ICMS e ISS, como visto, é de R$ 3.600.000,00 (para os tributos federais é R$ 4.800.000,00), além do limite extra para exportação;
+- O limite da EPP para ICMS e ISS, conforme exposto, é de R$ 3.600.000,00 (para os tributos federais é R$ 4.800.000,00), além do limite extra para exportação;
 
 - O sublimite é de R$ 1.800.000,00 (havendo limite extra para exportação)
 
 - O sublimite só será aplicável se houver opção pelo Estado, sendo que tal opção vincula os seus respectivos Municípios.
 
-- A opção e a obrigatoriedade do sublimite produzirão efeitos a partir do ano-calendário subsequente
+- A opção e a obrigatoriedade do sublimite <span class="pdf-hl">produzirão</span> <span class="pdf-hl">efeitos</span> <span class="pdf-hl">a</span> <span class="pdf-hl">partir</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ano-calendário</span> <span class="pdf-hl">subsequente</span>
 
-- A participação no PIB é apurada levando em consideração o último resultado do IBGE ou outro órgão que o substitua.
+- A participação no PIB é apurada levando em consideração **o último resultado do IBGE ou outro órgão que o substitua.**
 
 #### Vedações à opção pelo Simples Nacional
 
 A LC 123/2006 estabeleceu duas distintas vedações: vedação plena e vedação parcial.
 
-Para entender melhor tais vedações, é fundamental que você se lembre de que o Simples Nacional envolve outros benefícios além dos tributários. Isto é, no Simples Nacional há benefícios tributários e não tributários.
+Para compreender tais vedações, é fundamental recordar que o Simples Nacional envolve outros benefícios além dos tributários. Isto é, no Simples Nacional há benefícios tributários e não tributários.
 
-A vedação plena diz respeito ao impedimento total de participar dos benefícios tributários e não tributários. A vedação parcial, por outro lado, impede apenas as pessoas jurídicas de obterem os benefícios tributários, podendo se aproveitarem dos benefícios não tributários.
+A <span class="pdf-hl">vedação</span> <span class="pdf-hl">plena</span> diz respeito ao **<span class="pdf-hl-red">impedimento</span> <span class="pdf-hl-red">total</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">participar</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">benefícios</span> <span class="pdf-hl-red">tributários</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">tributários</span>**. A <span class="pdf-hl">vedação</span> <span class="pdf-hl">parcial</span>, por outro lado, impede **<span class="pdf-hl-red">apenas</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">pessoas</span> <span class="pdf-hl-red">jurídicas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">obterem</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">benefícios</span> <span class="pdf-hl-red">tributários,</span> podendo se aproveitarem dos benefícios não tributários.**
 
-Em relação às hipóteses de vedação plena e vedação parcial, não vamos ficar aqui transcrevendo páginas da LC 123/06. Vou apenas dizer onde está localizado, e você vai lá fazer uma leitura atenta! Vamos transcrever abaixo os dispositivos mais importantes sobre o tema. Vamos lá! ☺
+A seguir são transcritos os dispositivos mais importantes da LC 123/06 sobre as hipóteses de vedação plena e vedação parcial, recomendando-se a leitura integral da legislação pertinente.
 
 ##### Vedação Plena
 
-Vedação Plena (Vedação aos Benefícios Tributários e Não Tributários) 🡪LC 123/2006, art. 3º, §§ 4º, 5º e 6º.
+**<span class="pdf-hl">Vedação</span> <span class="pdf-hl">Plena</span> <span class="pdf-hl">(Vedação</span> <span class="pdf-hl">aos</span> <span class="pdf-hl">Benefícios</span> <span class="pdf-hl">Tributários</span> <span class="pdf-hl">e</span> <span class="pdf-hl">Não</span> <span class="pdf-hl">Tributários)</span> 🡪**LC 123/2006, art. 3º, §§ 4º, 5º e 6º.
 
-Em suma, você deve memorizar o seguinte:
+
 
 Não poderá se beneficiar do tratamento jurídico diferenciado (Simples Nacional), para nenhum efeito legal (vedação plena), a pessoa jurídica:
 
@@ -48193,11 +48189,11 @@ IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembrame
 
 X - constituída sob a forma de sociedade por ações.
 
-XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Incluído pela Lei Complementar nº 147, de 2014)
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. <span class="pdf-hl-red">(Incluído</span> <span class="pdf-hl-red">pela</span> <span class="pdf-hl-red">Lei</span> <span class="pdf-hl-red">Complementar</span> <span class="pdf-hl-red">nº</span> <span class="pdf-hl-red">147,</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">2014)</span>
 
-É importante frisar que, na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações acima, será excluída do Simples Nacional, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+É importante frisar que, na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações acima, será excluída do Simples Nacional, **com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.**
 
-Lembrando que a vedação dos incisos IV e VII (copiados abaixo) não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação e na sociedade de propósito específico e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+Ressalte-se que a vedação dos incisos IV e VII (reproduzidos abaixo) não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação e na sociedade de propósito específico e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
 
 IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de R$ 4.800.000,00;
 
@@ -48205,9 +48201,9 @@ VII - que participe do capital de outra pessoa jurídica;
 
 ##### Vedação Parcial
 
-Vedação Parcial (Vedação aos Benefícios Tributários) 🡪LC 123/2006, art. 17.
+**<span class="pdf-hl">Vedação</span> <span class="pdf-hl">Parcial</span> <span class="pdf-hl">(Vedação</span> <span class="pdf-hl">aos</span> <span class="pdf-hl">Benefícios</span> <span class="pdf-hl">Tributários)</span> 🡪**LC 123/2006, art. 17.
 
-Como são muitas as hipóteses, inseriremos abaixo as mais importantes, sendo muito importante que você abra a LC 123/2006 e faça uma atenta leitura das demais:
+A seguir constam as hipóteses mais relevantes, recomendando-se a leitura atenta das demais diretamente na LC 123/2006:
 
 Não poderão recolher os impostos e contribuições na forma do Simples Nacional (Vedação Parcial) a microempresa ou a empresa de pequeno porte:
 
@@ -48231,9 +48227,9 @@ IX - que exerça atividade de importação de combustíveis;
 
 X - que exerça atividade de produção ou venda no atacado de:
 
-a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
+<span class="pdf-hl-red">a)</span> cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
 
-b) bebidas não alcoólicas a seguir descritas:
+<span class="pdf-hl-red">b)</span> bebidas não alcoólicas a seguir descritas:
 
 1 - refrigerantes, inclusive águas saborizadas gaseificadas;
 
@@ -48241,7 +48237,7 @@ b) bebidas não alcoólicas a seguir descritas:
 
 3 - cervejas sem álcool;
 
-c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por:
+<span class="pdf-hl-red">c)</span> bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por:
 
 1 - micro e pequenas cervejarias;
 
@@ -48255,27 +48251,27 @@ XII - que realize cessão ou locação de mão-de-obra;
 
 XIV - que se dedique ao loteamento e à incorporação de imóveis.
 
-XV - que realize atividade de locação de imóveis próprios, exceto quando se referir a prestação de serviços tributados pelo ISS.
+<span class="pdf-hl">XV</span> - que realize atividade de locação de imóveis próprios, exceto quando se referir a prestação de serviços tributados pelo ISS.
 
-XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
+**<span class="pdf-hl">XVI</span> -** com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
 
-Chamamos sua atenção para a alínea “c” acima, uma vez que se trata de novas atividades admitidas pela LC 155/2016. Veja que, excepcionalmente, a produção ou venda no atacado de bebidas alcoólicas foi admitida, desde que realizada pelas empresas ali citadas.
+Destaca-se a alínea “c” acima, uma vez que se trata de novas atividades admitidas pela LC 155/2016. Excepcionalmente, a produção ou venda no atacado de bebidas alcoólicas foi admitida, desde que realizada pelas empresas ali citadas.
 
-Então vamos simular algumas situações para verificar se você realmente entendeu:
+A seguir, alguns exemplos práticos de aplicação da regra:
 
-- Venda no varejo de cigarros, armas de fogo, explosivos, pólvoras e bebidas alcoólicas e não alcoólicas. Permitido no Simples!
+- **Venda no varejo** de cigarros, armas de fogo, explosivos, pólvoras e bebidas alcoólicas e não alcoólicas. **Permitido no Simples!**
 
 - Produção ou venda no atacado de cigarros, armas de fogo, explosivos, pólvoras etc. Vedado!
 
 - Produção ou venda no atacado de refrigerantes, águas saborizadas e extratos concentrados. Vedado!
 
-- Produção ou venda no atacado de bebidas alcoólicas. Como REGRA, vedado!
+- Produção ou venda no atacado de bebidas alcoólicas. **Como REGRA, vedado!**
 
-Situações Permitidas para Produção/Atacado: micro e pequenas cervejarias, vinícolas, produtores de licores e destilarias.
+**<span class="pdf-hl">Situações</span> <span class="pdf-hl">Permitidas</span> <span class="pdf-hl">para</span> <span class="pdf-hl">Produção/Atacado:</span>** micro e pequenas cervejarias, vinícolas, produtores de licores e destilarias.
 
-Tais empresas deverão obrigatoriamente ser registradas no Ministério da Agricultura, Pecuária e Abastecimento (MAPA) e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil, quanto à produção e à comercialização de bebidas alcoólicas.
+Tais empresas **<span class="pdf-hl-red">deverão</span> <span class="pdf-hl-red">obrigatoriamente</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">registradas</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Ministério</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">Agricultura,</span> <span class="pdf-hl-red">Pecuária</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">Abastecimento</span> <span class="pdf-hl-red">(MAPA)</span>** e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil, quanto à produção e à comercialização de bebidas alcoólicas.
 
-Outro destaque seria o inciso VI (esquematizada abaixo):
+Outro destaque é o inciso VI (esquematizado abaixo):
 
 É vedado recolher tributos com base no Simples Nacional a empresa que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto: (Lei Complementar nº 123, de 2006, art. 17, inciso VI)
 
@@ -48287,69 +48283,69 @@ b) nas demais modalidades, quando:
 
 2. o serviço realizar-se na modalidade de fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
 
-Antes da LC 147/2014, todos os que prestavam serviços de transporte intermunicipal e interestadual de passageiros não podiam recolher os tributos na forma prevista no Simples. Atualmente, há algumas exceções, previstas no inciso VI acima!
+Antes da LC 147/2014, todos os que prestavam serviços de transporte intermunicipal e interestadual de passageiros não podiam recolher os tributos na forma prevista no Simples. Atualmente, **há algumas exceções**, previstas no inciso VI acima.
 
-Enquadra-se na situação prevista no item 2 o transporte intermunicipal ou interestadual de estudantes ou trabalhadores que, cumulativamente:
+Enquadra-se na situação prevista no item 2 o **<span class="pdf-hl">transporte</span> <span class="pdf-hl">intermunicipal</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">interestadual</span> <span class="pdf-hl">de</span> <span class="pdf-hl">estudantes</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">trabalhadores</span>** que, cumulativamente:
 
-I - for realizado sob a forma de fretamento contínuo, assim considerado aquele prestado a pessoa física ou jurídica, mediante contrato escrito e emissão de documento fiscal, para a realização de um número determinado de viagens, com destino único e usuários definidos; e
+<span class="pdf-hl">I</span> - for realizado sob a **<span class="pdf-hl">forma</span> <span class="pdf-hl">de</span> <span class="pdf-hl">fretamento</span> <span class="pdf-hl">contínuo</span>**, assim considerado aquele prestado a pessoa física ou jurídica, mediante contrato escrito e emissão de documento fiscal, para a realização de um número determinado de viagens, com **<span class="pdf-hl">destino</span> <span class="pdf-hl">único</span> <span class="pdf-hl">e</span> <span class="pdf-hl">usuários</span> <span class="pdf-hl">definidos</span>**; e
 
-II - obedecer a trajetos que compreendam regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de Municípios limítrofes, instituídas por legislação estadual.
+<span class="pdf-hl">II</span> - obedecer a trajetos que compreendam **<span class="pdf-hl">regiões</span> <span class="pdf-hl">metropolitanas,</span> <span class="pdf-hl">aglomerações</span> <span class="pdf-hl">urbanas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">microrregiões</span>**, constituídas por agrupamentos de Municípios limítrofes, instituídas por legislação estadual.
 
 #### Opção pelo regime do Simples Nacional
 
-Em relação à opção pelo regime do Simples Nacional, consideram-se automaticamente optantes aquelas MEs e EPPs que já eram optantes pelo Simples Federal (Lei 9.317/96) desde 2007.
+Em relação à opção pelo regime do Simples Nacional, consideram-se **automaticamente optantes aquelas MEs e EPPs que já eram optantes pelo Simples Federal** (Lei 9.317/96) desde 2007.
 
-No que concerne às demais empresas, a opção por esse regime diferenciado e favorecido deve ser feita no mês de janeiro, até seu último dia útil, hipótese que produz efeitos a partir do primeiro dia do ano-calendário da opção. Pode acontecer de a opção produzir efeitos desde o início das atividades da empresa, desde que exercida nos termos, prazo e condições a serem estabelecidos no ato do Comitê Gestor.
+No que concerne às demais empresas, a opção por esse regime diferenciado e favorecido <span class="pdf-hl-red">deve</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">feita</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">mês</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">janeiro,</span> <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">seu</span> <span class="pdf-hl-red">último</span> <span class="pdf-hl-red">dia</span> <span class="pdf-hl-red">útil</span>, <span class="pdf-hl">hipótese</span> <span class="pdf-hl">que</span> <span class="pdf-hl">produz</span> <span class="pdf-hl">efeitos</span> <span class="pdf-hl">a</span> <span class="pdf-hl">partir</span> <span class="pdf-hl">do</span> <span class="pdf-hl">primeiro</span> <span class="pdf-hl">dia</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ano-calendário</span> <span class="pdf-hl">da</span> <span class="pdf-hl">opção</span>. Pode acontecer de a opção produzir efeitos desde o início das atividades da empresa, desde que exercida nos termos, prazo e condições a serem estabelecidos no ato do Comitê Gestor.
 
-Atenção! A opção pelo Simples Nacional será irretratável para todo o ano-calendário.
+Atenção: A opção pelo Simples Nacional será irretratável para todo o ano-calendário.
 
-Observação: O Comitê Gestor do Simples Nacional (CGSN) constitui uma das instâncias gestoras do Simples Nacional, cuja atribuição é regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime único de tributação.
+<span class="pdf-hl-red">Observação:</span> O Comitê Gestor do Simples Nacional (CGSN) constitui uma das instâncias gestoras do Simples Nacional, cuja atribuição é regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime único de tributação.
 
-Cabe destacar, ainda, que é o Comitê Gestor que regulamentará a opção automática acima citada. Além disso, também é atribuição do Comitê Gestor regulamentar a forma como o indeferimento da opção pelo Simples Nacional será efetuado, mediante ato da Administração Tributária.
+Cabe destacar, ainda, que é o Comitê Gestor que regulamentará a opção automática acima citada. Além disso, **<span class="pdf-hl-red">também</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">atribuição</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Comitê</span> <span class="pdf-hl-red">Gestor</span> <span class="pdf-hl-red">regulamentar</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">forma</span> <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">indeferimento</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">opção</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span> <span class="pdf-hl-red">será</span> <span class="pdf-hl-red">efetuado</span>**, mediante ato da Administração Tributária.
 
-O § 1º-A do art. 16 também estabeleceu que, ao realizar a opção pelo Simples Nacional o contribuinte aceita o sistema de comunicação eletrônica, destinado, dentre outras finalidades, a:
+O § 1º-A do art. 16 também estabeleceu que, ao realizar a opção pelo Simples Nacional **o contribuinte aceita o sistema de comunicação eletrônica**, destinado, dentre outras finalidades, a:
 
-I - cientificar o sujeito passivo de quaisquer tipos de atos administrativos, incluídos os relativos ao indeferimento de opção, à exclusão do regime e a ações fiscais;
+<span class="pdf-hl">I</span> - cientificar o sujeito passivo de quaisquer tipos de atos administrativos, incluídos os relativos ao indeferimento de opção, à exclusão do regime e a ações fiscais;
 
 II - encaminhar notificações e intimações; e
 
 III - expedir avisos em geral.
 
-Observação: Trata-se de um meio para facilitar a comunicação Fisco/Contribuinte, no âmbito do Simples Nacional.
+<span class="pdf-hl-red">Observação:</span> Trata-se de um meio para facilitar a comunicação Fisco/Contribuinte, no âmbito do Simples Nacional.
 
 Acerca do sistema de comunicação eletrônica de que trata o § 1o-A será regulamentado pelo CGSN, observando-se o seguinte (art. 16, § 1º-B):
 
-I - as comunicações serão feitas, por meio eletrônico, em portal próprio, dispensando-se a sua publicação no Diário Oficial e o envio por via postal;
+<span class="pdf-hl">I</span> - as comunicações serão feitas, por meio eletrônico, em portal próprio, dispensando-se a sua publicação no Diário Oficial e o envio por via postal;
 
-II - a comunicação feita na forma prevista no caput será considerada pessoal para todos os efeitos legais;
+<span class="pdf-hl">II</span> - a comunicação feita na forma prevista no caput será considerada pessoal para todos os efeitos legais;
 
-III - a ciência por meio do sistema de que trata o § 1o-A com utilização de certificação digital ou de código de acesso possuirá os requisitos de validade;
+<span class="pdf-hl">III</span> - a ciência por meio do sistema de que trata o § 1o-A com utilização de certificação digital ou de código de acesso possuirá os requisitos de validade;
 
-IV - considerar-se-á realizada a comunicação no dia em que o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação; e
+<span class="pdf-hl">IV</span> - considerar-se-á realizada a comunicação no dia em que o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação; e
 
-V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
+<span class="pdf-hl">V</span> - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
 
-Trata-se de uma ferramenta excepcional para a fiscalização tributária do Simples Nacional, pois facilita a realização de qualquer procedimento fiscal para apurar eventuais inadimplementos pelo contribuintes. Afinal, não é necessário expedir notificação via postal, a qual, restando ineficaz, exigiria ainda a publicação de edital.
+Trata-se de uma ferramenta excepcional para a fiscalização tributária do Simples Nacional, pois **facilita a realização de qualquer procedimento fiscal** para apurar eventuais inadimplementos pelos contribuintes. Afinal, não é necessário expedir notificação via postal, a qual, restando ineficaz, exigiria ainda a publicação de edital.
 
-Observação: A consulta deverá ser feita em até 45 dias contados da data da disponibilização da comunicação no portal a que se refere o inciso I do § 1º-B, ou em prazo superior estipulado pelo CGSN, sob pena de ser considerada automaticamente realizada na data do término desse prazo.
+<span class="pdf-hl-red">Observação:</span> A consulta deverá ser feita em até 45 dias contados da data da disponibilização da comunicação no portal a que se refere o inciso I do § 1º-B, ou em prazo superior estipulado pelo CGSN, sob pena de ser **considerada automaticamente realizada na data do término desse prazo.**
 
-Vejamos, agora, o que a Resolução CGSN 140/2018 estabeleceu acerca da opção pelo Simples Nacional. Primeiramente, a opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional.
+A seguir, o que a Resolução CGSN 140/2018 estabeleceu acerca da opção pelo Simples Nacional. Primeiramente, a opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional.
 
-Já aprendemos que o prazo para formalizar a opção é até o último dia útil do mês de janeiro. Pois bem, enquanto não vencido o prazo para formalização da opção o contribuinte poderá (exceto empresas em início de atividade):
+O prazo para formalizar a opção é até o último dia útil do mês de janeiro. Enquanto não vencido o prazo para formalização da opção o contribuinte poderá (exceto empresas em início de atividade):
 
-I - regularizar eventuais pendências impeditivas do ingresso no Simples Nacional, e, caso não o faça até o término do prazo, o ingresso no Regime será indeferido;
+<span class="pdf-hl">I</span> - regularizar eventuais pendências impeditivas do ingresso no Simples Nacional, e, caso não o faça até o término do prazo, o ingresso no Regime será indeferido;
 
-II - cancelar o pedido de formalização da opção, salvo se este já houver sido deferido.
+**<span class="pdf-hl">II</span> - cancelar o pedido de formalização da opção**, <span class="pdf-hl-red">salvo</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">este</span> <span class="pdf-hl-red">já</span> <span class="pdf-hl-red">houver</span> <span class="pdf-hl-red">sido</span> <span class="pdf-hl-red">deferido</span>.
 
-No momento da opção, o contribuinte deverá declarar expressamente que não se enquadra nas vedações do Simples Nacional, independentemente das verificações realizadas pelos entes federados.
+No momento da opção, **<span class="pdf-hl">o</span> <span class="pdf-hl">contribuinte</span> <span class="pdf-hl">deverá</span> <span class="pdf-hl">declarar</span> <span class="pdf-hl">expressamente</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">se</span> <span class="pdf-hl">enquadra</span> <span class="pdf-hl">nas</span> <span class="pdf-hl">vedações</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional</span>**, independentemente das verificações realizadas pelos entes federados.
 
-No caso de opção pelo Simples Nacional feita por ME ou EPP na condição de empresa em início de atividade, deverá ser observado o seguinte:
+No caso de opção pelo Simples Nacional feita por ME ou EPP **na condição de empresa em início de atividade**, deverá ser observado o seguinte:
 
-I - depois de efetuar a inscrição no CNPJ, a ME ou a EPP deverá, para formalizar a opção pelo Simples Nacional, observar o prazo de até 30 dias, contado do último deferimento de inscrição, seja ela a municipal ou, caso exigível, a estadual, desde que não ultrapasse 60 dias da data de abertura constante do CNPJ;
+<span class="pdf-hl">I</span> - depois de efetuar a inscrição no CNPJ, a ME ou a EPP deverá, para formalizar a opção pelo Simples Nacional, observar o prazo de até 30 dias, contado do último deferimento de inscrição, seja ela a municipal ou, caso exigível, a estadual, desde que não ultrapasse 60 dias da data de abertura constante do CNPJ;
 
-II - depois de formalizada a opção pela ME ou pela EPP, a Secretaria da Receita Federal do Brasil (RFB) disponibilizará aos Estados, Distrito Federal e Municípios a relação de empresas optantes para verificação da regularidade da inscrição municipal e, quando exigível, da estadual;
+<span class="pdf-hl">II</span> - depois de formalizada a opção pela ME ou pela EPP, a Secretaria da Receita Federal do Brasil (RFB) disponibilizará aos Estados, Distrito Federal e Municípios a relação de empresas optantes para verificação da regularidade da inscrição municipal e, quando exigível, da estadual;
 
-III - os entes federados deverão prestar informações à RFB sobre a regularidade da inscrição municipal ou, quando exigível, da estadual:
+<span class="pdf-hl">III</span> - os entes federados deverão prestar informações à RFB sobre a regularidade da inscrição municipal ou, quando exigível, da estadual:
 
 a) até o dia 5 de cada mês, relativamente às informações disponibilizadas pela RFB do dia 20 ao dia 31 do mês anterior;
 
@@ -48357,43 +48353,43 @@ b) até o dia 15 de cada mês, relativamente às informações disponibilizadas 
 
 c) até o dia 25 de cada mês, relativamente às informações disponibilizadas pela RFB do dia 10 ao dia 19 do mesmo mês;
 
-IV - confirmada a regularidade da inscrição municipal e, quando exigível, da estadual, ou ultrapassado o prazo a que se refere o inciso III sem manifestação por parte do ente federado, a opção será deferida, observadas as demais disposições relativas à vedação para ingresso no Simples Nacional; e
+<span class="pdf-hl">IV</span> - confirmada a regularidade da inscrição municipal e, quando exigível, da estadual, ou ultrapassado o prazo a que se refere o inciso III sem manifestação por parte do ente federado, a opção será deferida, observadas as demais disposições relativas à vedação para ingresso no Simples Nacional; e
 
-V - a opção produzirá efeitos a partir da data de abertura constante do CNPJ, salvo se o ente federado considerar inválidas as informações prestadas pela ME ou EPP nos cadastros estadual e municipal, hipótese em que a opção será indeferida.
+<span class="pdf-hl">V</span> - a opção produzirá efeitos a partir da data de abertura constante do CNPJ, salvo se o ente federado considerar inválidas as informações prestadas pela ME ou EPP nos cadastros estadual e municipal, hipótese em que a opção será indeferida.
 
-A Resolução CGSN 140/18 também prevê que a opção pelo Simples Nacional formalizada por escritório de serviços contábeis implica o dever deste, individualmente ou por meio de suas entidades representativas de classe:
+A Resolução CGSN 140/18 também prevê que **a opção pelo Simples Nacional formalizada por escritório de serviços contábeis** implica o dever deste, individualmente ou por meio de suas entidades representativas de classe:
 
-I - de promover atendimento gratuito relativo à inscrição, à opção pelo SIMEI e à primeira declaração anual simplificada do Microempreendedor Individual (MEI), o qual poderá, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, Estados, o Distrito Federal e Municípios, por intermédio dos seus órgãos vinculados;
+<span class="pdf-hl">I</span> - de promover atendimento gratuito relativo à inscrição, à opção pelo SIMEI e à primeira declaração anual simplificada do Microempreendedor Individual (MEI), o qual poderá, por meio de suas entidades representativas de classe, firmar convênios e acordos com a União, Estados, o Distrito Federal e Municípios, por intermédio dos seus órgãos vinculados;
 
-II - de fornecer, por solicitação do Comitê Gestor do Simples Nacional (CGSN), resultados de pesquisas quantitativas e qualitativas relativas às ME e EPP optantes pelo Simples Nacional e atendidas pelo escritório ou por entidade representativa de classe; e
+<span class="pdf-hl">II</span> - de fornecer, por solicitação do Comitê Gestor do Simples Nacional (CGSN), resultados de pesquisas quantitativas e qualitativas relativas às ME e EPP optantes pelo Simples Nacional e atendidas pelo escritório ou por entidade representativa de classe; e
 
-III - de promover eventos de orientação fiscal, contábil e tributária para as ME e EPP optantes pelo Simples Nacional atendidas pelo escritório ou por entidade representativa de classe.
+<span class="pdf-hl">III</span> - de promover eventos de orientação fiscal, contábil e tributária para as ME e EPP optantes pelo Simples Nacional atendidas pelo escritório ou por entidade representativa de classe.
 
-A RFB ainda disponibilizará aos Estados, Distrito Federal e Municípios relação dos contribuintes para verificação quanto à regularidade para a opção pelo Simples Nacional e, posteriormente, a relação dos contribuintes que tiveram a sua opção deferida.
+A RFB ainda disponibilizará aos Estados, Distrito Federal e Municípios **<span class="pdf-hl-red">relação</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">contribuintes</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">verificação</span> <span class="pdf-hl-red">quanto</span> <span class="pdf-hl-red">à</span> <span class="pdf-hl-red">regularidade</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">opção</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span>** e, posteriormente, a relação dos contribuintes que tiveram a sua opção deferida.
 
-É importante destacar que há atividades cujos códigos CNAE são considerados ambíguos, isto é, abrangem concomitantemente atividade impeditiva e permitida ao ingresso no Simples Nacional. Neste caso, a ME ou a EPP que exerça atividade econômica cujo código da CNAE seja considerado ambíguo poderá formalizar a opção pelo Simples, desde que:
+É importante destacar que há atividades cujos códigos **CNAE são considerados ambíguos**, isto é, abrangem concomitantemente atividade impeditiva e permitida ao ingresso no Simples Nacional. Neste caso, a ME ou a EPP que exerça atividade econômica cujo código da CNAE seja considerado ambíguo poderá formalizar a opção pelo Simples, desde que:
 
-I - exerça apenas atividade cuja opção seja permitida no Simples Nacional; e
+<span class="pdf-hl">I</span> - exerça apenas atividade cuja opção seja permitida no Simples Nacional; e
 
-II - declare expressamente que não se enquadra nas vedações.
+<span class="pdf-hl">II</span> - declare expressamente que não se enquadra nas vedações.
 
-Observação: O CNAE é uma Classificação Nacional de Atividades Econômicas que identifica as atividades econômicas exercidas pelas empresas. Quando a empresa iniciar suas atividades, precisa indicar qual é o seu CNAE. Se o CNAE for considerado ambíguo, ainda terá de cumprir o que acabamos de comentar.
+Observação: O CNAE é uma Classificação Nacional de Atividades Econômicas que identifica as atividades econômicas exercidas pelas empresas. Quando a empresa iniciar suas atividades, precisa indicar qual é o seu CNAE. Se o CNAE for considerado ambíguo, deverá cumprir as condições acima mencionadas.
 
 A opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional.
 
-A opção por esse regime diferenciado e favorecido deve ser feita no mês de janeiro, até seu último dia útil, hipótese que produz efeitos a partir do primeiro dia do ano-calendário da opção
+A opção por esse regime diferenciado e favorecido <span class="pdf-hl-red">deve</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">feita</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">mês</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">janeiro,</span> <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">seu</span> <span class="pdf-hl-red">último</span> <span class="pdf-hl-red">dia</span> <span class="pdf-hl-red">útil</span>, <span class="pdf-hl">hipótese</span> <span class="pdf-hl">que</span> <span class="pdf-hl">produz</span> <span class="pdf-hl">efeitos</span> <span class="pdf-hl">a</span> <span class="pdf-hl">partir</span> <span class="pdf-hl">do</span> <span class="pdf-hl">primeiro</span> <span class="pdf-hl">dia</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ano-calendário</span> <span class="pdf-hl">da</span> <span class="pdf-hl">opção</span>
 
-Na condição de empresa em início de atividade, depois de efetuar a inscrição no CNPJ, a ME ou a EPP deverá, para formalizar a opção pelo Simples Nacional, observar o prazo de até 30 dias, contado do último deferimento de inscrição, seja ela a municipal ou, caso exigível, a estadual, desde que não ultrapasse 60 dias da data de abertura constante do CNPJ.
+**Na condição de empresa em início de atividade,** depois de efetuar a inscrição no CNPJ, a ME ou a EPP deverá, para formalizar a opção pelo Simples Nacional, observar o prazo de até 30 dias, contado do último deferimento de inscrição, seja ela a municipal ou, caso exigível, a estadual, desde que não ultrapasse 60 dias da data de abertura constante do CNPJ.
 
-Enquanto não vencido o prazo para formalização da opção o contribuinte poderá cancelar o pedido de formalização da opção, salvo se este já houver sido deferido.
+Enquanto não vencido o prazo para formalização da opção o contribuinte poderá cancelar o pedido de formalização da opção, <span class="pdf-hl-red">salvo</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">este</span> <span class="pdf-hl-red">já</span> <span class="pdf-hl-red">houver</span> <span class="pdf-hl-red">sido</span> <span class="pdf-hl-red">deferido</span>.
 
 A opção pelo Simples Nacional será irretratável para todo o ano-calendário.
 
 #### Exclusão do regime do Simples Nacional
 
-A exclusão do regime do Simples Nacional pode ser feita tanto de ofício, como mediante comunicação das empresas optantes (iniciativa do próprio contribuinte). Como vimos na observação do tópico anterior, cabe ao CGSN regulamentar tanto a opção como também as regras de exclusão.
+A exclusão do regime do Simples Nacional **pode ser feita tanto de ofício, como mediante comunicação das empresas optantes (iniciativa do próprio contribuinte).** Conforme mencionado no tópico anterior, **cabe ao CGSN regulamentar tanto a opção como também as regras de exclusão**.
 
-Vejamos as situações em que ocorre exclusão de ofício (LC 123/2006, art. 29):
+Situações em que ocorre exclusão de ofício (LC 123/2006, art. 29):
 
 I - verificada a falta de comunicação de exclusão obrigatória;
 
@@ -48421,7 +48417,7 @@ XI - houver descumprimento reiterado da obrigação contida no inciso I do caput
 
 XII - omitir de forma reiterada da folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária, trabalhista ou tributária, segurado empregado, trabalhador avulso ou contribuinte individual que lhe preste serviço.
 
-Da redação acima, percebemos que a empresa que quiser permanecer no Simples Nacional precisa “caminhar” dentro da legalidade. Afinal, são várias as situações que podem implicar sua exclusão de ofício, como podemos resumir (as principais situações):
+Da redação acima, depreende-se que a empresa que desejar permanecer no Simples Nacional precisa atuar dentro da legalidade. São várias as situações que podem implicar sua exclusão de ofício, resumidas nas principais hipóteses a seguir:
 
 - Embaraço à fiscalização.
 - Resistência à fiscalização, caracterizada pela negativa de acesso ao estabelecimento;
@@ -48434,15 +48430,15 @@ Da redação acima, percebemos que a empresa que quiser permanecer no Simples Na
 
 Nas hipóteses previstas nos incisos II a XII, a exclusão produzirá efeitos a partir do próprio mês em que incorridas, impedindo a opção pelo Simples Nacional próximos 3 anos-calendário seguintes.
 
-O prazo será elevado para 10 anos caso seja constatada a utilização de artifício, ardil ou qualquer outro meio fraudulento que induza ou mantenha a fiscalização em erro, com o fim de suprimir ou reduzir o pagamento de tributo apurável segundo o Simples Nacional.
+**O prazo será elevado para 10 anos** caso seja constatada a utilização de artifício, ardil ou qualquer outro meio fraudulento que induza ou mantenha a fiscalização em erro, com o fim de suprimir ou reduzir o pagamento de tributo apurável segundo o Simples Nacional.
 
 A exclusão de ofício será realizada na forma regulamentada pelo Comitê Gestor, cabendo o lançamento dos tributos e contribuições apurados aos respectivos entes tributantes.
 
-Mas eu chamo a sua atenção para o inciso I: verificada a falta de comunicação de exclusão obrigatória. O fato é que o próprio contribuinte ficou incumbido de comunicar que se enquadrou em uma situação impeditiva. Se não o fizer, competirá à autoridade administrativa promover a exclusão de ofício das empresas optantes pelo Simples Nacional.
+Destaca-se o inciso I: verificada a falta de comunicação de exclusão obrigatória. O próprio contribuinte ficou incumbido de comunicar que se enquadrou em uma situação impeditiva. Se não o fizer, **competirá à autoridade administrativa promover a exclusão de ofício das empresas optantes pelo Simples Nacional**.
 
-Como veremos a seguir, a partir do momento em que o contribuinte se enquadrar em situação vedada na Lei Complementar 123/06 ou a partir do momento em que ultrapassar o limite previsto de receita bruta, deve comunicar a sua exclusão.
+Conforme exposto a seguir, a partir do momento em que o contribuinte se enquadrar em situação vedada na Lei Complementar 123/06 ou a partir do momento em que ultrapassar o limite previsto de receita bruta, deve comunicar a sua exclusão.
 
-Vamos, então, falar sobre a exclusão do regime mediante comunicação das próprias MEs e EPPs, que ocorre nos seguintes casos (LC 123/2006, art. 30):
+A exclusão do regime **mediante comunicação das próprias MEs e EPPs** ocorre nos seguintes casos (LC 123/2006, art. 30):
 
 I - por opção;
 
@@ -48452,9 +48448,9 @@ III - obrigatoriamente, quando ultrapassado, no ano-calendário de início de at
 
 IV - obrigatoriamente, quando ultrapassado, no ano-calendário, o limite de receita bruta previsto no inciso II do caput do art. 3º, quando não estiver no ano-calendário de início de atividade.
 
-Percebe-se que a exclusão por comunicação deve ser feita pela empresa, quando ela desejar não mais ser tributada pelo regime do Simples Nacional ou quando se enquadrar em hipótese que a impeça de continuar no regime (limite de faturamento ou outras situações vedadas). Atenção, lembre-se de que a comunicação deve ser feita à Secretaria da Receita Federal do Brasil (RFB)!
+A exclusão por comunicação **deve ser feita pela empresa** quando ela desejar não mais ser tributada pelo regime do Simples Nacional ou quando se enquadrar em hipótese que a impeça de continuar no regime (limite de faturamento ou outras situações vedadas). A comunicação deve ser feita à Secretaria da Receita Federal do Brasil (RFB).
 
-E não para por aí! Considerando o nível de exigência da prova, precisamos conhecer os prazos para comunicação da exclusão pelas micro e pequenas empresas. Para isso, criei uma tabela para facilitar o entendimento:
+Considerando o nível de exigência das avaliações, a tabela a seguir apresenta os prazos para comunicação da exclusão pelas micro e pequenas empresas:
 
 Motivo da Exclusão Data-Limite para comunicação à RFB
 
@@ -48478,7 +48474,7 @@ b) Até o último dia útil do mês de janeiro do ano-calendário subsequente ao
 
 a) Até o último dia útil do mês subsequente à ultrapassagem em mais de 20% do limite de receita bruta.
 
-b) Até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% do limite de receita bruta. Agora vamos para o momento de produção de efeitos da exclusão de ofício, seguindo os termos do art. 84, da Resolução 140/2018 e da LC 123/2006:
+b) Até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% do limite de receita bruta. Quanto ao momento de produção de efeitos da exclusão de ofício, nos termos do art. 84 da Resolução 140/2018 e da LC 123/2006:
 
 Quando verificada a falta de comunicação de exclusão obrigatória (inciso I), a produção de efeitos será conforme o resumo abaixo:
 
@@ -48498,19 +48494,19 @@ Fora do Ano de Início de Atividades Receita Bruta superar mais de 20%
 
 do limite
 
-Efeitos a partir do a partir do mês seguinte.
+Efeitos a partir do mês seguinte.
 
 Fora do Ano de Início de Atividades Receita Bruta superar em até 20%
 
 do limite
 
-Efeitos a partir do próximo ano-calendário Demais situações:
+Efeitos a partir do próximo ano-calendário **Demais situações:**
 
 Nas hipóteses previstas nos incisos II a XII, a exclusão produzirá efeitos a partir do próprio mês em que incorridas, impedindo a opção pelo Simples Nacional próximos 3 anos-calendário seguintes.
 
-A partir do mês subsequente ao do descumprimento das suas obrigações específicas previstas na LC 140/2018, quando se tratar de escritórios de serviços contábeis;
+**<span class="pdf-hl-red">A</span> <span class="pdf-hl-red">partir</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">mês</span> <span class="pdf-hl-red">subsequente</span>** ao do descumprimento das suas obrigações específicas previstas na LC 140/2018, quando se tratar de escritórios de serviços contábeis;
 
-Observação: Trata-se do disposto no art. 18, § 22-B da LC 123/06, que prevê os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar (MEI) e à primeira declaração anual simplificada da microempresa individual, entre outros aspectos.
+<span class="pdf-hl-red">Observação:</span> Trata-se do disposto no art. 18, § 22-B da LC 123/06, que prevê os escritórios de serviços contábeis, individualmente ou por meio de suas entidades representativas de classe, deverão promover atendimento gratuito relativo à inscrição, à opção de que trata o art. 18-A desta Lei Complementar (MEI) e à primeira declaração anual simplificada da microempresa individual, entre outros aspectos.
 
 A partir da data dos efeitos da opção pelo Simples Nacional, nas hipóteses em que:
 
@@ -48518,11 +48514,11 @@ a) for constatado que, quando do ingresso no Simples Nacional, a ME ou a EPP inc
 
 b) for constatada declaração inverídica prestada (de que não se enquadra em hipóteses de vedação);
 
-A partir do primeiro dia do mês seguinte ao da ocorrência, na hipótese de ausência ou irregularidade no cadastro fiscal federal, municipal ou, quando exigível, estadual;
+**<span class="pdf-hl-red">A</span> <span class="pdf-hl-red">partir</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">primeiro</span> <span class="pdf-hl-red">dia</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">mês</span> <span class="pdf-hl-red">seguinte</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">ocorrência</span>**, na hipótese de ausência ou irregularidade no cadastro fiscal federal, municipal ou, quando exigível, estadual;
 
-A partir do ano-calendário subsequente ao da ciência do termo de exclusão, se a empresa estiver em débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa.
+**<span class="pdf-hl-red">A</span> <span class="pdf-hl-red">partir</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">ano-calendário</span> <span class="pdf-hl-red">subsequente</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">ciência</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">termo</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">exclusão</span>**, se a empresa estiver em débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa.
 
-Agora, vamos para o resumo do resumo, ou seja, o resumão! :)
+A seguir, apresenta-se a síntese final do tema:
 
 EXCLUSÕES POR EXCESSO DE FATURAMENTO NO SIMPLES NACIONAL
 
@@ -48536,11 +48532,12 @@ Data-Limite para Comunicação: Até o último dia útil do mês seguinte;
 
 Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário.
 
+
 Data-Limite para Comunicação: Até o último dia útil do mês de janeiro do ano-calendário subsequente;
 
 3. Fora do Ano de Início de Atividades: Receita Bruta superar mais de 20% do limite (acima de R$ 5.760.000,00)
 
-Regra de Exclusão: Produzirá efeitos a partir do a partir do mês seguinte.
+Regra de Exclusão: Produzirá efeitos a partir do mês seguinte.
 
 Data-Limite para Comunicação: Até o último dia útil do mês subsequente
 
@@ -48550,31 +48547,31 @@ Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário
 
 Data-Limite para Comunicação: Até o último dia útil do mês de janeiro do ano-calendário subsequente
 
-É difícil memorizar todas essas regras??? Não, não é! Deixa eu facilitar sua vida e te provar isso:
+Para facilitar a memorização dessas regras:
 
-Vamos, primeiramente, nos atentar ao fato de que há dois tipos de situações: para empresa em início de atividades (primeiro ano de atividade) ou para empresas que já não se encontram mais nesta situação. Ok?
+Primeiramente, deve-se atentar ao fato de que **há dois tipos de situações:** para empresa em início de atividades (primeiro ano de atividade) ou para empresas que já não se encontram mais nesta situação.
 
-Regra de Exclusão (até 20% de excesso): Se a Receita Bruta (RB) for de até 20% a mais, a regra de exclusão sempre será no próximo ano-calendário, não muda nada.
+**Regra de Exclusão (até 20% de excesso):** Se a Receita Bruta (RB) for de até 20% a mais, a regra de exclusão sempre será no próximo ano-calendário, sem alteração.
 
-Regra de Exclusão (mais de 20% de excesso): Se a Receita Bruta (RB) superar 20%, a regra de exclusão será no próximo mês (para empresas antigas) ou retroagirá para empresa no início de atividades.
+**<span class="pdf-hl-red">Regra</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">Exclusão</span> <span class="pdf-hl-red">(mais</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">20%</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">excesso):</span>** Se a Receita Bruta (RB) superar 20%, a regra de exclusão será no próximo mês (para empresas antigas) ou retroagirá para empresa no início de atividades.
 
 Data-Limite para Comunicação: Será sempre no mês seguinte (para os casos em que superam 20%) ou será em janeiro do ano seguinte (para os casos de até 20%).
 
-Simples! Está tudo memorizado agora, não é?!
+
 
 ##### Da Exclusão de Ofício
 
-A Resolução CGSN 140/2018 detalha alguns aspectos referentes à exclusão de ofício do Simples Nacional. Primeiramente, vamos esquematizar a competência dos órgãos para realizar tal exclusão:
+A Resolução CGSN 140/2018 detalha alguns aspectos referentes à exclusão de ofício do Simples Nacional. Primeiramente, apresenta-se a competência dos órgãos para realizar tal exclusão:
 
-I - da RFB;
+<span class="pdf-hl-red">I</span> - da RFB;
 
-II - das secretarias estaduais competentes para a administração tributária, segundo a localização do estabelecimento;
+<span class="pdf-hl-red">II</span> - das secretarias estaduais competentes para a administração tributária, segundo a localização do estabelecimento;
 
-III - dos Municípios, tratando-se de prestação de serviços incluídos na sua competência tributária. E como tal exclusão ocorrerá?
+III - dos Municípios, tratando-se de prestação de serviços incluídos na sua competência tributária.
 
-Primeiramente, será expedido termo de exclusão do Simples Nacional pelo ente federado que iniciar o processo de exclusão de ofício.
+Quanto ao procedimento de exclusão, primeiramente, será expedido termo de exclusão do Simples Nacional pelo ente federado que iniciar o processo de exclusão de ofício.
 
-Será dada ciência do termo de exclusão à ME ou à EPP pelo ente federado que tenha iniciado o processo de exclusão, segundo a sua respectiva legislação. Ou seja, tudo será feito de forma eletrônica. Afinal, a opção pelo Simples Nacional implica aceitação do sistema de comunicação eletrônica, denominado Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN), conforme art. 122 da Resolução 140/2018:
+Será dada ciência do termo de exclusão à ME ou à EPP pelo ente federado que tenha iniciado o processo de exclusão, segundo a sua respectiva legislação. Ou seja, **<span class="pdf-hl">tudo</span> <span class="pdf-hl">será</span> <span class="pdf-hl">feito</span> <span class="pdf-hl">de</span> <span class="pdf-hl">forma</span> <span class="pdf-hl">eletrônica</span>**. Afinal, a opção pelo Simples Nacional implica aceitação do sistema de comunicação eletrônica, denominado <span class="pdf-hl-red">Domicílio</span> <span class="pdf-hl-red">Tributário</span> <span class="pdf-hl-red">Eletrônico</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span> <span class="pdf-hl-red">(DTE-SN)</span>, conforme art. 122 da Resolução 140/2018:
 
 Art. 122. A opção pelo Simples Nacional implica aceitação do sistema de comunicação eletrônica, denominado Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN), destinado a: (Lei Complementar nº 123, de 2006, art. 16, §§ 1º-A a 1º-D)
 
@@ -48584,35 +48581,33 @@ II - encaminhar notificações e intimações; e
 
 III - expedir avisos em geral.
 
-Na hipótese de a ME ou a EPP, dentro do prazo estabelecido pela legislação do ente federado que iniciou o processo, impugnar o termo de exclusão, este se tornará efetivo quando a decisão definitiva for desfavorável ao contribuinte. Se não houver, dentro do prazo estabelecido pela legislação do ente federado
-
-que iniciou o processo, impugnação do termo de exclusão, este se tornará efetivo depois de vencido o respectivo prazo.
+Na hipótese de a ME ou a EPP, dentro do prazo estabelecido pela legislação do ente federado que iniciou o processo, impugnar o termo de exclusão, este se tornará efetivo quando a decisão definitiva for desfavorável ao contribuinte. Se não houver, dentro do prazo estabelecido pela legislação do ente federado que iniciou o processo, impugnação do termo de exclusão, este se tornará efetivo depois de vencido o respectivo prazo.
 
 A exclusão de ofício será registrada no Portal do Simples Nacional na internet, pelo ente federado que a promoveu, após vencido o prazo de impugnação estabelecido pela legislação do ente federado que iniciou o processo, sem sua interposição tempestiva, ou, caso interposto tempestivamente, após a decisão administrativa definitiva desfavorável à empresa, condicionados os efeitos dessa exclusão a esse registro.
 
-Observação: Fica dispensado tal registro para a exclusão retroativa de ofício efetuada após a baixa no CNPJ, condicionados os efeitos dessa exclusão à efetividade do termo de exclusão.
+<span class="pdf-hl-red">Observação:</span> Fica dispensado tal registro para a exclusão retroativa de ofício efetuada após a baixa no CNPJ, condicionados os efeitos dessa exclusão à efetividade do termo de exclusão.
 
-Ainda que a ME ou a EPP exerça exclusivamente atividade não incluída na competência tributária municipal, se tiver débitos perante a Fazenda Pública Municipal, ausência de inscrição ou irregularidade no cadastro fiscal, o Município poderá proceder à sua exclusão do Simples Nacional por esses motivos.
+**Ainda que a ME ou a EPP exerça exclusivamente atividade não incluída na competência tributária municipal**, **<span class="pdf-hl-red">se</span> <span class="pdf-hl-red">tiver</span> <span class="pdf-hl-red">débitos</span> <span class="pdf-hl-red">perante</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">Fazenda</span> <span class="pdf-hl-red">Pública</span> <span class="pdf-hl-red">Municipal,</span> <span class="pdf-hl-red">ausência</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">inscrição</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">irregularidade</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">cadastro</span> <span class="pdf-hl-red">fiscal</span>**, o Município poderá proceder à sua exclusão do Simples Nacional por esses motivos.
 
-Ademais, ainda que a ME ou a EPP não tenha estabelecimento em sua circunscrição, o Estado poderá excluí-la do Simples Nacional se ela estiver em débito perante a Fazenda Pública Estadual ou se não tiver inscrita no cadastro fiscal, quando exigível, ou se o cadastro estiver em situação irregular.
+Ademais, **ainda que a ME ou a EPP não tenha estabelecimento em sua circunscrição, o Estado** poderá excluí-la do Simples Nacional s**<span class="pdf-hl-red">e</span> <span class="pdf-hl-red">ela</span> <span class="pdf-hl-red">estiver</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">débito</span> <span class="pdf-hl-red">perante</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">Fazenda</span> <span class="pdf-hl-red">Pública</span> <span class="pdf-hl-red">Estadual</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">tiver</span> <span class="pdf-hl-red">inscrita</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">cadastro</span> <span class="pdf-hl-red">fiscal</span>**, quando exigível, ou se o cadastro estiver em situação irregular.
 
 #### Tributação no Simples Nacional
 
 A opção pelo regime de tributação do Simples Nacional acarreta, para as MEs e EPPs, o recolhimento mensal, mediante documento único de arrecadação de diversos impostos e contribuições. Este documento é denominado Documento de Arrecadação do Simples Nacional (DAS).
 
-Somente alguns impostos e contribuições estão incluídos na sistemática do Simples Nacional.
+Somente **<span class="pdf-hl-red">alguns</span> <span class="pdf-hl">impostos</span> <span class="pdf-hl">e</span> <span class="pdf-hl">contribuições</span>** estão incluídos na sistemática do Simples Nacional.
 
-Não se inclui nesse regime as demais espécies tributárias.
+**Não se inclui nesse regime as demais espécies tributárias.**
 
-É importante salientar também que, muito embora os cálculos dos tributos sejam feitos com base na receita auferida no mês (regime de competência), a LC 123/06 permite, na forma regulamentada pelo Comitê Gestor, que a empresa opte do cálculo pelo regime de caixa, considerando as receitas efetivamente recebidas no mês.
+É importante salientar também que, muito embora os cálculos dos tributos sejam feitos com base na <span class="pdf-hl-red">receita</span> <span class="pdf-hl-red">auferida</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">mês</span> <span class="pdf-hl">(regime</span> <span class="pdf-hl">de</span> <span class="pdf-hl">competência)</span>, a LC 123/06 permite, na forma regulamentada pelo Comitê Gestor, que a empresa opte do cálculo pelo <span class="pdf-hl">regime</span> <span class="pdf-hl">de</span> <span class="pdf-hl">caixa</span>, considerando as <span class="pdf-hl-red">receitas</span> <span class="pdf-hl-red">efetivamente</span> <span class="pdf-hl-red">recebidas</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">mês</span>.
 
-Observação: Para determinação da faixa de alíquotas aplicável, o sujeito passivo deverá continuar utilizando o regime de competência. A receita mensal recebida (regime de caixa) será utilizada, para efeito de determinação da base de cálculo mensal, na apuração dos valores devidos, ou seja, o valor sobre o qual incidirão as alíquotas dos tributos incluídos na sistemática do Simples Nacional.
+<span class="pdf-hl">Observação:</span> Para determinação da faixa de alíquotas aplicável, o sujeito passivo deverá continuar utilizando o regime de competência. A receita mensal recebida (regime de caixa) será utilizada, para efeito de determinação da base de cálculo mensal, na apuração dos valores devidos, ou seja, o valor sobre o qual incidirão as alíquotas dos tributos incluídos na sistemática do Simples Nacional.
 
-Outro detalhe a ser destacado é que, em cumprimento ao postulado da isonomia, as alíquotas são progressivas, diretamente em função do volume de receitas. Ou seja, aqueles que vendem mais, possuem incidência mais gravosa.
+Outro detalhe a ser destacado é que, em cumprimento ao postulado da isonomia, as alíquotas são progressivas, diretamente em função do volume de receitas. Ou seja, aqueles que vendem mais possuem incidência mais gravosa.
 
-Ademais, também em decorrência do princípio da isonomia, há distinção entre as alíquotas, conforme a atividade exercida pela empresa (comércio, indústria ou prestação de serviços).
+Ademais, também em decorrência do princípio da isonomia, **<span class="pdf-hl-red">há</span> <span class="pdf-hl-red">distinção</span> <span class="pdf-hl-red">entre</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">alíquotas,</span> <span class="pdf-hl-red">conforme</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">atividade</span> <span class="pdf-hl-red">exercida</span> <span class="pdf-hl-red">pela</span> <span class="pdf-hl-red">empresa</span> <span class="pdf-hl-red">(comércio,</span> <span class="pdf-hl-red">indústria</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">prestação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">serviços)</span>**.
 
-Vamos ver, então, quais são os tributos incluídos na sistemática do Simples Nacional:
+Os tributos incluídos na sistemática do Simples Nacional são:
 
 Art. 13. O Simples Nacional implica o recolhimento mensal, mediante documento único de arrecadação, dos seguintes impostos e contribuições:
 
@@ -48632,7 +48627,7 @@ VII - Imposto sobre Operações Relativas à Circulação de Mercadorias e Sobre
 
 VIII - Imposto sobre Serviços de Qualquer Natureza - ISS.
 
-Observação: Serviços excepcionados da inclusão da CPP no Simples Nacional:
+**<span class="pdf-hl">Observação:</span> Serviços excepcionados da inclusão da CPP no Simples Nacional**:
 
 1) Construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
 
@@ -48640,13 +48635,13 @@ Observação: Serviços excepcionados da inclusão da CPP no Simples Nacional:
 
 3) Serviços advocatícios (Incluído pela LC 147/2014).
 
-Vamos ver, então, os impostos e contribuições não submetidos ao Simples Nacional:
+Os impostos e contribuições não submetidos ao Simples Nacional são:
 
 I - Imposto sobre Operações de Crédito, Câmbio e Seguro, ou Relativas a Títulos ou Valores Mobiliários - IOF;
 
 II - Imposto sobre a Importação de Produtos Estrangeiros - II;
 
-III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - IE;
+III - Imposto sobre a Exportação, para o Exterior, de Produtos Nacionais ou Nacionalizados - <span class="pdf-hl">IE</span>;
 
 IV - Imposto sobre a Propriedade Territorial Rural - ITR;
 
@@ -48654,7 +48649,7 @@ V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em 
 
 VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
 
-VII - Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF; (atualmente extinta)
+VII - Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - <span class="pdf-hl">CPMF</span>; <span class="pdf-hl-red">(atualmente</span> <span class="pdf-hl-red">extinta)</span>
 
 VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
 
@@ -48686,7 +48681,7 @@ g) nas operações com bens ou mercadorias sujeitas ao regime de antecipação d
 
 2. sem encerramento da tributação, hipótese em que será cobrada a diferença entre a alíquota interna e a interestadual, sendo vedada a agregação de qualquer valor;
 
-h) nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual;
+h) **nas aquisições em outros Estados e no Distrito Federal de bens ou mercadorias, não sujeitas ao regime de antecipação do recolhimento do imposto, relativo à diferença entre a alíquota interna e a interestadual**;
 
 XIV - ISS devido:
 
@@ -48698,35 +48693,35 @@ XV - demais tributos de competência da União, dos Estados, do Distrito Federal
 
 Observação:
 
-A CPMF já foi extinta.
+**A CPMF já foi extinta.**
 
-Não se assuste com a extensa redação da alínea “a” do inciso XII, pois o mais importante é fazer uma leitura atenta e saber que não está compreendido no Simples Nacional o ICMS nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação.
+Apesar da extensa redação da alínea “a” do inciso XII, o aspecto mais importante consiste em observar que não está compreendido no Simples Nacional o ICMS nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação.
 
 A alínea “h” se refere ao diferencial de alíquotas (DIFAL) disciplinado pela CF/88, no art. 155, § 2º, VII.
 
-A maneira mais eficaz de memorizar os impostos e contribuições que estão incluídos no regime do Simples Nacional é lembrar que, com exceção da Contribuição Patronal Previdenciária, todos os demais citados guardam alguma relação com o faturamento da empresa. Ademais, como foi dito, elimine qualquer alternativa de prova que cite outras espécies tributárias, que não os impostos e contribuições.
+A maneira mais eficaz de memorizar os impostos e contribuições que estão incluídos no regime do Simples Nacional é observar que, **com exceção da Contribuição Patronal Previdenciária**, todos os demais citados **guardam alguma relação com o faturamento da empresa**. Ademais, conforme mencionado, devem ser descartadas eventuais alternativas de prova que citem outras espécies tributárias que não os impostos e contribuições.
 
-Acrescentamos, por fim, que os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte, optante pelo Simples Nacional, são isentos de Imposto de Renda da Pessoa Física (IRPF), salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados. Isso significa que a remuneração por serviços prestados pelo sócio sofre tributação e a remuneração decorrente de distribuição de lucros é isenta!
+Por fim, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte, optante pelo Simples Nacional, são isentos de Imposto de Renda da Pessoa Física (IRPF), salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados. Isso significa que a remuneração por serviços prestados pelo sócio sofre tributação e a remuneração decorrente de distribuição de lucros é isenta.
 
-Observação: Esta isenção não é um benefício exclusivo das empresas optantes pelo Simples Nacional, já que tal isenção também ocorre em relação às demais empresas não optantes pelo Simples Nacional, em decorrência do disposto no art. 10, da Lei 9.249/1995.
+<span class="pdf-hl">Observação:</span> Esta isenção não é um benefício exclusivo das empresas optantes pelo Simples Nacional, já que **tal isenção também ocorre em relação às demais empresas não optantes pelo Simples Nacional**, em decorrência do disposto no art. 10, da Lei 9.249/1995.
 
-Em relação ao ICMS, gostaria que você memorizasse as principais situações em que a tributação ocorrerá fora do Simples Nacional:
+Em relação ao ICMS, as principais situações em que a tributação ocorrerá fora do Simples Nacional são:
 
-- Nas operações sujeitas ao regime de substituição tributária;
+- Nas operações sujeitas ao <span class="pdf-hl">regime</span> <span class="pdf-hl">de</span> <span class="pdf-hl">substituição</span> <span class="pdf-hl">tributária</span>;
 
-- Nas operações de tributação concentrada em uma única etapa (monofásica);
+- Nas operações de tributação concentrada em uma única etapa <span class="pdf-hl">(monofásica);</span>
 
-- Sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo: combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas;
+- Sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo: <span class="pdf-hl">combustíveis</span> <span class="pdf-hl">e</span> <span class="pdf-hl">lubrificantes;</span> <span class="pdf-hl">energia</span> <span class="pdf-hl">elétrica;</span> <span class="pdf-hl">cigarros</span> <span class="pdf-hl">e</span> <span class="pdf-hl">outros</span> <span class="pdf-hl">produtos</span> <span class="pdf-hl">derivados</span> <span class="pdf-hl">do</span> <span class="pdf-hl">fumo;</span> <span class="pdf-hl">bebidas;</span>
 
-- Por ocasião do desembaraço aduaneiro (ICMS devido na importação);
+- Por ocasião do **<span class="pdf-hl">desembaraço</span> <span class="pdf-hl">aduaneiro</span> (ICMS devido na importação);**
 
-- Na aquisição ou manutenção em estoque de mercadoria desacobertada de documento fiscal (ICMS devido na aquisição sem NFe);
+- Na aquisição ou manutenção em estoque de mercadoria <span class="pdf-hl">desacobertada</span> de documento fiscal (ICMS devido na aquisição sem NFe);
 
-- Na operação ou prestação desacobertada de documento fiscal (ICMS devido na venda sem NFe);
+- Na operação ou prestação <span class="pdf-hl">desacobertada</span> de documento fiscal (ICMS devido **na venda** sem NFe);
 
 - Nas operações com bens ou mercadorias sujeitas ao regime de antecipação do recolhimento do imposto, nas aquisições em outros Estados e Distrito Federal:
 
-Outra dica importante é que as operações de importação foram excluídas do Simples Nacional:
+Outro aspecto importante é que **as operações de importação foram excluídas do Simples Nacional:**
 
 - Imposto de Importação;
 
@@ -48738,19 +48733,19 @@ Outra dica importante é que as operações de importação foram excluídas do 
 
 - PIS/COFINS na importação;
 
-Distribuição de lucros 🡪isenção de IRPF
+**Distribuição de lucros** 🡪isenção de IRPF
 
-Remuneração por pró-labore, aluguéis ou serviço prestado 🡪Tributação por IRPF.
+**Remuneração por pró-labore, aluguéis ou serviço prestado** 🡪Tributação por IRPF.
 
-Agora vejamos a regra do art. 13, § 3º, da LC 123/2006, que estabelece o seguinte:
+A regra do art. 13, § 3º, da LC 123/2006 estabelece o seguinte:
 
 Art. 13:
 
 § 3º As microempresas e empresas de pequeno porte optantes pelo Simples Nacional ficam dispensadas do pagamento das demais contribuições instituídas pela União, inclusive as contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
 
-Segundo essa regra, a ME/EPP está dispensada do pagamento de todas as demais contribuições não mencionadas no art. 13, § 1º (que trata das situações em que o contribuinte deve recolher separadamente os tributos), bem como aquelas já incluídas no Simples Nacional.
+Segundo essa regra, **a ME/EPP está dispensada do pagamento de todas as demais contribuições não mencionadas no art. 13, § 1º** (que trata das situações em que o contribuinte deve recolher separadamente os tributos), **bem como aquelas já incluídas no Simples Nacional.**
 
-Assim, para resumir, o contribuinte continua obrigado a pagar (por fora do Simples) as seguintes contribuições, já estudadas acima:
+Assim, em resumo, o contribuinte continua obrigado a pagar (por fora do Simples) as seguintes contribuições, já apresentadas anteriormente:
 
 VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
 
@@ -48760,19 +48755,19 @@ X - Contribuição para a Seguridade Social, relativa à pessoa do empresário, 
 
 XII - Contribuição para o PIS/Pasep, Cofins e IPI incidentes na importação de bens e serviços;
 
-Mas está desobrigado ao pagamento de qualquer outra contribuição devida à União.
+Entretanto, está desobrigado do pagamento de qualquer outra contribuição devida à União.
 
-O ponto de questionamento seria a regra prevista na Lei 8.212/91:
+O ponto de questionamento recai sobre a regra prevista na Lei 8.212/91:
 
 Art. 31. A empresa contratante de serviços executados mediante cessão de mão de obra, inclusive em regime de trabalho temporário, deverá reter 11% (onze por cento) do valor bruto da nota fiscal ou fatura de prestação de serviços e recolher, em nome da empresa cedente da mão de obra, a importância retida até o dia 20 (vinte) do mês subsequente ao da emissão da respectiva nota fiscal ou fatura, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia, observado o disposto no § 5o do art. 33 desta Lei. (Redação dada pela Lei nº 11.933, de 2009).
 
-Ora, tal dispositivo obriga a empresa contratante realizar a retenção de 11% do valor bruto da nota fiscal de prestação de serviços. Mas e se o prestador do serviço for ME/EPP optante pelo Simples Nacional. Como ficaria?
+Tal dispositivo obriga a empresa contratante a realizar a retenção de 11% do valor bruto da nota fiscal de prestação de serviços. Surge, então, a questão quanto ao tratamento aplicável quando o prestador do serviço for ME/EPP optante pelo Simples Nacional.
 
 A resposta está na Súmula 425 do STJ:
 
 Súmula 425 STJ - A retenção da contribuição para a seguridade social pelo tomador do serviço não se aplica às empresas optantes pelo Simples.
 
-Por último, e não menos importante, destacamos a possibilidade prevista no art. 18, § 18, da LC 123/06, que prevê a possibilidade de os Estados, Distrito Federal e Municípios estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI (falaremos sobre esse valor logo abaixo), ficando a microempresa sujeita a esses valores durante todo o ano-calendário.
+Por último, e não menos importante, destaca-se a possibilidade prevista no art. 18, § 18, da LC 123/06, que prevê a possibilidade de os Estados, Distrito Federal e Municípios estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI (valor detalhado adiante), ficando a microempresa sujeita a esses valores durante todo o ano-calendário.
 
 A definição do Comitê Gestor ocorreu na Resolução CGSM n° 140/2018, art. 33:
 
@@ -48780,7 +48775,7 @@ Art. 33. Os Estados, o Distrito Federal e os Municípios, no âmbito de suas res
 
 Se, por algum motivo, a empresa ultrapassar o limite acima fixado, voltará a recolher o ISS e ICMS da mesma forma que as demais empresas optantes pelo Simples Nacional, a partir do mês subsequente à ocorrência do excesso.
 
-Atenção! Existe a possibilidade de ME recolher ICMS e ISS por meio de valores fixos mensais, desde que haja estabelecimento pelos Estados, Distrito Federal e Municípios, nos termos da Resolução CGSM n° 140/2018.
+Atenção: existe a possibilidade de ME recolher ICMS e ISS por meio de valores fixos mensais, desde que haja estabelecimento pelos Estados, Distrito Federal e Municípios, nos termos da Resolução CGSM n° 140/2018.
 
 Seguem alguns detalhes adicionais acrescentados à CF/88 pela EC 132/2023:
 
@@ -48790,17 +48785,17 @@ Art. 146. Cabe à lei complementar:
 
 A Reforma Tributária acrescentou os §§ 2º e 3º ao art. 146, relativamente ao Simples Nacional, para adequá-lo à tributação pelo IBS e CBS.
 
-A primeira regra a saber é que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
+A primeira regra estabelece que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
 
 #### Cálculo dos Tributos Devidos
 
-Não se espera uma prova de cálculo sobre Simples Nacional. Não é comum. Mas vamos pelo menos e entender a lógica de cálculo e apuração dos tributos devidos nesse regime de tributação.
+Embora não seja comum a exigência de cálculos complexos sobre o Simples Nacional em provas, convém compreender a lógica de cálculo e apuração dos tributos devidos nesse regime de tributação.
 
-Sabe-se que o Simples Nacional é recolhimento mensalmente. Assim, o valor devido a cada mês pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional será determinado mediante aplicação das alíquotas efetivas, calculadas a partir das alíquotas nominais constantes das tabelas dos Anexos I a V da LC 123/06, sobre a base de cálculo.
+Sabe-se que o Simples Nacional é recolhido mensalmente. Assim, o valor devido a cada mês pela microempresa ou empresa de pequeno porte optante pelo Simples Nacional será determinado mediante aplicação das alíquotas efetivas, calculadas a partir das alíquotas nominais constantes das tabelas dos Anexos I a V da LC 123/06, sobre a base de cálculo.
 
-Observação: Para efeito de determinação da alíquota nominal, o sujeito passivo utilizará a receita bruta acumulada nos doze meses anteriores ao do período de apuração.
+<span class="pdf-hl-red">Observação:</span> Para efeito de determinação da alíquota nominal, o sujeito passivo utilizará a receita bruta acumulada nos doze meses anteriores ao do período de apuração.
 
-Em caso de início de atividade, os valores de receita bruta acumulada constantes dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período.
+Em caso de início de atividade, os valores de receita bruta acumulada constantes dos Anexos I a V desta Lei Complementar **devem ser proporcionalizados ao número de meses de atividade no período.**
 
 A alíquota efetiva é apurada da seguinte forma:
 
@@ -48808,33 +48803,33 @@ RBT12xAliq-PD,
 
 RBT12
 
-I - RBT12: receita bruta acumulada nos doze meses anteriores ao período de apuração;
+**I - RBT12:** receita bruta acumulada nos doze meses anteriores ao período de apuração;
 
-II - Aliq: alíquota nominal constante dos Anexos I a V da LC 123/2006;
+**II - Aliq:** alíquota nominal constante dos Anexos I a V da LC 123/2006;
 
-III - PD: parcela a deduzir constante dos Anexos I a V da LC 123/2006.
+**III - PD:** parcela a deduzir constante dos Anexos I a V da LC 123/2006.
 
-Vamos a um exemplo. Digamos que uma loja de roupas (comércio, logo Anexo I da LC 123/2006) tenha auferido nos últimos 12 meses receita bruta acumulada de R$ 1.000.000,00. A tabela do Anexo I prevê o seguinte (não faz sentido algum tentar memorizar isso):
+A título de exemplo, considere-se uma loja de roupas (comércio, logo Anexo I da LC 123/2006) que tenha auferido nos últimos 12 meses receita bruta acumulada de R$ 1.000.000,00. A tabela do Anexo I prevê o seguinte (não sendo necessária sua memorização):
 
-Receita Bruta em 12 Meses (em R$) Alíquota Valor a Deduzir
+**<span class="pdf-hl">Receita</span> <span class="pdf-hl">Bruta</span> <span class="pdf-hl">em</span> <span class="pdf-hl">12</span> <span class="pdf-hl">Meses</span> <span class="pdf-hl">(em</span> <span class="pdf-hl">R$)</span> <span class="pdf-hl">Alíquota</span> <span class="pdf-hl">Valor</span> <span class="pdf-hl">a</span> <span class="pdf-hl">Deduzir</span>**
 
 (em R$)
 
-1a Faixa Até 180.000,00 4,00% -
+<span class="pdf-hl">1a</span> <span class="pdf-hl">Faixa</span> Até 180.000,00 4,00% -
 
-2a Faixa De 180.000,01 a 360.000,00 7,30% 5.940,00
+<span class="pdf-hl">2a</span> <span class="pdf-hl">Faixa</span> De 180.000,01 a 360.000,00 7,30% 5.940,00
 
-3a Faixa De 360.000,01 a 720.000,00 9,50% 13.860,00
+<span class="pdf-hl">3a</span> <span class="pdf-hl">Faixa</span> De 360.000,01 a 720.000,00 9,50% 13.860,00
 
-4a Faixa De 720.000,01 a 1.800.000,00 10,70% 22.500,00
+<span class="pdf-hl">4a</span> <span class="pdf-hl">Faixa</span> De 720.000,01 a 1.800.000,00 10,70% 22.500,00
 
-5a Faixa De 1.800.000,01 a 3.600.000,00 14,30% 87.300,00
+<span class="pdf-hl">5a</span> <span class="pdf-hl">Faixa</span> De 1.800.000,01 a 3.600.000,00 14,30% 87.300,00
 
-6a Faixa De 3.600.000,01 a 4.800.000,00 19,00% 378.000,00
+<span class="pdf-hl">6a</span> <span class="pdf-hl">Faixa</span> De 3.600.000,01 a 4.800.000,00 19,00% 378.000,00
 
-Ora, a empresa hipotética entraria na quarta faixa, que prevê a alíquota nominal de 10,70%, com parcela a deduzir de R$ 22.500,00. Então o cálculo ficaria:
+A empresa hipotética entraria na quarta faixa, que prevê a alíquota nominal de 10,70%, com parcela a deduzir de R$ 22.500,00. Assim, o cálculo resulta em:
 
-(R$ 1.000.000,00 x 0,1070) – R$ 22.500,00/R$ 1.000.000,00 = Alíquota Efetiva de 8,45%.
+(R$ 1.000.000,00 x 0,1070) – R$ 22.500,00/R$ 1.000.000,00 = **<span class="pdf-hl">Alíquota</span> <span class="pdf-hl">Efetiva</span> <span class="pdf-hl">de</span> <span class="pdf-hl">8,45%.</span>**
 
 A LC 123/06 ainda prevê que os percentuais efetivos de cada tributo serão calculados a partir da alíquota efetiva, multiplicada pelo percentual de repartição constante dos Anexos I a V, observando-se que:
 
@@ -48842,25 +48837,25 @@ I - o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento),
 
 II - eventual diferença centesimal entre o total dos percentuais e a alíquota efetiva será transferida para o tributo com maior percentual de repartição na respectiva faixa de receita bruta.
 
-A título de exemplo, vejamos como seria a distribuição dos tributos no Anexo I (evidentemente, também não faz sentido algum tentar memorizar isso):
+A título de exemplo, apresenta-se a distribuição dos tributos no Anexo I (igualmente dispensável a memorização):
 
-Faixas Percentual de Repartição dos Tributos
+**<span class="pdf-hl">Faixas</span> <span class="pdf-hl">Percentual</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Repartição</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">Tributos</span>**
 
-IRPJ CSLL Cofins PIS/Pasep CPP ICMS
+**<span class="pdf-hl">IRPJ</span> <span class="pdf-hl">CSLL</span> <span class="pdf-hl">Cofins</span> <span class="pdf-hl">PIS/Pasep</span> <span class="pdf-hl">CPP</span> <span class="pdf-hl">ICMS</span>**
 
-1a Faixa 5,50% 3,50% 12,74% 2,76% 41,50% 34,00%
+<span class="pdf-hl">1a</span> <span class="pdf-hl">Faixa</span> 5,50% 3,50% 12,74% 2,76% 41,50% 34,00%
 
-2a Faixa 5,50% 3,50% 12,74% 2,76% 41,50% 34,00%
+<span class="pdf-hl">2a</span> <span class="pdf-hl">Faixa</span> 5,50% 3,50% 12,74% 2,76% 41,50% 34,00%
 
-3a Faixa 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
+<span class="pdf-hl">3a</span> <span class="pdf-hl">Faixa</span> 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
 
-4a Faixa 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
+<span class="pdf-hl">4a</span> <span class="pdf-hl">Faixa</span> 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
 
-5a Faixa 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
+<span class="pdf-hl">5a</span> <span class="pdf-hl">Faixa</span> 5,50% 3,50% 12,74% 2,76% 42,00% 33,50%
 
-6a Faixa 13,50% 10,00% 28,27% 6,13% 42,10% -
+<span class="pdf-hl">6a</span> <span class="pdf-hl">Faixa</span> 13,50% 10,00% 28,27% 6,13% 42,10% -
 
-Agora, vejamos alguns detalhamentos sobre a base de cálculo do Simples Nacional, previstos na Resolução CGSN 140/2018:
+A seguir, constam alguns detalhamentos sobre a base de cálculo do Simples Nacional, previstos na Resolução CGSN 140/2018:
 
 Art. 16. A base de cálculo para a determinação do valor devido mensalmente pela ME ou pela EPP optante pelo Simples Nacional será a receita bruta total mensal auferida (Regime de Competência) ou recebida (Regime de Caixa), conforme opção feita pelo contribuinte. (Lei Complementar nº 123, de 2006, art. 18, caput e § 3º)
 
@@ -48874,23 +48869,23 @@ I - a receita bruta auferida ou recebida será segregada na forma prevista no ar
 
 II - consideram-se separadamente, em bases distintas, as receitas brutas auferidas ou recebidas no mercado interno e aquelas decorrentes de exportação para o exterior. (Lei Complementar nº 123, de 2006, art. 3º, § 15) (Redação dada pelo(a) Resolução CGSN nº 141, de 06 de julho de 2018)
 
-Então, vamos resumir para facilitar:
+Em resumo:
 
-Base de Cálculo: receita bruta total mensal auferida (Regime de Competência) ou recebida (Regime de Caixa)
+**<span class="pdf-hl">Base</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Cálculo:</span>** receita bruta total mensal auferida (Regime de Competência) ou recebida (Regime de Caixa)
 
-A escolha entre Regime de Caixa ou Competência é do próprio contribuinte.
+A escolha entre Regime de Caixa ou Competência é **<span class="pdf-hl">do</span> <span class="pdf-hl">próprio</span> <span class="pdf-hl">contribuinte.</span>**
 
-Feita a opção, esta será irretratável para todo o ano-calendário.
+Feita a opção, esta será <span class="pdf-hl">irretratável</span> para todo o ano-calendário.
 
-Se a empresa tiver várias filiais, deverá ser considerado o somatório das receitas brutas de todos os estabelecimentos.
+Se a empresa tiver várias filiais, deverá ser considerado o <span class="pdf-hl-red">somatório</span> <span class="pdf-hl-red">das</span> <span class="pdf-hl-red">receitas</span> <span class="pdf-hl-red">brutas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">todos</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">estabelecimentos.</span>
 
-Conforme determina a LC 123/06, consideram-se separadamente, em bases distintas, as receitas brutas auferidas ou recebidas no mercado interno e aquelas decorrentes de exportação para o exterior.
+Conforme determina a LC 123/06, <span class="pdf-hl">consideram-se</span> <span class="pdf-hl">separadamente</span>, em bases distintas, as receitas brutas auferidas ou recebidas no <span class="pdf-hl">mercado</span> <span class="pdf-hl">interno</span> <span class="pdf-hl">e</span> <span class="pdf-hl">aquelas</span> <span class="pdf-hl">decorrentes</span> <span class="pdf-hl">de</span> <span class="pdf-hl">exportação</span> para o exterior.
 
-O art. 17, da Resolução CGSN 140/2018, esclarece as situações em que há devolução de mercadoria vendida por ME ou por EPP optante pelo Simples Nacional, em período de apuração posterior ao da venda, isto é, após a apuração dos tributos devidos.
+O art. 17, da Resolução CGSN 140/2018, esclarece as situações em que há devolução de mercadoria vendida por ME ou por EPP optante pelo Simples Nacional, em período de apuração posterior ao da venda, isto é, **após a apuração dos tributos devidos**.
 
 Art. 17. Na hipótese de devolução de mercadoria vendida por ME ou por EPP optante pelo Simples Nacional, em período de apuração posterior ao da venda, deverá ser observado o seguinte: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 3º, § 1º)
 
-I - o valor da mercadoria devolvida deve ser deduzido da receita bruta total, no período de apuração do mês da devolução, segregada pelas regras vigentes no Simples Nacional nesse mês; e
+<em>I - o valor da mercadoria devolvida deve ser deduzido da receita bruta total, no período de apuração do mês da devolução, segregada pelas regras vigentes no Simples Nacional nesse mês; e</em>
 
 II - caso o valor da mercadoria devolvida seja superior ao da receita bruta total ou das receitas segregadas relativas ao mês da devolução, o saldo remanescente deverá ser deduzido nos meses subsequentes, até ser integralmente deduzido.
 
@@ -48904,35 +48899,35 @@ Art. 18. Na hipótese de cancelamento de documento fiscal, nas situações autor
 
 § 2º Na hipótese de nova emissão de documento fiscal em substituição ao cancelado, o valor correspondente deve ser oferecido à tributação no período de apuração relativo ao da operação ou prestação originária. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 3º, § 1º)
 
-1 - Devolução de mercadoria vendida por ME ou por EPP optante pelo Simples Nacional, em período de apuração posterior ao da venda: deve ser deduzido da receita bruta total, no período de apuração do mês da devolução
+**<span class="pdf-hl">1</span> - <span class="pdf-hl">Devolução</span> <span class="pdf-hl">de</span> <span class="pdf-hl">mercadoria</span> <span class="pdf-hl">vendida</span> <span class="pdf-hl">por</span> <span class="pdf-hl">ME</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">por</span> <span class="pdf-hl">EPP</span> <span class="pdf-hl">optante</span> <span class="pdf-hl">pelo</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional,</span> <span class="pdf-hl">em</span> <span class="pdf-hl">período</span> <span class="pdf-hl">de</span> <span class="pdf-hl">apuração</span> <span class="pdf-hl">posterior</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">da</span> <span class="pdf-hl">venda:</span>** deve ser deduzido da receita bruta total, no período de apuração do mês da devolução
 
-2 - Cancelamento de documento fiscal: deverá ser deduzido no período de apuração no qual tenha havido a tributação originária, quando o cancelamento se der em período posterior.
+**<span class="pdf-hl">2</span> - <span class="pdf-hl">Cancelamento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">documento</span> <span class="pdf-hl">fiscal:</span>** deverá ser deduzido no período de apuração no qual tenha havido a tributação originária, quando o cancelamento se der em período posterior.
 
-Além disso, temos mais algumas regras importantes, em relação à opção pelo regime de reconhecimento de receita bruta.
+Além disso, há outras regras importantes em relação à opção pelo regime de reconhecimento de receita bruta:
 
-Art. 19. A opção pelo regime de reconhecimento de receita bruta a que se refere o § 1º do art. 16 deverá ser registrada em aplicativo disponibilizado no Portal do Simples Nacional no momento da apuração dos valores devidos: (Lei Complementar nº 123, de 2006, art. 18, § 3º)
+<em>Art. 19. A opção pelo regime de reconhecimento de receita bruta a que se refere o § 1º do art. 16</em> **<span class="pdf-hl-red">deverá</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">registrada</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">aplicativo</span> <span class="pdf-hl-red">disponibilizado</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Portal</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span>** no momento da apuração dos valores devidos: (Lei Complementar nº 123, de 2006, art. 18, § 3º)
 
 I - relativos ao mês de novembro de cada ano-calendário, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP já optante pelo Simples Nacional;
 
-II - relativos ao mês de dezembro, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP em início de atividade, com efeitos da opção pelo Simples Nacional no mês de dezembro; e
+<em>II - relativos ao mês de dezembro, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP em início de atividade, com efeitos da opção pelo Simples Nacional no mês de dezembro; e</em>
 
 III - relativos ao mês de início dos efeitos da opção pelo Simples Nacional, nas demais hipóteses, com efeitos para o próprio ano-calendário.
 
 Parágrafo único. A opção pelo Regime de Caixa servirá exclusivamente para a apuração da base de cálculo mensal, e o Regime de Competência deve ser aplicado para as demais finalidades, especialmente, para determinação dos limites e sublimites e da alíquota a ser aplicada sobre a receita bruta recebida no mês. (Lei Complementar nº 123, de 2006, art. 18, § 3º)
 
-Sabemos, então, que cabe à empresa optar pelo Regime de Caixa ou Competência. Na opção pelo Regime de Caixa, deverá tomar as seguintes providências:
+Cabe à empresa optar pelo Regime de Caixa ou Competência. **Na opção pelo Regime de Caixa**, deverão ser tomadas as seguintes providências:
 
-I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
+<span class="pdf-hl">I</span> - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
 
-II - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
+<span class="pdf-hl">II</span> - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
 
-a) encerramento de atividade, no mês em que ocorrer o evento;
+<span class="pdf-hl">a)</span> encerramento de atividade, no mês em que ocorrer o evento;
 
-b) retorno ao Regime de Competência, no último mês de vigência do Regime de Caixa; e
+<span class="pdf-hl">b)</span> retorno ao Regime de Competência, no último mês de vigência do Regime de Caixa; e
 
-c) exclusão do Simples Nacional, no mês anterior ao dos efeitos da exclusão;
+<span class="pdf-hl">c)</span> exclusão do Simples Nacional, no mês anterior ao dos efeitos da exclusão;
 
-Vejamos, então, algumas regras adicionais previstas na Resolução CGSN 140/2018, relativamente ao cálculo dos tributos no âmbito do Simples Nacional:
+Seguem algumas regras adicionais previstas na Resolução CGSN 140/2018, relativamente ao cálculo dos tributos no âmbito do Simples Nacional:
 
 Art. 38. O cálculo do valor devido na forma prevista no Simples Nacional deverá ser efetuado por meio da declaração gerada pelo “Programa Gerador do Documento de Arrecadação do Simples Nacional – Declaratório (PGDAS-D)”, disponível no Portal do Simples Nacional na Internet. (Lei Complementar nº 123, de 2006, art. 18, § 15)
 
@@ -48948,21 +48943,19 @@ II - deverão ser fornecidas à RFB mensalmente até o vencimento do prazo para 
 
 § 4º Aplica-se ao PGDAS o disposto no § 1º. (Lei Complementar nº 123, de 2006, art. 18, § 15)
 
-O cálculo dos tributos devidos pelo Simples Nacional é feito através do PGDAS-D, acessível no Portal do Simples Nacional.
+**O cálculo dos tributos devidos pelo Simples Nacional é feito através do PGDAS-D**, acessível no Portal do Simples Nacional.
 
-O PGDAS-D é utilizado para declarar todas as receitas das operações e prestações realizadas no período.
+O PGDAS-D é utilizado para declarar **todas as receitas das operações e prestações realizadas no período**.
 
-As informações têm caráter declaratório e são essenciais para a cobrança dos tributos não pagos.
+As informações <span class="pdf-hl-red">têm</span> <span class="pdf-hl-red">caráter</span> <span class="pdf-hl-red">declaratório</span> e são essenciais para a cobrança dos tributos não pagos.
 
-As informações devem ser enviadas até a data de vencimento dos tributos do mês anterior.
+As informações devem ser enviadas **até a data de vencimento dos tributos do mês anterior.**
 
-Histórico do Programa: Até dezembro de 2011, o cálculo era feito pelo PGDAS.
+**Histórico do Programa:** Até dezembro de 2011, o cálculo era feito pelo PGDAS.
 
 Art. 39. A alteração das informações prestadas no PGDAS-D será efetuada por meio de retificação relativa ao respectivo período de apuração. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
-§ 1º A retificação terá a mesma natureza da declaração originariamente apresentada, substituindo-a integralmente, e servirá para declarar novos débitos, e aumentar ou
-
-reduzir os valores de débitos já informados. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
+§ 1º A retificação terá a mesma natureza da declaração originariamente apresentada, substituindo-a integralmente, e servirá para declarar novos débitos, e aumentar ou reduzir os valores de débitos já informados. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
 § 2º A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
@@ -48984,17 +48977,15 @@ Processo de Retificação: As retificações são realizadas através do PGDAS-D
 
 A retificação pode ser usada para declarar novos débitos ou ajustar valores já informados.
 
-Não é permitido usar a retificação para reduzir débitos que já estão em parcelamento, inscritos em Dívida Ativa, ou que pertencem a períodos cujos impostos foram transferidos ao Estado ou Município.
+Não é permitido usar a retificação para reduzir débitos **que já estão em parcelamento, inscritos em Dívida Ativa, ou que pertencem a períodos cujos impostos foram transferidos ao Estado ou Município**.
 
 Os ajustes nos valores declarados podem ser feitos pelo Estado, Município ou pela RFB, dependendo do caso.
 
-Prazo para retificação: cinco anos após o fim do exercício financeiro ao qual a declaração se refere.
+**Prazo para retificação:** cinco anos após o fim do exercício financeiro ao qual a declaração se refere.
 
-Declarações entregues após o início de uma fiscalização não são consideradas espontâneas e, portanto, são invalidadas para correções.
+Declarações entregues **após o início de uma fiscalização** não são consideradas espontâneas e, portanto, são invalidadas para correções.
 
-Art. 39-A. As declarações transmitidas pelo PGDAS-D poderão ser retidas para análise com base na aplicação de parâmetros internos estabelecidos pela RFB, pelos Estados, pelo
-
-Distrito Federal e pelos Municípios. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
+Art. 39-A. As declarações transmitidas pelo PGDAS-D poderão ser retidas para análise com base na aplicação de parâmetros internos estabelecidos pela RFB, pelos Estados, pelo Distrito Federal e pelos Municípios. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
 § 1º A ME ou EPP responsável pelo envio da declaração será comunicada da retenção e, se necessário, poderá ser intimada a prestar esclarecimentos ou apresentar documentos sobre as possíveis inconsistências ou indícios de irregularidade detectados durante a análise. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
@@ -49020,17 +49011,17 @@ II - quando rejeitadas.
 
 § 5º O disposto neste artigo observará, subsidiariamente, a legislação de cada ente federado. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
-Declarações enviadas através do PGDAS-D podem ser retidas para análise baseada em critérios definidos pela RFB, Estados, DF e Municípios.
+Declarações enviadas através do PGDAS-D **podem ser retidas para análise baseada em critérios definidos pela RFB, Estados, DF e Municípios.**
 
-A microempresa (ME) ou empresa de pequeno porte (EPP) responsável será notificada sobre a retenção.
+A microempresa (ME) ou empresa de pequeno porte (EPP) responsável **<span class="pdf-hl-red">será</span> <span class="pdf-hl-red">notificada</span> <span class="pdf-hl-red">sobre</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">retenção</span>**.
 
 Pode ser intimada para esclarecer ou documentar possíveis inconsistências ou suspeitas de irregularidades.
 
 Possíveis Resultados da Retenção:
 
-Liberação: Se justificativas são aceitas e razões para retenção não mais existem.
+**Liberação:** Se justificativas são aceitas e razões para retenção não mais existem.
 
-Rejeição:
+**<span class="pdf-hl-red">Rejeição:</span>**
 
 - Por evidências de irregularidades, mesmo sem intimação.
 - Falha em responder à intimação.
@@ -49038,39 +49029,39 @@ Rejeição:
 
 As declarações retidas não produzem efeitos enquanto sua análise estiver pendente.
 
-A liberação de uma declaração não implica homologação do lançamento tributário, conforme CTN.
+A liberação de uma declaração **não implica homologação do lançamento tributário**, conforme CTN.
 
 #### Do Recolhimento dos Tributos Devidos
 
 O art. 21 da LC 123/06, prevê que os tributos devidos, apurados no âmbito do Simples Nacional, deverão ser pagos:
 
-I - por meio de documento único de arrecadação, instituído pelo Comitê Gestor;
+<span class="pdf-hl">I</span> - por meio de documento único de arrecadação, instituído pelo Comitê Gestor;
 
-III - enquanto não regulamentado pelo Comitê Gestor, até o último dia útil da primeira quinzena do mês subsequente àquele a que se referir;
+<span class="pdf-hl">III</span> - enquanto não regulamentado pelo Comitê Gestor, até o último dia útil da primeira quinzena do mês subsequente àquele a que se referir;
 
-IV - em banco integrante da rede arrecadadora do Simples Nacional, na forma regulamentada pelo Comitê Gestor.
+<span class="pdf-hl">IV</span> - em banco integrante da rede arrecadadora do Simples Nacional, na forma regulamentada pelo Comitê Gestor.
 
-Antes de anotar essas informações, preste atenção ao que a Resolução CGSN 140/2018 definiu:
+Deve-se observar, entretanto, o que a Resolução CGSN 140/2018 definiu:
 
 Art. 40. Os tributos devidos, apurados na forma prevista nesta Resolução, deverão ser pagos até o dia 20 (vinte) do mês subsequente àquele em que houver sido auferida a receita bruta. (Lei Complementar nº 123, de 2006, art. 21, inciso III)
 
-Prazo de Recolhimento: até o dia 20 do mês subsequente àquele em que houver sido auferida a receita bruta.
+**<span class="pdf-hl-red">Prazo</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">Recolhimento:</span>** até o dia 20 do mês subsequente àquele em que houver sido auferida a receita bruta.
 
 Quando não houver expediente bancário no prazo, os tributos deverão ser pagos até o dia útil imediatamente posterior.
 
-Agora vamos lá! Na hipótese de a microempresa ou a empresa de pequeno porte possuir filiais, o recolhimento dos tributos do Simples Nacional dar-se-á por intermédio da matriz.
+Na hipótese de a microempresa ou a empresa de pequeno porte possuir filiais, **o recolhimento dos tributos do Simples Nacional dar-se-á por intermédio da matriz.**
 
 Poderá ser adotado sistema simplificado de arrecadação do Simples Nacional, inclusive sem utilização da rede bancária, mediante requerimento do Estado, Distrito Federal ou Município ao Comitê Gestor.
 
-O valor não pago até a data do vencimento sujeitar-se-á à incidência de encargos legais na forma prevista na legislação do imposto sobre a renda.
+O valor não pago até a data do vencimento **<span class="pdf-hl">sujeitar-se-á</span> <span class="pdf-hl">à</span> <span class="pdf-hl">incidência</span> <span class="pdf-hl">de</span> <span class="pdf-hl">encargos</span> <span class="pdf-hl">legais</span> <span class="pdf-hl">na</span> <span class="pdf-hl">forma</span> <span class="pdf-hl">prevista</span> <span class="pdf-hl">na</span> <span class="pdf-hl">legislação</span> <span class="pdf-hl">do</span> <span class="pdf-hl">imposto</span> <span class="pdf-hl">sobre</span> <span class="pdf-hl">a</span> <span class="pdf-hl">renda.</span>**
 
-Como o art. 21 da LC 123/06 previu que caberia ao CGSN regulamentar o documento único de arrecadação do Simples Nacional. Vejamos o que diz a Resolução CGSN 140/2018:
+Como o art. 21 da LC 123/06 previu que caberia ao CGSN regulamentar o documento único de arrecadação do Simples Nacional, a Resolução CGSN 140/2018 dispõe:
 
 Art. 41. A ME ou a EPP recolherá os tributos devidos no âmbito do Simples Nacional por meio do DAS, que deverá conter as informações definidas nos termos do art. 43. (Lei Complementar nº 123, de 2006, art. 21, inciso I)
 
 Art. 42. O DAS será gerado exclusivamente: (Lei Complementar nº 123, de 2006, art. 21, inciso I)
 
-I - para o MEI, por meio do Programa Gerador do DAS para o MEI (PGMEI), inclusive na hipótese prevista no § 3º; e
+<em>I - para o MEI, por meio do Programa Gerador do DAS para o MEI (PGMEI), inclusive na hipótese prevista no § 3º; e</em>
 
 II - para as demais ME e para as EPP:
 
@@ -49086,57 +49077,57 @@ b) a partir do período de apuração relativo a janeiro de 2012, por meio do PG
 
 I - enviado por via postal para o domicílio do contribuinte, caso em que poderá conter, em uma mesma folha de impressão, guias para pagamento de mais de uma competência, com identificação dos respectivos vencimentos e do valor devido em cada mês;
 
-II - emitido em terminais de autoatendimento disponibilizados por parceiros institucionais e pelo Serviço Brasileiro de Apoio à Micro e Pequena Empresa (Sebrae), e conterá os dados previstos no art. 43; e
+<em>II - emitido em terminais de autoatendimento disponibilizados por parceiros institucionais e pelo Serviço Brasileiro de Apoio à Micro e Pequena Empresa (Sebrae), e conterá os dados previstos no art. 43; e</em>
 
 III - emitido por meio de aplicativo para dispositivos móveis, disponibilizado pela RFB.
 
-Documento de Arrecadação Simples: DAS.
+**Documento de Arrecadação Simples:** DAS.
 
-O DAS é gerado tanto para o MEI quanto para as ME/EPP.
+O DAS é gerado **<span class="pdf-hl-red">tanto</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">MEI</span> <span class="pdf-hl-red">quanto</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">ME/EPP</span>**.
 
-O programa que gera o DAS para o MEI é o PGMEI
+O programa que gera o DAS para o MEI é o <span class="pdf-hl">PGMEI</span>
 
-O programa que gera o DAS para as ME/EPP é o PGDAS-D
+O programa que gera o DAS para as ME/EPP é o <span class="pdf-hl">PGDAS-D</span>
 
-Agora vamos às informações que devem constar no DAS:
+As informações que devem constar no DAS são:
 
 I - a identificação do contribuinte (nome empresarial e CNPJ);
 
-II - o mês de competência;
+<span class="pdf-hl">II</span> - o mês de competência;
 
-III - a data do vencimento original da obrigação tributária;
+<span class="pdf-hl">III</span> - a data do vencimento original da obrigação tributária;
 
-IV - o valor do principal, da multa e dos juros e/ou encargos;
+<span class="pdf-hl">IV</span> - o valor do principal, da multa e dos juros e/ou encargos;
 
-V - o valor total;
+<span class="pdf-hl">V</span> - o valor total;
 
-VI - o número único de identificação do DAS, atribuído pelo aplicativo de cálculo;
+<span class="pdf-hl">VI</span> - o número único de identificação do DAS, atribuído pelo aplicativo de cálculo;
 
-VII - a data limite para acolhimento do DAS pela rede arrecadadora;
+<span class="pdf-hl">VII</span> - a data limite para acolhimento do DAS pela rede arrecadadora;
 
-VIII - o código de barras e sua representação numérica;
+<span class="pdf-hl">VIII</span> - o código de barras e sua representação numérica;
 
-IX - o perfil da arrecadação, assim considerado a partilha discriminada de cada um dos tributos abrangidos pelo Simples Nacional, bem como os valores destinados a cada ente federado; e
+<span class="pdf-hl">IX</span> - o perfil da arrecadação, assim considerado a partilha discriminada de cada um dos tributos abrangidos pelo Simples Nacional, bem como os valores destinados a cada ente federado; e
 
-X - o campo observações, para inserção de informações de interesse das administrações tributárias.
+<span class="pdf-hl">X</span> - o campo observações, para inserção de informações de interesse das administrações tributárias.
 
-Devemos saber que fica vedada a emissão de DAS com valor total inferior a R$ 10,00. Neste caso, o pagamento deverá ser diferido para os períodos subsequentes, até que o total seja igual ou superior a R$ 10,00.
+Fica vedada a emissão de DAS com valor total inferior a R$ 10,00. Neste caso, o pagamento deverá ser diferido para os períodos subsequentes, até que o total seja igual ou superior a R$ 10,00.
 
-Ademais, o DAS somente será acolhido por instituição financeira credenciada para tal finalidade, denominada, agente arrecadador.
+Ademais, **o DAS somente será acolhido por instituição financeira credenciada para tal finalidade**, denominada agente arrecadador.
 
 No DAS acolhido em guichê de caixa, após validação dos seus dados, será aposta chancela de recebimento, denominada autenticação, que compreende a impressão, de forma legível, no espaço apropriado, dos seguintes caracteres:
 
-I - sigla, símbolo ou logotipo do agente arrecadador;
+<span class="pdf-hl">I</span> - sigla, símbolo ou logotipo do agente arrecadador;
 
-II - número da autenticação;
+<span class="pdf-hl">II</span> - número da autenticação;
 
-III - data do pagamento;
+<span class="pdf-hl">III</span> - data do pagamento;
 
-IV - valor; e
+<span class="pdf-hl">IV</span> - valor; e
 
-V - identificação da máquina autenticadora.
+<span class="pdf-hl">V</span> - identificação da máquina autenticadora.
 
-Observação: É vedada a reprodução de autenticação por meio de decalque a carbono ou por qualquer outra forma. (Lei Complementar nº 123, de 2006, art. 21, inciso IV)
+<span class="pdf-hl-red">Observação:</span> É vedada a reprodução de autenticação por meio de decalque a carbono ou por qualquer outra forma. (Lei Complementar nº 123, de 2006, art. 21, inciso IV)
 
 Em substituição à autenticação, o agente arrecadador poderá emitir cupom bancário como comprovante de pagamento efetuado pelo contribuinte.
 
@@ -49146,51 +49137,51 @@ A LC 123/2006 também delegou ao CGSN a competência para regular a compensaçã
 
 ##### Restituição
 
-Primeiramente, entende-se como restituição, a repetição de indébito decorrente de valores pagos indevidamente ou a maior pelo contribuinte, por meio do DAS. Assim, em caso de apuração de crédito decorrente de pagamento indevido ou em valor maior que o devido, a ME ou a EPP poderá requerer sua restituição.
+Primeiramente, entende-se como restituição a repetição de indébito decorrente de valores pagos indevidamente ou a maior pelo contribuinte, por meio do DAS. Assim, em caso de apuração de crédito decorrente de pagamento indevido ou em valor maior que o devido, a ME ou a EPP poderá requerer sua restituição.
 
-O art. 130, da Resolução 140/2018 prevê que o pedido de restituição de tributos abrangidos pelo Simples Nacional deverá ser apresentado pela ME ou pela EPP optante diretamente ao ente federado responsável pelo tributo do qual originou o crédito. Por exemplo: se for restituição de ICMS, aos Estados; se for restituição de IRPJ, à União.
+O art. 130, da Resolução 140/2018 prevê que o pedido de restituição de tributos abrangidos pelo Simples Nacional deverá ser apresentado pela ME ou pela EPP optante **<span class="pdf-hl-red">diretamente</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">ente</span> <span class="pdf-hl-red">federado</span> <span class="pdf-hl-red">responsável</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">tributo</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">qual</span> <span class="pdf-hl-red">originou</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">crédito.</span>** Por exemplo: se for restituição de ICMS, aos Estados; se for restituição de IRPJ, à União.
 
-Ao receber o pedido a que se refere o caput o ente federado :
+Ao receber o pedido a que se refere o caput o ente federado:
 
-I - verificará a existência do crédito a ser restituído, mediante consulta às informações constantes nos aplicativos disponíveis no Portal do Simples Nacional; e
+<span class="pdf-hl">I</span> - verificará a existência do crédito a ser restituído, mediante consulta às informações constantes nos aplicativos disponíveis no Portal do Simples Nacional; e
 
-II - registrará os dados referentes ao pedido de restituição processada no aplicativo específico do Simples Nacional, a fim de impedir o registro de novos pedidos de restituição ou de compensação do mesmo valor.
+<span class="pdf-hl">II</span> - registrará os dados referentes ao pedido de restituição processada no aplicativo específico do Simples Nacional, a fim de impedir o registro de novos pedidos de restituição ou de compensação do mesmo valor.
 
-Vale lembrar que os créditos a serem restituídos no âmbito do Simples Nacional poderão ser objeto de compensação de ofício com débitos perante a Fazenda Pública do próprio ente.
+Vale lembrar que os créditos a serem restituídos no âmbito do Simples Nacional **<span class="pdf-hl-red">poderão</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">objeto</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">compensação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ofício</span>** com débitos perante a Fazenda Pública do próprio ente.
 
-Agora, vamos a alguns pontos importantes da LC 123/2006 sobre a restituição:
+Pontos importantes da LC 123/2006 **sobre a restituição**:
 
 O valor a ser restituído será acrescido de juros obtidos pela aplicação da taxa Selic para títulos federais, acumulada mensalmente, a partir do mês subsequente ao do pagamento indevido ou a maior que o devido até o mês anterior ao da restituição, e de 1% relativamente ao mês em que estiver sendo efetuada.
 
-Na restituição no Simples Nacional serão observados os prazos de decadência e prescrição estabelecidos no Código Tributário Nacional (5 anos).
+Na restituição no Simples Nacional serão observados os prazos de <span class="pdf-hl-red">decadência</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">prescrição</span> <span class="pdf-hl-red">estabelecidos</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Código</span> <span class="pdf-hl-red">Tributário</span> <span class="pdf-hl-red">Nacional</span> <span class="pdf-hl-red">(5</span> <span class="pdf-hl-red">anos).</span>
 
 É vedada a cessão de créditos para extinção de débitos no Simples Nacional.
 
 ##### Compensação
 
-Vamos ao conceito: entende-se como compensação, a utilização dos valores passíveis de restituição para pagamento de débitos no âmbito do Simples Nacional.
+Entende-se como compensação a utilização dos valores passíveis de restituição para pagamento de débitos no âmbito do Simples Nacional.
 
-O art. 131, da Resolução 140/2018 prevê que a compensação de valores apurados no âmbito do Simples Nacional, recolhidos indevidamente ou em montante superior ao devido, será realizada por meio de aplicativo disponibilizado no Portal do Simples Nacional.
+O art. 131, da Resolução 140/2018 prevê que a compensação de valores apurados no âmbito do Simples Nacional, recolhidos indevidamente ou em montante superior ao devido, **<span class="pdf-hl-red">será</span> <span class="pdf-hl-red">realizada</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">meio</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">aplicativo</span> <span class="pdf-hl-red">disponibilizado</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Portal</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional.</span>**
 
-Além disso, a compensação dos créditos deve ser para extinguir débitos perante o mesmo ente federado:
+Além disso, a compensação dos créditos **<span class="pdf-hl">deve</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">para</span> <span class="pdf-hl">extinguir</span> <span class="pdf-hl">débitos</span> <span class="pdf-hl">perante</span> <span class="pdf-hl">o</span> <span class="pdf-hl">mesmo</span> <span class="pdf-hl">ente</span> <span class="pdf-hl">federado:</span>**
 
-I - é permitida a compensação de créditos apenas para extinção de débitos perante o mesmo ente federado e relativos ao mesmo tributo; e
+<span class="pdf-hl">I</span> - é permitida a compensação de créditos apenas para extinção de débitos perante o mesmo ente federado e relativos ao mesmo tributo; e
 
-II - os créditos a serem compensados na forma prevista no inciso I devem se referir a período para o qual já tenha sido validada a apuração por meio do PGDAS-D.
+<span class="pdf-hl">II</span> - os créditos a serem compensados na forma prevista no inciso I devem se referir a período para o qual já tenha sido validada a apuração por meio do PGDAS-D.
 
-Observação: É vedado o aproveitamento de créditos não apurados no Simples Nacional, inclusive de natureza não tributária, para extinção de débitos do Simples Nacional.
+<span class="pdf-hl-red">Observação:</span> É vedado o aproveitamento de créditos não apurados no Simples Nacional, inclusive de natureza não tributária, para extinção de débitos do Simples Nacional.
 
-Ou seja, se o contribuinte possui um crédito de ICMS, vai compensar um débito de ICMS, no âmbito do Simples Nacional.
+Ou seja, se o contribuinte possui um crédito de ICMS, compensará um débito de ICMS, no âmbito do Simples Nacional.
 
 Cabe destacar que os valores compensados indevidamente serão exigidos com os acréscimos moratórios previstos na legislação do imposto sobre a renda ou na legislação do ICMS ou do ISS do respectivo ente federado, conforme o caso.
 
 E, ainda, na hipótese de compensação indevida, quando se comprove falsidade de declaração apresentada pelo sujeito passivo, o contribuinte estará sujeito a multa.
 
-Os créditos apurados no Simples Nacional não poderão ser utilizados para extinção de outros débitos para com as Fazendas Públicas, salvo por ocasião da compensação de ofício oriunda de deferimento em processo de restituição ou após a exclusão da empresa do Simples Nacional. Afinal, se a empresa foi excluída do Simples Nacional, como realizaria a compensação com débitos do Simples? Impossível!
+Os créditos apurados no Simples Nacional não poderão ser utilizados para extinção de outros débitos para com as Fazendas Públicas, salvo por ocasião da compensação de ofício oriunda de deferimento em processo de restituição ou após a exclusão da empresa do Simples Nacional, uma vez que, excluída a empresa do regime, não seria possível realizar a compensação com débitos do Simples.
 
 O valor a ser compensado será acrescido de juros obtidos pela aplicação da taxa Selic para títulos federais, acumulada mensalmente, a partir do mês subsequente ao do pagamento indevido ou a maior que o devido até o mês anterior ao da restituição, e de 1% relativamente ao mês em que estiver sendo efetuada.
 
-Na compensação no Simples Nacional serão observados os prazos de decadência e prescrição estabelecidos no Código Tributário Nacional (5 anos).
+Na compensação no Simples Nacional serão observados os prazos de <span class="pdf-hl-red">decadência</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">prescrição</span> <span class="pdf-hl-red">estabelecidos</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Código</span> <span class="pdf-hl-red">Tributário</span> <span class="pdf-hl-red">Nacional</span> <span class="pdf-hl-red">(5</span> <span class="pdf-hl-red">anos).</span>
 
 É vedada a cessão de créditos para extinção de débitos no Simples Nacional.
 
@@ -49214,7 +49205,7 @@ b) 20% (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo 
 
 V - no caso de parcelamento de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais encargos legais. (Lei Complementar nº 123, de 2006, art. 21, § 23)
 
-Prazo máximo de parcelamento: 60 meses
+**Prazo máximo de parcelamento: 60 meses**
 
 As parcelas serão acrescidas da taxa Selic (a partir do mês subsequente à consolidação), e 1% em relação ao mês do seu pagamento.
 
@@ -49222,59 +49213,59 @@ O pedido de parcelamento deferido importa confissão irretratável do débito e 
 
 Serão aplicadas as reduções de multas, previstas na legislação federal.
 
-No caso de parcelamento de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais encargos legais.
+No caso de parcelamento de débito inscrito em dívida ativa, <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">devedor</span> <span class="pdf-hl-red">pagará</span> <span class="pdf-hl-red">custas,</span> <span class="pdf-hl-red">emolumentos</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">demais</span> <span class="pdf-hl-red">encargos</span> <span class="pdf-hl-red">legais.</span>
 
-Em relação aos débitos objeto do parcelamento, somente serão parcelados débitos já vencidos e constituídos na data do pedido de parcelamento, excetuadas as multas de ofício vinculadas a débitos já vencidos, que poderão ser parceladas antes da data de vencimento.
+Em relação aos débitos objeto do parcelamento, **<span class="pdf-hl">somente</span> <span class="pdf-hl">serão</span> <span class="pdf-hl">parcelados</span> <span class="pdf-hl">débitos</span> <span class="pdf-hl">já</span> <span class="pdf-hl">vencidos</span> <span class="pdf-hl">e</span> <span class="pdf-hl">constituídos</span> <span class="pdf-hl">na</span> <span class="pdf-hl">data</span> <span class="pdf-hl">do</span> <span class="pdf-hl">pedido</span> <span class="pdf-hl">de</span> <span class="pdf-hl">parcelamento</span>**, excetuadas as multas de ofício vinculadas a débitos já vencidos, que poderão ser parceladas antes da data de vencimento.
 
-Observação: O parcelamento dos tributos apurados na forma prevista no Simples Nacional não se aplica às multas por descumprimento de obrigação acessória.
+<span class="pdf-hl-red">Observação:</span> O parcelamento dos tributos apurados na forma prevista no Simples Nacional **não se aplica às multas por descumprimento de obrigação acessória.**
 
-Além disso, somente poderão ser parcelados débitos que não se encontrem com exigibilidade suspensa na forma prevista no art. 151 do Código Tributário Nacional (CTN). Já os débitos constituídos por meio de Auto de Infração e Notificação Fiscal (AINF) poderão ser parcelados desde a sua lavratura. Por outro lado, é vedada a concessão de parcelamento para sujeitos passivos com falência decretada.
+Além disso, somente poderão ser parcelados débitos que não se encontrem com exigibilidade suspensa na forma prevista no art. 151 do Código Tributário Nacional (CTN). Já os débitos constituídos por meio de Auto de Infração e Notificação Fiscal (AINF) **<span class="pdf-hl">poderão</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">parcelados</span> <span class="pdf-hl">desde</span> <span class="pdf-hl">a</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">lavratura.</span>** Por outro lado, **<span class="pdf-hl">é</span> <span class="pdf-hl">vedada</span> <span class="pdf-hl">a</span> <span class="pdf-hl">concessão</span> <span class="pdf-hl">de</span> <span class="pdf-hl">parcelamento</span> <span class="pdf-hl">para</span> <span class="pdf-hl">sujeitos</span> <span class="pdf-hl">passivos</span> <span class="pdf-hl">com</span> <span class="pdf-hl">falência</span> <span class="pdf-hl">decretada.</span>**
 
-A concessão e a administração do parcelamento serão de responsabilidade
+A **concessão e a administração** do parcelamento serão de responsabilidade
 
-I - da RFB, exceto nas hipóteses dos incisos II e III;
+<span class="pdf-hl">I</span> - da RFB, exceto nas hipóteses dos incisos II e III;
 
-II - da PGFN, relativamente aos débitos inscritos em DAU; ou
+<span class="pdf-hl">II</span> - da PGFN, relativamente aos débitos inscritos em DAU; ou
 
-III - do Estado, Distrito Federal ou Município em relação aos débitos de ICMS ou de ISS:
+<span class="pdf-hl">III</span> - do Estado, Distrito Federal ou Município em relação aos débitos de ICMS ou de ISS:
 
-a) transferidos para inscrição em dívida ativa, em face do convênio;
+<span class="pdf-hl">a)</span> transferidos para inscrição em dívida ativa, em face do convênio;
 
-b) lançados pelo ente federado; ou
+<span class="pdf-hl">b)</span> lançados pelo ente federado; ou
 
-c) transferidos para inscrição em dívida ativa, independentemente de convênio, com relação aos débitos devidos pelo MEI e apurados no Simei.
+<span class="pdf-hl">c)</span> transferidos para inscrição em dívida ativa, independentemente de convênio, com relação aos débitos devidos pelo MEI e apurados no Simei.
 
-Cada ente (órgão concessor) terá seu próprio disciplinamento para o parcelamento, podendo:
+Cada ente (órgão concessor) terá seu **próprio disciplinamento** para o parcelamento, podendo:
 
-I - condicionar o deferimento do parcelamento à confirmação do pagamento tempestivo da primeira parcela;
+<span class="pdf-hl">I</span> - condicionar o deferimento do parcelamento à confirmação do pagamento tempestivo da primeira parcela;
 
-II - considerar o pedido deferido automaticamente após decorrido determinado período da data do pedido sem manifestação da autoridade; e
+<span class="pdf-hl">II</span> - considerar o pedido deferido automaticamente após decorrido determinado período da data do pedido sem manifestação da autoridade; e
 
-III - estabelecer condições complementares, observadas as disposições desta Resolução.
+<span class="pdf-hl">III</span> - estabelecer condições complementares, observadas as disposições desta Resolução.
 
-Agora duas informações que você precisa memorizar para a prova:
+Duas informações relevantes a respeito do parcelamento são as seguintes:
 
-Poderá ser realizada, a pedido ou de ofício, revisão dos valores objeto do parcelamento para eventuais correções, ainda que já concedido o parcelamento.
+Poderá ser realizada, a **<span class="pdf-hl">pedido</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">de</span> <span class="pdf-hl">ofício</span>**, revisão dos valores objeto do parcelamento para eventuais correções, **ainda que já concedido o parcelamento**.
 
-O parcelamento de débitos da empresa, cujos atos constitutivos estejam baixados, será requerido em nome do titular ou de um dos sócios.
+O parcelamento de débitos da empresa, **cujos atos constitutivos estejam baixados**, será **<span class="pdf-hl">requerido</span> <span class="pdf-hl">em</span> <span class="pdf-hl">nome</span> <span class="pdf-hl">do</span> <span class="pdf-hl">titular</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">de</span> <span class="pdf-hl">um</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">sócios.</span>**
 
-Uma vez feito o pedido de parcelamento pelo contribuinte, e atendidos os requisitos para tal concessão, será feita a consolidação da dívida, considerando-se como data de consolidação a data do pedido. Compreende-se por dívida consolidada o somatório dos débitos parcelados, acrescidos dos encargos, custas, emolumentos e acréscimos legais, devidos até a data do pedido de parcelamento.
+Uma vez feito o pedido de parcelamento pelo contribuinte, e atendidos os requisitos para tal concessão, será feita a consolidação da dívida, **<span class="pdf-hl">considerando-se</span> <span class="pdf-hl">como</span> <span class="pdf-hl">data</span> <span class="pdf-hl">de</span> <span class="pdf-hl">consolidação</span> <span class="pdf-hl">a</span> <span class="pdf-hl">data</span> <span class="pdf-hl">do</span> <span class="pdf-hl">pedido.</span>** Compreende-se por dívida consolidada o somatório dos débitos parcelados, acrescidos dos encargos, custas, emolumentos e acréscimos legais, devidos até a data do pedido de parcelamento.
 
 Em relação aos parcelamentos de competência da RFB e da PGFN, cabe observar o seguinte:
 
-I - o valor de cada parcela será obtido mediante a divisão do valor da dívida consolidada pelo número de parcelas solicitadas, observado o limite mínimo de R$ 300,00 (trezentos reais), exceto quanto aos débitos de responsabilidade do MEI, quando o valor mínimo será estipulado em ato do órgão concessor;
+<span class="pdf-hl">I</span> - o valor de cada parcela será obtido mediante a divisão do valor da dívida consolidada pelo número de parcelas solicitadas, observado o limite mínimo de R$ 300,00 (trezentos reais), exceto quanto aos débitos de responsabilidade do MEI, quando o valor mínimo será estipulado em ato do órgão concessor;
 
-II - as prestações do parcelamento vencerão no último dia útil de cada mês; e
+<span class="pdf-hl">II</span> - as prestações do parcelamento vencerão no último dia útil de cada mês; e
 
-III - o repasse para os entes federados dos valores pagos e a amortização dos débitos parcelados será efetuado proporcionalmente ao valor de cada tributo na composição da dívida consolidada.
+<span class="pdf-hl">III</span> - o repasse para os entes federados dos valores pagos e a amortização dos débitos parcelados será efetuado proporcionalmente ao valor de cada tributo na composição da dívida consolidada.
 
-No âmbito de cada órgão concessor (ente federado), serão admitidos reparcelamentos de débitos no âmbito do Simples Nacional constantes de parcelamento em curso ou que tenha sido rescindido, podendo ser incluídos novos débitos, concedendo-se novo prazo observado o limite de 60 parcelas mensais.
+No âmbito de cada órgão concessor (ente federado), **serão admitidos reparcelamentos de débitos** no âmbito do Simples Nacional constantes de parcelamento em curso ou que tenha sido rescindido, podendo ser incluídos novos débitos, concedendo-se novo prazo **<span class="pdf-hl-red">observado</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">limite</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">60</span> <span class="pdf-hl-red">parcelas</span> <span class="pdf-hl-red">mensais.</span>**
 
 A formalização de reparcelamento de débitos fica condicionada ao recolhimento da primeira parcela em valor correspondente a:
 
-I - 10% do total dos débitos consolidados; ou
+<span class="pdf-hl">I</span> - 10% do total dos débitos consolidados; ou
 
-II - 20% do total dos débitos consolidados, caso haja débito com histórico de reparcelamento anterior.
+<span class="pdf-hl">II</span> - 20% do total dos débitos consolidados, caso haja débito com histórico de reparcelamento anterior.
 
 Observação:
 
@@ -49282,45 +49273,45 @@ Para os débitos inscritos em DAU será verificado o histórico de parcelamento 
 
 Para os débitos administrados pelo Estado, Distrito Federal ou Município será verificado o histórico de parcelamentos por ele concedidos.
 
-A respeito da rescisão do parcelamento, vale destacarmos o que a implica:
+A respeito da rescisão do parcelamento, destacam-se as seguintes hipóteses:
 
-I - a falta de pagamento de 3 parcelas, consecutivas ou não; ou
+<span class="pdf-hl">I</span> - a falta de pagamento de 3 parcelas, consecutivas ou não; ou
 
-II - a existência de saldo devedor, após a data de vencimento da última parcela do parcelamento.
+<span class="pdf-hl">II</span> - a existência de saldo devedor, após a data de vencimento da última parcela do parcelamento.
 
 Observação:
 
-É considerada inadimplente a parcela parcialmente paga.
+**É considerada inadimplente a parcela parcialmente paga.**
 
 A RFB, a PGFN, os Estados, o Distrito Federal e os Municípios poderão editar normas complementares relativas ao parcelamento.
 
 #### Da Retenção na Fonte e da Substituição Tributária
 
-A respeito da retenção na fonte das ME/EPP, é importante estudarmos o art. 21, § 4º e seguintes, da LC 123/2006.
+A respeito da retenção na fonte das ME/EPP, cumpre analisar o art. 21, § 4º e seguintes, da LC 123/2006.
 
 Primeiramente, em relação ao ISS, a LC 123/06 prevê que a retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar no 116, de 31 de julho de 2003 (que trata do local onde é devido o imposto), e deverá observar as seguintes normas:
 
-I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação;
+<span class="pdf-hl">I</span> - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação;
 
-Ou seja, a alíquota efetiva é resultante do cálculo a que se refere a LC 123/06, partindo-se da alíquota norminal. Cabe ao contribuinte optante do Simples Nacional informar o valor na nota fiscal.
+Ou seja, a alíquota efetiva é resultante do cálculo a que se refere a LC 123/06, partindo-se da alíquota nominal. Cabe ao contribuinte optante do Simples Nacional informar o valor na nota fiscal.
 
-II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2%;
+<span class="pdf-hl">II</span> - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 2%;
 
-III – na hipótese acima, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do Município;
+<span class="pdf-hl">III</span> – na hipótese acima, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o recolhimento dessa diferença no mês subsequente ao do início de atividade em guia própria do Município;
 
-Observação: Na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, não caberá esta retenção de ISS.
+<span class="pdf-hl-red">Observação:</span> Na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, não caberá esta retenção de ISS.
 
-V - na hipótese de a microempresa ou a empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota efetiva de 5%;
+<span class="pdf-hl">V</span> - na hipótese de a microempresa ou a empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota efetiva de 5%;
 
-Vimos que cabe ao contribuinte optante do Simples Nacional informar o valor na nota fiscal. Correto? E se não informar? A retenção será pela alíquota máxima do ISS, isto é, 5%. Ficaria provavelmente pior para o contribuinte.
+Cabe ao contribuinte optante do Simples Nacional informar o valor na nota fiscal. Caso não o informe, a retenção será pela alíquota máxima do ISS, isto é, 5%, o que tende a ser mais oneroso para o contribuinte.
 
-VI – não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
+**<span class="pdf-hl">VI</span> –** não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
 
-Mas e se o contribuinte informar na nota fiscal, mas informar um valor menor do que o normal? Sua responsabilidade não será eximida de recolher a diferença em guia própria do Município.
+Caso o contribuinte informe na nota fiscal um valor menor do que o devido, sua responsabilidade não será eximida de recolher a diferença em guia própria do Município.
 
-VII – o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
+**<span class="pdf-hl">VII</span> –** o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
 
-Observação: A falsidade na prestação dessas informações sujeitará o responsável, o titular, os sócios ou os administradores da microempresa e da empresa de pequeno porte, juntamente com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária.
+<span class="pdf-hl-red">Observação:</span> A falsidade na prestação dessas informações sujeitará o responsável, o titular, os sócios ou os administradores da microempresa e da empresa de pequeno porte, juntamente com as demais pessoas que para ela concorrerem, às penalidades previstas na legislação criminal e tributária.
 
 Existe outra regra de retenção de contribuições previdenciárias, prevista na Lei 8.212/91:
 
@@ -49328,49 +49319,50 @@ Art. 31. A empresa contratante de serviços executados mediante cessão de mão 
 
 do mês subsequente ao da emissão da respectiva nota fiscal ou fatura, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia, observado o disposto no § 5o do art. 33 desta Lei. (Redação dada pela Lei nº 11.933, de 2009).
 
-Ora, tal dispositivo obriga a empresa contratante realizar a retenção de 11% do valor bruto da nota fiscal de prestação de serviços. Mas e se o prestador do serviço for ME/EPP optante pelo Simples Nacional. Como ficaria?
+Tal dispositivo obriga a empresa contratante a realizar a retenção de 11% do valor bruto da nota fiscal de prestação de serviços. Surge, então, a questão quanto ao tratamento aplicável quando o prestador do serviço for ME/EPP optante pelo Simples Nacional.
 
 A resposta está na Súmula 425 do STJ:
 
 Súmula 425 STJ - A retenção da contribuição para a seguridade social pelo tomador do serviço não se aplica às empresas optantes pelo Simples.
 
-Agora, falando da substituição tributária, vejamos o que estabelece o art. 28, da Resolução CGSN 140/2018:
+Quanto à substituição tributária, o art. 28 da Resolução CGSN 140/2018 estabelece:
 
 Art. 28. Na hipótese de a ME ou a EPP optante pelo Simples Nacional se encontrar na condição de:
 
-I - substituta tributária do ICMS, as receitas relativas à operação própria deverão ser segregadas da seguinte forma:
 
-a) recolher o imposto sobre a operação própria pelo Simples Nacional; e
+<span class="pdf-hl">I</span> - substituta tributária do ICMS, as receitas relativas à operação própria deverão ser segregadas da seguinte forma:
 
-b) segregar a receita correspondente como “não sujeita à substituição tributária e não sujeita ao recolhimento antecipado do ICMS”;
+<span class="pdf-hl">a)</span> recolher o imposto sobre a operação própria pelo Simples Nacional; e
 
-Neste caso, o contribuinte optante pelo Simples Nacional deverá recolher a parcela dos tributos devidos por responsabilidade tributária diretamente ao ente detentor da respectiva competência tributária.
+<span class="pdf-hl">b)</span> segregar a receita correspondente como “não sujeita à substituição tributária e não sujeita ao recolhimento antecipado do ICMS”;
 
-II - substituída tributária do ICMS, as receitas decorrentes deverão ser segregadas como “sujeita à substituição tributária ou ao recolhimento antecipado do ICMS”, quando então será desconsiderado, no cálculo do valor devido no âmbito do Simples Nacional, o percentual do ICMS;
+Neste caso, o contribuinte optante pelo Simples Nacional deverá recolher a parcela dos tributos devidos por responsabilidade tributária **diretamente ao ente detentor da respectiva competência tributária**.
 
-Vamos relembrar:
+<span class="pdf-hl">II</span> - substituída tributária do ICMS, as receitas decorrentes deverão ser segregadas como “sujeita à substituição tributária ou ao recolhimento antecipado do ICMS”, quando então será desconsiderado, no cálculo do valor devido no âmbito do Simples Nacional, o percentual do ICMS;
 
-Substituído tributário, assim entendido o contribuinte que teve o imposto retido por outra pessoa jurídica;
+Definições:
 
-Substituto tributário, entendido como o sujeito passivo que realiza o pagamento no lugar de outro.
+**<span class="pdf-hl">Substituído</span> <span class="pdf-hl">tributário</span>**, assim entendido o contribuinte que teve o imposto retido por outra pessoa jurídica;
 
-Observação: No cálculo dos tributos devidos no âmbito do Simples Nacional não será considerado receita de venda ou revenda de mercadorias o valor do tributo devido a título de substituição tributária.
+**<span class="pdf-hl">Substituto</span> <span class="pdf-hl">tributário</span>**, entendido como o sujeito passivo que realiza o pagamento no lugar de outro.
+
+<span class="pdf-hl-red">Observação:</span> No cálculo dos tributos devidos no âmbito do Simples Nacional não será considerado receita de venda ou revenda de mercadorias o valor do tributo devido a título de substituição tributária.
 
 #### A não cumulatividade no Simples Nacional
 
-O estudo da não cumulatividade do ICMS na sistemática do Simples Nacional envolve vários detalhes. Novamente, vamos nos ater ao que é mais importante para a sua prova.
+O estudo da não cumulatividade do ICMS na sistemática do Simples Nacional envolve vários detalhes, concentrando-se nos aspectos mais relevantes.
 
-Sendo assim, eu pergunto: é possível recuperar o ICMS devido na etapa anterior da cadeia de produção e comercialização de mercadorias, quando uma ou ambas as partes são optantes pelo Simples Nacional? A resposta é: depende.
+Assim, questiona-se se é possível recuperar o ICMS devido na etapa anterior da cadeia de produção e comercialização de mercadorias, quando uma ou ambas as partes são optantes pelo Simples Nacional. A resposta é: depende.
 
 A regra geral está prevista no caput do art. 23 da LC 123/2006:
 
 Art. 23. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
 
-Contudo, o § 1º, do art. 23, prevê o direito a crédito para as empresas não optantes do Simples Nacional, quando estas adquirirem de MEs e EPPs optantes, correspondente ao valor incidente de ICMS sobre a aquisição, desde que as mercadorias sejam destinadas à comercialização e industrialização.
+Contudo, o § 1º, do art. 23, prevê o <span class="pdf-hl">direito</span> <span class="pdf-hl">a</span> <span class="pdf-hl">crédito</span> <span class="pdf-hl">para</span> <span class="pdf-hl">as</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">não</span> <span class="pdf-hl">optantes</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional,</span> quando estas adquirirem de MEs e EPPs optantes, correspondente ao valor incidente de ICMS sobre a aquisição, desde que as mercadorias sejam destinadas à comercialização e industrialização.
 
-Explique-se melhor: somente as empresas não optantes do Simples Nacional podem registrar crédito de ICMS. As optantes não podem fazê-lo. Isso é fato! O que se permite no § 1º é o crédito (pela adquirente) do que foi pago pela optante do Simples, quando vendeu mercadorias para outra empresa não optante do referido regime.
+Em termos mais precisos, somente as empresas não optantes do Simples Nacional podem registrar crédito de ICMS; as optantes não podem fazê-lo. O que se permite no § 1º é o crédito (pela adquirente) do que foi pago pela optante do Simples, quando vendeu mercadorias para outra empresa não optante do referido regime.
 
-Destaque-se que o § 4º do art. 23, da LC 123/06, não permite que os adquirentes não optantes façam o registro do crédito, nas seguintes situações:
+Destaque-se que o § 4º do art. 23, da LC 123/06, **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">permite</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">adquirentes</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">optantes</span> <span class="pdf-hl-red">façam</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">registro</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">crédito</span>**, nas seguintes situações:
 
 I - a microempresa ou empresa de pequeno porte estiver sujeita à tributação do ICMS no Simples Nacional por valores fixos mensais;
 
@@ -49378,35 +49370,35 @@ II - a microempresa ou a empresa de pequeno porte não informar a alíquota de q
 
 III - houver isenção estabelecida pelo Estado ou Distrito Federal que abranja a faixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês da operação.
 
-IV - o remetente da operação ou prestação considerar, por opção, que a alíquota determinada na forma do caput e dos §§ 1o e 2o do art. 18 desta Lei Complementar deverá incidir sobre a receita recebida no mês.
+IV - **o remetente da operação ou prestação considerar, por opção**, que a alíquota determinada na forma do caput e dos §§ 1o e 2o do art. 18 desta Lei Complementar deverá incidir sobre a receita recebida no mês.
 
-Imagine o caso de uma indústria optante pelo Simples Nacional. Devido à sua opção, não pode creditar o ICMS pago nas operações anteriores. Portanto, na aquisição de insumos, o que foi pago de ICMS não pode ser compensado.
+Considere-se o caso de uma indústria optante pelo Simples Nacional. Devido à sua opção, não pode creditar o ICMS pago nas operações anteriores. Portanto, na aquisição de insumos, o que foi pago de ICMS não pode ser compensado.
 
-Ainda que a empresa adquirente (quando não optante) possa se creditar do ICMS pago pela indústria que optou pelo Simples Nacional, você viu que o ICMS relativo aos insumos deixou de ser recuperado.
+Ainda que a empresa adquirente (quando não optante) possa se creditar do ICMS pago pela indústria que optou pelo Simples Nacional, o ICMS relativo aos insumos deixou de ser recuperado.
 
-Pensando nisso, o legislador previu no § 5º, do mesmo art. 23, a seguinte regra:
+Considerando essa situação, o legislador previu no § 5º, do mesmo art. 23, a seguinte regra:
 
-§ 5º Mediante deliberação exclusiva e unilateral dos Estados e do Distrito Federal, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária não optantes pelo Simples Nacional crédito correspondente ao ICMS incidente sobre os insumos utilizados nas mercadorias adquiridas de indústria optante pelo Simples Nacional, sendo vedado o estabelecimento de diferenciação no valor do crédito em razão da procedência dessas mercadorias.
+§ 5º Mediante **deliberação exclusiva e unilateral dos Estados e do Distrito Federal**, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária não optantes pelo Simples Nacional **<span class="pdf-hl">crédito</span> <span class="pdf-hl">correspondente</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">ICMS</span> <span class="pdf-hl">incidente</span> <span class="pdf-hl">sobre</span> <span class="pdf-hl">os</span> <span class="pdf-hl">insumos</span> <span class="pdf-hl">utilizados</span> <span class="pdf-hl">nas</span> <span class="pdf-hl">mercadorias</span> <span class="pdf-hl">adquiridas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">indústria</span> <span class="pdf-hl">optante</span> <span class="pdf-hl">pelo</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional</span>**, **<span class="pdf-hl-red">sendo</span> <span class="pdf-hl-red">vedado</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">estabelecimento</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">diferenciação</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">valor</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">crédito</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">razão</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">procedência</span> <span class="pdf-hl-red">dessas</span> <span class="pdf-hl-red">mercadorias</span>**.
 
-Pela redação do dispositivo supracitado, perceba que deve haver deliberação exclusiva e unilateral dos Estados e do DF para que o crédito se torne possível. Ademais, o benefício somente é aplicável quando a optante é indústria.
+Pela redação do dispositivo supracitado, verifica-se que deve haver deliberação exclusiva e unilateral dos Estados e do DF para que o crédito se torne possível. Ademais, o benefício **somente é aplicável quando a optante é indústria**.
 
--O optante pelo Simples Nacional nunca credita.
+**-O optante pelo Simples Nacional nunca credita.**
 
--O adquirente (se for não optante) pode creditar o valor pago pelo alienante optante pelo Simples.
+**-O adquirente (se for não optante) pode creditar o valor pago pelo alienante optante pelo Simples.**
 
--É possível creditar também o valor relativo aos insumos, quando houver deliberação exclusiva e unilateral dos Estados e DF.
+**-É possível creditar <span class="pdf-hl-red">também</span> o valor relativo aos insumos, quando houver deliberação exclusiva e unilateral dos Estados e DF.**
 
-Peraí, professor! E quanto ao IPI? É possível escriturar o crédito?
+Quanto ao IPI, questiona-se se é possível escriturar o crédito.
 
-Ao IPI aplica-se a mesma regra geral do caput do art. 23, da LC 123/2006: as microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional. Sendo o IPI imposto abrangido pelo Simples Nacional, as ME e EPP optantes por tal regime não podem se beneficiar do crédito de IPI!
+Ao IPI aplica-se a mesma regra geral do caput do art. 23, da LC 123/2006: as microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional. Sendo o IPI imposto abrangido pelo Simples Nacional, as ME e EPP optantes por tal regime não podem se beneficiar do crédito de IPI.
 
-Por fim, deve ser ressaltado que as MEs e EPPs optantes pelo Simples Nacional não podem utilizar ou destinar qualquer valor a título de incentivo fiscal:
+Por fim, deve ser ressaltado que as MEs e EPPs optantes pelo Simples Nacional não poderão utilizar ou destinar qualquer valor a título de incentivo fiscal:
 
 Art. 24. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não poderão utilizar ou destinar qualquer valor a título de incentivo fiscal.
 
-Observação: Memorize esse dispositivo, pois já caiu em provas!!!
+Observação: Trata-se de dispositivo de relevância recorrente em exames.
 
-Agora vejamos alguns detalhes adicionais acrescentados à CF/88 pela EC 132/2023, relativos ao IBS e à CBS:
+A seguir, apresentam-se alguns detalhes adicionais acrescentados à CF/88 pela EC 132/2023, **relativos ao IBS e à CBS:**
 
 Art. 146. Cabe à lei complementar:
 
@@ -49420,7 +49412,7 @@ II - será permitida a apropriação de créditos dos tributos previstos nos art
 
 A Reforma Tributária acrescentou os §§ 2º e 3º ao art. 146, relativamente ao Simples Nacional, para adequá-lo à tributação pelo IBS e CBS.
 
-A primeira regra a saber é que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
+A primeira regra estabelece que a empresa optante pelo Simples Nacional poderá também fazer opção por apurar e recolher o IBS e a CBS dentro do Simples Nacional ou não. Se a opção for pelo recolhimento por fora do Simples, tais tributos não serão cobrados juntamente com os demais tributos incluídos na sistemática do Simples, devendo ser recolhidos em separado.
 
 Por outro lado, se o contribuinte fizer opção pelo recolhimento por meio do regime único (Simples), enquanto mantiver tal opção, se sujeitará às seguintes regras:
 
@@ -49438,7 +49430,7 @@ Neste caso, extraem-se as seguintes conclusões:
 
 #### Da Sociedade de Propósito Específico
 
-Vamos falar sobre as Sociedades de Propósito Específico (SPEs), formadas por micro e pequenas empresas. Para começar, retiramos um trecho do site do SEBRAE1:
+As Sociedades de Propósito Específico (SPEs) são formadas por micro e pequenas empresas. Conforme trecho extraído do site do SEBRAE1:
 
 As SPE constituídas de pequenos negócios optantes pelo Simples Nacional são empresas com o objetivo de aumentar a competitividade de suas sócias, por meio da união de esforços para compras, revendas e promoção tanto no mercado interno quanto no externo. Trata-se de uma forma de viabilizar as Centrais de Compra, as Centrais de Venda e o Marketing Coletivo para os pequenos negócios, exercendo atividade de comércio (compra e venda de bens) e a sua respectiva promoção.
 
@@ -49446,81 +49438,81 @@ Em todos os casos, a principal finalidade da SPE deverá ser a colaboração par
 
 Para não perder o foco de beneficiar as micro e pequenas empresas, o artigo 56 da Lei Geral apresenta explicitamente várias particularidades e vedações às SPE constituídas por micro e pequenas empresas – MPE. Trata-se de uma forma de diferenciação das demais SPE, geralmente constituídas por empresas maiores.
 
-Já que o próprio SEBRAE citou o art. 56, da LC 123/2006, vejamos a sua redação na íntegra:
+A redação integral do art. 56 da LC 123/2006, citado pelo SEBRAE, dispõe:
 
 Art. 56. As microempresas ou as empresas de pequeno porte poderão realizar negócios de compra e venda de bens e serviços para os mercados nacional e internacional, por meio de sociedade de propósito específico, nos termos e condições estabelecidos pelo Poder Executivo federal. (Redação dada pela Lei Complementar nº 147, de 2014)
 
 Uma SPE voltada para ME/EPP tem como objetivo realizar negócios de compra e venda de bens e serviços para os mercados nacional e internacional. Assim, é importante observar o disposto a seguir, acerca da SPE:
 
-Observação: Não poderão integrar este tipo de SPE as pessoas jurídicas não optantes pelo Simples Nacional.
+<span class="pdf-hl-red">Observação:</span> Não poderão integrar este tipo de SPE as pessoas jurídicas não optantes pelo Simples Nacional.
 
-“Prof, eu aprendi que uma ME/EPP não pode de nenhum modo participar do capital social de outra empresa. Então, como fica a questão da SPE?” Excelente pergunta!
+Questiona-se, diante da regra geral segundo a qual uma ME/EPP não pode participar do capital social de outra empresa, como se disciplina a questão da SPE.
 
-O legislador criou exceção no § 5º, do art. 3º, para esses tipos de situações. Vejamos:
+O legislador criou exceção no § 5º, do art. 3º, para esses tipos de situações:
 
 00b272010aRCRD
 
 Art. 3º:
 
-§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+§ 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital <em>de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na</em> sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
 
-Mas como tudo tem limite, vejamos as limitações da SPE. Primeiramente, a microempresa ou a empresa de pequeno porte não poderá participar simultaneamente de mais de uma sociedade de propósito específico.
+Entretanto, existem limitações aplicáveis à SPE. Primeiramente, a microempresa ou a empresa de pequeno porte **não poderá participar simultaneamente de mais de uma sociedade de propósito específico.**
 
-A inobservância dessa limitação acarretará a responsabilidade solidária das microempresas ou empresas de pequeno porte sócias da sociedade de propósito específico na hipótese em que seus titulares, sócios ou administradores conhecessem ou devessem conhecer tal inobservância.
+A inobservância dessa limitação **<span class="pdf-hl">acarretará</span> <span class="pdf-hl">a</span> <span class="pdf-hl">responsabilidade</span> <span class="pdf-hl">solidária</span>** das microempresas ou empresas de pequeno porte sócias da sociedade de propósito específico na hipótese em que seus titulares, sócios ou administradores conhecessem ou devessem conhecer tal inobservância.
 
 A sociedade de propósito específico não poderá:
 
-I - ser filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+<span class="pdf-hl">I</span> - ser filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
 
-II - ser constituída sob a forma de cooperativas, inclusive de consumo;
+<span class="pdf-hl">II</span> - ser constituída sob a forma de cooperativas, inclusive de consumo;
 
-III - participar do capital de outra pessoa jurídica;
+<span class="pdf-hl">III</span> - participar do capital de outra pessoa jurídica;
 
-IV - exercer atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
+<span class="pdf-hl">IV</span> - exercer atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
 
-V - ser resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+<span class="pdf-hl">V</span> - ser resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
 
-VI - exercer a atividade vedada às microempresas e empresas de pequeno porte optantes pelo Simples Nacional.
+<span class="pdf-hl">VI</span> - exercer a atividade vedada às microempresas e empresas de pequeno porte optantes pelo Simples Nacional.
 
-Então, preste atenção ao inciso III:
+Destaca-se o inciso III.
 
 Ademais, estas SPE devem observar o seguinte:
 
-I - terá seus atos arquivados no Registro Público de Empresas Mercantis;
+<span class="pdf-hl">I</span> - terá seus atos arquivados no Registro Público de Empresas Mercantis;
 
-II - terá por finalidade realizar:
+<span class="pdf-hl">II</span> - terá por finalidade realizar:
 
-a) operações de compras para revenda às microempresas ou empresas de pequeno porte que sejam suas sócias;
+<span class="pdf-hl">a)</span> operações de compras para revenda às microempresas ou empresas de pequeno porte que sejam suas sócias;
 
-b) operações de venda de bens adquiridos das microempresas e empresas de pequeno porte que sejam suas sócias para pessoas jurídicas que não sejam suas sócias;
+<span class="pdf-hl">b)</span> operações de venda de bens adquiridos das microempresas e empresas de pequeno porte que sejam suas sócias para pessoas jurídicas que não sejam suas sócias;
 
-III - poderá exercer atividades de promoção dos bens referidos na alínea b do inciso II deste parágrafo;
+<span class="pdf-hl">III</span> - poderá exercer atividades de promoção dos bens referidos na alínea b do inciso II deste parágrafo;
 
-IV - apurará o imposto de renda das pessoas jurídicas com base no lucro real, devendo manter a escrituração dos livros Diário e Razão;
+<span class="pdf-hl">IV</span> - apurará o imposto de renda das pessoas jurídicas com base no lucro real, devendo manter a escrituração dos livros Diário e Razão;
 
-V - apurará a Cofins e a Contribuição para o PIS/Pasep de modo não-cumulativo;
+<span class="pdf-hl">V</span> - apurará a Cofins e a Contribuição para o PIS/Pasep de modo não-cumulativo;
 
-VI - exportará, exclusivamente, bens a ela destinados pelas microempresas e empresas de pequeno porte que dela façam parte;
+<span class="pdf-hl">VI</span> - exportará, exclusivamente, bens a ela destinados pelas microempresas e empresas de pequeno porte que dela façam parte;
 
-VII - será constituída como sociedade limitada;
+<span class="pdf-hl">VII</span> - será constituída como sociedade limitada;
 
-VIII - deverá, nas revendas às microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições realizadas para revenda; e
+<span class="pdf-hl">VIII</span> - deverá, nas revendas às microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições realizadas para revenda; e
 
-IX - deverá, nas revendas de bens adquiridos de microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições desses bens.
+<span class="pdf-hl">IX</span> - deverá, nas revendas de bens adquiridos de microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições desses bens.
 
-Outra observação importante é que a aquisição de bens destinados à exportação pela sociedade de propósito específico não gera direito a créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
+Outra observação importante é que **a aquisição de bens destinados à exportação** pela sociedade de propósito específico **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">gera</span> <span class="pdf-hl-red">direito</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">créditos</span> <span class="pdf-hl-red">relativos</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">impostos</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">contribuições</span> <span class="pdf-hl-red">abrangidos</span> <span class="pdf-hl-red">pelo</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional.</span>**
 
-O art. 18, § 7º, da LC 123/2006, estabelece que a SPE que houver adquirido mercadorias de ME/EPP que seja sua sócia, bem como a empresa comercial exportadora (vamos chamar de ECE) que houver adquirido mercadorias ou serviços de empresa optante pelo Simples Nacional, com o fim específico de exportação para o exterior, que, no prazo de 180 dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora.
+O art. 18, § 7º, da LC 123/2006, estabelece que a SPE que houver adquirido mercadorias de ME/EPP que seja sua sócia, bem como a empresa comercial exportadora (denominada ECE) que houver adquirido mercadorias ou serviços de empresa optante pelo Simples Nacional, com o fim específico de exportação para o exterior, que, no prazo de 180 dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora.
 
-Existe regra semelhante a essa na legislação do IPI, aplicável à empresa comercial exportadora. Afinal, há forte desoneração tributária nas receitas decorrentes de exportação. Então, logicamente, espera-se que a SPE ou ECE faça logo a exportação (dentro do prazo de 180 dias), ou pague os tributos devidos, com juros e multa de mora.
+Existe regra semelhante a essa na legislação do IPI, aplicável à empresa comercial exportadora. Afinal, há forte desoneração tributária nas receitas decorrentes de exportação. Portanto, espera-se que a SPE ou ECE realize a exportação dentro do prazo de 180 dias, ou pague os tributos devidos, com juros e multa de mora.
 
 Além disso, relativamente à contribuição patronal previdenciária, devida pela vendedora, a SPE ou ECE deverão recolher o valor correspondente a 11% do valor das mercadorias não exportadas.
 
-E ainda, não poderão deduzir do montante devido qualquer valor a título de crédito de IPI da Contribuição para o PIS/PASEP ou da COFINS, decorrente da aquisição das mercadorias e serviços objeto da incidência.
+E ainda, **<span class="pdf-hl">não</span> <span class="pdf-hl">poderão</span> <span class="pdf-hl">deduzir</span> <span class="pdf-hl">do</span> <span class="pdf-hl">montante</span> <span class="pdf-hl">devido</span> <span class="pdf-hl">qualquer</span> <span class="pdf-hl">valor</span> <span class="pdf-hl">a</span> <span class="pdf-hl">título</span> <span class="pdf-hl">de</span> <span class="pdf-hl">crédito</span> <span class="pdf-hl">de</span> <span class="pdf-hl">IPI</span> <span class="pdf-hl">da</span> <span class="pdf-hl">Contribuição</span> <span class="pdf-hl">para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">PIS/PASEP</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">da</span> <span class="pdf-hl">COFINS</span>**, decorrente da aquisição das mercadorias e serviços objeto da incidência.
 
-E se porventura a SPE ou ECE tiverem alienado ou utilizado as mercadorias que deveriam ter sido exportadas, deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno
+Caso a SPE ou ECE tenha alienado ou utilizado as mercadorias que deveriam ter sido exportadas, deverá pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno.
 
-(Pref. Marília-Fiscal de Renda/2023) Para fins dos efeitos da Lei Complementar no 123/06, consideram-se microempresas ou empresas de pequeno porte, aquelas a que se refere, desde que aufiram, em cada ano-calendário o valor de receita bruta que estabelece. Tratando-se de empresa de pequeno porte, a receita bruta auferida deve ser superior a R$ 360.000,00 e igual ou inferior a
+<span class="pdf-hl">(Pref.</span> <span class="pdf-hl">Marília-Fiscal</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Renda/2023)</span> Para fins dos efeitos da Lei Complementar no 123/06, consideram-se microempresas ou empresas de pequeno porte, aquelas a que se refere, desde que aufiram, em cada ano-calendário o valor de receita bruta que estabelece. Tratando-se de empresa de pequeno porte, a receita bruta auferida deve ser superior a R$ 360.000,00 e igual ou inferior a
 
 A) R$ 480.000,00.
 
@@ -49532,17 +49524,17 @@ D) R$ 4.800.000,00.
 
 E) R$ 5.400.000,00.
 
-Comentário: O limite máximo de ingresso no Simples Nacional como empresa de pequeno porte é a receita bruta de até R$ 4.800.000,00.
+<span class="pdf-hl">Comentário:</span> O limite máximo de ingresso no Simples Nacional como empresa de pequeno porte é a receita bruta de até R$ 4.800.000,00.
 
 Gabarito: Letra D
 
-(SEFAZ-DF-Auditor Fiscal/2020) A lei que institui esse estatuto destina-se a dar tratamento diferenciado às micro e pequenas empresas no que se refere tanto às obrigações principais quanto às acessórias.
+<span class="pdf-hl">(SEFAZ-DF-Auditor</span> <span class="pdf-hl">Fiscal/2020)</span> A lei que institui esse estatuto destina-se a dar tratamento diferenciado às micro e pequenas empresas no que se refere tanto às obrigações principais quanto às acessórias.
 
-Comentário: O art. 1º da LC 123/2006 estabelece que a referida norma estabelece normas gerais relativas ao tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte no âmbito dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, abrangendo, inclusive, as obrigações acessórias.
+<span class="pdf-hl">Comentário:</span> O art. 1º da LC 123/2006 estabelece que a referida norma estabelece normas gerais relativas ao tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte no âmbito dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, abrangendo, inclusive, as obrigações acessórias.
 
-Gabarito: Correta
+<span class="pdf-hl">Gabarito:</span> <span class="pdf-hl">Correta</span>
 
-(ISS-Manaus-Auditor Fiscal/2019) A Lei Complementar no 123/2006 estabelece que o Simples Nacional implica o recolhimento mensal, mediante documento único de arrecadação, de diversos impostos e contribuições de competência dos Municípios, dos Estados e da União. Os impostos de competência municipal sujeitos a esta forma de recolhimento mensal são
+<span class="pdf-hl">(ISS-Manaus-Auditor</span> <span class="pdf-hl">Fiscal/2019)</span> A Lei Complementar no 123/2006 estabelece que o Simples Nacional implica o recolhimento mensal, mediante documento único de arrecadação, de diversos impostos e contribuições de competência dos Municípios, dos Estados e da União. Os impostos de competência municipal sujeitos a esta forma de recolhimento mensal são
 
 a) o IPTU, excluídas as hipóteses em que ele é devido relativamente à substituição tributária.
 
@@ -49556,19 +49548,19 @@ e) o ISS devido na importação de serviços.
 
 Comentário:
 
-Alternativa A: O IPTU não está incluído no Simples Nacional, e nenhum outro imposto sobre propriedade ou transmissão de propriedade. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">A:</span> O IPTU não está incluído no Simples Nacional, e nenhum outro imposto sobre propriedade ou transmissão de propriedade. Alternativa errada.
 
-Alternativa B: O ITBI não está incluído no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">B:</span> O ITBI não está incluído no Simples Nacional. Alternativa errada.
 
-Alternativa C: A taxa de lixo não se inclui no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">C:</span> A taxa de lixo não se inclui no Simples Nacional. Alternativa errada.
 
-Alternativa D: Exatamente! Como regra, o ISS está incluído no Simples Nacional, excetuadas as hipóteses em que ele é devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte, e em relação à importação de serviços. Alternativa correta.
+Alternativa D: Como regra, o ISS está incluído no Simples Nacional, excetuadas as hipóteses em que ele é devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte, e em relação à importação de serviços. Alternativa correta.
 
-Alternativa E: O ISS devido na importação de serviços não está incluído no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">E:</span> O ISS devido na importação de serviços não está incluído no Simples Nacional. Alternativa errada.
 
 Gabarito: Letra D
 
-(ISS-São José do Rio Preto-SP-Auditor Fiscal/2019) O tratamento diferenciado e favorecido dispensado às microempresas e empresas de pequeno porte, tal como estabelecido na Lei complementar federal nº 123/2006, que instituiu o denominado Simples Nacional, não se aplica a pessoas jurídicas constituídas
+<span class="pdf-hl">(ISS-São</span> <span class="pdf-hl">José</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Rio</span> <span class="pdf-hl">Preto-SP-Auditor</span> <span class="pdf-hl">Fiscal/2019)</span> O tratamento diferenciado e favorecido dispensado às microempresas e empresas de pequeno porte, tal como estabelecido na Lei complementar federal nº 123/2006, que instituiu o denominado Simples Nacional, não se aplica a pessoas jurídicas constituídas
 
 a) sob a forma unipessoal, bem assim ao empresário individual.
 
@@ -49582,19 +49574,19 @@ e) sob a forma de cooperativas, salvo as de consumo.
 
 Comentário:
 
-Alternativa A: O empresário individual foi incluído no Simples Nacional, constando expressamente do art. 3º, da LC 123/2006. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">A:</span> O empresário individual foi incluído no Simples Nacional, constando expressamente do art. 3º, da LC 123/2006. Alternativa errada.
 
-Alternativa B: Não há qualquer vedação nesse sentido na LC 123/2006. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">B:</span> Não há qualquer vedação nesse sentido na LC 123/2006. Alternativa errada.
 
-Alternativa C: Esta alternativa não foi definida como gabarito porque a sociedade empresária, como regra, pode ingressar no Simples Nacional. Porém a sociedade por ações não pode se beneficiar desse regime. Para estar correta, os dois acasos citados deveriam estar proibidos de ingressarem no Simples Nacional, o que não ocorreu. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">C:</span> Esta alternativa não foi definida como gabarito porque a sociedade empresária, como regra, pode ingressar no Simples Nacional. Porém a sociedade por ações não pode se beneficiar desse regime. Para estar correta, os dois acasos citados deveriam estar proibidos de ingressarem no Simples Nacional, o que não ocorreu. Alternativa errada.
 
-Alternativa D: A pessoa jurídica que aufira receita bruta anual superior a R$ 360.000,00 pode se manter no Simples Nacional, passando a ser considerada Empresa de Pequeno Porte (EPP). Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">D:</span> A pessoa jurídica que aufira receita bruta anual superior a R$ 360.000,00 pode se manter no Simples Nacional, passando a ser considerada Empresa de Pequeno Porte (EPP). Alternativa errada.
 
-Alternativa E: Realmente, o Simples Nacional não se aplica às pessoas jurídicas constituídas sob a forma de cooperativas, salvo as cooperativas de consumo. Alternativa correta.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">E:</span> Realmente, o Simples Nacional não se aplica às pessoas jurídicas constituídas sob a forma de cooperativas, salvo as cooperativas de consumo. Alternativa correta.
 
 Gabarito: Letra E
 
-(TJ-BA-Juiz Estadual/2019) Observados os requisitos legais, o SIMPLES Nacional permite o recolhimento mensal, mediante documento único de arrecadação, entre outros,
+<span class="pdf-hl">(TJ-BA-Juiz</span> <span class="pdf-hl">Estadual/2019)</span> Observados os requisitos legais, o SIMPLES Nacional permite o recolhimento mensal, mediante documento único de arrecadação, entre outros,
 
 a) do imposto de importação, do ISSQN e do IOF.
 
@@ -49608,19 +49600,19 @@ e) do ITR, da contribuição para o PIS/PASEP e da contribuição para o FGTS.
 
 Comentário:
 
-Alternativa A: O II e o IOF não estão inclusos no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">A:</span> O II e o IOF não estão inclusos no Simples Nacional. Alternativa errada.
 
-Alternativa B: O ITR e o IOF não estão inclusos no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">B:</span> O ITR e o IOF não estão inclusos no Simples Nacional. Alternativa errada.
 
-Alternativa C: Todos os tributos citados estão inclusos no Simples Nacional. Alternativa correta.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">C:</span> Todos os tributos citados estão inclusos no Simples Nacional. Alternativa correta.
 
-Alternativa D: A contribuição para o FGTS não está inclusa no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">D:</span> A contribuição para o FGTS não está inclusa no Simples Nacional. Alternativa errada.
 
-Alternativa E: O ITR e a contribuição para o FGTS não inclusos no Simples Nacional. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">E:</span> O ITR e a contribuição para o FGTS não inclusos no Simples Nacional. Alternativa errada.
 
 Gabarito: Letra C
 
-(SEFAZ-RS-Auditor Fiscal/2019) O Simples Nacional
+<span class="pdf-hl">(SEFAZ-RS-Auditor</span> <span class="pdf-hl">Fiscal/2019)</span> O Simples Nacional
 
 a) depende, para o seu ingresso, da formalização dessa opção pelas sociedades empresariais.
 
@@ -49634,19 +49626,19 @@ e) é inaplicável a sociedade limitada cujas cotas sociais pertençam, em um te
 
 Comentário:
 
-Alternativa A: De fato, para ingressar no Simples Nacional, a sociedade empresarial precisa formalizar sua opção por tal regime. Alternativa correta.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">A:</span> De fato, para ingressar no Simples Nacional, a sociedade empresarial precisa formalizar sua opção por tal regime. Alternativa correta.
 
-Alternativa B: O Simples Nacional é sempre facultativo para MEs e EPPs. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">B:</span> O Simples Nacional é sempre facultativo para MEs e EPPs. Alternativa errada.
 
-Alternativa C: No Simples Nacional foram incluídos tributos federais, estaduais e municipais, inclusive distritais. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">C:</span> No Simples Nacional foram incluídos tributos federais, estaduais e municipais, inclusive distritais. Alternativa errada.
 
-Alternativa D: Não há tal situação prevista na LC 123/06. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">D:</span> Não há tal situação prevista na LC 123/06. Alternativa errada.
 
-Alternativa E: Não existe essa restrição em relação a empregado público. Alternativa errada.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">E:</span> Não existe essa restrição em relação a empregado público. Alternativa errada.
 
 Gabarito: Letra A
 
-(SEFAZ-RS-Auditor Fiscal/2019) Uma cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento decorrente de ICMS por substituição tributária, sob o argumento de já ter realizado pagamento relativo a esse Tributo por meio do recolhimento mensal em documento único de arrecadação do Simples Nacional.
+<span class="pdf-hl">(SEFAZ-RS-Auditor</span> <span class="pdf-hl">Fiscal/2019)</span> Uma cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento decorrente de ICMS por substituição tributária, sob o argumento de já ter realizado pagamento relativo a esse Tributo por meio do recolhimento mensal em documento único de arrecadação do Simples Nacional.
 
 De acordo com a Lei Complementar n.º 123/2006, o argumento apresentado pela cooperativa a) é válido caso, de fato, o tributo tenha sido integralmente pago na forma do Simples Nacional.
 
@@ -49658,71 +49650,71 @@ d) não é válido, pois, embora essa cooperativa possa recolher o ICMS mediante
 
 e) não é válido, pois, embora essa cooperativa possa se enquadrar como microempresa, ela não pode aderir ao Simples Nacional.
 
-Comentário: Somente as cooperativas de consumo é que podem optar pelo Simples Nacional, o que não é o caso da questão. Ademais, ainda que pudesse, o ICMS nas operações sujeitas ao regime de substituição tributária não está incluído no documento mensal de arrecadação do Simples Nacional (DAS), conforme art. 13, § 1º, XIII, a, da LC 123/06.
+<span class="pdf-hl">Comentário:</span> Somente as cooperativas de consumo é que podem optar pelo Simples Nacional, o que não é o caso da questão. Ademais, ainda que pudesse, o ICMS nas operações sujeitas ao regime de substituição tributária não está incluído no documento mensal de arrecadação do Simples Nacional (DAS), conforme art. 13, § 1º, XIII, a, da LC 123/06.
 
 Gabarito: Letra C
 
 ### DOS BENEFÍCIOS E INCENTIVOS FISCAIS
 
-O art. 18, § 18, da LC 123/06, prevê a possibilidade de os Estados, Distrito Federal e Municípios estabelecerem, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário.
+O art. 18, § 18, da LC 123/06, prevê a possibilidade de os Estados, Distrito Federal e Municípios estabelecerem, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, <span class="pdf-hl">valores</span> <span class="pdf-hl">fixos</span> <span class="pdf-hl">mensais</span> <span class="pdf-hl">para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">recolhimento</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ICMS</span> <span class="pdf-hl">e</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ISS</span> <span class="pdf-hl">devido</span> <span class="pdf-hl">por</span> <span class="pdf-hl">microempresa</span> <span class="pdf-hl">que</span> <span class="pdf-hl">aufira</span> <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span>, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário.
 
-Outra possibilidade é a concessão de redução ou isenção de ICMS ou ISS devido por microempresa ou empresa de pequeno porte, conforme § 20, do art. 18.
+Outra possibilidade é a **<span class="pdf-hl-red">concessão</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">redução</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">isenção</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ICMS</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">ISS</span> <span class="pdf-hl-red">devido</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">microempresa</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">empresa</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">porte</span>**, conforme § 20, do art. 18.
 
 O art. 31, da Resolução CGSN 140/2018, estabelece que:
 
 Art. 31 - O Estado, o Distrito Federal ou o Município tem competência para, com relação à ME ou à EPP optante pelo Simples Nacional, na forma prevista nesta Resolução: (Lei Complementar nº 123, de 2006, art. 18, §§ 18, 20 e 20-A)
 
-I - conceder isenção ou redução do ICMS ou do ISS; e
+<em>I - conceder isenção ou redução do ICMS ou do ISS; e</em>
 
 II - estabelecer valores fixos para recolhimento do ICMS ou do ISS.
 
 Parágrafo único. Quanto ao ISS, os benefícios de que tratam os incisos I e II do caput não poderão resultar em percentual menor do que 2% (dois por cento), exceto para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa à Lei Complementar nº 116, de 2003. (Lei Complementar nº 116, de 31 de julho de 2003, art. 8º-A, § 1º)
 
-Primeiramente, vamos falar sobre as isenções ou reduções do ICMS ou do ISS.
+Primeiramente, trata-se das isenções ou reduções do ICMS ou do ISS.
 
-Se você estuda ou já estudou ICMS, sabe que a concessão de benefícios fiscais desse imposto fica sujeita à deliberação conjunta dos Estados da federação. Mas aqui em nosso caso é diferente, e vale tanto para os Estados (em relação ao ICMS) como para os Municípios (em relação ao ISS). Assim, a concessão pode ocorrer (art. 18, § 20-A, da LC 123/06):
+Em regra geral, no âmbito do ICMS, a concessão de benefícios fiscais desse imposto fica sujeita à deliberação conjunta dos Estados da federação. Todavia, no caso do Simples Nacional, a sistemática é diferente, valendo tanto para os Estados (em relação ao ICMS) como para os Municípios (em relação ao ISS). Assim, a concessão pode ocorrer (art. 18, § 20-A, da LC 123/06):
 
-I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente; e
+<span class="pdf-hl">I</span> - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente; e
 
-II - de modo diferenciado para cada ramo de atividade.
+<span class="pdf-hl">II</span> - de modo diferenciado para cada ramo de atividade.
 
-Caso o Estado, o Distrito Federal ou o Município opte por aplicar percentuais de redução diferenciados para cada faixa de receita bruta, estes devem constar da respectiva legislação, de forma a facilitar o processo de geração do Documento de Arrecadação do Simples Nacional (DAS) pelo contribuinte.
+Caso o Estado, o Distrito Federal ou o Município opte por aplicar **percentuais de redução diferenciados para cada faixa de receita bruta**, estes devem constar da respectiva legislação, de forma a facilitar o processo de geração do Documento de Arrecadação do Simples Nacional (DAS) pelo contribuinte.
 
 Deverão constar da legislação veiculadora da isenção ou redução da base de cálculo todas as condições a serem observadas pela ME ou EPP, inclusive o percentual de redução aplicável a cada faixa de receita bruta anual ou a todas as faixas.
 
-Salvo disposição em contrário do respectivo ente federado, para fins de concessão dos benefícios previstos no art. 31, será considerada a receita bruta total acumulada auferida nos mercados interno e externo.
+Salvo disposição em contrário do respectivo ente federado, para fins de concessão dos benefícios previstos no art. 31, **<span class="pdf-hl-red">será</span> <span class="pdf-hl-red">considerada</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">receita</span> <span class="pdf-hl-red">bruta</span> <span class="pdf-hl-red">total</span> <span class="pdf-hl-red">acumulada</span> <span class="pdf-hl-red">auferida</span> <span class="pdf-hl-red">nos</span> <span class="pdf-hl-red">mercados</span> <span class="pdf-hl-red">interno</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">externo.</span>**
 
-O § 20-B do art. 18, da LC 123/06, ainda estabelece a possibilidade de a União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo Simples Nacional, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão.
+O § 20-B do art. 18, da LC 123/06, ainda estabelece a possibilidade de a União, os Estados e o Distrito Federal poderem, em lei específica destinada à ME ou EPP optante pelo Simples Nacional, **estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica**, discriminando a abrangência da sua concessão.
 
 Art. 24. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não poderão utilizar ou destinar qualquer valor a título de incentivo fiscal.
 
-Agora, vamos para a definição do Comitê Gestor em relação aos valores fixos de ICMS e ISS, que ocorreu na Resolução CGSM n° 140/2018, art. 33:
+Quanto à definição do Comitê Gestor em relação aos valores fixos de ICMS e ISS, disciplina o art. 33 da Resolução CGSM n° 140/2018:
 
 Art. 33. Os Estados, o Distrito Federal e os Municípios, no âmbito de suas respectivas competências, independentemente da receita bruta auferida no mês pelo contribuinte, poderão adotar valores fixos mensais, inclusive por meio de regime de estimativa fiscal ou arbitramento, para o recolhimento do ICMS e do ISS devido por ME que tenha auferido receita bruta total acumulada, nos mercados interno e externo, conjuntamente, no ano-calendário anterior, de até R$ 360.000,00 (trezentos e sessenta mil reais), observado o disposto neste artigo. (Lei Complementar nº 123, de 2006, art. 18, § 18)
 
-Uma vez estabelecidos os valores fixos estabelecidos pelos Estados, pelo Distrito Federal e pelos Municípios em determinado ano-calendário, só serão aplicados a partir do ano-calendário seguinte. Além disso, deverão abranger todas as empresas ou apenas aquelas que se situem em determinado ramo de atividade, que tenham, em qualquer caso, auferido receita bruta no ano-calendário anterior.
+Uma vez estabelecidos os valores fixos estabelecidos pelos Estados, pelo Distrito Federal e pelos Municípios em determinado ano-calendário, **só serão aplicados a partir do ano-calendário seguinte.** Além disso, deverão abranger **<span class="pdf-hl-red">todas</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">empresas</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">apenas</span> <span class="pdf-hl-red">aquelas</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">situem</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">determinado</span> <span class="pdf-hl-red">ramo</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">atividade</span>**, que tenham, em qualquer caso, auferido receita bruta no ano-calendário anterior.
 
 Os valores fixos mensais estabelecidos no caput não poderão exceder a:
 
-I - para a ME que no ano-calendário anterior tenha auferido receita bruta de até R$ 180.000,00:
+**<span class="pdf-hl">I</span> - <span class="pdf-hl">para</span> <span class="pdf-hl">a</span> <span class="pdf-hl">ME</span> <span class="pdf-hl">que</span> <span class="pdf-hl">no</span> <span class="pdf-hl">ano-calendário</span> <span class="pdf-hl">anterior</span> <span class="pdf-hl">tenha</span> <span class="pdf-hl">auferido</span> <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span> <span class="pdf-hl">de</span> <span class="pdf-hl">até</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">180.000,00:</span>**
 
-a) R$ 108,00, no caso de ICMS; e
+<span class="pdf-hl-red">a)</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">108,00,</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">caso</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ICMS;</span> <span class="pdf-hl-red">e</span>
 
-b) R$ 162,75, no caso de ISS; e
+<span class="pdf-hl-red">b)</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">162,75,</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">caso</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ISS;</span> <span class="pdf-hl-red">e</span>
 
-II - para a ME que no ano-calendário anterior tenha auferido receita bruta entre R$ 180.000,00 e R$ 360.000,00:
+**<span class="pdf-hl">II</span> - <span class="pdf-hl">para</span> <span class="pdf-hl">a</span> <span class="pdf-hl">ME</span> <span class="pdf-hl">que</span> <span class="pdf-hl">no</span> <span class="pdf-hl">ano-calendário</span> <span class="pdf-hl">anterior</span> <span class="pdf-hl">tenha</span> <span class="pdf-hl">auferido</span> <span class="pdf-hl">receita</span> <span class="pdf-hl">bruta</span> <span class="pdf-hl">entre</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">180.000,00</span> <span class="pdf-hl">e</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">360.000,00:</span>**
 
-a) R$ 295,50, no caso de ICMS; e
+<span class="pdf-hl-red">a)</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">295,50,</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">caso</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ICMS;</span> <span class="pdf-hl-red">e</span>
 
-b) R$ 427,50, no caso de ISS.
+<span class="pdf-hl-red">b)</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">427,50,</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">caso</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ISS.</span>
 
 Fica impedida de adotar os valores fixos mensais a ME que:
 
-I - possua mais de um estabelecimento;
+<span class="pdf-hl">I</span> - possua mais de um estabelecimento;
 
-II - esteja no ano-calendário de início de atividade;
+<span class="pdf-hl">II</span> - esteja no ano-calendário de início de atividade;
 
-III - exerça mais de um ramo de atividade:
+<span class="pdf-hl">III</span> - exerça mais de um ramo de atividade:
 
 a) com valores fixos distintos, para o mesmo imposto, estabelecidos pelo respectivo ente federado; ou
 
@@ -49730,29 +49722,29 @@ b) quando pelo menos um dos ramos de atividade exercido não esteja sujeito ao v
 
 Se, por algum motivo, a empresa ultrapassar o limite acima fixado, voltará a recolher o ISS e ICMS da mesma forma que as demais empresas optantes pelo Simples Nacional, a partir do mês subsequente à ocorrência do excesso.
 
-Atenção! Existe a possibilidade de ME recolher ICMS e ISS por meio de valores fixos mensais, desde que haja estabelecimento pelos Estados, Distrito Federal e Municípios, nos termos da Resolução CGSM n° 140/2018.
+Atenção: existe a possibilidade de ME recolher ICMS e ISS por meio de valores fixos mensais, desde que haja estabelecimento pelos Estados, Distrito Federal e Municípios, nos termos da Resolução CGSM n° 140/2018.
 
-O art. 34 da Resolução CGSN 140/18, dispõe que os escritórios de serviços contábeis recolherão o ISS em valor fixo, na forma prevista na legislação municipal.
+O art. 34 da Resolução CGSN 140/18, dispõe que os <span class="pdf-hl-red">escritórios</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">serviços</span> <span class="pdf-hl-red">contábeis</span> recolherão o ISS em valor fixo, na forma prevista na legislação municipal.
 
-Na hipótese de o escritório de serviços contábeis não estar autorizado pela legislação municipal a efetuar o recolhimento do ISS em valor fixo diretamente ao Município, o imposto deverá ser recolhido pelo Simples Nacional.
+Na hipótese de o escritório de serviços contábeis não estar autorizado pela legislação municipal a efetuar o recolhimento do ISS em valor fixo diretamente ao Município, **o imposto deverá ser recolhido pelo Simples Nacional.**
 
 ### DA INSCRIÇÃO E DA BAIXA DE ME/EPP
 
-O art. 4º, da LC 123/06, prevê que, na elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 âmbitos de governo, deverão considerar a unicidade do processo de registro e de legalização de empresários e de pessoas jurídicas, para tanto devendo articular as competências próprias com aquelas dos demais membros, e buscar, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, da perspectiva do usuário.
+O art. 4º, da LC 123/06, prevê que, na elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 âmbitos de governo, deverão considerar a **<span class="pdf-hl-red">unicidade</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">processo</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">registro</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">legalização</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">empresários</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pessoas</span> <span class="pdf-hl-red">jurídicas</span>**, para tanto devendo articular as competências próprias com aquelas dos demais membros, e buscar, em conjunto, **compatibilizar e integrar procedimentos**, de modo a **evitar a duplicidade de exigências e garantir a linearidade do processo, da perspectiva do usuário.**
 
 O processo de abertura, registro, alteração e baixa da microempresa e empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado,
 
 preferencialmente eletrônico, opcional para o empreendedor, observando que poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas ao estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM.
 
-Salvo casos excepcionais, a regra é que os custos ficam reduzidos a zero, inclusive prévios, relativos à abertura, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento e aos demais itens relativos ao Microempreendedor Individual, incluindo os valores referentes a taxas, a emolumentos e a demais contribuições relativas aos órgãos de registro, de licenciamento, sindicais, de regulamentação, de anotação de responsabilidade técnica, de vistoria e de fiscalização do exercício de profissões regulamentadas.
+Salvo casos excepcionais, **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">regra</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">custos</span> <span class="pdf-hl-red">ficam</span> <span class="pdf-hl-red">reduzidos</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">zero</span>**, inclusive prévios, relativos à abertura, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento e aos demais itens relativos ao Microempreendedor Individual, incluindo os valores referentes a taxas, a emolumentos e a demais contribuições relativas aos órgãos de registro, de licenciamento, sindicais, de regulamentação, de anotação de responsabilidade técnica, de vistoria e de fiscalização do exercício de profissões regulamentadas.
 
-Observação: No caso do MEI, a cobrança associativa ou oferta de serviços privados citados somente poderá ser efetuada a partir de demanda prévia do próprio MEI, firmado por meio de contrato com assinatura autógrafa, observando-se que:
+<span class="pdf-hl-red">Observação:</span> No caso do MEI, a cobrança associativa ou oferta de serviços privados citados somente poderá ser efetuada a partir de demanda prévia do próprio MEI, firmado por meio de contrato com assinatura autógrafa, observando-se que:
 
 I - para a emissão de boletos de cobrança, os bancos públicos e privados deverão exigir das instituições sindicais e associativas autorização prévia específica a ser emitida pelo CGSIM;
 
 II - o desrespeito ao disposto neste parágrafo configurará vantagem ilícita pelo induzimento ao erro em prejuízo do MEI, aplicando-se as sanções previstas em lei
 
-O agricultor familiar, identificado pela Declaração de Aptidão ao Pronaf - DAP física ou jurídica, bem como o MEI e o empreendedor de economia solidária ficam isentos de taxas e outros valores relativos à fiscalização da vigilância sanitária.
+O agricultor familiar, identificado pela Declaração de Aptidão ao Pronaf - DAP física ou jurídica, bem como o MEI e o empreendedor de economia solidária **<span class="pdf-hl-red">ficam</span> <span class="pdf-hl-red">isentos</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">taxas</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">outros</span> <span class="pdf-hl-red">valores</span> <span class="pdf-hl-red">relativos</span> <span class="pdf-hl-red">à</span> <span class="pdf-hl-red">fiscalização</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">vigilância</span> <span class="pdf-hl-red">sanitária.</span>**
 
 Na ocorrência de fraude no registro do Microempreendedor Individual - MEI feito por terceiros, o pedido de baixa deve ser feito por meio exclusivamente eletrônico, com efeitos retroativos à data de registro, na forma a ser regulamentada pelo CGSIM.
 
@@ -49768,9 +49760,9 @@ III - da possibilidade de uso do nome empresarial de seu interesse.
 
 O art. 6º, da LC 123/06, define que os requisitos de segurança sanitária, metrologia, controle ambiental e prevenção contra incêndios, para os fins de registro e legalização de empresários e pessoas jurídicas, deverão ser simplificados, racionalizados e uniformizados pelos órgãos envolvidos na abertura e fechamento de empresas, no âmbito de suas competências.
 
-Observação: Os órgãos e entidades envolvidos na abertura e fechamento de empresas que sejam responsáveis pela emissão de licenças e autorizações de funcionamento somente realizarão vistorias após o início de operação do estabelecimento, quando a atividade, por sua natureza, comportar grau de risco compatível com esse procedimento.
+<span class="pdf-hl-red">Observação:</span> Os órgãos e entidades envolvidos na abertura e fechamento de empresas que sejam responsáveis pela emissão de licenças e autorizações de funcionamento somente realizarão vistorias após o início de operação do estabelecimento, quando a atividade, por sua natureza, comportar grau de risco compatível com esse procedimento.
 
-Conhecer quais seriam as atividades sujeitas a alto grau de risco não faz sentido para a nossa prova. Mas é importante sabermos que a classificação de baixo grau de risco permite ao empresário ou à pessoa jurídica a obtenção do licenciamento de atividade mediante o simples fornecimento de dados e a substituição da comprovação prévia do cumprimento de exigências e restrições por declarações do titular ou responsável.
+Embora não seja necessário elencar quais seriam as atividades sujeitas a alto grau de risco, importa ressaltar que a classificação de baixo grau de risco permite ao empresário ou à pessoa jurídica a obtenção do licenciamento de atividade **mediante o simples fornecimento de dados e a substituição da comprovação prévia do cumprimento de exigências e restrições por declarações do titular ou responsável.**
 
 Já o art. 7º prevê que, exceto nos casos em que o grau de risco da atividade seja considerado alto, os Municípios emitirão Alvará de Funcionamento Provisório, que permitirá o início de operação do estabelecimento imediatamente após o ato de registro. Em tais casos, poderá o Município conceder Alvará de Funcionamento Provisório para o microempreendedor individual, para microempresas e para empresas de pequeno porte:
 
@@ -49778,7 +49770,7 @@ I - instaladas em área ou edificação desprovidas de regulação fundiária e 
 
 II - em residência do microempreendedor individual ou do titular ou sócio da microempresa ou empresa de pequeno porte, na hipótese em que a atividade não gere grande circulação de pessoas.
 
-Será assegurado aos empresários e pessoas jurídicas:
+**Será assegurado aos empresários e pessoas jurídicas:**
 
 I - entrada única de dados e documentos;
 
@@ -49796,17 +49788,17 @@ I - compartilhamento irrestrito dos dados da base nacional única de empresas;
 
 II - autonomia na definição das regras para comprovação do cumprimento de exigências nas respectivas etapas do processo.
 
-Observação: É vedado aos órgãos e entidades integrados ao sistema informatizado o estabelecimento de exigências não previstas em lei.
+<span class="pdf-hl-red">Observação:</span> É vedado aos órgãos e entidades integrados ao sistema informatizado o estabelecimento de exigências não previstas em lei.
 
 A coordenação do desenvolvimento e da implantação desse sistema ficará a cargo do CGSIM.
 
-O art. 10 estabelece que não poderão ser exigidos pelos órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 âmbitos de governo:
+O art. 10 estabelece que **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">poderão</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">exigidos</span> <span class="pdf-hl-red">pelos</span> <span class="pdf-hl-red">órgãos</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">entidades</span> <span class="pdf-hl-red">envolvidos</span> <span class="pdf-hl-red">na</span> <span class="pdf-hl-red">abertura</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">fechamento</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">empresas</span>**, dos 3 âmbitos de governo:
 
-I - excetuados os casos de autorização prévia, quaisquer documentos adicionais aos requeridos pelos órgãos executores do Registro Público de Empresas Mercantis e Atividades Afins e do Registro Civil de Pessoas Jurídicas;
+I - excetuados os casos de autorização prévia, **quaisquer documentos adicionais** aos requeridos pelos órgãos executores do Registro Público de Empresas Mercantis e Atividades Afins e do Registro Civil de Pessoas Jurídicas;
 
-II - documento de propriedade ou contrato de locação do imóvel onde será instalada a sede, filial ou outro estabelecimento, salvo para comprovação do endereço indicado;
+II - **documento de propriedade ou contrato de locação do imóvel onde será instalada a sede, filial ou outro estabelecimento**, salvo para comprovação do endereço indicado;
 
-III - comprovação de regularidade de prepostos dos empresários ou pessoas jurídicas com seus órgãos de classe, sob qualquer forma, como requisito para deferimento de ato de inscrição, alteração ou baixa de empresa, bem como para autenticação de instrumento de escrituração.
+III - **comprovação de regularidade de prepostos dos empresários ou pessoas jurídicas com seus órgãos de classe**, sob qualquer forma, como requisito para deferimento de ato de inscrição, alteração ou baixa de empresa, bem como para autenticação de instrumento de escrituração.
 
 Por último, fica vedada a instituição de qualquer tipo de exigência de natureza documental ou formal, restritiva ou condicionante, pelos órgãos envolvidos na abertura e fechamento de empresas, dos 3 âmbitos de governo, que exceda o estrito limite dos requisitos pertinentes à essência do ato de registro, alteração ou baixa da empresa.
 
@@ -49814,59 +49806,59 @@ Por último, fica vedada a instituição de qualquer tipo de exigência de natur
 
 Antes da LC 147/2014, o titular, sócio ou administrador de ME e EPP que se encontrava sem movimento há mais de 12 meses poderia solicitar baixa nos registros dos órgãos públicos federais, estaduais e municipais, independentemente do pagamento de débitos tributários, previdenciários ou trabalhistas ou multas devidas pelo atraso na entrega das respectivas declarações nesses períodos.
 
-O que era bom ficou ainda melhor com o advento da supracitada lei complementar. Atualmente, a solicitação de baixa pode ocorrer a qualquer tempo, ou seja, foi eliminado o requisito temporal de 12 meses sem movimentação.
+Com o advento da supracitada lei complementar, o procedimento foi ainda mais flexibilizado. Atualmente, a solicitação de baixa pode ocorrer a qualquer tempo, ou seja, **foi eliminado o requisito temporal de 12 meses sem movimentação**.
 
-Portanto, o sócio da ME ou EPP pode solicitar a baixa nos registros dos órgãos públicos federais como estaduais e municipais, a qualquer tempo, mesmo que não tenha pago os débitos.
+Portanto, o sócio da ME ou EPP pode solicitar a baixa nos registros dos órgãos públicos federais como estaduais e municipais, <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">qualquer</span> <span class="pdf-hl-red">tempo</span>, **<span class="pdf-hl">mesmo</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">tenha</span> <span class="pdf-hl">pago</span> <span class="pdf-hl">os</span> <span class="pdf-hl">débitos.</span>**
 
-Observação: Os órgãos terão o prazo de 60 dias para efetivar a baixa nos respectivos cadastros. Ultrapassado o prazo sem manifestação do órgão competente, presumir-se-á a baixa dos registros das microempresas e a das empresas de pequeno porte.
+<span class="pdf-hl-red">Observação:</span> Os órgãos terão o **prazo de 60 dias para efetivar a baixa** nos respectivos cadastros. Ultrapassado o prazo sem manifestação do órgão competente, presumir-se-á a baixa dos registros das microempresas e a das empresas de pequeno porte.
 
 Assim é a redação do caput do art. 9º, da LC 123/06:
 
-Art. 9o O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção. (Redação dada pela Lei Complementar nº 147, de 2014)
+Art. 9o O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo <span class="pdf-hl-red">ocorrerá</span> <span class="pdf-hl-red">independentemente</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">regularidade</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">obrigações</span> <span class="pdf-hl-red">tributárias,</span> <span class="pdf-hl-red">previdenciárias</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">trabalhistas,</span> <span class="pdf-hl-red">principais</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">acessórias,</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">empresário,</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">sociedade,</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">sócios,</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">administradores</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">empresas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">participem</span>, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção. (Redação dada pela Lei Complementar nº 147, de 2014)
 
-Nesse ponto, vamos fazer uma breve recordação: nós vimos, quando do estudo da responsabilidade tributária, que a responsabilidade do sócio não ocorre pelo simples fato de ser sócio, mas, sim, quando este assume a gestão da empresa, praticando atos com excesso de poderes ou infração da lei, contrato social ou estatutos. O sócio-gerente também pode ser responsabilizado por dissolução irregular da empresa.
+Nesse ponto, recorda-se que, no âmbito da responsabilidade tributária, a responsabilidade do sócio não ocorre pelo simples fato de ser sócio, mas, sim, quando este assume a gestão da empresa, praticando atos com excesso de poderes ou infração da lei, contrato social ou estatutos. O sócio-gerente também pode ser responsabilizado por dissolução irregular da empresa.
 
-Com base nesse raciocínio, a princípio não seria possível cobrar as dívidas do sócio, já que o próprio legislador o eximiu da prova de quitação dos tributos devidos. Contudo, vamos ver o que foi estabelecido nos §§ 4º e 5º do art. 9º:
+Com base nesse raciocínio, a princípio não seria possível cobrar as dívidas do sócio, já que o próprio legislador o eximiu da prova de quitação dos tributos devidos. Contudo, os §§ 4º e 5º do art. 9º estabelecem:
 
-§ 4o - A baixa do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
+§ 4o - A baixa do empresário ou da pessoa jurídica <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">impede</span> <span class="pdf-hl-red">que,</span> <span class="pdf-hl-red">posteriormente,</span> <span class="pdf-hl-red">sejam</span> <span class="pdf-hl-red">lançados</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">cobrados</span> <span class="pdf-hl-red">tributos,</span> <span class="pdf-hl-red">contribuições</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">respectivas</span> <span class="pdf-hl-red">penalidades</span>, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
 
-§ 5º - A solicitação de baixa do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores.
+§ 5º - A solicitação de baixa do empresário ou da pessoa jurídica <span class="pdf-hl">importa</span> <span class="pdf-hl">responsabilidade</span> <span class="pdf-hl">solidária</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">empresários,</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">titulares,</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">sócios</span> <span class="pdf-hl">e</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">administradores</span> <span class="pdf-hl">no</span> <span class="pdf-hl">período</span> <span class="pdf-hl">da</span> <span class="pdf-hl">ocorrência</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">respectivos</span> <span class="pdf-hl">fatos</span> <span class="pdf-hl">geradores</span>.
 
-Observação: A responsabilidade estabelecida nesse dispositivo difere daquela que estudamos no art. 135, III, porque não se limita aos que exercem a gestão sobre a pessoa jurídica, bem como não exige que haja infração à legislação.
+Observação: A responsabilidade estabelecida nesse dispositivo difere daquela prevista no art. 135, III, porque não se limita aos que exercem a gestão sobre a pessoa jurídica, bem como não exige que haja infração à legislação.
 
-Sendo assim, fica o Fisco autorizado a constituir créditos tributários posteriormente à data do encerramento da empresa. Caso contrário, seria aberta uma grande brecha para os mal-intencionados. Destaque-se que, havendo baixa diante de existência de obrigações tributárias, haverá responsabilidade solidária dos respectivos titulares, sócios e dos administradores.
+Sendo assim, fica o Fisco autorizado a constituir créditos tributários posteriormente à data do encerramento da empresa. Caso contrário, seria aberta uma grande brecha para práticas irregulares. Destaque-se que, havendo baixa diante de existência de obrigações tributárias, **haverá responsabilidade solidária dos respectivos titulares, sócios e dos administradores.**
 
 Ademais, também ficou estabelecido no § 1º do art. 9º, da LC 123/06 o seguinte:
 
-§ 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações são dispensados das seguintes exigências:
+§ 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações <span class="pdf-hl">são</span> <span class="pdf-hl">dispensados</span> <span class="pdf-hl">das</span> <span class="pdf-hl">seguintes</span> <span class="pdf-hl">exigências</span>:
 
 I - certidão de inexistência de condenação criminal, que será substituída por declaração do titular ou administrador, firmada sob as penas da lei, de não estar impedido de exercer atividade mercantil ou a administração de sociedade, em virtude de condenação criminal;
 
 II - prova de quitação, regularidade ou inexistência de débito referente a tributo ou contribuição de qualquer natureza.
 
-Não se aplica às microempresas e às empresas de pequeno porte o disposto no § 2º do art. 1º da Lei no 8.906/1994, que obriga aos atos e contratos constitutivos de pessoas jurídicas, sob pena de nulidade, só sejam ser admitidos a registro, nos órgãos competentes, quando visados por advogados. Isso significa que tal exigência não se aplica à constituição de micro e pequenas empresas.
+Não se aplica às microempresas e às empresas de pequeno porte o disposto no § 2º do art. 1º da Lei no 8.906/1994, que obriga aos atos e contratos constitutivos de pessoas jurídicas, sob pena de nulidade, só sejam ser admitidos a registro, nos órgãos competentes, quando visados por advogados. **Isso significa que tal exigência não se aplica à constituição de micro e pequenas empresas.**
 
-Por último, é válido acrescentar mais um benefício conferido às MEs e EPPs:
+Por último, acrescenta-se mais um benefício conferido às MEs e EPPs:
 
-Art. 42. Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte somente será exigida para efeito de assinatura do contrato. (Redação dada pela Lei Complementar nº 155, de 2016)
+Art. 42. Nas licitações públicas, a comprovação de <span class="pdf-hl-red">regularidade</span> <span class="pdf-hl-red">fiscal</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">trabalhista</span> das microempresas e das empresas de pequeno porte <span class="pdf-hl">somente</span> <span class="pdf-hl">será</span> <span class="pdf-hl">exigida</span> <span class="pdf-hl">para</span> <span class="pdf-hl">efeito</span> <span class="pdf-hl">de</span> <span class="pdf-hl">assinatura</span> <span class="pdf-hl">do</span> <span class="pdf-hl">contrato</span>. (Redação dada pela Lei Complementar nº 155, de 2016)
 
 Isso significa que, mesmo que as MEs e EPPs tenham débitos fiscais, poderão participar do processo licitatório, somente sendo exigida a comprovação de regularidade fiscal e trabalhista na assinatura do contrato. O mesmo raciocínio se aplica quanto à regularização tardia dos documentos comprobatórios da regularidade trabalhista.
 
-Antes da LC 155/2016, só havia previsão de regularidade fiscal no art. 42. Atualmente, o dispositivo menciona regularidade fiscal e trabalhista. Fique atento!!!
+Antes da LC 155/2016, só havia previsão de regularidade fiscal no art. 42. Atualmente, o dispositivo menciona regularidade fiscal e trabalhista.
 
 Não obstante tal benesse, é importante conhecer a redação do art. 43, com redação atualizada:
 
-Art. 43. As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição. (Redação dada pela Lei Complementar nº 155, de 2016)
+Art. 43. As microempresas e as empresas de pequeno porte, <span class="pdf-hl">por</span> <span class="pdf-hl">ocasião</span> <span class="pdf-hl">da</span> <span class="pdf-hl">participação</span> <span class="pdf-hl">em</span> <span class="pdf-hl">certames</span> <span class="pdf-hl">licitatórios</span>, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição. (Redação dada pela Lei Complementar nº 155, de 2016)
 
-§ 1º Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de cinco dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado vencedor do certame, prorrogável por igual período, a critério da administração pública, para regularização da documentação, para pagamento ou parcelamento do débito e para emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa. (Redação dada pela Lei Complementar nº 155, de 2016) Produção de efeito
+§ 1º Havendo alguma restrição na comprovação de regularidade fiscal e trabalhista, será assegurado o prazo de cinco dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado vencedor do certame, prorrogável por igual período, a critério da administração pública, para regularização da documentação, para pagamento ou parcelamento do débito e para emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa. (Redação dada pela Lei Complementar nº 155, de 2016) Produção de efeito
 
-§ 2º A não-regularização da documentação, no prazo previsto no § 1o deste artigo, implicará decadência do direito à contratação, sem prejuízo das sanções previstas no art. 81 da Lei no 8.666, de 21 de junho de 1993, sendo facultado à Administração convocar os licitantes remanescentes, na ordem de classificação, para a assinatura do contrato, ou revogar a licitação.
+§ 2º A não-regularização da documentação, no prazo previsto no § 1o deste artigo, <span class="pdf-hl">implicará</span> <span class="pdf-hl">decadência</span> <span class="pdf-hl">do</span> <span class="pdf-hl">direito</span> <span class="pdf-hl">à</span> <span class="pdf-hl">contratação</span>, sem prejuízo das sanções previstas no art. 81 da Lei no 8.666, de 21 de junho de 1993, **sendo facultado à Administração convocar os licitantes remanescentes, na ordem de classificação**, para a assinatura do contrato, ou revogar a licitação.
 
-Veja que será exigida a documentação pertinente das MEs e EPPs como condição para participação no procedimento licitatório, e esta documentação deve ser entregue, mesmo que haja restrições. Afinal, o art. 42 estabelece que a regularidade fiscal e trabalhista será exigida apenas para efeito de assinatura de contrato.
+Desse modo, será exigida a documentação pertinente das MEs e EPPs como condição para participação no procedimento licitatório, e esta documentação deve ser entregue, mesmo que haja restrições. Afinal, o art. 42 estabelece que **a regularidade fiscal e trabalhista será exigida apenas para efeito de assinatura de contrato**.
 
 ### OBRIGAÇÕES ACESSÓRIAS
 
-Nos arts. 25, 26 e 27 da LC 123/2006, o legislador estabeleceu as obrigações acessórias que ficaram a cargo do optante pelo Simples Nacional. Mas também vamos recorrer aos regramentos da Resolução CGSN 140/2018, que esmiuçou o tema. Então, vamos lá!
+Nos arts. 25, 26 e 27 da LC 123/2006, o legislador estabeleceu as obrigações acessórias que ficaram a cargo do optante pelo Simples Nacional. Complementarmente, recorre-se aos regramentos da Resolução CGSN 140/2018, que detalhou o tema.
 
 A categoria de obrigações acessórias das microempresas e empresas de pequeno porte foi dividida da seguinte forma:
 
@@ -49887,9 +49879,9 @@ I - emitir documento fiscal de venda ou prestação de serviço, de acordo com i
 
 II - manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e contribuições devidos e o cumprimento das obrigações acessórias a que se refere o art. 25 desta Lei Complementar enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes.
 
-Já o art. 18-A, § 20, da LC 123/06, ainda acrescenta os documentos fiscais das microempresas e empresas de pequeno porte poderão ser emitidos diretamente por sistema nacional informatizado e pela internet, sem custos para o empreendedor, na forma regulamentada pelo Comitê Gestor do Simples Nacional.
+Já o art. 18-A, § 20, da LC 123/06, ainda acrescenta os documentos fiscais das microempresas e empresas de pequeno porte poderão ser emitidos diretamente por sistema nacional informatizado e pela internet, **<span class="pdf-hl-red">sem</span> <span class="pdf-hl-red">custos</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">empreendedor</span>**, na forma regulamentada pelo Comitê Gestor do Simples Nacional.
 
-E ainda temos a Resolução CGSN 140/18 especificando a forma como se dará tal emissão:
+Além disso, a Resolução CGSN 140/18 especifica a forma como se dará tal emissão:
 
 Art. 59. A ME ou EPP optante pelo Simples Nacional utilizará, conforme as operações e prestações que realizar, os documentos fiscais: (Lei Complementar nº 123, de 2006, art. 18-A, § 20; art. 26, inciso I e § 8º)
 
@@ -49905,41 +49897,41 @@ Art. 59.
 
 § 4º A utilização dos documentos fiscais fica condicionada: (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
 
-I - à inutilização dos campos destinados à base de cálculo e ao imposto destacado, de obrigação própria, sem prejuízo do disposto no art. 58; e
+<em>I - à inutilização dos campos destinados à base de cálculo e ao imposto destacado, de obrigação própria, sem prejuízo do disposto no art. 58; e</em>
 
 II - à indicação, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, das expressões:
 
 a) “DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL”; e b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”.
 
-Na hipótese de o estabelecimento da ME ou EPP estar impedido de recolher o ICMS e o ISS pelo Simples Nacional, em decorrência de haver excedido o sublimite vigente (aquele limite inferior de receita bruta a que pode estar sujeita por opção do Estado Membro), não haverá a inutilização dos campos de base de cálculo e destaque do imposto.
+Na hipótese de o estabelecimento da ME ou EPP estar impedido de recolher o ICMS e o ISS pelo Simples Nacional, em decorrência de haver excedido o sublimite vigente (limite inferior de receita bruta a que pode estar sujeita por opção do Estado Membro), **não haverá a inutilização dos campos de base de cálculo e destaque do imposto.**
 
-Afinal, se a empresa tiver que recolher o ICMS fora do Simples Nacional, deverá efetuar o destaque do imposto em nota fiscal.
+Afinal, se a empresa tiver que recolher o ICMS fora do Simples Nacional, **<span class="pdf-hl-red">deverá</span> <span class="pdf-hl-red">efetuar</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">destaque</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">imposto</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">nota</span> <span class="pdf-hl-red">fiscal.</span>**
 
-Mas, mesmo assim, o contribuinte deverá consignar, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, as expressões:
+Mesmo assim, o contribuinte deverá consignar, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, as expressões:
 
 a) “ESTABELECIMENTO IMPEDIDO DE RECOLHER O ICMS/ISS PELO SIMPLES NACIONAL, NOS TERMOS DO § 1º DO ART. 20 DA LEI COMPLEMENTAR Nº 123, DE 2006”;
 
 b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”.
 
-Observação: Quando a ME ou EPP revestir-se da condição de responsável, inclusive de substituto tributário, fará a indicação alusiva à base de cálculo e ao imposto retido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na operação ou prestação.
+<span class="pdf-hl-red">Observação:</span> Quando a ME ou EPP revestir-se da condição de responsável, inclusive de substituto tributário, fará a indicação alusiva à base de cálculo e ao imposto retido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na operação ou prestação.
 
-Em relação à prestação de serviço sujeito ao ISS, cujo imposto for de responsabilidade do tomador, o emitente fará a indicação alusiva à base de cálculo e ao imposto devido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na prestação.
+Em relação à prestação de serviço sujeito ao ISS, **cujo imposto for de responsabilidade do tomador**, o emitente fará a indicação alusiva à base de cálculo e ao imposto devido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na prestação.
 
-Já no que se refere ao equipamento Emissor de Cupom Fiscal (ECF), deverão ser observadas as normas estabelecidas nas legislações dos entes federados.
+Já no que se refere ao equipamento **Emissor de Cupom Fiscal (ECF)**, deverão ser observadas as normas estabelecidas nas legislações dos entes federados.
 
-“Prof. A nota fiscal vai com a indicação de que não cabe crédito de IPI. Mas e em relação ao crédito de ICMS? É possível?!”
+Embora a nota fiscal contenha a indicação de que não cabe crédito de IPI, impõe-se verificar a possibilidade de aproveitamento do crédito de ICMS.
 
 Vale destacar que o art. 23, da LC 123/06 admite o crédito do ICMS, quando a empresa vendedora seja optante pelo Simples Nacional, desde que o adquirente não o seja, e condicionado ainda à destinação do produto adquirido para industrialização ou comercialização, isto é, nova saída tributada da mercadoria.
 
-A própria LC 123/06 também exige que o crédito somente seja realizado caso conste na nota fiscal a informação do valor de ICMS devido pela ME/EPP, e será este o valor a ser creditado pelo adquirente (uma vez que não há o destaque do imposto, comum às demais empresas). Agora, vejamos o que a Resolução CGSN 140/18 prevê:
+A própria LC 123/06 também exige que o crédito somente seja realizado caso conste na nota fiscal a informação do valor de ICMS devido pela ME/EPP, e será este o valor a ser creditado pelo adquirente (uma vez que não há o destaque do imposto, comum às demais empresas). A Resolução CGSN 140/18 prevê:
 
 Art. 60. A ME ou a EPP optante pelo Simples Nacional que emitir nota fiscal com direito ao crédito estabelecido no § 1º do art. 58, consignará no campo destinado às informações complementares ou, em sua falta, no corpo da nota fiscal, a expressão: "PERMITE O APROVEITAMENTO DO CRÉDITO DE ICMS NO VALOR DE R$...; CORRESPONDENTE À ALÍQUOTA DE...%, NOS TERMOS DO ART. 23 DA LEI COMPLEMENTAR Nº 123, DE 2006". (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º e 6º; art. 26, inciso I e § 4º)
 
 § 1º A alíquota aplicável ao cálculo do crédito a que se refere o caput, corresponderá ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno a que a ME ou a EPP estiver sujeita no mês anterior ao da operação, mediante aplicação das alíquotas nominais constantes dos Anexos I ou II desta Resolução, da seguinte forma: {[(RBT12 × alíquota nominal) - (menos) Parcela a Deduzir]/RBT12} × Percentual de Distribuição do ICMS. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º)
 
-Ei, calma aí! Não precisa decorar essa fórmula de cálculo, ok? É só pra você entender que o ICMS a ser creditado segue o valor devido pela empresa do Simples, e não aquela alíquota tradicional de ICMS para as operações em geral.
+Essa fórmula evidencia que o ICMS a ser creditado segue o valor devido pela empresa do Simples, e não a alíquota tradicional de ICMS aplicável às operações em geral.
 
-Agora, há algumas situações em que, mesmo sendo optante pelo Simples Nacional, a expressão “permite aproveitamento do crédito de ICMS...” não é admitida. Vejamos:
+Há, todavia, algumas situações em que, mesmo sendo optante pelo Simples Nacional, a expressão “permite aproveitamento do crédito de ICMS...” não é admitida:
 
 Art. 61. A ME ou a EPP optante pelo Simples Nacional não poderá consignar no documento fiscal a expressão mencionada no caput do art. 60, ou caso já consignada, deverá inutilizá-la, quando: (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º e 4º; art. 26, inciso I e § 4º)
 
@@ -49951,35 +49943,35 @@ III - houver isenção estabelecida pelo Estado ou Distrito Federal, nos termos 
 
 IV- a operação for imune ao ICMS;
 
-V - considerar, por opção, que a base de cálculo sobre a qual serão calculados os valores devidos na forma do Simples Nacional será representada pela receita recebida no mês (Regime de Caixa); ou
+<em>V - considerar, por opção, que a base de cálculo sobre a qual serão calculados os valores devidos na forma do Simples Nacional será representada pela receita recebida no mês (Regime de Caixa); ou</em>
 
 VI - tratar-se de prestação de serviço de comunicação, de transporte interestadual ou de transporte intermunicipal.
 
-Vimos as situações em que a expressão não poderá constar no documento fiscal. Agora, vamos verificar as situações em que o adquirente não poderá se creditar (uma delas é justamente as situações elencadas acima no art. 61):
+Além das situações em que a expressão não poderá constar no documento fiscal, elencam-se as hipóteses em que o adquirente não poderá se creditar (incluídas aquelas previstas no art. 61):
 
 Art. 62. O adquirente da mercadoria não poderá se creditar do ICMS consignado em nota fiscal emitida por ME ou EPP optante pelo Simples Nacional, a que se refere o art. 60, quando: (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º, 4º e 6º)
 
 I - a alíquota estabelecida no § 1º do art. 60 não for informada na nota fiscal;
 
-II - a mercadoria adquirida não se destinar à comercialização ou à industrialização; ou III - a operação enquadrar-se nas situações previstas nos incisos I a VI do art. 61.
+<em>II - a mercadoria adquirida não se destinar à comercialização ou à industrialização; ou</em> III - a operação enquadrar-se nas situações previstas nos incisos I a VI do art. 61.
 
 Parágrafo único. Na hipótese de utilização de crédito a que se refere o § 1º do art. 58, de forma indevida ou a maior, o destinatário da operação estornará o crédito respectivo conforme a legislação de cada ente, sem prejuízo de eventuais sanções ao emitente, nos termos da legislação do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 4º e 6º)
 
-Para fecharmos nossa abordagem sobre as notas fiscais, merecem destaque alguns dispositivos da Resolução CGSN 140/18. O primeiro deles diz respeito ao documento fiscal inidôneo:
+Para encerrar a abordagem sobre as notas fiscais, merecem destaque alguns dispositivos da Resolução CGSN 140/18. O primeiro deles diz respeito ao **documento fiscal inidôneo**:
 
 Art. 68. Será considerado inidôneo o documento fiscal utilizado pela ME ou EPP optante pelo Simples Nacional em desacordo com o disposto nesta Resolução ou na legislação de cada ente federado. (Lei Complementar nº 123, de 2006, art. 26, inciso I) (Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019)
 
-Ou seja, se for emitido documento fiscal em desacordo com as regrinhas que vimos aqui será considerado inidôneo!
+Ou seja, o documento fiscal emitido em desacordo com as regras estabelecidas será considerado inidôneo.
 
-Agora veja bem... sabemos que o Simples Nacional é um regime tributário em que os tributos são calculados basicamente considerando a receita bruta da empresa. Correto? E sabemos que a receita bruta é o resultado das operações realizadas pela empresa, inclusive a venda de mercadorias.
+O Simples Nacional é um regime tributário em que os tributos são calculados basicamente considerando a receita bruta da empresa, sendo esta o resultado das operações realizadas pela empresa, inclusive a venda de mercadorias.
 
-Assim sendo, o art. 69 da Resolução CGSN 140/18 estabeleceu que a emissão da nota fiscal representa a própria escrituração fiscal da empresa e constitui elemento suficiente para a fundamentação e a constituição do crédito tributário. Afinal, os valores contidos na nota fiscal compõe a receita bruta da empresa, que é a base de cálculo dos tributos do Simples:
+Assim sendo, o art. 69 da Resolução CGSN 140/18 estabeleceu que a emissão da nota fiscal representa a própria escrituração fiscal da empresa e constitui elemento suficiente para a fundamentação e a constituição do crédito tributário. Afinal, **<span class="pdf-hl-red">os</span> <span class="pdf-hl-red">valores</span> <span class="pdf-hl-red">contidos</span> <span class="pdf-hl-red">na</span> <span class="pdf-hl-red">nota</span> <span class="pdf-hl-red">fiscal</span> <span class="pdf-hl-red">compõe</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">receita</span> <span class="pdf-hl-red">bruta</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">empresa,</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">base</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">cálculo</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">tributos</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples:</span>**
 
 Art. 69. O ato de emissão ou de recepção de documento fiscal por meio eletrônico estabelecido pelas administrações tributárias, em qualquer modalidade, de entrada, de saída ou de prestação, representa sua própria escrituração fiscal e elemento suficiente para a fundamentação e a constituição do crédito tributário, ressalvado o disposto no inciso II do § 1º do art. 64. (Lei Complementar nº 123, de 2006, art. 26, §§ 10 e 15)
 
 Parágrafo único. Considera-se recepção de documento fiscal o ato de validação ou confirmação eletrônica praticado pelo contribuinte na forma estipulada pela respectiva legislação tributária. (Lei Complementar nº 123, de 2006, art. 26, §§ 10 e 15)
 
-Agora, sobre o compartilhamento de dados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios:
+Quanto ao **compartilhamento de dados** entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, dispõe-se:
 
 Art. 70. Os dados dos documentos fiscais de qualquer espécie podem ser compartilhados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios e, quando emitidos por meio eletrônico, a ME ou a EPP optante pelo Simples Nacional fica desobrigada de transmitir seus dados às referidas administrações tributárias, ressalvado o disposto no inciso II do § 1º do art. 64. (Lei Complementar nº 123, de 2006, art. 26, §§ 11 e 15)
 
@@ -49987,25 +49979,25 @@ Art. 70. Os dados dos documentos fiscais de qualquer espécie podem ser comparti
 - Nota Fiscal emitida configura representa sua própria escrituração fiscal e elemento suficiente para a fundamentação e a constituição do crédito tributário
 - Os dados dos documentos fiscais de qualquer espécie podem ser compartilhados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios
 
-Para finalizar os documentos fiscais, veja só: o MEI tem regras distintas das ME/EPP. Ok? Vejamos resumidamente:
+Por fim, o MEI possui regras distintas das aplicáveis às ME/EPP, resumidas a seguir:
 
-a) O MEI ficará dispensado da emissão:
+<span class="pdf-hl">a)</span> <span class="pdf-hl">O</span> <span class="pdf-hl">MEI</span> <span class="pdf-hl">ficará</span> <span class="pdf-hl">dispensado</span> <span class="pdf-hl">da</span> <span class="pdf-hl">emissão:</span>
 
 1. nas operações com venda de mercadorias ou prestações de serviços para consumidor final pessoa física; e
 
 2. nas operações com mercadorias para destinatário inscrito no CNPJ, quando o destinatário emitir nota fiscal de entrada; e
 
-b) O MEI ficará obrigado à sua emissão:
+<span class="pdf-hl">b)</span> <span class="pdf-hl">O</span> <span class="pdf-hl">MEI</span> <span class="pdf-hl">ficará</span> <span class="pdf-hl">obrigado</span> <span class="pdf-hl">à</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">emissão:</span>
 
 1. nas prestações de serviços para tomador inscrito no CNPJ; e
 
 2. nas operações com mercadorias para destinatário inscrito no CNPJ, quando o destinatário não emitir nota fiscal de entrada.
 
-Beleza?! Então, vamos avançar!
+
 
 #### Dos Livros Fiscais e Contábeis
 
-Agora vamos falar sobre os livros fiscais e contábeis, outras obrigações acessórias a que se sujeitam as microempresas e empresas de pequeno porte. É um tópico extremamente importante para a prova! Preste atenção!
+Os livros fiscais e contábeis constituem outras obrigações acessórias relevantes a que se sujeitam as microempresas e empresas de pequeno porte:
 
 Art. 63. Observado o disposto no art. 64, a ME ou EPP optante pelo Simples Nacional deverá adotar para os registros e controles das operações e prestações por ela realizadas: (Lei Complementar nº 123, de 2006, art. 26, §§ 2º, 4º, 4º-A, 4º-B, 4º-C, 10 e 11)
 
@@ -50017,7 +50009,7 @@ III - Livro Registro de Entradas, modelo 1 ou 1-A, destinado à escrituração d
 
 IV - Livro Registro dos Serviços Prestados, destinado ao registro dos documentos fiscais relativos aos serviços prestados sujeitos ao ISS, caso seja contribuinte do ISS;
 
-V - Livro Registro de Serviços Tomados, destinado ao registro dos documentos fiscais relativos aos serviços tomados sujeitos ao ISS; e
+<em>V - Livro Registro de Serviços Tomados, destinado ao registro dos documentos fiscais relativos aos serviços tomados sujeitos ao ISS; e</em>
 
 VI - Livro de Registro de Entrada e Saída de Selo de Controle, caso seja exigível pela legislação do IPI.
 
@@ -50049,25 +50041,25 @@ Livro Registro de Impressão de Documentos Fiscais - pelo estabelecimento gráfi
 
 Livro Registro de Veículos - por todas as pessoas que interfiram habitualmente no processo de intermediação de veículos, inclusive como simples depositários ou expositores.
 
-Livros específicos pelos contribuintes que comercializem combustíveis; e
+**<span class="pdf-hl">Livros</span> <span class="pdf-hl">específicos</span>** pelos contribuintes que comercializem combustíveis; e
 
-Observação: Os livros poderão ser dispensados, no todo ou em parte, pelo ente tributante da circunscrição fiscal do estabelecimento do contribuinte, respeitados os limites de suas respectivas competências.
+<span class="pdf-hl-red">Observação:</span> Os livros poderão ser dispensados, no todo ou em parte, pelo ente tributante da circunscrição fiscal do estabelecimento do contribuinte, respeitados os limites de suas respectivas competências.
 
-A obrigação mais importante de todas aí em cima é o Livro-Caixa, citado no art. 26, § 2º, da LC 123/06. E sobre esta obrigação, você precisa também conhecer que a apresentação da escrituração contábil, em especial do Livro Diário e do Livro Razão, dispensa a apresentação do Livro Caixa.
+A obrigação mais importante dentre as elencadas é o Livro-Caixa, citado no art. 26, § 2º, da LC 123/06. Ressalta-se que **a apresentação da escrituração contábil, em especial do Livro Diário e do Livro Razão, dispensa a apresentação do Livro Caixa.**
 
-E como é a obrigação mais importante, saiba que o Livro Caixa deverá:
+Ademais, o Livro Caixa deverá:
 
-I - conter termos de abertura e de encerramento e ser assinado pelo representante legal da empresa e, se houver na localidade, pelo responsável contábil legalmente habilitado; e
+<span class="pdf-hl">I</span> - conter termos de abertura e de encerramento e ser assinado pelo representante legal da empresa e, se houver na localidade, pelo responsável contábil legalmente habilitado; e
 
-II - ser escriturado por estabelecimento.
+<span class="pdf-hl">II</span> - ser escriturado por estabelecimento.
 
-Observação: A ME ou a EPP que receber aporte de capital na forma prevista nos arts. 61-A a 61-D da LC 123/06 (investidor-anjo), deverá manter Escrituração Contábil Digital (ECD) no SPED e ficará desobrigada de cumprir O Livro Caixa, o Livro Diário e do Livro Razão.
+<span class="pdf-hl-red">Observação:</span> A ME ou a EPP que receber aporte de capital na forma prevista nos arts. 61-A a 61-D da LC 123/06 <span class="pdf-hl-red">(investidor-anjo)</span>, deverá manter Escrituração Contábil Digital (ECD) no SPED e ficará desobrigada de cumprir O Livro Caixa, o Livro Diário e do Livro Razão.
 
-Agora, vamos a alguns detalhes adicionais sobre essas obrigações acessórias.
+Seguem alguns detalhes adicionais sobre essas obrigações acessórias.
 
-O primeiro deles é que o ente tributante que adote sistema eletrônico de emissão de documentos fiscais ou recepção eletrônica de informações poderá exigi-los de seus contribuintes optantes pelo Simples Nacional, observados os prazos e formas previstos nas respectivas legislações.
+O primeiro deles é que o ente tributante que adote **<span class="pdf-hl">sistema</span> <span class="pdf-hl">eletrônico</span> <span class="pdf-hl">de</span> <span class="pdf-hl">emissão</span> <span class="pdf-hl">de</span> <span class="pdf-hl">documentos</span> <span class="pdf-hl">fiscais</span>** ou recepção eletrônica de informações **<span class="pdf-hl">poderá</span> <span class="pdf-hl">exigi-los</span> <span class="pdf-hl">de</span> <span class="pdf-hl">seus</span> <span class="pdf-hl">contribuintes</span> <span class="pdf-hl">optantes</span> <span class="pdf-hl">pelo</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional</span>**, observados os prazos e formas previstos nas respectivas legislações.
 
-Ademais, a ME ou a EPP optante pelo Simples Nacional fica obrigada ao cumprimento das obrigações acessórias previstas nos regimes especiais de controle fiscal, quando exigíveis pelo respectivo ente tributante, observado o disposto no art. 64. Vejamos esse dispositivo:
+Ademais, a ME ou a EPP optante pelo Simples Nacional fica **obrigada ao cumprimento das obrigações acessórias previstas nos regimes especiais de controle fiscal**, quando exigíveis pelo respectivo ente tributante, observado o disposto no art. 64:
 
 Art. 64. A RFB, os Estados, o Distrito Federal e os Municípios não poderão instituir obrigações tributárias acessórias ou estabelecer exigências adicionais e unilaterais, relativamente à prestação de informações e apresentação de declarações referentes aos tributos apurados na forma prevista no Simples Nacional, além das estipuladas ou previstas nesta Resolução e atendidas por meio do Portal do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 26, §§ 4º e 15)
 
@@ -50083,7 +50075,7 @@ IV - informações apresentadas por meio do Sistema de Captação e Auditoria do
 
 V - informações relativas ao Fundo de Combate à Pobreza constante do § 1º do art. 82 do Ato das Disposições Constitucionais Transitórias (ADCT). (Lei Complementar nº 123, de 2006, art. 26, § 15)
 
-Em relação à apresentação de escrituração fiscal digital, temos que nos atentar ao que prevê o art. 26, §§ 4º-A e 4º-B da LC 123/2006:
+Em relação à apresentação de escrituração fiscal digital, observa-se o que prevê o art. 26, §§ 4º-A e 4º-B da LC 123/2006:
 
 § 4º-A. A escrituração fiscal digital ou obrigação equivalente não poderá ser exigida da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo se, cumulativamente, houver: (Incluído pela Lei Complementar nº 147, de 2014)
 
@@ -50093,9 +50085,9 @@ II - disponibilização por parte da administração tributária estipulante de 
 
 § 4º-B. A exigência de apresentação de livros fiscais em meio eletrônico aplicar-se-á somente na hipótese de substituição da entrega em meio convencional, cuja obrigatoriedade tenha sido prévia e especificamente estabelecida pelo CGSN. (Incluído pela Lei Complementar nº 147, de 2014)
 
-Como a LC cita o CGSN, vamos esmiuçar o assunto!! :)
+Tendo em vista a menção ao CGSN pela lei complementar, detalha-se o assunto a seguir.
 
-Destaco para o fato de que a prestação de informações por meio do Sistema Público de Escrituração Digital (Sped) somente pode ser exigida:
+Destaca-se o fato de que a prestação de informações por meio do **Sistema Público de Escrituração Digital (Sped)** somente pode ser exigida:
 
 a) nos casos em que se referir a estabelecimento de EPP que tenha ultrapassado o sublimite vigente no Estado ou no Distrito Federal; e
 
@@ -50107,17 +50099,18 @@ I - as informações eletrônicas sejam pré-escrituradas pelo ente federado, a 
 
 a) relativas a documentos fiscais não eletrônicos;
 
+
 b) sobre classificação fiscal de documentos fiscais eletrônicos de entrada; e c) que confirmem os serviços tomados; e II - a obrigação seja cumprida:
 
 a) mediante aplicativo gratuito, com link disponível no Portal do Simples Nacional; e
 
 b) com dispensa do uso de certificação digital, salvo nas hipóteses previstas no art. 79, nos casos em que poderá ser exigido.
 
-Observação: A exigência de prestação de dados por meio de escrituração fiscal digital em qualquer modalidade que não atenda ao disposto neste artigo não poderá ter caráter obrigatório para a ME ou EPP optante pelo Simples Nacional, exceto quando ultrapassado o sublimite vigente no Estado ou Distrito Federal.
+<span class="pdf-hl-red">Observação:</span> A exigência de prestação de dados por meio de escrituração fiscal digital em qualquer modalidade que não atenda ao disposto neste artigo não poderá ter caráter obrigatório para a ME ou EPP optante pelo Simples Nacional, exceto quando ultrapassado o sublimite vigente no Estado ou Distrito Federal.
 
-A LC 123/06, em seu art. 26, II, prescreve que as ME/EPP devem manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e contribuições devidos e o cumprimento das obrigações acessórias enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes.
+A LC 123/06, em seu art. 26, II, prescreve que as ME/EPP devem manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e contribuições devidos e o cumprimento das obrigações acessórias <span class="pdf-hl-red">enquanto</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">decorrido</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">prazo</span> <span class="pdf-hl-red">decadencial</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">prescritas</span> <span class="pdf-hl-red">eventuais</span> <span class="pdf-hl-red">ações</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">lhes</span> <span class="pdf-hl-red">sejam</span> <span class="pdf-hl-red">pertinentes.</span>
 
-E eu também peço que você se atende à possibilidade de a ME/EPP adotar contabilidade simplificada para os registros e controles das operações realizadas (autorizado pelo art. 27, da LC 123/2006):
+Cabe destacar também a **possibilidade de a ME/EPP adotar contabilidade simplificada para os registros e controles das operações realizadas** (autorizado pelo art. 27, da LC 123/2006):
 
 Art. 71. A ME ou a EPP optante pelo Simples Nacional poderá, opcionalmente, adotar contabilidade simplificada para os registros e controles das operações realizadas, observadas as disposições previstas no Código Civil e nas Normas Brasileiras de Contabilidade editadas pelo Conselho Federal de Contabilidade. (Lei Complementar nº 123, de 2006, art. 27)
 
@@ -50125,7 +50118,7 @@ Parágrafo único. Aplica-se a dispensa prevista no § 2º do art. 1.179 do Cód
 
 #### Das Declarações
 
-Vamos falar sobre as declarações a que se sujeitam as MEs ou a EPPs optantes pelo Simples Nacional. O art. 25, da LC 123/06 estabelece o seguinte:
+A seguir, tratam-se das declarações a que se sujeitam as MEs ou as EPPs optantes pelo Simples Nacional. O art. 25, da LC 123/06 estabelece o seguinte:
 
 Art. 25. A microempresa ou empresa de pequeno porte optante pelo Simples Nacional deverá apresentar anualmente à Secretaria da Receita Federal do Brasil declaração única e simplificada de informações socioeconômicas e fiscais, que deverá ser disponibilizada aos órgãos de fiscalização tributária e previdenciária, observados prazo e modelo aprovados pelo CGSN e observado o disposto no § 15-A do art. 18.
 
@@ -50141,45 +50134,45 @@ Art. 72. A ME ou a EPP optante pelo Simples Nacional apresentará a Declaração
 
 A DEFIS constitui confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nela prestadas.
 
-Vamos exemplificar de uma forma bem simples (sem especificar nada) o que seria isso: o contribuinte declara na DEFIS que no ano anterior teria que recolher R$ 100.000,00 de tributos, mas só recolheu na prática R$ 40.000,00.
+A título de exemplo simples (sem especificar nada): o contribuinte declara na DEFIS que no ano anterior teria que recolher R$ 100.000,00 de tributos, mas só recolheu na prática R$ 40.000,00.
 
-Neste caso, o Fisco pode encaminhar para a cobrança os R$ 60.0000,00 não recolhidos, sem ter que realizar qualquer lançamento fiscal. Essa é a inteligência do instrumento que constitui confissão de dívida: o STJ tem o entendimento de que, havendo confissão de dívida, o crédito tributário é constituído pela própria declaração do sujeito passivo:
+Neste caso, o Fisco pode encaminhar para a cobrança os R$ 60.0000,00 não recolhidos, sem ter que realizar qualquer lançamento fiscal. Essa é a inteligência do instrumento que constitui confissão de dívida: o STJ tem o entendimento de que, **havendo confissão de dívida**, o crédito tributário é constituído pela própria declaração do sujeito passivo:
 
-Súmula STJ 436 - A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário, dispensada qualquer outra providência por parte do fisco.
+**Súmula STJ 436 -** A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário, dispensada qualquer outra providência por parte do fisco.
 
-É na DEFIS que o contribuinte informará também a situação de inatividade da empresa. Considera-se em situação de inatividade a microempresa ou a empresa de pequeno porte que não apresente mutação patrimonial e atividade operacional durante todo o ano-calendário.
+É na DEFIS que o contribuinte informará também a situação de inatividade da empresa. Considera-se em situação de inatividade a microempresa ou a empresa de pequeno porte que <span class="pdf-hl">não</span> <span class="pdf-hl">apresente</span> <span class="pdf-hl">mutação</span> <span class="pdf-hl">patrimonial</span> <span class="pdf-hl">e</span> <span class="pdf-hl">atividade</span> <span class="pdf-hl">operacional</span> <span class="pdf-hl">durante</span> <span class="pdf-hl">todo</span> <span class="pdf-hl">o</span> <span class="pdf-hl">ano-calendário.</span>
 
 Os §§ 1º e 2º, do art. 72, da Resolução CGSN 140/18, estabelece o prazo para entrega da DEFIS (a entrega será feita à RFB por meio de módulo do aplicativo PGDAS-D):
 
 REGRA: até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores
 
-ME ou a EPP incorporada, cindida, total ou parcialmente, extinta ou fundida:
+**<span class="pdf-hl-red">ME</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">EPP</span> <span class="pdf-hl-red">incorporada,</span> <span class="pdf-hl-red">cindida,</span> <span class="pdf-hl-red">total</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">parcialmente,</span> <span class="pdf-hl-red">extinta</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">fundida:</span>**
 
-I - o último dia do mês de junho, quando o evento ocorrer no primeiro quadrimestre do ano-calendário; ou
+<span class="pdf-hl">I</span> - o último dia do mês de junho, quando o evento ocorrer no primeiro quadrimestre do ano-calendário; ou
 
-II - o último dia do mês subsequente ao do evento, nos demais casos.
+<span class="pdf-hl">II</span> - o último dia do mês subsequente ao do evento, nos demais casos.
 
 Já o §4º, dispõe que a Defis poderá ser retificada independentemente de prévia autorização da administração tributária e terá a mesma natureza da declaração originariamente apresentada, observado o disposto no parágrafo único do art. 138 do CTN.
 
-A ressalva em relação ao par. único do art. 138 do CTN tem o sentido de informar que essa retificação de declaração pode ocorrer a qualquer tempo pelo contribuinte, exceto se já estiver sob uma fiscalização. Neste caso, a retificação não terá validade para afastar a aplicação de eventuais multas tributárias.
+A ressalva em relação ao par. único do art. 138 do CTN tem o sentido de informar que essa retificação de declaração pode ocorrer a qualquer tempo pelo contribuinte, exceto se já estiver sob uma fiscalização. **<span class="pdf-hl-red">Neste</span> <span class="pdf-hl-red">caso,</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">retificação</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">terá</span> <span class="pdf-hl-red">validade</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">afastar</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">aplicação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">eventuais</span> <span class="pdf-hl-red">multas</span> <span class="pdf-hl-red">tributárias.</span>**
 
-O § 5º do art. 72 da Resolução CGSN 140/18 estabelece que as informações prestadas pelo contribuinte na Defis serão compartilhadas entre a RFB e os órgãos de fiscalização tributária dos Estados, do Distrito Federal e dos Municípios, e o § 6º prevê que a exigência da Defis não desobriga a prestação de informações relativas a terceiros.
+O § 5º do art. 72 da Resolução CGSN 140/18 estabelece que as informações prestadas pelo contribuinte na Defis serão compartilhadas entre a RFB e os órgãos de fiscalização tributária dos Estados, do Distrito Federal e dos Municípios, e o § 6º prevê que **a exigência da Defis não desobriga a prestação de informações relativas a terceiros.**
 
 Já o § 9º assevera que o direito de a ME ou a EPP retificar as informações prestadas na Defis e na Declaração Única e Simplificada de Informações Socioeconômicas e Fiscais (DASN) extingue-se em 5 anos contados a partir do 1º (primeiro) dia do exercício seguinte àquele ao qual se refere a declaração.
 
-Observação: A DASN foi substituída pela DEFIS. Não são duas obrigações distintas a serem cumpridas, só houve a substituição.
+<span class="pdf-hl-red">Observação:</span> A DASN foi substituída pela DEFIS. Não são duas obrigações distintas a serem cumpridas, só houve a substituição.
 
-DEFIS – Declaração anual, apresentada até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores.
+**DEFIS – Declaração anual, apresentada até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores.**
 
-A DEFIS configura confissão de dívida.
+**A DEFIS configura confissão de dívida.**
 
-E é claro, meus amigos, o art. 73 dispõe que, relativamente aos tributos devidos, não abrangidos pelo Simples Nacional, a ME ou a EPP optante pelo Simples Nacional deverá observar a legislação dos respectivos entes federados quanto à prestação de informações e entrega de declarações. Afinal, estamos falando das obrigações acessórias relativas aos tributos incluídos no Simples. O que estiver fora, segue as regras específicas.
+Além disso, o art. 73 dispõe que, relativamente aos tributos devidos, **não abrangidos pelo Simples Nacional**, a ME ou a EPP optante pelo Simples Nacional deverá observar a legislação dos respectivos entes federados quanto à prestação de informações e entrega de declarações. Afinal, tratam-se das obrigações acessórias relativas aos tributos incluídos no Simples. O que estiver fora segue as regras específicas.
 
 Art. 74. A ME ou a EPP optante pelo Simples Nacional fica obrigada à entrega da Declaração Eletrônica de Serviços, quando exigida pelo Município ou pelo Distrito Federal, que servirá para a escrituração mensal de todos os documentos fiscais emitidos e documentos recebidos referentes aos serviços prestados, tomados ou intermediados de terceiros, observado o disposto no inciso II do § 4º do art. 64. (Lei Complementar nº 123, de 2006, art. 26, § 5º)
 
 Art. 75. A declaração a que se refere o art. 74 substitui os livros referidos nos incisos IV e V do art. 63, e será apresentada ao Município ou ao Distrito Federal pelo prestador, pelo tomador, ou por ambos, observado o disposto na legislação de sua circunscrição fiscal. (Lei Complementar nº 123, de 2006, art. 26, § 5º)
 
-Em relação aos prestadores de serviços, quando exigido pelo Município ou pelo Distrito Federal, deverão prestar a Declaração Eletrônica de Serviços.
+Em relação aos prestadores de serviços, quando exigido pelo Município ou pelo Distrito Federal, deverão prestar a **<span class="pdf-hl">Declaração</span> <span class="pdf-hl">Eletrônica</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Serviços.</span>**
 
 Art. 76. O Estado ou o Distrito Federal poderá obrigar a ME ou a EPP optante pelo Simples Nacional, quando responsável pelo recolhimento do ICMS de que tratam as alíneas “a”, “g” e “h” do inciso XII do art. 5º, a entregar, para os fatos geradores ocorridos a partir de 1º de janeiro de 2016, declaração eletrônica para prestação de informações relativas ao ICMS devido por substituição tributária, recolhimento antecipado e diferencial de alíquotas, por meio de aplicativo único, gratuito e acessível por link disponível no Portal do Simples Nacional, na forma disciplinada pelo Confaz, observado o disposto no inciso III do art. 79. (Lei Complementar nº 123, de 2006, art. 26, §§ 4º, 12 e 15)
 
@@ -50187,25 +50180,25 @@ Art. 76. O Estado ou o Distrito Federal poderá obrigar a ME ou a EPP optante pe
 
 § 2º Os fatos geradores ocorridos até 31 de dezembro de 2015 continuarão a ser declarados com observância da disciplina estabelecida pelos entes a que se refere o caput. (Lei Complementar nº 123, de 2006, art. 26, §§ 4º, 12 e 15)
 
-Outro detalhe importante para alguns casos específicos de ICMS: ICMS devido por substituição tributária, recolhimento antecipado e diferencial de alíquotas. Em tais casos, O Estado ou o Distrito Federal poderá obrigar a ME ou a EPP optante pelo Simples Nacional declaração eletrônica para prestação de informações relativas a tais operações, por meio de aplicativo único, gratuito e acessível por link disponível no Portal do Simples Nacional.
+Outro detalhe importante para alguns casos específicos de ICMS: ICMS devido por substituição tributária, recolhimento antecipado e diferencial de alíquotas. Em tais casos, o Estado ou o Distrito Federal poderá obrigar a ME ou a EPP optante pelo Simples Nacional a entregar declaração eletrônica para prestação de informações relativas a tais operações, por meio de aplicativo único, gratuito e acessível por link disponível no Portal do Simples Nacional.
 
-Declaração obrigatória: DEFIS (substituiu a DASN)
+**<span class="pdf-hl">Declaração</span> <span class="pdf-hl">obrigatória:</span> <span class="pdf-hl">DEFIS</span> <span class="pdf-hl">(substituiu</span> <span class="pdf-hl">a</span> <span class="pdf-hl">DASN)</span>**
 
-Caracteriza confissão de dívida
+**Caracteriza confissão de dívida**
 
-Prazo como REGRA: até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores
+**<span class="pdf-hl-red">Prazo</span> <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">REGRA:</span>** até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores
 
 Poderá ser retificada independentemente de prévia autorização da administração tributária
 
-Declarações Adicionais:
+**Declarações Adicionais:**
 
-Declaração Eletrônica de Serviços 🡪somente quando exigível dos prestadores de serviços
+**<span class="pdf-hl">Declaração</span> <span class="pdf-hl">Eletrônica</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Serviços</span> 🡪**somente quando exigível dos prestadores de serviços
 
-Declaração sobre operações de ICMS devido por substituição tributária, recolhimento antecipado e diferencial de alíquotas 🡪somente quando exigível
+**<span class="pdf-hl">Declaração</span> <span class="pdf-hl">sobre</span> <span class="pdf-hl">operações</span> <span class="pdf-hl">de</span> <span class="pdf-hl">ICMS</span> <span class="pdf-hl">devido</span> <span class="pdf-hl">por</span> <span class="pdf-hl">substituição</span> <span class="pdf-hl">tributária,</span> <span class="pdf-hl">recolhimento</span> <span class="pdf-hl">antecipado</span> <span class="pdf-hl">e</span> <span class="pdf-hl">diferencial</span> <span class="pdf-hl">de</span> <span class="pdf-hl">alíquotas</span> 🡪**somente quando exigível
 
 #### Do Registro dos Valores a Receber no Regime de Caixa
 
-Essa obrigação acessória é menos relevante que as anteriores, por se referir apenas aos contribuintes optantes pelo regime de caixa. Vejamos o que estabelece o art. 77, da Resolução CGSN 140/18:
+Essa obrigação acessória é menos relevante que as anteriores, por se referir apenas aos contribuintes optantes pelo regime de caixa. Conforme estabelece o art. 77, da Resolução CGSN 140/18:
 
 Art. 77. A optante pelo regime de caixa deverá manter registro dos valores a receber, no modelo constante do Anexo IX, no qual constarão, no mínimo, as seguintes informações, relativas a cada prestação de serviço ou operação com mercadorias a prazo: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 18, § 3º; art. 26, § 4º)
 
@@ -50217,17 +50210,17 @@ III - quantidade e valor de cada parcela, bem como a data dos respectivos vencim
 
 IV - data de recebimento e valor recebido;
 
-V - saldo a receber; e
+<em>V - saldo a receber; e</em>
 
 VI - créditos considerados não mais cobráveis.
 
 O § 2º prevê que a adoção do regime de caixa pela ME ou EPP não a desobriga de manter em boa ordem e guarda os documentos e livros previstos nesta Resolução, inclusive com a discriminação completa de toda a sua movimentação financeira e bancária, constante do Livro Caixa.
 
-Agora, um detalhe interessante! Como o recolhimento aqui não se refere ao regime de competência, isto é, os tributos somente são pagos à medida em que a receita entra no caixa da empresa, toma relevância os créditos inadimplidos. Afinal, a empresa não recolherá tributo nos casos em que levar “calote”! O Fisco também sairá perdendo... então, temos que prestar atenção aqui!
+Como o recolhimento nesse regime não se refere ao regime de competência, isto é, os tributos somente são pagos à medida em que a receita entra no caixa da empresa, tomam relevância os créditos inadimplidos. Afinal, a empresa não recolherá tributo nos casos em que sofrer inadimplência, o que também reduz a arrecadação do Fisco.
 
 Assim, o § 5º, diz que a ME ou a EPP deverá apresentar à administração tributária, quando solicitados, os documentos que comprovem a efetiva cobrança dos créditos considerados não mais cobráveis.
 
-Vamos entender o que são considerados como meios de cobrança:
+São considerados como meios de cobrança:
 
 I - notificação extrajudicial;
 
@@ -50241,11 +50234,11 @@ Art. 78. Na hipótese de descumprimento do disposto no art. 77, será desconside
 
 Parágrafo único. Na hipótese prevista no caput, os tributos abrangidos pelo Simples Nacional deverão ser recalculados pelo regime de competência, sem prejuízo dos acréscimos legais correspondentes. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 18, § 3º; art. 26, § 4º)
 
-E se a empresa descumprir as regras do art. 77, será desconsiderada, de ofício, a opção pelo regime de caixa, para os anos-calendário correspondentes ao período em que tenha ocorrido o descumprimento.
+Se a empresa descumprir as regras do art. 77, será desconsiderada, de ofício, a opção pelo regime de caixa, para os anos-calendário correspondentes ao período em que tenha ocorrido o descumprimento.
 
 #### Da Certificação Digital para a ME e a EPP
 
-O CGSN também possui papel importante na regulamentação da exigência de certificados digitais das ME/EPP. Afinal, veja o que a LC 123/2006 prevê:
+O CGSN também possui papel importante na regulamentação da exigência de certificados digitais das ME/EPP, conforme o que a LC 123/2006 prevê:
 
 Art. 26.
 
@@ -50259,13 +50252,13 @@ I - entrega da Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e 
 
 II - emissão de documento fiscal eletrônico, quando a obrigatoriedade estiver prevista em norma do Confaz ou na legislação municipal;
 
-III - prestação de informações relativas ao ICMS a que se refere o caput do art. 76, desde que a ME ou a EPP esteja obrigada ao uso de documento fiscal eletrônico na forma prevista no inciso II; e
+<em>III - prestação de informações relativas ao ICMS a que se refere o caput do art. 76, desde que a ME ou a EPP esteja obrigada ao uso de documento fiscal eletrônico na forma prevista no inciso II; e</em>
 
 IV - prestação de informações à RFB relativas à manutenção de recursos no exterior na forma prevista no art. 1º da Lei nº 11.371, de 28 de novembro de 2006.
 
-Então, vamos lá memorizar essas informações:
 
-Uso obrigatório de certificado digital nas seguintes situações:
+
+**<span class="pdf-hl-red">Uso</span> <span class="pdf-hl-red">obrigatório</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">certificado</span> <span class="pdf-hl-red">digital</span> <span class="pdf-hl-red">nas</span> <span class="pdf-hl-red">seguintes</span> <span class="pdf-hl-red">situações:</span>**
 
 - Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço
 - Informações à Previdência Social (Declaração GFIP);
@@ -50275,19 +50268,19 @@ Uso obrigatório de certificado digital nas seguintes situações:
 - No caso acima, a obrigação se estende àquela possível declaração relativa ao ICMS-ST, DIFAL e Recolhimento Antecipado.
 - Prestação de informações à RFB relativas à manutenção de recursos no exterior
 
-Poderá ser exigida a utilização de códigos de acesso para cumprimento das obrigações não previstas acima.
+Poderá ser exigida a utilização de **<span class="pdf-hl">códigos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">acesso</span>** para cumprimento das obrigações não previstas acima.
 
-A empresa poderá cumprir as obrigações relativas ao eSocial com utilização de código de acesso apenas na modalidade online e desde que tenha até 1 empregado. Acima disso, apenas com certificação digital.
+A empresa poderá cumprir as <span class="pdf-hl-red">obrigações</span> <span class="pdf-hl-red">relativas</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">eSocial</span> com utilização de código de acesso apenas na modalidade online e desde que tenha até 1 empregado. **Acima disso, apenas com certificação digital.**
 
 #### Dos Equipamentos Contadores de Produção
 
-Esta obrigação é bem mais específica! Somente se aplica a estabelecimentos industriais, e somente aqueles que industrializarem produtos a que a legislação do IPI os sujeite a um controle especial de produção, por meio de equipamentos contadores de produção.
+Esta obrigação é bem mais específica: somente se aplica a estabelecimentos industriais, e somente aqueles que industrializarem produtos a que a legislação do IPI os sujeite a um controle especial de produção, por meio de equipamentos contadores de produção.
 
 Art. 80. A ME ou a EPP envasadora de bebidas optante pelo Simples Nacional deverá observar as normas da RFB referentes a instalação de equipamentos de contadores de produção, que possibilitem, ainda, a identificação do tipo de produto, de embalagem e sua marca comercial, além de outros instrumentos de controle. (Lei Complementar nº 123, de 2006, art. 17, § 5º; art. 26, §§ 4º e 15)
 
-A opção pelo Simples Nacional não torna a empresa industrial optante desobrigada a instalar os equipamentos contadores de produção, estabelecidos pela Receita Federal (legislação específica do IPI).
+**A opção pelo Simples Nacional não torna a empresa industrial optante desobrigada a instalar os equipamentos contadores de produção, estabelecidos pela Receita Federal (legislação específica do IPI).**
 
-Para encerrar as regras sobre obrigações acessórias, vale se atentar ao disposto no art. 26, § 4º, da LC 123/06, que veda a exigência de obrigações tributárias acessórias relativas aos tributos apurados na forma do Simples Nacional além daquelas estipuladas pelo CGSN e atendidas por meio do Portal do Simples Nacional, bem como, o estabelecimento de exigências adicionais e unilaterais pelos entes federativos, exceto os programas de cidadania fiscal.
+Para encerrar as regras sobre obrigações acessórias, cabe observar o disposto no art. 26, § 4º, da LC 123/06, que **veda a exigência de obrigações tributárias acessórias** relativas aos **tributos apurados na forma do Simples Nacional** além daquelas estipuladas pelo CGSN e atendidas por meio do Portal do Simples Nacional, bem como o estabelecimento de exigências adicionais e unilaterais pelos entes federativos, **exceto os programas de cidadania fiscal.**
 
 ### FISCALIZAÇÃO ORIENTADORA
 
@@ -50297,37 +50290,37 @@ Art. 55. A fiscalização, no que se refere aos aspectos trabalhista, metrológi
 
 Assim, os autos de infração não devem ser lavrados de imediato, afinal, o objetivo prioritário é orientar os empresários, em vez de puni-los. A inobservância desse regramento implica atentado aos direitos e garantias legais assegurados ao exercício profissional da atividade empresarial.
 
-Nessa toada, será observado o critério de dupla visita para lavratura de autos de infração, salvo quando for constatada infração por falta de registro de empregado ou anotação da Carteira de Trabalho e
+Nessa toada, será observado o critério de **<span class="pdf-hl-red">dupla</span> <span class="pdf-hl-red">visita</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">lavratura</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">autos</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">infração</span>**, **<span class="pdf-hl">salvo</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">for</span> <span class="pdf-hl">constatada</span> <span class="pdf-hl">infração</span> <span class="pdf-hl">por</span> <span class="pdf-hl">falta</span> <span class="pdf-hl">de</span> <span class="pdf-hl">registro</span> <span class="pdf-hl">de</span> <span class="pdf-hl">empregado</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">anotação</span> <span class="pdf-hl">da</span> <span class="pdf-hl">Carteira</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Trabalho</span> <span class="pdf-hl">e</span>**
 
-Previdência Social – CTPS, ou, ainda, na ocorrência de reincidência, fraude, resistência ou embaraço à fiscalização.
+**<span class="pdf-hl">Previdência</span> <span class="pdf-hl">Social</span> – <span class="pdf-hl">CTPS,</span> <span class="pdf-hl">ou,</span> <span class="pdf-hl">ainda,</span> <span class="pdf-hl">na</span> <span class="pdf-hl">ocorrência</span> <span class="pdf-hl">de</span> <span class="pdf-hl">reincidência,</span> <span class="pdf-hl">fraude,</span> <span class="pdf-hl">resistência</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">embaraço</span> <span class="pdf-hl">à</span> <span class="pdf-hl">fiscalização</span>**.
 
-Essa mesma lógica se aplica à lavratura de multa pelo descumprimento de obrigações acessórias relativas às matérias do caput, inclusive quando previsto seu cumprimento de forma unificada com matéria de outra natureza, exceto a trabalhista.
+Essa mesma lógica se aplica à lavratura de multa pelo descumprimento de obrigações acessórias relativas às matérias do caput, inclusive quando previsto seu cumprimento de forma unificada com matéria de outra natureza, **<span class="pdf-hl-red">exceto</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">trabalhista</span>**.
 
 A inobservância do critério de dupla visita implica nulidade do auto de infração lavrado sem cumprimento ao disposto neste artigo, independentemente da natureza principal ou acessória da obrigação.
 
 Observação:
 
-As atividades situações cujo grau de risco seja considerado alto, as quais não se sujeitarão a este artigo. Mas você não precisa decorar essas atividades.
+As atividades situações cujo grau de **risco seja considerado alto** não se sujeitarão a este artigo, não sendo necessário memorizá-las.
 
 Não se aplica também ao processo administrativo fiscal relativo a tributos, que se dará na forma dos arts. 39 e 40 desta Lei Complementar.
 
-Outra situação inaplicável: infrações relativas à ocupação irregular da reserva de faixa não edificável, de área destinada a equipamentos urbanos, de áreas de preservação permanente e nas faixas de domínio público das rodovias, ferrovias e dutovias ou de vias e logradouros públicos.
+**Outra situação inaplicável:** infrações relativas à ocupação irregular da reserva de faixa não edificável, de área destinada a equipamentos urbanos, de áreas de preservação permanente e nas faixas de domínio público das rodovias, ferrovias e dutovias ou de vias e logradouros públicos.
 
-O § 7º ainda prevê que os órgãos e entidades da administração pública federal, estadual, distrital e municipal deverão observar o princípio do tratamento diferenciado, simplificado e favorecido por ocasião da fixação de valores decorrentes de multas e demais sanções administrativas.
+O § 7º ainda prevê que os órgãos e entidades da administração pública federal, estadual, distrital e municipal deverão observar o princípio do tratamento diferenciado, simplificado e favorecido **por ocasião da fixação de valores decorrentes de multas e demais sanções administrativas.**
 
 ### FISCALIZAÇÃO DO SIMPLES NACIONAL
 
 #### Da Competência para Fiscalizar
 
-Em se tratando de fiscalização tributária, seja no tocante ao cumprimento das obrigações principais ou acessórias, a LC 123/2006 definiu que a competência para verificar a ocorrência das hipóteses de exclusão de ofício do Simples Nacional (art. 29) é da Secretaria da Receita Federal e das Secretarias de Fazenda ou de Finanças do Estado ou do Distrito Federal, segundo a localização do estabelecimento, e, tratando-se de prestação de serviços incluídos na competência tributária municipal, a competência será também do respectivo Município.
+Em se tratando de fiscalização tributária, **<span class="pdf-hl">seja</span> <span class="pdf-hl">no</span> <span class="pdf-hl">tocante</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">cumprimento</span> <span class="pdf-hl">das</span> <span class="pdf-hl">obrigações</span> <span class="pdf-hl">principais</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">acessórias</span>**, a LC 123/2006 definiu que **a competência para verificar a ocorrência das hipóteses de exclusão de ofício do Simples Nacional** (art. 29) é da Secretaria da Receita Federal e das Secretarias de Fazenda ou de Finanças do Estado ou do Distrito Federal, segundo a localização do estabelecimento, e, **tratando-se de prestação de serviços incluídos na competência tributária municipal**, a competência será também do respectivo Município.
 
-No exercício das atribuições de fiscalização, as Secretarias de Fazenda ou Finanças dos Estados poderão celebrar convênio com os Municípios de sua jurisdição para atribuir a estes a fiscalização. Tal convênio é dispensado, porém, na hipótese de ocorrência de prestação de serviços sujeita ao ISS por estabelecimento localizado no Município.
+No exercício das atribuições de fiscalização, **as Secretarias de Fazenda ou Finanças dos Estados poderão celebrar convênio com os Municípios de sua jurisdição para atribuir a estes a fiscalização**. Tal convênio é dispensado, porém, na hipótese de ocorrência de prestação de serviços sujeita ao ISS por estabelecimento localizado no Município.
 
-Ressaltamos, ainda, que, após iniciada, a fiscalização poderá abranger todos os demais estabelecimentos da microempresa ou da empresa de pequeno porte, independentemente da atividade por eles exercida ou de sua localização, na forma e condições estabelecidas pelo CGSN.
+Ressalta-se, ainda, que, após iniciada, **a fiscalização poderá abranger todos os demais estabelecimentos da microempresa ou da empresa de pequeno porte**, **independentemente da atividade por eles exercida ou de sua localização**, na forma e condições estabelecidas pelo CGSN.
 
-Como decorrência da fiscalização tributária, considerando que o recolhimento é unificado, as autoridades fiscais da RFB, dos Estados, DF ou Municípios têm competência para efetuar o lançamento de todos os tributos incluídos na sistemática do Simples Nacional, relativamente a todos os estabelecimentos da empresa, independentemente do ente federado instituidor.
+Como decorrência da fiscalização tributária, considerando que o recolhimento é unificado, **as autoridades fiscais da RFB, dos Estados, DF ou Municípios <span class="pdf-hl">têm</span> <span class="pdf-hl">competência</span> <span class="pdf-hl">para</span> <span class="pdf-hl">efetuar</span> <span class="pdf-hl">o</span> <span class="pdf-hl">lançamento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">todos</span> <span class="pdf-hl">os</span> <span class="pdf-hl">tributos</span> <span class="pdf-hl">incluídos</span> <span class="pdf-hl">na</span> <span class="pdf-hl">sistemática</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional</span>**, relativamente a todos os estabelecimentos da empresa, **independentemente do ente federado instituidor.**
 
-Observação: A competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
+<span class="pdf-hl-red">Observação:</span> A competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
 Competência para Fiscalizar Cumprimento de Obrigações Principais ou Acessórias:
 
@@ -50345,13 +50338,13 @@ Observação: Na hipótese de ação fiscal simultânea, a autoridade fiscal dev
 
 Obrigações Acessórias: privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
-Nesse contexto, o valor não pago, apurado em procedimento de fiscalização, será exigido em lançamento de ofício pela autoridade competente que realizou a fiscalização, cabendo ao Comitê Gestor disciplinar este assunto.
+Nesse contexto, o valor não pago, apurado em procedimento de fiscalização, **será exigido em lançamento de ofício pela autoridade competente que realizou a fiscalização**, cabendo ao Comitê Gestor disciplinar este assunto.
 
-O art. 85, § 1º, da Resolução CGSN 140/2018, estabelece que a ação fiscal, após iniciada, poderá abranger todos os estabelecimentos da ME e da EPP, independentemente das atividades por eles exercidas. Mas, na hipótese de o órgão da administração tributária do Estado, do Distrito Federal ou do Município realizar ação fiscal em contribuinte com estabelecimento fora do âmbito de competência do respectivo ente federado, o órgão deverá comunicar o fato à administração tributária do outro ente federado para que, se houver interesse, se integre à ação fiscal. A comunicação dar-se-á por meio do sistema eletrônico no prazo mínimo de 10 dias antes do início da ação fiscal.
+O art. 85, § 1º, da Resolução CGSN 140/2018, estabelece que a ação fiscal, após iniciada, **<span class="pdf-hl-red">poderá</span> <span class="pdf-hl-red">abranger</span> <span class="pdf-hl-red">todos</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">estabelecimentos</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">ME</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">EPP</span>**, independentemente das atividades por eles exercidas. Mas, na hipótese de o órgão da administração tributária do Estado, do Distrito Federal ou do Município realizar ação fiscal em contribuinte com estabelecimento fora do âmbito de competência do respectivo ente federado, **o <span class="pdf-hl">órgão</span> <span class="pdf-hl">deverá</span> <span class="pdf-hl">comunicar</span> <span class="pdf-hl">o</span> <span class="pdf-hl">fato</span> <span class="pdf-hl">à</span> <span class="pdf-hl">administração</span> <span class="pdf-hl">tributária</span> <span class="pdf-hl">do</span> <span class="pdf-hl">outro</span> <span class="pdf-hl">ente</span> <span class="pdf-hl">federado</span> <span class="pdf-hl">para</span> <span class="pdf-hl">que,</span> <span class="pdf-hl">se</span> <span class="pdf-hl">houver</span> <span class="pdf-hl">interesse,</span> <span class="pdf-hl">se</span> <span class="pdf-hl">integre</span> <span class="pdf-hl">à</span> <span class="pdf-hl">ação</span> <span class="pdf-hl">fiscal.</span>** A comunicação dar-se-á por meio do sistema eletrônico no **prazo mínimo** de 10 dias antes do início da ação fiscal.
 
-De acordo com o art. 85, § 9º, da Resolução CGSN 140/2018, a seleção, o preparo e a programação da ação fiscal serão realizadas de acordo com os critérios e diretrizes das administrações tributárias de cada ente federado, no âmbito de suas respectivas competências.
+De acordo com o art. 85, § 9º, da Resolução CGSN 140/2018, **a seleção, o preparo e a programação da ação fiscal** serão realizadas **de acordo com os critérios e diretrizes das administrações tributárias de cada ente federado**, no âmbito de suas respectivas competências.
 
-Algumas considerações importantes que também constam no art. 85, são as seguintes:
+Algumas considerações importantes que também constam no art. 85 são as seguintes:
 
 Art. 85.
 
@@ -50361,17 +50354,17 @@ Art. 85.
 
 § 12. As notificações para regularização prévia poderão ser feitas por meio do Portal do Simples Nacional, facultada a utilização do Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN) de que trata o art. 122, e deverão estabelecer prazo de regularização de até 90 (noventa) dias. (Lei Complementar nº 123, de 2006, art. 34, § 3º)
 
-Na hipótese de a microempresa ou empresa de pequeno porte exercer alguma das atividades de prestação de serviços relacionados abaixo, caberá à Secretaria da Receita Federal do Brasil a fiscalização da Contribuição para a Seguridade Social a cargo da empresa (Contribuição Previdenciária Patronal ou CPP):
+Na hipótese de a microempresa ou empresa de pequeno porte exercer alguma das atividades de prestação de serviços relacionados abaixo, **caberá à Secretaria da Receita Federal do Brasil a fiscalização da Contribuição para a Seguridade Social a cargo da empresa** (Contribuição Previdenciária Patronal ou CPP):
 
 o Construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores; o Serviço de vigilância, limpeza ou conservação. o Serviços advocatícios.
 
 #### Do Registro da Ação Fiscal
 
-Os detalhamentos a serem estudados a partir de agora foram disciplinas na Resolução CGSN 140/18. Vamos lá!
+Os detalhamentos a seguir foram disciplinados na Resolução CGSN 140/18.
 
 Primeiramente, em relação ao registro das ações fiscais, cabe destacar que é realizado no Sefisc, que é um sistema disponibilizado no próprio Portal do Simples Nacional, e que pode ser acessado pelos entes federados.
 
-Vejamos algumas informações mínimas que devem constar:
+Seguem as **informações mínimas** que devem constar:
 
 Art. 86. As ações fiscais serão registradas no Sistema Único de Fiscalização, Lançamento e Contencioso (Sefisc), disponibilizado no Portal do Simples Nacional, com acesso pelos entes federados, e deverão conter, no mínimo: (Lei Complementar nº 123, de 2006, art. 33, § 4º)
 
@@ -50393,7 +50386,7 @@ VI - resultado, inclusive com indicação do valor do crédito tributário apura
 
 VII - data de encerramento.
 
-O prazo para registrar o início da ação fiscal é de até 90 dias, mas o prazo para o seu encerramento seguirá o previsto na legislação do respectivo ente federado fiscalizador:
+**<span class="pdf-hl-red">O</span> <span class="pdf-hl-red">prazo</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">registrar</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">início</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">ação</span> <span class="pdf-hl-red">fiscal</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">90</span> <span class="pdf-hl-red">dias</span>**, **mas o prazo para o seu encerramento seguirá o previsto na legislação do respectivo ente federado** fiscalizador:
 
 Art. 86.
 
@@ -50413,9 +50406,9 @@ A ação fiscal relativa ao Simples Nacional poderá ser realizada por estabelec
 
 Para a apuração do crédito tributário, deverão ser consideradas as receitas de todos os estabelecimentos da ME ou da EPP, ainda que a ação fiscal seja realizada por estabelecimento.
 
-Agora, lembre-se do seguinte: as informações prestadas em DEFIS (ou DASN), bem como as informações constantes do PGDAS-D, que é o programa gerador da guia de pagamento mensal de tributos do Simples Nacional (DAS) configuram confissão de dívida. Portanto: estarão devidamente constituídos os débitos relativos aos impostos e contribuições resultantes das informações prestadas na DASN ou no PGDAS-D, caso em que será vedado lançamento de ofício por parte das administrações tributárias federal, estaduais ou municipais.
+Ademais, as informações prestadas em DEFIS (ou DASN), bem como as informações constantes do PGDAS-D, que é o programa gerador da guia de pagamento mensal de tributos do Simples Nacional (DAS), configuram confissão de dívida. Portanto, **estarão devidamente constituídos os débitos relativos aos impostos e contribuições resultantes das informações prestadas na DASN ou no PGDAS-D**, **caso em que será vedado lançamento de ofício por parte das administrações tributárias federal, estaduais ou municipais.**
 
-Vamos para as características que devem constar no AINF, definidas no art. 88 da Resolução CGSN 140/18:
+As características que devem constar no AINF estão definidas no art. 88 da Resolução CGSN 140/18:
 
 Art. 88. O AINF será lavrado em 2 (duas) vias e deverá conter as seguintes informações: (Lei Complementar nº 123, de 2006, art. 33, § 4º)
 
@@ -50435,19 +50428,19 @@ VII - a determinação da exigência e a intimação para cumpri-la ou impugná-
 
 VIII - demonstrativo de cálculo dos tributos e multas devidos;
 
-IX - identificação do autuante; e
+<em>IX - identificação do autuante; e</em>
 
 X - hipóteses de redução de penalidades.
 
 Parágrafo único. O documento de que trata o caput deverá contemplar todos os tributos abrangidos pelo Simples Nacional. (Lei Complementar nº 123, de 2006, art. 33, §§ 1º-C e 4º)
 
-E, em relação aos documentos emitidos em procedimento fiscal, estes podem ser entregues ao sujeito passivo nos termos do art. 89 da Resolução CGSN 140/18:
+E, em relação aos <span class="pdf-hl-red">documentos</span> <span class="pdf-hl-red">emitidos</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">procedimento</span> <span class="pdf-hl-red">fiscal</span>, estes podem ser entregues ao sujeito passivo nos termos do art. 89 da Resolução CGSN 140/18:
 
 Art. 89. Os documentos emitidos em procedimento fiscal podem ser entregues ao sujeito passivo: (Lei Complementar nº 123, de 2006, art. 33, § 4º)
 
 I - somente em meio impresso;
 
-II - mediante utilização do sistema de comunicação eletrônica previsto no art. 122, observado o disposto em seus §§ 3º e 4º; ou
+<em>II - mediante utilização do sistema de comunicação eletrônica previsto no art. 122, observado o disposto em seus §§ 3º e 4º; ou</em>
 
 III - em arquivos digitais e, neste caso, deverão ser entregues também em meio impresso:
 
@@ -50457,33 +50450,33 @@ b) somente os termos e as intimações, desde que o relatório fiscal e a folha 
 
 Nos casos em que houver entrega de arquivos digitais:
 
-I - os documentos serão entregues ao sujeito passivo por meio de mídia não regravável; e
+<span class="pdf-hl">I</span> - os documentos serão entregues ao sujeito passivo por meio de mídia não regravável; e
 
-II - a entrega dos documentos será feita com o respectivo termo de encerramento e ciência do lançamento, no qual devem constar a descrição do conteúdo da mídia digital, o resumo do crédito tributário lançado e demais informações pertinentes ao encerramento.
+<span class="pdf-hl">II</span> - a entrega dos documentos será feita com o respectivo termo de encerramento e ciência do lançamento, no qual devem constar a descrição do conteúdo da mídia digital, o resumo do crédito tributário lançado e demais informações pertinentes ao encerramento.
 
 Assim como os tributos são pagos por meio de DAS, o valor apurado no AINF também será pago pelo contribuinte por meio de DAS, gerado pelo aplicativo disponível no Portal do Simples Nacional, conforme preceitua o art. 90 da Resolução CGSN 140/18:
 
 Art. 90. O valor apurado no AINF deverá ser pago por meio do DAS, gerado por meio de aplicativo disponível no Portal do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 21, inciso I; art. 33, § 4º)
 
-E, para finalizar, vamos falar um pouco sobre os autos de infração por descumprimento de obrigação acessória.
+Por fim, quanto aos autos de infração por descumprimento de obrigação acessória:
 
-De início, lembre-se de que a competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida. Essa é uma característica muito importante a ser memorizada, já que em relação às obrigações principais, qualquer ente pode lavrar o AINF dos tributos do Simples de um modo geral.
+De início, cabe ressaltar que a competência para autuação por descumprimento de obrigação acessória é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida. Essa é uma característica relevante, já que, em relação às obrigações principais, qualquer ente pode lavrar o AINF dos tributos do Simples de um modo geral.
 
-Descumprimento de Obrigação Principal: O AINF é o documento único de autuação, a ser utilizado por todos os entes federados.
+**<span class="pdf-hl">Descumprimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Obrigação</span> <span class="pdf-hl">Principal:</span>** O AINF é o documento único de autuação, a ser utilizado por todos os entes federados.
 
-Obs.: Qualquer ente pode lavrar AINF, mesmo quando envolver tributos que não sejam de sua competência.
+<span class="pdf-hl-red">Obs.:</span> Qualquer ente pode lavrar AINF, mesmo quando envolver tributos que não sejam de sua competência.
 
-Descumprimento de Obrigação Acessória: Deverão ser utilizados os documentos de autuação e lançamento fiscal específicos de cada ente federado.
+**<span class="pdf-hl">Descumprimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Obrigação</span> <span class="pdf-hl">Acessória:</span>** Deverão ser utilizados os documentos de autuação e lançamento fiscal específicos de cada ente federado.
 
-Obs.: A competência para autuação é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
+<span class="pdf-hl-red">Obs.:</span> A competência para autuação é privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
-Ademais, cabe destacar que não se exigirá o registro no Sefisc de lançamento fiscal que trate exclusivamente de descumprimento de obrigação acessória.
+Ademais, cabe destacar que **não se exigirá o registro no Sefisc de lançamento fiscal** que trate exclusivamente de descumprimento de obrigação acessória.
 
-E, por fim, a receita decorrente das autuações por descumprimento de obrigação acessória será destinada ao ente federado responsável pela autuação, caso em que deverá ser utilizado o documento de arrecadação específico do referido ente que promover a autuação e lançamento fiscal, sujeitando-se o pagamento às normas previstas em sua respectiva legislação.
+Por fim, **a receita decorrente das autuações por descumprimento de obrigação acessória será destinada ao ente federado responsável pela autuação**, caso em que deverá ser utilizado o documento de arrecadação específico do referido ente que promover a autuação e lançamento fiscal, sujeitando-se o pagamento às normas previstas em sua respectiva legislação.
 
 #### Do Registro e Lançamento em Sistema Alternativo
 
-Pode acontecer de as ações fiscais serem registradas em sistema alternativo. Mesmo assim, tais ações devem ser registradas no Sefisc para fins de compartilhamento:
+Pode acontecer de as ações fiscais serem registradas em sistema alternativo. **Mesmo assim, tais ações devem ser registradas no Sefisc para fins de compartilhamento:**
 
 Art. 90-A. Observado o disposto no artigo 86, poderão ser utilizados alternativamente os procedimentos administrativos fiscais previstos na legislação de cada ente federado. (Lei Complementar nº 123, de 2006, art. 33, § 4º) (Incluído(a) pelo(a) Resolução CGSN nº 171, de 26 de outubro de 2022)
 
@@ -50493,17 +50486,17 @@ Art. 90-A. Observado o disposto no artigo 86, poderão ser utilizados alternativ
 
 Deverão ser utilizados os documentos de autuação e lançamento fiscal específicos de cada ente federado.
 
-O valor apurado na ação fiscal deverá ser pago por meio de documento de arrecadação de cada ente federado.
+O valor apurado na ação fiscal deverá ser pago por meio de **<span class="pdf-hl-red">documento</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">arrecadação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">cada</span> <span class="pdf-hl-red">ente</span> <span class="pdf-hl-red">federado.</span>**
 
-O documento de autuação e lançamento fiscal poderá ser lavrado também somente em relação ao estabelecimento objeto da ação fiscal.
+O documento de autuação e lançamento fiscal **<span class="pdf-hl">poderá</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">lavrado</span> <span class="pdf-hl">também</span> <span class="pdf-hl">somente</span> <span class="pdf-hl">em</span> <span class="pdf-hl">relação</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">estabelecimento</span> <span class="pdf-hl">objeto</span> <span class="pdf-hl">da</span> <span class="pdf-hl">ação</span> <span class="pdf-hl">fiscal.</span>**
 
 #### Da Omissão de Receita
 
-De acordo com o art. 34, da LC 123/2006, aplicam-se à microempresa e à empresa de pequeno porte, optantes pelo Simples Nacional, todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional. Isso significa que, no curso da ação fiscal, um Auditor-Fiscal da Receita Federal poderá aplicar as presunções de omissão de receitas previstas na legislação do imposto de renda, já que é um tributo incluído no Simples Nacional.
+De acordo com o art. 34, da LC 123/2006, aplicam-se à microempresa e à empresa de pequeno porte, optantes pelo Simples Nacional, <span class="pdf-hl-red">todas</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">presunções</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">omissão</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">receita</span> <span class="pdf-hl-red">existentes</span> <span class="pdf-hl-red">nas</span> <span class="pdf-hl-red">legislações</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">regência</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">impostos</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">contribuições</span> <span class="pdf-hl-red">incluídos</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional</span>. Isso significa que, no curso da ação fiscal, um Auditor-Fiscal da Receita Federal poderá aplicar as presunções de omissão de receitas previstas na legislação do imposto de renda, já que é um tributo incluído no Simples Nacional.
 
 Art. 34. Aplicam-se à microempresa e à empresa de pequeno porte optantes pelo Simples Nacional todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional.
 
-A LC 155/2016 incluiu o § 1º, no art. 34, da LC 123/06, dispondo que é permitida a prestação de assistência mútua e a permuta de informações entre a Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios, relativas às microempresas e às empresas de pequeno porte, para fins de planejamento ou de execução de procedimentos fiscais ou preparatórios.
+A LC 155/2016 incluiu o § 1º, no art. 34, da LC 123/06, dispondo que **<span class="pdf-hl">é</span> <span class="pdf-hl">permitida</span> <span class="pdf-hl">a</span> <span class="pdf-hl">prestação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">assistência</span> <span class="pdf-hl">mútua</span> <span class="pdf-hl">e</span> <span class="pdf-hl">a</span> <span class="pdf-hl">permuta</span> <span class="pdf-hl">de</span> <span class="pdf-hl">informações</span> <span class="pdf-hl">entre</span> <span class="pdf-hl">a</span> <span class="pdf-hl">Fazenda</span> <span class="pdf-hl">Pública</span> <span class="pdf-hl">da</span> <span class="pdf-hl">União</span> <span class="pdf-hl">e</span> <span class="pdf-hl">as</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">Estados,</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Distrito</span> <span class="pdf-hl">Federal</span> <span class="pdf-hl">e</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">Municípios</span>**, relativas às microempresas e às empresas de pequeno porte, para fins de planejamento ou de execução de procedimentos fiscais ou preparatórios.
 
 Cabe ainda destacar que, sem prejuízo de ação fiscal individual, as administrações tributárias poderão utilizar procedimento de notificação prévia, visando à autorregularização, na forma e nos prazos a serem regulamentados pelo CGSN, que não constituirá início de procedimento fiscal.
 
@@ -50513,7 +50506,7 @@ Art. 34.
 
 § 3º Sem prejuízo de ação fiscal individual, as administrações tributárias poderão utilizar procedimento de notificação prévia visando à autorregularização, na forma e nos prazos a serem regulamentados pelo CGSN, que não constituirá início de procedimento fiscal. (Incluído pela Lei Complementar nº 155, de 2016)
 
-Agora, vamos aos detalhes previstos na Resolução CGSN 140/18:
+A Resolução CGSN 140/18 dispõe nos seguintes termos:
 
 Art. 91. (...)
 
@@ -50523,21 +50516,21 @@ I - da apuração da base de cálculo real efetuada pelo contribuinte ou pelas a
 
 II - da emissão de documento fiscal previsto no art. 59, ressalvadas as prerrogativas do MEI, nos termos do inciso II do art. 106. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 1º)
 
-Ou seja, em caso de omissão de receita, havendo o cálculo dos tributos por meio de estimativa, o contribuinte continua obrigado à emissão dos documentos fiscais.
+Ou seja, em caso de omissão de receita, havendo o cálculo dos tributos por meio de estimativa, **<span class="pdf-hl-red">o</span> <span class="pdf-hl-red">contribuinte</span> <span class="pdf-hl-red">continua</span> <span class="pdf-hl-red">obrigado</span> <span class="pdf-hl-red">à</span> <span class="pdf-hl-red">emissão</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">documentos</span> <span class="pdf-hl-red">fiscais.</span>**
 
-E se o contribuinte exercer atividades incluídas no campo de incidência do ICMS e do ISS, e não havendo a identificação exata de qual atividade foi exercida, será aplicada a maior alíquota prevista nas tabelas do Simples. Afinal, as atividades possuem uma alíquota distinta.
+E se o contribuinte exercer atividades incluídas no campo de incidência do ICMS e do ISS, e não havendo a identificação exata de qual atividade foi exercida, **<span class="pdf-hl-red">será</span> <span class="pdf-hl-red">aplicada</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">maior</span> <span class="pdf-hl-red">alíquota</span> <span class="pdf-hl-red">prevista</span> <span class="pdf-hl-red">nas</span> <span class="pdf-hl-red">tabelas</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples.</span>** Afinal, as atividades possuem uma alíquota distinta.
 
 Art. 92. No caso em que a ME ou a EPP optante pelo Simples Nacional exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de origem não identificável, a autuação será feita com utilização da maior das alíquotas relativas à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis às respectivas atividades. (Lei Complementar nº 123, de 2006, art. 39, § 2º)
 
-Observação: Na hipótese de as alíquotas das tabelas aplicáveis serem iguais, será utilizada a tabela que tiver a maior alíquota na última faixa, para definir a alíquota.
+<span class="pdf-hl-red">Observação:</span> Na hipótese de as alíquotas das tabelas aplicáveis serem iguais, será utilizada a tabela que tiver a maior alíquota na última faixa, para definir a alíquota.
 
-Anote ainda que a parcela autuada que não seja correspondente aos tributos federais será rateada entre Estados, Distrito Federal e Municípios na proporção dos percentuais de ICMS e ISS relativos à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis.
+Ademais, a parcela autuada que não seja correspondente aos tributos federais será rateada entre Estados, Distrito Federal e Municípios na proporção dos percentuais de ICMS e ISS relativos à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis.
 
 #### Das Infrações e Penalidades
 
-As infrações e penalidades foram disciplinadas na Resolução CGSN 140/18, mas também constam as penalidades nos arts. 35 a 38-B da LC 123/06. Vamos lá!
+As infrações e penalidades foram disciplinadas na Resolução CGSN 140/18, mas também constam as penalidades nos arts. 35 a 38-B da LC 123/06.
 
-Vamos entender primeiramente o conceito de infração, previsto no art. 93 da Resolução CGSN 140/18:
+Primeiramente, o conceito de infração está previsto no art. 93 da Resolução CGSN 140/18:
 
 Art. 93. Constitui infração, para os fins desta Resolução, toda ação ou omissão, voluntária ou involuntária, da ME ou da EPP optante que importe em inobservância das normas do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 33, § 4º)
 
@@ -50549,22 +50542,22 @@ Art. 94. Considera-se também ocorrida infração quando constatada: (Lei Comple
 
 I - omissão de receitas;
 
-II - diferença de base de cálculo; ou
+<em>II - diferença de base de cálculo; ou</em>
 
 III - insuficiência de recolhimento dos tributos do Simples Nacional.
 
-Considera-se infração:
+**<span class="pdf-hl-red">Considera-se</span> <span class="pdf-hl-red">infração:</span>**
 
 - Toda ação ou omissão, voluntária ou involuntária, descumprindo a legislação do Simples.
 - Omissão de receitas;
 - Diferença de base de cálculo; ou
 - Insuficiência de recolhimento dos tributos do Simples Nacional.
 
-Em relação à aplicação de juros, multas de mora, e até as multas de ofício, há muita semelhança com o que prevê a legislação federal. Em relação aos juros e multas moratórias, o art. 95 da Resolução CGSN 140/18 prescreveu isso literalmente:
+Em relação à **<span class="pdf-hl">aplicação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">juros,</span> <span class="pdf-hl">multas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">mora,</span> <span class="pdf-hl">e</span> <span class="pdf-hl">até</span> <span class="pdf-hl">as</span> <span class="pdf-hl">multas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">ofício</span>**, há muita semelhança com o que prevê a legislação federal. Em relação aos juros e multas moratórias, o art. 95 da Resolução CGSN 140/18 prescreveu isso literalmente:
 
 Art. 95. Aplicam-se aos tributos devidos pela ME e pela EPP, optantes pelo Simples Nacional, as normas relativas aos juros e multa de mora e de ofício previstas para o imposto sobre a renda, inclusive, quando for o caso, em relação ao ICMS e ao ISS. (Lei Complementar nº 123, de 2006, art. 35)
 
-Os percentuais abaixo de multas de ofício, como dito, são os mesmos da legislação federal. Veja o art. 96 da Resolução CGSN 140/18:
+Os percentuais abaixo **de multas de ofício**, como dito, são os mesmos da legislação federal, conforme o art. 96 da Resolução CGSN 140/18:
 
 Art. 96. O descumprimento de obrigação principal devida no âmbito do Simples Nacional sujeita o infrator às seguintes multas: (Lei Complementar nº 123, de 2006, art. 35)
 
@@ -50578,15 +50571,15 @@ IV - 225% (duzentos e vinte e cinco por cento) sobre a totalidade ou diferença 
 
 Resumindo:
 
-Multa de Ofício (REGRA): 75%
+**<span class="pdf-hl">Multa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Ofício</span> <span class="pdf-hl">(REGRA):</span> <span class="pdf-hl-red">75%</span>**
 
-Multa de Ofício + Não atendimento de intimações durante a fiscalização: 112,5% (75% da regra + 50%)
+**<span class="pdf-hl">Multa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Ofício</span> + <span class="pdf-hl">Não</span> <span class="pdf-hl">atendimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">intimações</span> <span class="pdf-hl">durante</span> <span class="pdf-hl">a</span> <span class="pdf-hl">fiscalização:</span> <span class="pdf-hl-red">112,5%</span> (75% da regra + 50%)**
 
-Multa de Ofício Qualificada (fraude, sonegação e conluio): 150%
+**<span class="pdf-hl">Multa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Ofício</span> <span class="pdf-hl">Qualificada</span> <span class="pdf-hl">(fraude,</span> <span class="pdf-hl">sonegação</span> <span class="pdf-hl">e</span> <span class="pdf-hl">conluio):</span> <span class="pdf-hl-red">150%</span>**
 
-Multa de Ofício Qualificada (fraude, sonegação e conluio) + Não atendimento de intimações durante a fiscalização: 225% (150% da fraude + 50%)
+**<span class="pdf-hl">Multa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Ofício</span> <span class="pdf-hl">Qualificada</span> <span class="pdf-hl">(fraude,</span> <span class="pdf-hl">sonegação</span> <span class="pdf-hl">e</span> <span class="pdf-hl">conluio)</span> + <span class="pdf-hl">Não</span> <span class="pdf-hl">atendimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">intimações</span> <span class="pdf-hl">durante</span> <span class="pdf-hl">a</span> <span class="pdf-hl">fiscalização:</span> <span class="pdf-hl-red">225%</span> (150% da fraude + 50%)**
 
-Cobrar percentual de multa é algo bastante específico para uma prova. Se cair, acreditamos se limitar ao que já falamos acima. Logo abaixo, vamos citar outras regras sobre multas, valores mínimos etc. que você precisa conhecer, embora seja desarrazoado cobrar em prova, pela decoreba.
+A cobrança de percentual de multa é um ponto específico; em provas, costuma limitar-se às regras acima. Abaixo, são apresentadas outras regras sobre multas, valores mínimos etc., cujo conhecimento é útil, embora sejam menos comuns em cobrança direta.
 
 Ademais, os percentuais de reduções das multas também foram retirados da legislação federal:
 
@@ -50604,11 +50597,11 @@ b) da decisão do recurso de ofício interposto por autoridade julgadora de prim
 
 Resumindo:
 
-Pagamento em até 30 dias da notificação da multa: 50%
+**<span class="pdf-hl">Pagamento</span> <span class="pdf-hl">em</span> <span class="pdf-hl">até</span> <span class="pdf-hl">30</span> <span class="pdf-hl">dias</span> <span class="pdf-hl">da</span> <span class="pdf-hl">notificação</span> <span class="pdf-hl">da</span> <span class="pdf-hl">multa:</span> <span class="pdf-hl-red">50%</span>**
 
-Pagamento no prazo de 30 dias da decisão de primeira instância: 30%
+**<span class="pdf-hl">Pagamento</span> <span class="pdf-hl">no</span> <span class="pdf-hl">prazo</span> <span class="pdf-hl">de</span> <span class="pdf-hl">30</span> <span class="pdf-hl">dias</span> <span class="pdf-hl">da</span> <span class="pdf-hl">decisão</span> <span class="pdf-hl">de</span> <span class="pdf-hl">primeira</span> <span class="pdf-hl">instância:</span> <span class="pdf-hl-red">30%</span>**
 
-Vamos para as outras penalidades:
+Outras penalidades:
 
 Art. 97. A ME ou EPP que deixar de apresentar a DASN ou que a apresentar com incorreções ou omissões ou, ainda, que a apresentar fora do prazo fixado, será intimada a apresentá-la ou a prestar esclarecimentos, conforme o caso, no prazo estipulado pela autoridade fiscal, e sujeitar-se-á a multa: (Lei Complementar nº 123, de 2006, art. 38)
 
@@ -50626,9 +50619,9 @@ II - a 75% (setenta e cinco por cento), se houver a apresentação da declaraç�
 
 § 3º A multa mínima a ser aplicada será de R$ 200,00 (duzentos reais). (Lei Complementar nº 123, de 2006, art. 38, § 3º)
 
-Deixar de apresentar a DASN ou que a apresentar com incorreções ou omissões ou, ainda, que a apresentar fora do prazo fixado:
+**Deixar de apresentar a DASN ou que a apresentar com incorreções ou omissões ou, ainda, que a apresentar fora do prazo fixado:**
 
-Multa: 2% por mês-calendário incidente sobre o valor dos tributos informados na DASN (DEFIS).
+<span class="pdf-hl-red">Multa:</span> 2% por mês-calendário incidente sobre o valor dos tributos informados na DASN (DEFIS).
 
 Limite de multa: 20%; ou
 
@@ -50656,13 +50649,13 @@ Art. 98.
 
 § 3º Observado o disposto no § 2º deste artigo, as multas serão reduzidas: (Lei Complementar nº 123, de 2006, art. 38, § 2º; art. 38-A, § 3º)
 
-I - à metade, quando a declaração for apresentada após o prazo, mas antes de qualquer procedimento de ofício; ou
+<em>I - à metade, quando a declaração for apresentada após o prazo, mas antes de qualquer procedimento de ofício; ou</em>
 
 II - a 75% (setenta e cinco por cento), se houver a apresentação da declaração no prazo fixado em intimação.
 
-Deixar de prestar mensalmente à RFB as informações no PGDAS-D
+**Deixar de prestar mensalmente à RFB as informações no PGDAS-D**
 
-Multa: 2% por mês-calendário incidente a partir do primeiro dia do quarto mês do ano subsequente à ocorrência dos fatos geradores sobre o valor dos tributos informados no PGDAS-D
+<span class="pdf-hl-red">Multa:</span> 2% por mês-calendário incidente a partir do primeiro dia do quarto mês do ano subsequente à ocorrência dos fatos geradores sobre o valor dos tributos informados no PGDAS-D
 
 Limite de multa: 20%; ou
 
@@ -50674,17 +50667,17 @@ Redução de Multa:
 
 A 75%: se houver a apresentação da declaração no prazo fixado em intimação.
 
-Valor mínimo: R$ 50,00
+<span class="pdf-hl-red">Valor</span> <span class="pdf-hl-red">mínimo:</span> R$ 50,00
 
 Art. 99. A falta de comunicação, quando obrigatória, da exclusão da ME ou EPP do Simples Nacional, nos termos do art. 81, sujeitará a multa correspondente a 10% (dez por cento) do total dos tributos devidos em conformidade com o Simples Nacional no mês que anteceder o início dos efeitos da exclusão, não inferior a R$ 200,00 (duzentos reais), insusceptível de redução. (Lei Complementar nº 123, de 2006, art. 36)
 
-Falta de comunicação, quando obrigatória, da exclusão da ME ou EPP do Simples Nacional
+**Falta de comunicação, quando obrigatória, da exclusão da ME ou EPP do Simples Nacional**
 
-Multa: 10% do o valor dos tributos em conformidade com o Simples Nacional no mês que anteceder o início dos efeitos da exclusão
+<span class="pdf-hl-red">Multa:</span> 10% do o valor dos tributos em conformidade com o Simples Nacional no mês que anteceder o início dos efeitos da exclusão
 
 Valor mínimo: R$ 200,00
 
-Para fecharmos, ainda há o art. 38-B da LC 123/06, cuja redação é a seguinte:
+Por fim, consta ainda o art. 38-B da LC 123/06, cuja redação é a seguinte:
 
 Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando em valor fixo ou mínimo, e na ausência de previsão legal de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
 
@@ -50704,11 +50697,11 @@ II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notifi
 
 A figura do Microempreendedor Individual – MEI – surgiu com o advento da LC 128/2008, lei complementar que promoveu alterações na LC 123/2006. O MEI é um benefício criado com o objetivo de formalização daquelas pessoas que possuem negócios pequenos.
 
-A sistemática do MEI se baseia no recolhimento dos impostos e contribuições do Simples Nacional em valores fixos mensais, seja qual for a receita bruta auferida, respeitado, é claro, o limite para enquadramento como MEI, que por sinal é muito mais restrito do que o das MEs e EPPs: R$ 81.000,00 anual.
+A sistemática do MEI se baseia no recolhimento dos impostos e contribuições do Simples Nacional em <span class="pdf-hl">valores</span> <span class="pdf-hl">fixos</span> <span class="pdf-hl">mensais</span>, seja qual for a receita bruta auferida, respeitado, é claro, o limite para enquadramento como MEI, que por sinal é muito mais restrito do que o das MEs e EPPs: R$ 81.000,00 anual.
 
 No caso de início de atividades, evidentemente, o limite será de R$ 6.750,00 multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro.
 
-Vejamos, então, a redação do art. 18-A, da LC 123/2006:
+A redação do art. 18-A, da LC 123/2006 dispõe:
 
 Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
 
@@ -50722,28 +50715,28 @@ I - as atividades de que trata o § 4º-A deste artigo; (Incluído pela Lei Comp
 
 III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural. (Incluído pela Lei Complementar nº 188, de 2021)
 
-Nós falaremos sobre as hipóteses de impedimentos citadas acima, mas, antes disso, é importante registrar a definição de empresário prevista no art. 966 do Código Civil:
+As hipóteses de impedimentos citadas acima serão abordadas adiante; antes disso, é importante registrar a definição de empresário prevista no art. 966 do Código Civil:
 
 Art. 966. Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.
 
-Precisamos também adiantar quais são as atividades citadas nos incisos acima descritos:
+As atividades citadas nos incisos acima descritos são:
 
 - Atividade de comercialização e processamento de produtos de natureza extrativista.
 - Atividade de industrialização, comercialização e prestação de serviços no âmbito rural.
 
-Agora, eu quero que você memorize algo que já caiu em provas sobre o MEI:
+Sobre o MEI, destacam-se os seguintes pontos já cobrados em provas:
 
-1 - O MEI é modalidade de microempresa.
+<span class="pdf-hl">1</span> - O MEI é modalidade de microempresa.
 
-2 - Todo benefício previsto na LC 123/06 aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
+<span class="pdf-hl">2</span> - Todo benefício previsto na LC 123/06 aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
 
-3 - O instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária.
+<span class="pdf-hl">3</span> - O instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária.
 
-4 - A formalização de MEI não tem caráter eminentemente econômico ou fiscal.
+<span class="pdf-hl">4</span> - A formalização de MEI não tem caráter eminentemente econômico ou fiscal.
 
 #### Atividades Permitidas ao MEI
 
-Como se sabe, o § 1º do art. 18-A estabelece que:
+O § 1º do art. 18-A estabelece que:
 
 Art. 18-A:
 
@@ -50757,54 +50750,54 @@ II - as atividades de que trata o § 4º-B deste artigo estabelecidas pelo CGSN;
 
 III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural. (Incluído pela Lei Complementar nº 188, de 2021)
 
-Nós falaremos sobre as hipóteses de impedimentos citadas acima, mas, antes disso, é importante registrar a definição de empresário prevista no art. 966 do Código Civil:
+As hipóteses de impedimentos citadas acima serão abordadas adiante; antes disso, é importante registrar a definição de empresário prevista no art. 966 do Código Civil:
 
 Art. 966. Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.
 
-Precisamos também adiantar quais são as atividades citadas nos incisos acima descritos:
+As atividades citadas nos incisos acima descritos são:
 
 - Atividade de comercialização e processamento de produtos de natureza extrativista.
 - Atividade de industrialização, comercialização e prestação de serviços no âmbito rural.
 
-Note, ainda, que o inciso II atribui ao CGSN a competência de estabelecer mais detalhes sobre as atividades do MEI. Para entendermos melhor, vamos ler o § 4º-B, do mesmo artigo:
+Observa-se, ainda, que o inciso II atribui ao CGSN a competência de estabelecer mais detalhes sobre as atividades do MEI, conforme o § 4º-B do mesmo artigo:
 
 Art. 18-A:
 
 § 4º-B. O CGSN determinará as atividades autorizadas a optar pela sistemática de recolhimento de que trata este artigo, de forma a evitar a fragilização das relações de trabalho, bem como sobre a incidência do ICMS e do ISS.
 
-Assim, a Resolução CGSN 140/2018 dedicou um anexo (Anexo XI) para definir quais seriam as atividades permitidas ao MEI. Citarei alguns exemplos apenas, afinal, é uma relação super extensa de atividades, com mais de 30 páginas. Vejamos:
+Assim, a Resolução CGSN 140/2018 dedicou um anexo (Anexo XI) para definir quais seriam as atividades permitidas ao MEI. Apresentam-se alguns exemplos apenas, uma vez que se trata de uma relação extensa de atividades, com mais de 30 páginas:
 
-Atividade Permitida Incide ISS? Incide ICMS?
+**Atividade Permitida Incide ISS? Incide ICMS?**
 
-Açougueiro Independente Não Sim
+**Açougueiro Independente** Não Sim
 
-Adestrador De Cães De Guarda Independente Sim Não
+**Adestrador De Cães De Guarda Independente** Sim Não
 
-Agente De Viagens Independente Sim Não
+**Agente De Viagens Independente** Sim Não
 
-Artesão De Bijuterias Independente Não Sim
+**Artesão De Bijuterias Independente** Não Sim
 
-Comerciante De Bebidas Independente Não Sim
+**Comerciante De Bebidas Independente** Não Sim
 
-Fabricante De Letreiros, Placas E Painéis Não Luminosos, Sob
+**Fabricante De Letreiros, Placas E Painéis Não Luminosos, Sob**
 
-Encomenda Ou Não, Independente Sim Sim
+**Encomenda Ou Não, Independente** Sim Sim
 
 #### MEI Transportador de Cargas
 
-Uma situação específica em relação ao MEI é o que exercer atividade de transportador autônomo de cargas (caminhoneiro autônomo). Neste caso, devemos anotar o seguinte:
+Uma situação específica em relação ao MEI é o que exercer atividade de **transportador autônomo de cargas (caminhoneiro autônomo).** Neste caso, aplicam-se as seguintes regras:
 
-I - o limite da receita bruta será de R$ 251.600,00;
+<span class="pdf-hl">I</span> - o limite da receita bruta será de R$ 251.600,00;
 
-II - o limite será de R$ 20.966,67 multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades;
+II - o limite será de R$ 20.966,67 multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades;
 
-III - o valor mensal da contribuição de seguridade social (como contribuinte individual) corresponderá ao valor resultante da aplicação da alíquota de 12% sobre o salário-mínimo mensal.
+<span class="pdf-hl">III</span> - o valor mensal da contribuição de seguridade social (como contribuinte individual) corresponderá ao valor resultante da aplicação da alíquota de 12% sobre o salário-mínimo mensal.
 
 #### Vedações ao MEI
 
-Vamos falar agora sobre as situações que impedem que o empresário opte pela sistemática de recolhimento do MEI (com base no art. 100, § 1º-C, por conter mais detalhes que a LC 123/2006):
+As situações que impedem que o empresário opte pela sistemática de recolhimento do MEI (com base no art. 100, § 1º-C, por conter mais detalhes que a LC 123/2006) são:
 
-I - exercer ocupação não prevista no Anexo XI;
+<span class="pdf-hl">I</span> - exercer ocupação não prevista no Anexo XI;
 
 II - possuir mais de um estabelecimento;
 
@@ -50816,15 +50809,15 @@ V - contratar mais de um empregado; ou
 
 VI - realizar cessão ou locação de mão de obra.
 
-Primeiramente, cabe destacar que o CGSN elencou no Anexo XI as atividades permitidas ao MEI. O que estiver fora desse rol de atividades, é vedado ao MEI.
+Primeiramente, cabe destacar que o CGSN elencou no Anexo XI as atividades permitidas ao MEI. O que estiver fora desse rol de atividades é vedado ao MEI.
 
-Outro ponto a se considerar é que o instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária (LC 123/06, art. 18-E). Assim, quando começar a se desenvolver e abrir mais de um estabelecimento, estará vedado ao MEI.
+Outro ponto a se considerar é que o instituto do MEI é uma política pública que tem por objetivo a <span class="pdf-hl">formalização</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequenos</span> <span class="pdf-hl">empreendimentos</span> e a <span class="pdf-hl">inclusão</span> <span class="pdf-hl">social</span> <span class="pdf-hl">e</span> <span class="pdf-hl">previdenciária</span> (LC 123/06, art. 18-E). Assim, quando começar a se desenvolver e abrir mais de um estabelecimento, estará vedado ao MEI.
 
-O MEI também não pode ser titular, sócio ou administrador de outra empresa. Preste atenção neste ponto, porque uma questão poderia dizer que não pode administrar, mas que pode figurar no quadro societário. Isto é incorreto!!
+**O MEI também não pode ser titular, sócio ou administrador de outra empresa.** Logo, é incorreto afirmar que o MEI não pode administrar, mas que pode figurar no quadro societário.
 
-A contratação de empregado é outro ponto de destaque, afinal, antigamente, o MEI não podia contratar qualquer funcionário. Atualmente, é admitido, desde que observadas as regras que ainda serão estudadas.
+A contratação de empregado é outro ponto de destaque, pois, antigamente, o MEI não podia contratar qualquer funcionário. Atualmente, é admitido, desde que observadas as regras aplicáveis.
 
-Destaque-se ainda que, para evitar a fuga dos encargos trabalhistas, nos casos em que a pessoa é nitidamente funcionário da empresa, e se resguarda na figura do MEI, foi estabelecido que o MEI não pode guardar, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade, sob pena de exclusão do Simples Nacional.
+Destaque-se ainda que, para evitar a fuga dos encargos trabalhistas, nos casos em que a pessoa é nitidamente funcionário da empresa e se resguarda na figura do MEI, foi estabelecido que **o MEI não pode guardar, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade, sob pena de exclusão do Simples Nacional.**
 
 #### Opção pelo MEI
 
@@ -50832,53 +50825,54 @@ O § 5º, do art. 18-A, da LC 123/06 estabelece que a opção pelo MEI dar-se-á
 
 I - será irretratável para todo o ano-calendário;
 
-II - deverá ser realizada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no inciso III;
+<span class="pdf-hl">II</span> - deverá ser realizada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no inciso III;
 
-III - produzirá efeitos a partir da data do início de atividade desde que exercida nos termos, prazo e condições a serem estabelecidos em ato do Comitê Gestor.
+<span class="pdf-hl">III</span> - produzirá efeitos a partir da data do início de atividade desde que exercida nos termos, prazo e condições a serem estabelecidos em ato do Comitê Gestor.
 
-Complementando, o art. 102, II, da Resolução CGSN 140/18 prevê que duas situações:
+Complementando, o art. 102, II, da Resolução CGSN 140/18 prevê duas situações:
 
-Para o empresário individual já inscrito no CNPJ 🡪deverá ser realizada no mês de janeiro, até seu último dia útil, e produzirá efeitos a partir do primeiro dia do ano-calendário da opção, por meio de aplicativo disponibilizado no Portal do Simples Nacional.
+**<span class="pdf-hl">Para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">empresário</span> <span class="pdf-hl">individual</span> <span class="pdf-hl">já</span> <span class="pdf-hl">inscrito</span> <span class="pdf-hl">no</span> <span class="pdf-hl">CNPJ</span> 🡪**deverá ser realizada no mês de janeiro, até seu último dia útil, e produzirá efeitos a partir do primeiro dia do ano-calendário da opção, por meio de aplicativo disponibilizado no Portal do Simples Nacional.
 
-Para o empresário individual em início de atividade 🡪a realização da opção pelo Simples Nacional e enquadramento no Simei será simultânea à inscrição no CNPJ, quando utilizado o registro simplificado abordado na LC 123/06.
+**<span class="pdf-hl">Para</span> <span class="pdf-hl">o</span> <span class="pdf-hl">empresário</span> <span class="pdf-hl">individual</span> <span class="pdf-hl">em</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atividade</span> 🡪**a realização da opção pelo Simples Nacional e enquadramento no Simei será simultânea à inscrição no CNPJ, quando utilizado o registro simplificado abordado na LC 123/06.
 
-Observação: O processo de abertura, registro, alteração e baixa da microempresa e empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor
+<span class="pdf-hl-red">Observação:</span> O processo de abertura, registro, alteração e baixa da microempresa e empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor
 
 O art. 102, § 2º, da Resolução CGSN 140/18, também prevê que, no momento da opção pelo Simei, o MEI deverá declarar:
 
-I - que não se enquadra nas vedações para ingresso no Simei;
+<span class="pdf-hl">I</span> - que não se enquadra nas vedações para ingresso no Simei;
 
-II - que se enquadra no limite de receita de R$ 81.000,00.
+<span class="pdf-hl">II</span> - que se enquadra no limite de receita de R$ 81.000,00.
 
-Enquanto não vencido o prazo para solicitação da opção pelo Simei (último dia útil de janeiro) o contribuinte poderá:
+**<span class="pdf-hl-red">Enquanto</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">vencido</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">prazo</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">solicitação</span>** da opção pelo Simei (último dia útil de janeiro) o contribuinte poderá:
 
-I - regularizar eventuais pendências impeditivas do ingresso no Simei, sujeitando-se à rejeição da solicitação de opção caso não as regularize até o término desse prazo;
+<span class="pdf-hl">I</span> - regularizar eventuais pendências impeditivas do ingresso no Simei, sujeitando-se à rejeição da solicitação de opção caso não as regularize até o término desse prazo;
 
-II - efetuar o cancelamento da solicitação de opção, salvo se já houver sido confirmada.
+<span class="pdf-hl">II</span> - efetuar o cancelamento da solicitação de opção, salvo se já houver sido confirmada.
 
 #### Exclusão do MEI
 
 O desenquadramento do MEI será realizado de ofício ou mediante comunicação do MEI.
 
-Em se tratando da exclusão por comunicação, é importante se atentar que tal comunicação será feita à Secretaria da Receita Federal do Brasil – RFB, e ocorrerá nos seguintes casos:
+Em se tratando da exclusão por comunicação, tal comunicação será feita à Secretaria da Receita Federal do Brasil – RFB, e ocorrerá nos seguintes casos:
 
-I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário da comunicação;
+**<span class="pdf-hl">I</span> - <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">opção,</span>** que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário da comunicação;
 
-II - obrigatoriamente, quando o MEI incorrer em alguma das vedações, devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subsequente ao da ocorrência da situação impeditiva;
 
-III - obrigatoriamente, fora do ano de início de atividades, quando o MEI exceder, no ano-calendário, o limite de receita bruta de R$ 81.000,00, devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrido o excesso, produzindo efeitos:
+<span class="pdf-hl">II</span> - obrigatoriamente, quando o MEI incorrer em alguma das vedações, devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subsequente ao da ocorrência da situação impeditiva;
 
-a) a partir de 1º de janeiro do ano-calendário subsequente ao da ocorrência do excesso, na hipótese de não ter ultrapassado o referido limite em mais de 20%;
-
-b) retroativamente a 1º de janeiro do ano-calendário da ocorrência do excesso, na hipótese de ter ultrapassado o referido limite em mais de 20%;
-
-IV - obrigatoriamente, no ano de início de atividades, quando o MEI exceder o limite de receita bruta (R$ 6.750,00 por mês), devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrido o excesso, produzindo efeitos:
+**<span class="pdf-hl">III</span> - obrigatoriamente, <span class="pdf-hl">fora</span> <span class="pdf-hl">do</span> <span class="pdf-hl">ano</span> <span class="pdf-hl">de</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atividades</span>**, quando o MEI exceder, no ano-calendário, o limite de receita bruta de R$ 81.000,00, devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrido o excesso, produzindo efeitos:
 
 a) a partir de 1º de janeiro do ano-calendário subsequente ao da ocorrência do excesso, na hipótese de não ter ultrapassado o referido limite em mais de 20%;
 
-b) retroativamente ao início de atividade, na hipótese de ter ultrapassado o referido limite em mais de 20%.
+<span class="pdf-hl">b)</span> retroativamente a 1º de janeiro do ano-calendário da ocorrência do excesso, na hipótese de ter ultrapassado o referido limite em mais de 20%;
 
-EXCLUSÕES DO MEI
+**<span class="pdf-hl">IV</span> - obrigatoriamente, <span class="pdf-hl">no</span> <span class="pdf-hl">ano</span> <span class="pdf-hl">de</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atividades,</span>** quando o MEI exceder o limite de receita bruta (R$ 6.750,00 por mês), devendo a comunicação ser efetuada até o último dia útil do mês subsequente àquele em que ocorrido o excesso, produzindo efeitos:
+
+a) a partir de 1º de janeiro do ano-calendário subsequente ao da ocorrência do excesso, na hipótese de não ter ultrapassado o referido limite em mais de 20%;
+
+<span class="pdf-hl">b)</span> retroativamente ao início de atividade, na hipótese de ter ultrapassado o referido limite em mais de 20%.
+
+**EXCLUSÕES DO MEI**
 
 1. Exclusão por excesso de receita bruta:
 
@@ -50904,9 +50898,9 @@ Regra de Exclusão: Produzirá efeitos a partir do mês subsequente.
 
 Para todos os casos: a data-limite para Comunicação: Até o último dia útil do mês subsequente
 
-Vale lembrar que, se não houver a comunicação por parte do contribuinte, o desenquadramento ocorrerá de ofício dar-se-á quando verificada a falta de comunicação.
+Ressalta-se que, **se não houver a comunicação por parte do contribuinte, o desenquadramento ocorrerá de ofício** quando verificada a falta de comunicação.
 
-O Empresário Individual desenquadrado da sistemática de recolhimento do MEI passará a recolher os tributos devidos pela regra geral do Simples Nacional a partir da data de início dos efeitos do desenquadramento.
+O Empresário Individual desenquadrado da sistemática de recolhimento do MEI passará a recolher os tributos devidos pela regra geral do Simples Nacional **a partir da data de início dos efeitos do desenquadramento.**
 
 Destaque-se que, nas hipóteses em que a receita bruta não supera mais de 20% do limite do MEI, o empresário deverá recolher a diferença, sem acréscimos, em parcela única, juntamente com a da apuração do mês de janeiro do ano-calendário subsequente ao do excesso.
 
@@ -50918,35 +50912,35 @@ Os valores fixos a serem pagos pelo MEI são os seguintes:
 - ICMS: R$ 1,00, caso seja contribuinte desse imposto;
 - ISS: R$ 5,00, caso seja contribuinte desse imposto.
 
-Ressalte-se que, de acordo com a LC 188/2021, em se tratando de transportador autônomo de cargas (caminhoneiro), o limite do MEI sobe de R$ 81.000 anual para R$ 251.600,00. Além disso, o valor da Contribuição previdenciária não será de 5% sobre o limite mínimo mensal do salário de contribuição, e sim 12%.
+Ressalte-se que, de acordo com a LC 188/2021, em se tratando de **transportador autônomo de cargas (caminhoneiro)**, **<span class="pdf-hl-red">o</span> <span class="pdf-hl-red">limite</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">MEI</span> <span class="pdf-hl-red">sobe</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">81.000</span> <span class="pdf-hl-red">anual</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">R$</span> <span class="pdf-hl-red">251.600,00</span>**. Além disso, o valor da <span class="pdf-hl-red">Contribuição</span> <span class="pdf-hl-red">previdenciária</span> não será de 5% sobre o limite mínimo mensal do salário de contribuição, **<span class="pdf-hl-red">e</span> <span class="pdf-hl-red">sim</span> <span class="pdf-hl-red">12%.</span>**
 
 Destaque-se que o MEI é isento dos seguintes tributos: IR. CSLL, IPI, CPP (exceto se contratar um empregado), do PIS e da COFINS.
 
-Durante a vigência da opção pelo Simei, não se aplicam ao MEI:
+Durante a vigência da opção pelo Simei, **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">aplicam</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">MEI:</span>**
 
-I - valores fixos estabelecidos por Estado, Município ou pelo Distrito Federal na forma prevista no art. 33 (benefício exclusivo para ME em relação ao ICMS/ISS).
+<span class="pdf-hl">I</span> - valores fixos estabelecidos por Estado, Município ou pelo Distrito Federal na forma prevista no art. 33 (benefício exclusivo para ME em relação ao ICMS/ISS).
 
-II - as reduções previstas no art. 35, ou qualquer dedução na base de cálculo (isenções ou reduções de ICMS/ISS).
+<span class="pdf-hl">II</span> - as reduções previstas no art. 35, ou qualquer dedução na base de cálculo (isenções ou reduções de ICMS/ISS).
 
-III - isenções específicas para as ME e as EPP concedidas pelo Estado, Município ou pelo Distrito Federal que abranjam integralmente a faixa de receita bruta acumulada de até R$ 81.000,00;
+<span class="pdf-hl">III</span> - isenções específicas para as ME e as EPP concedidas pelo Estado, Município ou pelo Distrito Federal que abranjam integralmente a faixa de receita bruta acumulada de até R$ 81.000,00;
 
-IV - retenções de ISS sobre os serviços prestados;
+<span class="pdf-hl">IV</span> - retenções de ISS sobre os serviços prestados;
 
-V - atribuições da qualidade de substituto tributário; e
+<span class="pdf-hl">V</span> - atribuições da qualidade de substituto tributário; e
 
-VI - reduções ou isenções de ICMS para produtos da cesta básica, estabelecidos por Estado ou pelo Distrito Federal, em lei específica destinada às ME ou EPP optantes pelo Simples Nacional, na forma prevista no art. 36.
+<span class="pdf-hl">VI</span> - reduções ou isenções de ICMS para produtos da cesta básica, estabelecidos por Estado ou pelo Distrito Federal, em lei específica destinada às ME ou EPP optantes pelo Simples Nacional, na forma prevista no art. 36.
 
-Observação: A opção pelo Simei importa opção simultânea pelo recolhimento da contribuição para a Seguridade Social relativa à pessoa do empresário, na qualidade de contribuinte individual.
+<span class="pdf-hl-red">Observação:</span> A opção pelo Simei importa opção simultânea pelo recolhimento da contribuição para a Seguridade Social relativa à pessoa do empresário, na qualidade de contribuinte individual.
 
-Vale ressaltar que a inadimplência do recolhimento da contribuição para a Seguridade Social relativa à pessoa do empresário, na qualidade de contribuinte individual, tem como consequência a não contagem da competência em atraso para fins de carência para obtenção dos benefícios previdenciários respectivos.
+Vale ressaltar que a **inadimplência do recolhimento da contribuição para a Seguridade Social** relativa à pessoa do empresário, na qualidade de contribuinte individual, tem como consequência a **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">contagem</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">competência</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">atraso</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">fins</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">carência</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">obtenção</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">benefícios</span> <span class="pdf-hl-red">previdenciários</span> <span class="pdf-hl-red">respectivos.</span>**
 
 #### Obrigações Acessórias e o MEI
 
 A Resolução CGSN 140/18, em seu art. 106, estabelece que o MEI:
 
-I - deverá comprovar a receita bruta mediante apresentação do Relatório Mensal de Receitas Brutas, que deverá ser preenchido até o dia 20 do mês subsequente àquele em que houver sido auferida a receita bruta;
+<span class="pdf-hl">I</span> - deverá comprovar a receita bruta mediante apresentação do Relatório Mensal de Receitas Brutas, que deverá ser preenchido até o dia 20 do mês subsequente àquele em que houver sido auferida a receita bruta;
 
-II - em relação ao documento fiscal:
+<span class="pdf-hl">II</span> - em relação ao <span class="pdf-hl-red">documento</span> <span class="pdf-hl-red">fiscal</span>:
 
 a) ficará dispensado da emissão:
 
@@ -50974,9 +50968,9 @@ O MEI está obrigado à emissão de documento fiscal:
 
 Sobre tais obrigações, a Resolução CGSN 140/18 previu que:
 
-I - deverão ser anexados ao Relatório Mensal de Receitas Brutas os documentos fiscais comprobatórios das entradas de mercadorias e serviços tomados referentes ao período, bem como os documentos fiscais relativos às operações ou prestações realizadas eventualmente emitidos;
+<span class="pdf-hl">I</span> - deverão ser anexados ao Relatório Mensal de Receitas Brutas os documentos fiscais comprobatórios das entradas de mercadorias e serviços tomados referentes ao período, bem como os documentos fiscais relativos às operações ou prestações realizadas eventualmente emitidos;
 
-II - o documento fiscal deverá atender aos requisitos:
+<span class="pdf-hl">II</span> - o <span class="pdf-hl-red">documento</span> <span class="pdf-hl-red">fiscal</span> deverá atender aos requisitos:
 
 a) do documento fiscal avulso, quando previsto na legislação do ente federado;
 
@@ -50984,77 +50978,77 @@ b) da autorização para impressão de documentos fiscais do ente federado da ci
 
 c) do documento fiscal emitido diretamente por sistema nacional informatizado, com autorização eletrônica, sem custos para o MEI, quando houver sua disponibilização no Portal do Simples Nacional.
 
-Em relação à dispensa de obrigações acessórias, devemos saber que o MEI fica dispensado:
+Em relação à **dispensa de obrigações acessórias**, o MEI fica dispensado:
 
 I – da escrituração dos livros fiscais e contábeis;
 
 II - da Declaração Eletrônica de Serviços;
 
-III - da emissão de documento fiscal eletrônico, quando se referir a operação ou prestação sujeita à incidência de ICMS, exceto se exigida pelo respectivo ente federado e disponibilizado sistema gratuito de emissão.
+<span class="pdf-hl">III</span> - da emissão de documento fiscal eletrônico, quando se referir a operação ou prestação sujeita à incidência de ICMS, exceto se exigida pelo respectivo ente federado e disponibilizado sistema gratuito de emissão.
 
-Observação: A simplificação da exigência referente ao cadastro fiscal estadual ou municipal do MEI não dispensa a emissão de documentos fiscais de compra, venda ou prestação de serviços, e é vedada, em qualquer hipótese, a imposição de custos pela autorização para emissão, inclusive na modalidade avulsa.
+<span class="pdf-hl-red">Observação:</span> A simplificação da exigência referente ao cadastro fiscal estadual ou municipal do MEI não dispensa a emissão de documentos fiscais de compra, venda ou prestação de serviços, e é vedada, em qualquer hipótese, a imposição de custos pela autorização para emissão, inclusive na modalidade avulsa.
 
 Sabe-se, ainda, que o MEI pode contratar 1 empregado. Se não o fizer, estará dispensado das seguintes obrigações acessórias:
 
-I – obrigações acessórias previdenciárias comuns as demais empresas (Lei 8212/91, art. 32);
+<span class="pdf-hl">I</span> – obrigações acessórias previdenciárias comuns as demais empresas (Lei 8212/91, art. 32);
 
-II - apresentar a Relação Anual de Informações Sociais (Rais); e
+<span class="pdf-hl">II</span> - apresentar a Relação Anual de Informações Sociais (Rais); e
 
-III - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
+<span class="pdf-hl">III</span> - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
 
-Outra dispensa de obrigação acessória é que a baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública.
+Outra dispensa de obrigação acessória é que **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">baixa</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">MEI</span> <span class="pdf-hl-red">via</span> <span class="pdf-hl-red">portal</span> <span class="pdf-hl-red">eletrônico</span> <span class="pdf-hl-red">dispensa</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">comunicação</span> <span class="pdf-hl-red">aos</span> <span class="pdf-hl-red">órgãos</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">administração</span> <span class="pdf-hl-red">pública.</span>**
 
 A alteração de dados no CNPJ informada pelo empresário à Secretaria da Receita Federal do Brasil equivalerá à comunicação obrigatória de desenquadramento da sistemática do MEI, nas seguintes hipóteses:
 
-I - alteração para natureza jurídica distinta de empresário individual a que se refere o art. 966 da Lei no 10.406, de 10 de janeiro de 2002 (Código Civil);
+<span class="pdf-hl">I</span> - alteração para natureza jurídica distinta de empresário individual a que se refere o art. 966 da Lei no 10.406, de 10 de janeiro de 2002 (Código Civil);
 
-II - inclusão de atividade econômica não autorizada pelo CGSN;
+<span class="pdf-hl">II</span> - inclusão de atividade econômica não autorizada pelo CGSN;
 
-III - abertura de filial.
+<span class="pdf-hl">III</span> - abertura de filial.
 
-Afinal, sabemos que o MEI tem natureza jurídica de empresário individual, só pode exercer as atividades autorizadas pelo CGSN, e não pode ter nenhuma filial (só pode ter 1 estabelecimento).
+Isso ocorre porque o MEI tem natureza jurídica de empresário individual, só pode exercer as atividades autorizadas pelo CGSN e não pode ter nenhuma filial (só pode ter 1 estabelecimento).
 
-O art. 18-A, § 19, da LC 123/06, prevê que fica vedada aos conselhos representativos de categorias econômicas a exigência de obrigações diversas das estipuladas nesta Lei Complementar para inscrição do MEI em seus quadros, sob pena de responsabilidade.
+O art. 18-A, § 19, da LC 123/06, prevê que <span class="pdf-hl-red">fica</span> <span class="pdf-hl-red">vedada</span> aos conselhos representativos de categorias econômicas **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">exigência</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">obrigações</span> <span class="pdf-hl-red">diversas</span>** das estipuladas nesta Lei Complementar para inscrição do MEI em seus quadros, sob pena de responsabilidade.
 
-Já o art. 18-A, § 19-A, da LC 123/06, o MEI inscrito no conselho profissional de sua categoria na qualidade de pessoa física é dispensado de realizar nova inscrição no mesmo conselho na qualidade de empresário individual.
+Já o art. 18-A, § 19-A, da LC 123/06, estabelece que o MEI inscrito no conselho profissional de sua categoria na qualidade de pessoa física é dispensado de realizar nova inscrição no mesmo conselho na qualidade de empresário individual.
 
-E, ainda, o § 19-B, dispõe que são vedadas aos conselhos profissionais, sob pena de responsabilidade, a exigência de inscrição e a execução de qualquer tipo de ação fiscalizadora quando a ocupação do MEI não exigir registro profissional da pessoa física.
+E, ainda, o § 19-B dispõe que são vedadas aos conselhos profissionais, sob pena de responsabilidade, a exigência de inscrição e a execução de qualquer tipo de ação fiscalizadora **quando a ocupação do MEI não exigir registro profissional da pessoa física.**
 
 Por último, o § 18, do art. 18-A, estabelece que os Municípios somente poderão realizar o cancelamento da inscrição do MEI caso tenham regulamentação própria de classificação de risco e o respectivo processo simplificado de inscrição e legalização, em conformidade com esta Lei Complementar e com as resoluções do CGSIM.
 
-Assim como as microempresas e empresas de pequeno porte, o MEI também deve apresentar declaração anual. Vamos entender melhor: na hipótese de o empresário individual ter optado pelo Simei no ano-calendário anterior, ele deverá apresentar, até o último dia de maio de cada ano, à RFB, a Declaração Anual Simplificada para o Microempreendedor Individual (DASN-Simei), que conterá apenas:
+Assim como as microempresas e empresas de pequeno porte, o MEI também deve apresentar declaração anual. Na hipótese de o empresário individual ter optado pelo Simei no ano-calendário anterior, ele deverá apresentar, até o último dia de maio de cada ano, à RFB, a Declaração Anual Simplificada para o Microempreendedor Individual (DASN-Simei), **que conterá apenas**:
 
-I - a receita bruta total auferida relativa ao ano-calendário anterior;
+<span class="pdf-hl">I</span> - a receita bruta total auferida relativa ao ano-calendário anterior;
 
-II - a receita bruta total auferida relativa ao ano-calendário anterior, referente às atividades sujeitas ao ICMS; e
+<span class="pdf-hl">II</span> - a receita bruta total auferida relativa ao ano-calendário anterior, referente às atividades sujeitas ao ICMS; e
 
-III - informação referente à contratação de empregado, quando houver.
+<span class="pdf-hl">III</span> - informação referente à contratação de empregado, quando houver.
 
-Veja que as informações a serem prestadas são bastante simplificadas. Não há muito o que informar na DASN-SIMEI.
+As informações a serem prestadas são bastante simplificadas. Não há muito o que informar na DASN-SIMEI.
 
-Observação: Na hipótese de a inscrição do MEI ter sido baixada, a DASN-Simei relativa à situação especial deverá ser entregue:
+<span class="pdf-hl-red">Observação:</span> Na hipótese de a inscrição do MEI ter sido baixada, a DASN-Simei relativa à situação especial deverá ser entregue:
 
-I - até o último dia do mês de junho, quando o evento ocorrer no primeiro quadrimestre do ano-calendário; e
+<span class="pdf-hl">I</span> - até o último dia do mês de junho, quando o evento ocorrer no primeiro quadrimestre do ano-calendário; e
 
-II - até o último dia do mês subsequente ao do evento, nos demais casos.
+<span class="pdf-hl">II</span> - até o último dia do mês subsequente ao do evento, nos demais casos.
 
-Essa declaração poderá ser retificada independentemente de prévia autorização da administração tributária, e a retificadora terá a mesma natureza da declaração originariamente apresentada, observado o fato que não se considera espontânea a denúncia apresentada após o início de qualquer procedimento fiscal (CTN, art. 138, par. único).
+Essa declaração poderá ser retificada independentemente de prévia autorização da administração tributária, e a retificadora terá a mesma natureza da declaração originariamente apresentada, observado o fato de que não se considera espontânea a denúncia apresentada após o início de qualquer procedimento fiscal (CTN, art. 138, par. único).
 
-E temos que saber também que, por envolver tributos estaduais, distritais e municipais, as informações prestadas pelo contribuinte na DASN-Simei serão compartilhadas entre a RFB e os órgãos de fiscalização tributária dos Estados, Distrito Federal e Municípios.
+Por envolver tributos estaduais, distritais e municipais, as informações prestadas pelo contribuinte na DASN-Simei serão compartilhadas entre a RFB e os órgãos de fiscalização tributária dos Estados, Distrito Federal e Municípios.
 
-Agora, vamos para três informações que consideramos super importantes para a sua prova:
+Três informações relevantes acerca da DASN-Simei:
 
 - A apresentação da DASN-Simei não exonera o contribuinte de prestar informações relativas a terceiros.
 - A DASN-Simei constitui confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos que não tenham sido recolhidos, apurados com base nas informações nela prestadas.
 - O direito de o MEI retificar as informações prestadas na DASN-Simei extingue-se no prazo de 5 anos, contado a partir do 1º dia do exercício seguinte àquele ao qual se refere a declaração.
 
-Para fecharmos este tópico, dois pontos importantes precisam ser destacados:
+Dois pontos importantes precisam ser destacados neste tópico:
 
-Certificado Digital 🡪O MEI fica dispensado de utilizar certificação digital para cumprimento de obrigações principais ou acessórias ou para recolhimento do FGTS.
+**Certificado Digital 🡪** O MEI fica dispensado de utilizar certificação digital para cumprimento de obrigações principais ou acessórias ou para recolhimento do FGTS.
 
-Programa Gerador do DAS para o MEI (PGMEI) 🡪possibilitará a emissão simultânea dos DAS, para todos os meses do ano-calendário.
+Programa Gerador do DAS para o MEI (PGMEI) 🡪 possibilitará a emissão simultânea dos DAS, para todos os meses do ano-calendário.
 
-Obrigações de Notas Fiscais:
+**<span class="pdf-hl-red">Obrigações</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">Notas</span> <span class="pdf-hl-red">Fiscais:</span>**
 
 a) ficará dispensado da emissão:
 
@@ -51068,83 +51062,81 @@ b) ficará obrigado à sua emissão:
 
 2. nas operações com mercadorias para destinatário inscrito no CNPJ, quando o destinatário não emitir nota fiscal de entrada.
 
-O MEI fica dispensado:
+**O MEI fica dispensado:**
 
 I – da escrituração dos livros fiscais e contábeis;
 
 II - da Declaração Eletrônica de Serviços;
 
-III - de utilizar certificação digital para cumprimento de obrigações principais ou acessórias ou para recolhimento do FGTS.
+<span class="pdf-hl">III</span> - de utilizar certificação digital para cumprimento de obrigações principais ou acessórias ou para recolhimento do FGTS.
 
-DASN-Simei (Declaração Anual Simplificada para o Microempreendedor Individual): deverá apresentar, até o último dia de maio de cada ano.
+DASN-Simei (Declaração Anual Simplificada para o Microempreendedor Individual): deverá apresentar, <span class="pdf-hl-red">até</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">último</span> <span class="pdf-hl-red">dia</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">maio</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">cada</span> <span class="pdf-hl-red">ano</span>.
 
 #### Contratação de Empregado pelo MEI
 
-A LC 123/2006, com as alterações promovidas pela LC 155/2016, estabelece ainda que poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua um único empregado que receba exclusivamente um salário mínimo ou o piso salarial da categoria profissional. Neste caso, deve obedecer ao seguinte:
+A LC 123/2006, com as alterações promovidas pela LC 155/2016, estabelece ainda que poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural <span class="pdf-hl">que</span> <span class="pdf-hl">possua</span> <span class="pdf-hl">um</span> <span class="pdf-hl">único</span> <span class="pdf-hl">empregado</span> <span class="pdf-hl">que</span> <span class="pdf-hl">receba</span> <span class="pdf-hl">exclusivamente</span> <span class="pdf-hl">um</span> <span class="pdf-hl">salário</span> <span class="pdf-hl">mínimo</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">o</span> <span class="pdf-hl">piso</span> <span class="pdf-hl">salarial</span> <span class="pdf-hl">da</span> <span class="pdf-hl">categoria</span> <span class="pdf-hl">profissional.</span> Neste caso, deve obedecer ao seguinte:
 
-I - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
+<span class="pdf-hl">I</span> - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
 
-II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e
+<span class="pdf-hl">II</span> - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e
 
-III - está sujeito ao recolhimento da Contribuição Previdenciária Patronal (CPP), calculada à alíquota de 3% sobre o salário de contribuição, na forma e prazos estabelecidos pelo CGSN.
+<span class="pdf-hl">III</span> - está sujeito ao recolhimento da **Contribuição Previdenciária Patronal (CPP),** calculada à alíquota de 3% sobre o salário de contribuição, na forma e prazos estabelecidos pelo CGSN.
 
-Observação: A respeito do salário mínimo ou piso salário da categoria do empregado, é importante destacar que o art. 105, § 3º, da Resolução CGSN 140/18 prevê que não se incluem no limite valores recebidos a título de horas extras e adicionais de insalubridade, periculosidade e por trabalho noturno, bem como os relacionados aos demais direitos constitucionais do trabalhador decorrentes da atividade laboral, inerentes à jornada ou condições do trabalho, e que incidem sobre o salário.
+<span class="pdf-hl-red">Observação:</span> A respeito do salário mínimo ou piso salário da categoria do empregado, é importante destacar que o art. 105, § 3º, da Resolução CGSN 140/18 prevê que **não se incluem no limite valores recebidos a título de horas extras e adicionais de insalubridade, periculosidade e por trabalho noturno**, bem como os relacionados aos demais direitos constitucionais do trabalhador decorrentes da atividade laboral, inerentes à jornada ou condições do trabalho, e que incidem sobre o salário.
 
-Por outro lado, a percepção, pelo empregado, de valores a título de gratificações, gorjetas, percentagens, abonos e demais remunerações de caráter variável é considerada hipótese de descumprimento do limite.
+Por outro lado, a percepção, pelo empregado, de valores a título de gratificações, gorjetas, percentagens, abonos e demais remunerações de caráter variável é considerada hipótese **de descumprimento do limite.**
 
-Veja, portanto, que, se houver a contratação de um empregado, o MEI deixa de estar isento da CPP, devendo recolhê-la, após o cálculo da alíquota de 3% sobre o valor do salário de contribuição.
+Portanto, se houver a contratação de um empregado, **o MEI deixa de estar isento da CPP, devendo recolhê-la**, **após o cálculo da alíquota de 3% sobre o valor do salário de contribuição**.
 
-Professor, só pode contratar um único empregado? E se o empregado for afastado, por exemplo, para licença-materninade?
-
-Para os casos de afastamento legal do único empregado do MEI, será permitida a contratação de outro empregado, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
+Para os casos de afastamento legal do único empregado do MEI (por exemplo, licença-maternidade), **será permitida a contratação de outro empregado**, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
 
 O MEI deverá cumprir as obrigações relativas ao FGTS, por meio do eSocial, o qual deverá gerar um Documento de Arrecadação do eSocial (DAE). Como regra, o pagamento do DAE deverá ocorrer até o dia 7 do mês subsequente àquele em que os valores são devidos.
 
-Observação: Nos casos de rescisões de contrato, o cumprimento das obrigações relacionadas com o FGTS deverá ocorrer até o 10º dia subsequente à data da rescisão de contrato.
+<span class="pdf-hl-red">Observação:</span> Nos casos de rescisões de contrato, o cumprimento das obrigações relacionadas com o FGTS deverá ocorrer até o 10º dia subsequente à data da rescisão de contrato.
 
 #### Demais Regras sobre o MEI
 
-Classificamos neste tópicos regras diversas previstas na LC 123/2006 acerca do MEI. Primeiramente, três informações importantes constantes do art. 18-A:
+Este tópico reúne regras diversas previstas na LC 123/2006 acerca do MEI. Primeiramente, três informações importantes constantes do art. 18-A:
 
 - Assegurar-se-á o registro nos cadastros oficiais ao guia de turismo inscrito como MEI.
 - Fica vedado às concessionárias de serviço público o aumento das tarifas pagas pelo MEI por conta da modificação da sua condição de pessoa física para pessoa jurídica.
 - O MEI poderá utilizar sua residência como sede do estabelecimento, quando não for indispensável a existência de local próprio para o exercício da atividade.
 
-O art. 18-E, da LC 123/06, estabelece que o instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária. Ademais, a formalização de MEI não tem caráter eminentemente econômico ou fiscal.
+O art. 18-E, da LC 123/06, estabelece que o instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária. Ademais, **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">formalização</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">MEI</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">tem</span> <span class="pdf-hl-red">caráter</span> <span class="pdf-hl-red">eminentemente</span> <span class="pdf-hl-red">econômico</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">fiscal.</span>**
 
-É importante saber também que todo benefício previsto na LC 123/06 aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
+É importante observar também que todo benefício previsto na LC 123/06 aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
 
-Caso uma empresa venha contratar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos, executados por intermédio do MEI, tal empresa mantém, em relação a esta contratação, a obrigatoriedade de recolhimento da contribuição previdenciária do contribuinte individual, bem como do cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
+Caso uma empresa venha contratar **<span class="pdf-hl">serviços</span> <span class="pdf-hl">de</span> <span class="pdf-hl">hidráulica,</span> <span class="pdf-hl">eletricidade,</span> <span class="pdf-hl">pintura,</span> <span class="pdf-hl">alvenaria,</span> <span class="pdf-hl">carpintaria</span> <span class="pdf-hl">e</span> <span class="pdf-hl">de</span> <span class="pdf-hl">manutenção</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">reparo</span> <span class="pdf-hl">de</span> <span class="pdf-hl">veículos</span>**, executados por intermédio do MEI, tal empresa mantém, em relação a esta contratação, a obrigatoriedade de recolhimento da contribuição previdenciária do contribuinte individual, bem como do cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
 
-Só não será aplicada tal regra quando presentes os elementos da relação de emprego, ficando a contratante sujeita a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
+Só não será aplicada tal regra quando presentes os elementos da relação de emprego, ficando a contratante sujeita a todas as exigências dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
 
 É vedado impor restrições ao MEI relativamente ao exercício de profissão ou participação em licitações, em função da sua natureza jurídica.
 
-O empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que efetuar seu registro como MEI não perderá a condição de segurado especial da Previdência Social.
+O empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que efetuar seu registro como MEI **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">perderá</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">condição</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">segurado</span> <span class="pdf-hl-red">especial</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">Previdência</span> <span class="pdf-hl-red">Social.</span>**
 
-Observação: O empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural manterá todas as suas obrigações relativas à condição de produtor rural ou de agricultor familiar.
+<span class="pdf-hl-red">Observação:</span> O empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural manterá todas as suas obrigações relativas à condição de produtor rural ou de agricultor familiar.
 
-Por fim, destacamos a redação do art. 18-D, da LC 123/06:
+Por fim, destaca-se a redação do art. 18-D, da LC 123/06:
 
 Art. 18-D. A tributação municipal do imposto sobre imóveis prediais urbanos deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir, mediante aplicação da menor alíquota vigente para aquela localidade, seja residencial ou comercial, nos termos da lei, sem prejuízo de eventual isenção ou imunidade existente.
 
-Se o MEI exercer sua atividade em sua própria residência, terá direito à menor alíquota vigente de IPTU.
+**<span class="pdf-hl">Se</span> <span class="pdf-hl">o</span> <span class="pdf-hl">MEI</span> <span class="pdf-hl">exercer</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">atividade</span> <span class="pdf-hl">em</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">própria</span> <span class="pdf-hl">residência,</span> <span class="pdf-hl">terá</span> <span class="pdf-hl">direito</span> <span class="pdf-hl">à</span> <span class="pdf-hl">menor</span> <span class="pdf-hl">alíquota</span> <span class="pdf-hl">vigente</span> <span class="pdf-hl">de</span> <span class="pdf-hl">IPTU.</span>**
 
 ### TRATAMENTO DIFERENCIADO EM AQUISIÇÕES PÚBLICAS
 
-De acordo com o art. 47, caput, da LC 123/06, com redação dada pela LC 147/2014, nas contratações públicas da administração direta e indireta, autárquica e fundacional, federal, estadual e municipal, deverá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica.
+De acordo com o art. 47, caput, da LC 123/06, com redação dada pela LC 147/2014, **<span class="pdf-hl-red">nas</span> <span class="pdf-hl-red">contratações</span> <span class="pdf-hl-red">públicas</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">administração</span> <span class="pdf-hl-red">direta</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">indireta,</span> <span class="pdf-hl-red">autárquica</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">fundacional</span>**, <span class="pdf-hl">federal,</span> <span class="pdf-hl">estadual</span> <span class="pdf-hl">e</span> <span class="pdf-hl">municipal</span>, deverá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica.
 
-Dessa forma, previu-se no art. 47, par. único, que, enquanto não sobrevier legislação estadual ou municipal ou regulamento específico de cada órgão (conforme o caso) mais favorável à microempresa e empresa de pequeno porte, aplica-se a legislação federal.
+Dessa forma, previu-se no art. 47, par. único, que, **<span class="pdf-hl">enquanto</span> <span class="pdf-hl">não</span> <span class="pdf-hl">sobrevier</span> <span class="pdf-hl">legislação</span> <span class="pdf-hl">estadual</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">municipal</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">regulamento</span> <span class="pdf-hl">específico</span> <span class="pdf-hl">de</span> <span class="pdf-hl">cada</span> <span class="pdf-hl">órgão</span>** (conforme o caso) mais favorável à microempresa e empresa de pequeno porte, **aplica-se a legislação federal**.
 
 Neste caso, a administração pública (LC 123/06, art. 48, caput):
 
-I - deverá realizar processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até R$ 80.000,00 (oitenta mil reais); (Redação dada pela Lei Complementar nº 147, de 2014)
+I - <span class="pdf-hl-red">deverá</span> realizar processo licitatório **<span class="pdf-hl">destinado</span> <span class="pdf-hl">exclusivamente</span> <span class="pdf-hl">à</span> <span class="pdf-hl">participação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">microempresas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte</span> <span class="pdf-hl">nos</span> <span class="pdf-hl">itens</span> <span class="pdf-hl">de</span> <span class="pdf-hl">contratação</span> <span class="pdf-hl">cujo</span> <span class="pdf-hl">valor</span> <span class="pdf-hl">seja</span> <span class="pdf-hl">de</span> <span class="pdf-hl">até</span> <span class="pdf-hl">R$</span> <span class="pdf-hl">80.000,00</span>** (oitenta mil reais); (Redação dada pela Lei Complementar nº 147, de 2014)
 
-II - poderá, em relação aos processos licitatórios destinados à aquisição de obras e serviços, exigir dos licitantes a subcontratação de microempresa ou empresa de pequeno porte; (Redação dada pela Lei Complementar nº 147, de 2014)
+II - <span class="pdf-hl-red">poderá</span>, em relação aos processos licitatórios destinados à **aquisição de obras e serviços**, **<span class="pdf-hl">exigir</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">licitantes</span> <span class="pdf-hl">a</span> <span class="pdf-hl">subcontratação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">microempresa</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">empresa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte</span>**; (Redação dada pela Lei Complementar nº 147, de 2014)
 
-III - deverá estabelecer, em certames para aquisição de bens de natureza divisível, cota de até 25% (vinte e cinco por cento) do objeto para a contratação de microempresas e empresas de pequeno porte. (Redação dada pela Lei Complementar nº 147, de 2014)
+III - <span class="pdf-hl-red">deverá</span> estabelecer, em certames **para aquisição de bens de natureza divisível**, **<span class="pdf-hl">cota</span> <span class="pdf-hl">de</span> <span class="pdf-hl">até</span> <span class="pdf-hl">25%</span> <span class="pdf-hl">(vinte</span> <span class="pdf-hl">e</span> <span class="pdf-hl">cinco</span> <span class="pdf-hl">por</span> <span class="pdf-hl">cento)</span> <span class="pdf-hl">do</span> <span class="pdf-hl">objeto</span> <span class="pdf-hl">para</span> <span class="pdf-hl">a</span> <span class="pdf-hl">contratação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">microempresas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte</span>**. (Redação dada pela Lei Complementar nº 147, de 2014)
 
-Talvez você seja questionado(a) em uma possível prova se existe alguma situação em que o processo licitatório seja destinado exclusivamente à participação de microempresas e empresas de pequeno porte. A resposta é sim, nos itens de contratação cujo valor seja de até R$ 80.000,00.
+Há situação em que o processo licitatório é destinado exclusivamente à participação de microempresas e empresas de pequeno porte: nos itens de contratação cujo valor seja de até R$ 80.000,00.
 
 Há que se observar, entretanto, que estas condições diferenciadas concedidas às MEs e EPPs nem sempre se aplicam, já que o art. 49, da LC 123/06, dispensou tais regras quando:
 
@@ -51152,39 +51144,39 @@ Há que se observar, entretanto, que estas condições diferenciadas concedidas 
 - O tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte não for vantajoso para a administração pública, ou representar prejuízo ao conjunto, ou complexo do objeto a ser contratado;
 - A licitação for dispensável ou inexigível, nos termos da Lei 8.666/93.
 
-Vale lembrar que o tratamento diferenciado conferido às MEs e EPPs não para por aí! A comprovação de regularidade fiscal e trabalhista das microempresas e empresas de pequeno porte, nas licitações públicas, somente será exigida para efeito de assinatura do contrato. Ou seja, apenas na efetiva contratação da empresa pelo ente público. As demais empresas devem comprovar a regularidade fiscal na fase de habilitação dos licitantes, isto é, antes da definição do vencedor do processo licitatório.
+O tratamento diferenciado conferido às MEs e EPPs não se limita a esses aspectos. A comprovação de regularidade fiscal e trabalhista das microempresas e empresas de pequeno porte, nas licitações públicas, somente será exigida para efeito de assinatura do contrato, ou seja, apenas na efetiva contratação da empresa pelo ente público. **As demais empresas devem comprovar a regularidade fiscal na fase de habilitação dos licitantes**, isto é, antes da definição do vencedor do processo licitatório.
 
-Comprovação de Regularidade Fiscal e Trabalhista
+**Comprovação de Regularidade Fiscal e Trabalhista**
 
--Optantes p/ Simples Nacional 🡪Assinatura do Contrato
+- Optantes p/ Simples Nacional 🡪 Assinatura do Contrato
 
--Demais empresas 🡪Habilitação
+- Demais empresas 🡪 Habilitação
 
-Vale ressaltar que o art. 43, da LC 123/06, define que as microempresas e empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição.
+Vale ressaltar que o art. 43, da LC 123/06, define que as microempresas e empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, <span class="pdf-hl">mesmo</span> <span class="pdf-hl">que</span> <span class="pdf-hl">esta</span> <span class="pdf-hl">apresente</span> <span class="pdf-hl">alguma</span> <span class="pdf-hl">restrição</span>.
 
 Observação:
 
-🡪Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de 5 (cinco) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame.
+🡪 Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de 5 (cinco) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame.
 
-🡪A não-regularização da documentação, no prazo acima, implicará decadência do direito à contratação, sem prejuízo das sanções previstas na legislação específica.
+🡪 A não-regularização da documentação, no prazo acima, implicará decadência do direito à contratação, sem prejuízo das sanções previstas na legislação específica.
 
-Outro ponto digno de nota é que o art. 44, caput, assegura, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte:
+Outro ponto digno de nota é que o art. 44, caput, assegura, como <span class="pdf-hl">critério</span> <span class="pdf-hl">de</span> <span class="pdf-hl">desempate</span>, <span class="pdf-hl-red">preferência</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">contratação</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">microempresas</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">empresas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">porte</span>:
 
-Art. 44. Nas licitações será assegurada, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte.
+Art. 44. Nas licitações será assegurada, <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">critério</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">desempate</span>, preferência de contratação para as microempresas e empresas de pequeno porte.
 
-§ 1º Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até 10% (dez por cento) superiores à proposta mais bem classificada.
+§ 1º Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte **<span class="pdf-hl">sejam</span> <span class="pdf-hl">iguais</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">até</span> <span class="pdf-hl">10%</span> <span class="pdf-hl">(dez</span> <span class="pdf-hl">por</span> <span class="pdf-hl">cento)</span> <span class="pdf-hl">superiores</span> <span class="pdf-hl">à</span> <span class="pdf-hl">proposta</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">bem</span> <span class="pdf-hl">classificada.</span>**
 
-§ 2º Na modalidade de pregão, o intervalo percentual estabelecido no § 1o deste artigo será de até 5% (cinco por cento) superior ao melhor preço.
+§ 2º **<span class="pdf-hl-red">Na</span> <span class="pdf-hl-red">modalidade</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pregão</span>**, o intervalo percentual estabelecido no § 1o deste artigo será de até 5% (cinco por cento) superior ao melhor preço.
 
-Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até 10% superiores à proposta mais bem classificada. Em se tratando de pregão, o intervalo será de até 5% superior ao melhor preço. Em suma, ainda que a ME e EPP não tenha oferecido a melhor proposta, é possível que logrem êxito no certame, pois será considerado empate, e, neste caso, elas possuem preferência de contratação.
+Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até <span class="pdf-hl">10%</span> <span class="pdf-hl">superiores</span> <span class="pdf-hl">à</span> <span class="pdf-hl">proposta</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">bem</span> <span class="pdf-hl">classificada</span>. Em se tratando de pregão, o intervalo será de **<span class="pdf-hl">até</span> <span class="pdf-hl">5%</span> <span class="pdf-hl">superior</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">melhor</span> <span class="pdf-hl">preço</span>**. Em suma, ainda que a ME e EPP não tenha oferecido a melhor proposta, é possível que logrem êxito no certame, pois será considerado empate, e, neste caso, elas possuem preferência de contratação.
 
-Em caso de empate, preferência para contratação de ME e EPP.
+**Em caso de empate, <span class="pdf-hl-red">preferência</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">contratação</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">ME</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">EPP</span>.**
 
-Mas o que seria empate?
+Definição de empate:
 
-Regra 🡪propostas das ME e EPP iguais ou até 10% superiores à proposta melhor classificada.
+Regra 🡪 propostas das ME e EPP iguais ou até 10% superiores à proposta melhor classificada.
 
-Pregão 🡪propostas das ME e EPP iguais ou até 5% superiores à proposta melhor classificada.
+Pregão 🡪 propostas das ME e EPP iguais ou até 5% superiores à proposta melhor classificada.
 
 ### GESTÃO DO SIMPLES NACIONAL
 
@@ -51194,39 +51186,37 @@ A LC 123/2006 estabeleceu a criação de três instâncias que têm como compet�
 - Fórum Permanente das Microempresas e Empresas de Pequeno Porte;
 - Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios – CGSIM.
 
-O CGSN fica vinculado ao Ministério da Economia, tendo por competência regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa e outros itens relativos ao regime de tributação do Simples Nacional.
+O CGSN fica vinculado ao <span class="pdf-hl-red">Ministério</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">Economia</span>, tendo por competência **<span class="pdf-hl">regulamentar</span> <span class="pdf-hl">a</span> <span class="pdf-hl">opção,</span> <span class="pdf-hl">exclusão,</span> <span class="pdf-hl">tributação,</span> <span class="pdf-hl">fiscalização,</span> <span class="pdf-hl">arrecadação,</span> <span class="pdf-hl">cobrança,</span> <span class="pdf-hl">dívida</span> <span class="pdf-hl">ativa</span> <span class="pdf-hl">e</span> <span class="pdf-hl">outros</span> <span class="pdf-hl">itens</span> <span class="pdf-hl">relativos</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">regime</span> <span class="pdf-hl">de</span> <span class="pdf-hl">tributação</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional</span>**.
 
-Observação: Cabem ainda, ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
+<span class="pdf-hl-red">Observação:</span> Cabem ainda, ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
 
-Como é o órgão mais significativo na Gestão do Simples Nacional, recomendo que memorize a sua composição (que foi, inclusive, alterada pela LC 188/2021):
+Por ser o órgão mais significativo na Gestão do Simples Nacional, destaca-se a sua composição (que foi, inclusive, alterada pela LC 188/2021):
 
-4 representantes da União;
+<span class="pdf-hl-red">4</span> representantes da União;
 
-2 dos Estados e do Distrito Federal;
+<span class="pdf-hl-red">2</span> dos Estados e do Distrito Federal;
 
-2 dos Municípios;
+<span class="pdf-hl-red">2</span> dos Municípios;
 
-1 do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae);
+<span class="pdf-hl-red">1</span> do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae);
 
-1 das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte.
+<span class="pdf-hl-red">1</span> das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte.
 
-Total: 10 representantes
+**<span class="pdf-hl-red">Total:</span> <span class="pdf-hl-red">10</span> <span class="pdf-hl-red">representantes</span>**
 
-O Fórum Permanente das Microempresas e Empresas de Pequeno Porte tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação.
+O Fórum Permanente das Microempresas e Empresas de Pequeno Porte tem por finalidade **<span class="pdf-hl">orientar</span> <span class="pdf-hl">e</span> <span class="pdf-hl">assessorar</span> <span class="pdf-hl">a</span> <span class="pdf-hl">formulação</span> <span class="pdf-hl">e</span> <span class="pdf-hl">coordenação</span> <span class="pdf-hl">da</span> <span class="pdf-hl">política</span> <span class="pdf-hl">nacional</span> <span class="pdf-hl">de</span> <span class="pdf-hl">desenvolvimento</span> <span class="pdf-hl">das</span> <span class="pdf-hl">microempresas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte,</span> <span class="pdf-hl">bem</span> <span class="pdf-hl">como</span> <span class="pdf-hl">acompanhar</span> <span class="pdf-hl">e</span> <span class="pdf-hl">avaliar</span> <span class="pdf-hl">a</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">implantação</span>**.
 
-No que se refere ao CGSIM, compete a este, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+No que se refere ao CGSIM, compete a este, na forma da lei, **<span class="pdf-hl">regulamentar</span> <span class="pdf-hl">a</span> <span class="pdf-hl">inscrição,</span> <span class="pdf-hl">cadastro,</span> <span class="pdf-hl">abertura,</span> <span class="pdf-hl">alvará,</span> <span class="pdf-hl">arquivamento,</span> <span class="pdf-hl">licenças,</span> <span class="pdf-hl">permissão,</span> <span class="pdf-hl">autorização,</span> <span class="pdf-hl">registros</span> <span class="pdf-hl">e</span> <span class="pdf-hl">demais</span> <span class="pdf-hl">itens</span>** relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
 
 ### O “INVESTIDOR-ANJO”
 
 Com a publicação da Lei Complementar 155/2016, foi prevista a figura do “investidor-anjo”, que nada mais é do que uma pessoa física ou jurídica que investe em pequenas empresas com alto potencial de crescimento, fornecendo recursos para viabilizar o negócio e, consequentemente, obter retorno do seu investimento.
 
-Vejamos como o assunto foi tratado pelo art. 61-A, da LC 123/06, incluído pela LC 155/2016:
+O assunto foi tratado pelo art. 61-A, da LC 123/06, incluído pela LC 155/2016:
 
-Art. 61-A. Para incentivar as atividades de inovação e os investimentos produtivos, a sociedade enquadrada como microempresa ou empresa de pequeno porte, nos termos desta Lei Complementar, poderá admitir o aporte de capital, que não integrará o capital social da empresa. (Incluído pela Lei Complementar nº 155, de 2016)
+Art. 61-A. Para incentivar as atividades de inovação e os investimentos produtivos, <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">sociedade</span> <span class="pdf-hl-red">enquadrada</span> <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">microempresa</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">empresa</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">porte</span>, nos termos desta Lei Complementar, <span class="pdf-hl">poderá</span> <span class="pdf-hl">admitir</span> <span class="pdf-hl">o</span> <span class="pdf-hl">aporte</span> <span class="pdf-hl">de</span> <span class="pdf-hl">capital,</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">integrará</span> <span class="pdf-hl">o</span> <span class="pdf-hl">capital</span> <span class="pdf-hl">social</span> <span class="pdf-hl">da</span> <span class="pdf-hl">empresa.</span> (Incluído pela Lei Complementar nº 155, de 2016)
 
-A grande vantagem é que o investidor (pessoa física, jurídica ou até mesmo fundos de investimentos) não precisa integrar o capital social da empresa para aportar o capital. O objetivo fica claro pela própria redação do dispositivo: incentivar as atividades de inovação e os investimentos produtivos. É por isso que o legislador acrescentou o § 1º ao art. 61-A, estabelecendo a necessidade de as
-
-finalidades de fomento à inovação e investimentos produtivos constarem no contrato de participação, com vigência não superior a sete anos.
+**A grande vantagem é que o investidor <span class="pdf-hl">(pessoa</span> <span class="pdf-hl">física,</span> <span class="pdf-hl">jurídica</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">até</span> <span class="pdf-hl">mesmo</span> <span class="pdf-hl">fundos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">investimentos)</span> não precisa integrar o capital social da empresa para aportar o capital**. O objetivo fica claro pela própria redação do dispositivo: incentivar as atividades de inovação e os investimentos produtivos. É por isso que o legislador acrescentou o § 1º ao art. 61-A, estabelecendo a necessidade de as finalidades de fomento à inovação e investimentos produtivos constarem no contrato de participação, com vigência não superior a sete anos.
 
 Art. 61-A:
 
@@ -51234,31 +51224,31 @@ Art. 61-A:
 
 § 2º O aporte de capital poderá ser realizado por pessoa física, por pessoa jurídica ou por fundos de investimento, conforme regulamento da Comissão de Valores Mobiliários, que serão denominados investidores-anjos. (Redação dada pela Lei Complementar nº 182, de 2021)
 
-Cabe destacar que o investidor-anjo tem por objetivo aportar o capital na sociedade, por isso, a atividade constitutiva do objeto social é exercida unicamente por sócios regulares, em seu nome individual e sob sua exclusiva responsabilidade.
+Cabe destacar que o investidor-anjo tem por objetivo aportar o capital na sociedade, por isso, **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">atividade</span> <span class="pdf-hl-red">constitutiva</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">objeto</span> <span class="pdf-hl-red">social</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">exercida</span> <span class="pdf-hl-red">unicamente</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">sócios</span> <span class="pdf-hl-red">regulares,</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">seu</span> <span class="pdf-hl-red">nome</span> <span class="pdf-hl-red">individual</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">sob</span> <span class="pdf-hl-red">sua</span> <span class="pdf-hl-red">exclusiva</span> <span class="pdf-hl-red">responsabilidade.</span>**
 
-A respeito do investidor-anjo, é muito importante guardarmos o seguinte:
+A respeito do investidor-anjo, destacam-se os seguintes pontos:
 
-I - não será considerado sócio nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em caráter estritamente consultivo, conforme pactuação contratual;
+<span class="pdf-hl">I</span> - não será considerado sócio nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em **<span class="pdf-hl-red">caráter</span> <span class="pdf-hl-red">estritamente</span> <span class="pdf-hl-red">consultivo</span>**, conforme pactuação contratual;
 
-II - não responderá por qualquer dívida da empresa, inclusive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;
+<span class="pdf-hl">II</span> - não responderá por qualquer dívida da empresa, inclusive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;
 
-III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de sete anos (foi inicialmente previsto 5 anos, mas a LC 182/2021 alterou para 7 anos, portanto, atenção!);
+III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de sete anos (inicialmente previsto em 5 anos, alterado pela LC 182/2021 para 7 anos);
 
-IV - poderá exigir dos administradores as contas justificadas de sua administração e, anualmente, o inventário, o balanço patrimonial e o balanço de resultado econômico; e
+<span class="pdf-hl">IV</span> - poderá exigir dos administradores as contas justificadas de sua administração e, anualmente, o inventário, o balanço patrimonial e o balanço de resultado econômico; e
 
-V - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, exceto se houver pactuação contratual que determine época própria para isso.
+<span class="pdf-hl">V</span> - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, exceto se houver pactuação contratual que determine época própria para isso.
 
-Observação: O art. 50, do Código Civil, trata da desconsideração da personalidade jurídica, em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade, ou pela confusão patrimonial, situação em que o juiz pode decidir que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares dos administradores ou sócios da pessoa jurídica.
+<span class="pdf-hl">Observação:</span> O art. 50, do Código Civil, trata da desconsideração da personalidade jurídica, em caso de abuso da personalidade jurídica, **caracterizado pelo desvio de finalidade, ou pela confusão patrimonial**, situação em que o juiz pode decidir que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares dos administradores ou sócios da pessoa jurídica.
 
-Para fins de enquadramento da sociedade como microempresa ou empresa de pequeno porte, os valores de capital aportado não são considerados receitas da sociedade. (LC 123/06, art. 61-A, § 5º)
+Para fins de enquadramento da sociedade como microempresa ou empresa de pequeno porte, os valores de capital aportado <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">são</span> <span class="pdf-hl-red">considerados</span> <span class="pdf-hl-red">receitas</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">sociedade</span>. (LC 123/06, art. 61-A, § 5º)
 
 A LC 182/2021 também previu que as partes contratantes poderão:
 
-I - estipular remuneração periódica, ao final de cada período, ao investidor-anjo, conforme contrato de participação; ou
+<span class="pdf-hl">I</span> - estipular <span class="pdf-hl-red">remuneração</span> <span class="pdf-hl-red">periódica,</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">final</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">cada</span> <span class="pdf-hl-red">período</span>, ao investidor-anjo, conforme contrato de participação; ou
 
-II - prever a possibilidade de conversão do aporte de capital em participação societária.
+<span class="pdf-hl">II</span> - prever a possibilidade de <span class="pdf-hl-red">conversão</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">aporte</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">capital</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">participação</span> <span class="pdf-hl-red">societária</span>.
 
-Algumas regras adicionais sobre o investidor-anjo que precisamos conhecer:
+Regras adicionais sobre o investidor-anjo:
 
 Art. 61-A:
 
@@ -51270,17 +51260,17 @@ Art. 61-A:
 
 § 10. O Ministério da Fazenda poderá regulamentar a tributação sobre retirada do capital investido. (Incluído pela Lei Complementar nº 155, de 2016)
 
-A duração mínima para o resgate do aporte de capital é de 2 anos, não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato. Mas é possível transferir a terceiros, ou seja, repassar o investimento a outros investidores, desde que com o consentimento dos sócios, salvo estipulação contratual expressa em contrário.
+<span class="pdf-hl-red">A</span> <span class="pdf-hl-red">duração</span> <span class="pdf-hl-red">mínima</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">resgate</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">aporte</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">capital</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">2</span> <span class="pdf-hl-red">anos</span>, não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato. Mas é possível transferir a terceiros, ou seja, repassar o investimento a outros investidores, desde que com o consentimento dos sócios, salvo estipulação contratual expressa em contrário.
 
-Observação: A emissão e a titularidade de aportes especiais não impedem a fruição do Simples Nacional.
+<span class="pdf-hl-red">Observação:</span> A emissão e a titularidade de aportes especiais não impedem a fruição do Simples Nacional.
 
-Vale ressaltar que, caso os sócios decidam pela venda da empresa, o investidor-anjo terá direito de preferência na aquisição, bem como direito de venda conjunta da titularidade do aporte de capital, nos mesmos termos e condições que forem ofertados aos sócios regulares. É o que prevê o art. 61-C, da LC 123/06, incluído pela LC 155/2016.
+Vale ressaltar que, caso os sócios decidam pela venda da empresa, **<span class="pdf-hl">o</span> <span class="pdf-hl">investidor-anjo</span> <span class="pdf-hl">terá</span> <span class="pdf-hl">direito</span> <span class="pdf-hl">de</span> <span class="pdf-hl">preferência</span> <span class="pdf-hl">na</span> <span class="pdf-hl">aquisição</span>**, bem como direito de venda conjunta da titularidade do aporte de capital, nos mesmos termos e condições que forem ofertados aos sócios regulares. É o que prevê o art. 61-C, da LC 123/06, incluído pela LC 155/2016.
 
-Em tempo, também devemos saber que os fundos de investimento poderão aportar capitais como investidores-anjos em microempresas e empresas de pequeno porte:
+Os fundos de investimento também poderão aportar capitais como investidores-anjos em microempresas e empresas de pequeno porte:
 
-Art. 61-D. Os fundos de investimento poderão aportar capital como investidores-anjos em microempresas e em empresas de pequeno porte, conforme regulamentação da Comissão de Valores Mobiliários
+<em>Art. 61-D. Os fundos de investimento poderão aportar capital como investidores-anjos em microempresas e em empresas de pequeno porte, conforme regulamentação da Comissão de Valores Mobiliários</em>
 
-Vamos resumir o tema!
+Resumo do tema:
 
 Quem pode ser investidor-anjo: pessoa física, pessoa jurídica ou fundos de investimento.
 
@@ -51294,89 +51284,85 @@ O contrato de participação terá vigência não superior a 7 anos.
 
 A remuneração do investidor-anjo terá duração máxima de 7 anos.
 
-A duração mínima para o resgate do aporte de capital é de 2 anos (sem possível transferir a terceiros)
+A duração mínima para o resgate do aporte de capital é de 2 anos (sendo possível transferir a terceiros)
 
 ### ESTÍMULO À INOVAÇÃO E INOVA SIMPLES DA EMPRESA SIMPLES DE INOVAÇÃO
 
-O Capítulo X da LC 123/2006 dispõe, a partir do art. 64, sobre o estímulo à inovação. Seu estudo tornou-se ainda mais relevante a partir da alteração da LC 123/2006 pela LC 167/2019, gerando uma alteração legislativa com o objetivo de fomentar as pequenas empresas inovadoras, comumente denominadas “startups”.
+O Capítulo X da LC 123/2006 dispõe, a partir do art. 64, sobre o estímulo à inovação. Seu estudo tornou-se ainda mais relevante a partir da alteração da LC 123/2006 pela LC 167/2019, gerando uma alteração legislativa com o objetivo de fomentar as pequenas empresas inovadoras, comumente denominadas **“startups”**.
 
-De início, precisamos nos ater aos conceitos trazidos pelo art. 64, da LC 123/06:
+De início, apresentam-se os conceitos trazidos pelo art. 64, da LC 123/06:
 
-Inovação 🡪a concepção de um novo produto ou processo de fabricação, bem como a agregação de novas funcionalidades ou características ao produto ou processo que implique melhorias incrementais e efetivo ganho de qualidade ou produtividade, resultando em maior competitividade no mercado;
+**Inovação 🡪** a concepção de um novo produto ou processo de fabricação, bem como a agregação de novas funcionalidades ou características ao produto ou processo que implique melhorias incrementais e efetivo ganho de qualidade ou produtividade, resultando em maior competitividade no mercado;
 
-Agência de fomento 🡪órgão ou instituição de natureza pública ou privada que tenha entre os seus objetivos o financiamento de ações que visem a estimular e promover o desenvolvimento da ciência, da tecnologia e da inovação;
+**Agência de fomento 🡪** órgão ou instituição de natureza pública ou privada que tenha entre os seus objetivos o financiamento de ações que visem a estimular e promover o desenvolvimento da ciência, da tecnologia e da inovação;
 
-Instituição Científica e Tecnológica – ICT 🡪órgão ou entidade da administração pública que tenha por missão institucional, dentre outras, executar atividades de pesquisa básica ou aplicada de caráter científico ou tecnológico;
+**Instituição Científica e Tecnológica – ICT 🡪** órgão ou entidade da administração pública que tenha por missão institucional, dentre outras, executar atividades de pesquisa básica ou aplicada de caráter científico ou tecnológico;
 
-Núcleo de inovação tecnológica 🡪núcleo ou órgão constituído por uma ou mais ICT com a finalidade de gerir sua política de inovação;
+**Núcleo de inovação tecnológica 🡪** núcleo ou órgão constituído por uma ou mais ICT com a finalidade de gerir sua política de inovação;
 
-Instituição de apoio 🡪instituições criadas sob o amparo da Lei 8.958/94, com a finalidade de dar apoio a projetos de pesquisa, ensino e extensão e de desenvolvimento institucional, científico e tecnológico.
+**Instituição de apoio 🡪** instituições criadas sob o amparo da Lei 8.958/94, com a finalidade de dar apoio a projetos de pesquisa, ensino e extensão e de desenvolvimento institucional, científico e tecnológico.
 
-Instrumentos de apoio tecnológico para a inovação 🡪qualquer serviço disponibilizado presencialmente ou na internet que possibilite acesso a informações, orientações, bancos
+**Instrumentos de apoio tecnológico para a inovação 🡪** qualquer serviço disponibilizado presencialmente ou na internet que possibilite acesso a informações, orientações, bancos de dados de soluções de informações, respostas técnicas, pesquisas e atividades de apoio complementar.
 
-de dados de soluções de informações, respostas técnicas, pesquisas e atividades de apoio complementa.
-
-Prosseguindo nossa análise sobre o estímulo à inovação trazido na LC 123/06, o seu art. 65, estabeleceu que todos os entes federativos (União, Estados, Distrito Federal e Municípios), bem como as respectivas agências de fomento, as ICT, os núcleos de inovação tecnológica e as instituições de apoio deverão manter programas específicos para as microempresas e para as empresas de pequeno porte, inclusive quando estas revestirem a forma de incubadoras, observando-se o seguinte:
+Prosseguindo na análise sobre o estímulo à inovação trazido na LC 123/06, o seu art. 65 estabeleceu que todos os entes federativos (União, Estados, Distrito Federal e Municípios), bem como as respectivas agências de fomento, as ICT, os núcleos de inovação tecnológica e as instituições de apoio deverão manter programas específicos para as microempresas e para as empresas de pequeno porte, **inclusive quando estas revestirem a forma de incubadoras**, observando-se o seguinte:
 
 I - as condições de acesso serão diferenciadas, favorecidas e simplificadas;
 
 II - o montante disponível e suas condições de acesso deverão ser expressos nos respectivos orçamentos e amplamente divulgados.
 
-O § 1º, do art. 65, ainda impôs a necessidade de as referidas entidades publicarem, juntamente com as respectivas prestações de contas, relatório circunstanciado das estratégias para maximização da participação do segmento, assim como dos recursos alocados a tais ações e aqueles efetivamente utilizados, consignando, obrigatoriamente, as justificativas do desempenho alcançado no período.
+O § 1º, do art. 65, ainda impôs a necessidade de as referidas entidades publicarem, juntamente com as respectivas prestações de contas, **<span class="pdf-hl">relatório</span> <span class="pdf-hl">circunstanciado</span> <span class="pdf-hl">das</span> <span class="pdf-hl">estratégias</span> <span class="pdf-hl">para</span> <span class="pdf-hl">maximização</span> <span class="pdf-hl">da</span> <span class="pdf-hl">participação</span> <span class="pdf-hl">do</span> <span class="pdf-hl">segmento</span>**, assim como dos recursos alocados a tais ações e aqueles efetivamente utilizados, **consignando, obrigatoriamente, as justificativas do desempenho alcançado no período.**
 
-META! As pessoas jurídicas mencionadas acima terão por meta a aplicação de, no mínimo, 20% dos recursos destinados à inovação para o desenvolvimento de tal atividade nas microempresas ou nas empresas de pequeno porte.
+Meta: as pessoas jurídicas mencionadas acima terão por meta a aplicação de, no mínimo, 20% dos recursos destinados à inovação para o desenvolvimento de tal atividade nas microempresas ou nas empresas de pequeno porte.
 
-Quanto aos órgãos e entidades integrantes da administração pública federal, estadual e municipal
+Quanto aos órgãos e entidades integrantes da administração pública federal, estadual e municipal atuantes em pesquisa, desenvolvimento ou capacitação tecnológica, terão por meta efetivar suas aplicações, no percentual mínimo (20%), em programas e projetos de apoio às microempresas ou às empresas de pequeno porte, transmitindo ao Ministério da Ciência, Tecnologia e Inovação, **no primeiro trimestre de cada ano**, informação relativa aos valores alocados e a respectiva relação percentual em relação ao total dos recursos destinados para esse fim.
 
-atuantes em pesquisa, desenvolvimento ou capacitação tecnológica, terão por meta efetivar suas aplicações, no percentual mínimo (20%, como você já sabe!), em programas e projetos de apoio às microempresas ou às empresas de pequeno porte, transmitindo ao Ministério da Ciência, Tecnologia e Inovação, no primeiro trimestre de cada ano, informação relativa aos valores alocados e a respectiva relação percentual em relação ao total dos recursos destinados para esse fim.
+Outra medida prevista na LC 123/06 para estimular o desenvolvimento das micro e pequenas empresas é a **autorização para reduzir a zero a alíquota de impostos e contribuições** incidentes na aquisição, ou importação, de equipamentos, máquinas, aparelhos, instrumentos, acessórios, sobressalentes e ferramentas que os acompanhem, na forma definida em regulamento, **<span class="pdf-hl">quando</span> <span class="pdf-hl">adquiridos,</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">importados,</span> <span class="pdf-hl">diretamente</span> <span class="pdf-hl">por</span> <span class="pdf-hl">microempresas</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte</span> <span class="pdf-hl">para</span> <span class="pdf-hl">incorporação</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">seu</span> <span class="pdf-hl">ativo</span> <span class="pdf-hl">imobilizado:</span>**
 
-Outra medida prevista na LC 123/06 para estimular o desenvolvimento das micro e pequenas empresas é a autorização para reduzir a zero a alíquota de impostos e contribuições incidentes na aquisição, ou importação, de equipamentos, máquinas, aparelhos, instrumentos, acessórios, sobressalentes e ferramentas que os acompanhem, na forma definida em regulamento, quando adquiridos, ou importados, diretamente por microempresas ou empresas de pequeno porte para incorporação ao seu ativo imobilizado:
+<span class="pdf-hl">I</span> - a União, em relação ao IPI, à Cofins, à Contribuição para o PIS/Pasep, à Cofins-Importação e à Contribuição para o PIS/Pasep-Importação; e
 
-I - a União, em relação ao IPI, à Cofins, à Contribuição para o PIS/Pasep, à Cofins-Importação e à Contribuição para o PIS/Pasep-Importação; e
+<span class="pdf-hl">II</span> - os Estados e o Distrito Federal, em relação ao ICMS.
 
-II - os Estados e o Distrito Federal, em relação ao ICMS.
+<span class="pdf-hl">Observação:</span> O regulamento pode estabelecer hipóteses em que as MEs e EPPs ficam obrigadas a recolher os impostos e contribuições que deixaram de ser pagos, acrescidos de juros e multa, de mora ou de ofício, contados a partir da data da aquisição, no mercado interno, ou do registro da declaração de importação - DI, calculados na forma da legislação que rege a cobrança do tributo não pago.
 
-Observação: O regulamento pode estabelecer hipóteses em que as MEs e EPPs ficam obrigadas a recolher os impostos e contribuições que deixaram de ser pagos, acrescidos de juros e multa, de mora ou de ofício, contados a partir da data da aquisição, no
+Para efeito da execução do orçamento (a meta de aplicação de recursos), os órgãos e instituições poderão alocar os recursos destinados à criação e ao custeio de ambientes de inovação, **incluindo incubadoras, parques e centros vocacionais tecnológicos, laboratórios metrológicos, de ensaio, de pesquisa ou apoio ao treinamento, bem como custeio de bolsas de extensão e remuneração de professores**, pesquisadores e agentes envolvidos nas atividades de apoio tecnológico complementar.
 
-mercado interno, ou do registro da declaração de importação - DI, calculados na forma da legislação que rege a cobrança do tributo não pago.
+Trata-se, a seguir, do Inova Simples, regime especial simplificado, criado pela LC 167/2019, incluindo o art. 65-A na LC 123/06, cuja redação é a seguinte:
 
-Para efeito da execução do orçamento (a meta de aplicação de recursos, conforme comentamos), os órgãos e instituições poderão alocar os recursos destinados à criação e ao custeio de ambientes de inovação, incluindo incubadoras, parques e centros vocacionais tecnológicos, laboratórios metrológicos, de ensaio, de pesquisa ou apoio ao treinamento, bem como custeio de bolsas de extensão e remuneração de professores, pesquisadores e agentes envolvidos nas atividades de apoio tecnológico complementar.
+Art. 65-A. Fica criado o Inova Simples, regime especial simplificado que concede às iniciativas empresariais de caráter incremental ou disruptivo que se autodeclarem como empresas de inovação tratamento diferenciado com vistas a estimular sua criação, formalização, desenvolvimento e consolidação como agentes indutores de avanços tecnológicos e da geração de emprego e renda.
 
-Falaremos, a partir de agora, do Inova Simples, regime especial simplificado, criado pela LC 167/2019, incluindo o art. 65-A na LC 123/06, cuja redação é a seguinte:
+Percebe-se que o objetivo é conferir tratamento diferenciado para as startups, que são conhecidas como empresas de inovação. A definição de startup consta da própria LC 123/06:
 
-Art. 65-A. Fica criado o Inova Simples, regime especial simplificado que concede às iniciativas empresariais de caráter incremental ou disruptivo que se autodeclarem como empresas de inovação tratamento diferenciado com vistas a estimular sua criação, formalização, desenvolvimento e consolidação como agentes indutores de avanços tecnológicos e da geração de emprego e renda. Percebe-se que o objetivo é conferir tratamento diferenciado para as startups, que são conhecidas como empresas de inovação. Vejamos a definição de startup contida na própria LC 123/06:
+O tratamento diferenciado mencionado consiste na **fixação de rito sumário para abertura e fechamento de empresas sob o regime do Inova Simples**, **que se dará de forma simplificada e automática**, no mesmo ambiente digital do portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios (Redesim).
 
-O tratamento diferenciado a que nos referimos acima consiste na fixação de rito sumário para abertura e fechamento de empresas sob o regime do Inova Simples, que se dará de forma simplificada e automática, no mesmo ambiente digital do portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios (Redesim).
+<span class="pdf-hl">Observação:</span> A abertura e fechamento de forma automática dessas startups ocorre em sítio eletrônico oficial do governo federal, por meio da utilização de formulário digital próprio, disponível em janela ou ícone intitulado Inova Simples.
 
-Observação: A abertura e fechamento de forma automática dessas startups ocorre em sítio eletrônico oficial do governo federal, por meio da utilização de formulário digital próprio, disponível em janela ou ícone intitulado Inova Simples.
+Sobre a abertura e fechamento de forma simplificada e automática:
 
-Mas como seria essa abertura e fechamento de forma simplificada e automática?
+Os titulares de empresa submetida ao regime do Inova Simples preencherão cadastro básico no site, com as seguintes informações:
 
-Os titulares de empresa submetida ao regime do Inova Simples preencherão cadastro básico no site, com as seguintes informações (sim, é importante memorizar!):
+<span class="pdf-hl">I</span> - qualificação civil, domicílio e CPF;
 
-I - qualificação civil, domicílio e CPF;
+<span class="pdf-hl">II</span> - descrição do escopo da intenção empresarial inovadora, que utilize modelos de negócios inovadores para a geração de produtos ou serviços, e definição do nome empresarial, que conterá a expressão ‘Inova Simples (I.S.); (alterado pela LC 182/2021)
 
-II - descrição do escopo da intenção empresarial inovadora, que utilize modelos de negócios inovadores para a geração de produtos ou serviços, e definição do nome empresarial, que conterá a expressão ‘Inova Simples (I.S.); (alterado pela LC 182/2021)
+<span class="pdf-hl">III</span> - autodeclaração, sob as penas da lei, de que o funcionamento da empresa submetida ao regime do Inova Simples não produzirá poluição, barulho e aglomeração de tráfego de veículos, para fins de caracterizar baixo grau de risco;
 
-III - autodeclaração, sob as penas da lei, de que o funcionamento da empresa submetida ao regime do Inova Simples não produzirá poluição, barulho e aglomeração de tráfego de veículos, para fins de caracterizar baixo grau de risco;
+<span class="pdf-hl">IV</span> - definição do local da sede, que poderá ser comercial, residencial ou de uso misto, sempre que não proibido pela legislação municipal ou distrital, admitindo-se a possibilidade de sua instalação em locais onde funcionam parques tecnológicos, instituições de ensino, empresas juniores, incubadoras, aceleradoras e espaços compartilhados de trabalho na forma de coworking; e
 
-IV - definição do local da sede, que poderá ser comercial, residencial ou de uso misto, sempre que não proibido pela legislação municipal ou distrital, admitindo-se a possibilidade de sua instalação em locais onde funcionam parques tecnológicos, instituições de ensino, empresas juniores, incubadoras, aceleradoras e espaços compartilhados de trabalho na forma de coworking; e
+<span class="pdf-hl">V</span> - em caráter facultativo, a existência de apoio ou validação de instituto técnico, científico ou acadêmico, público ou privado, bem como de incubadoras, aceleradoras e instituições de ensino, nos parques tecnológicos e afins.
 
-V - em caráter facultativo, a existência de apoio ou validação de instituto técnico, científico ou acadêmico, público ou privado, bem como de incubadoras, aceleradoras e instituições de ensino, nos parques tecnológicos e afins.
+Se o preenchimento das informações acima estiver correto, **será gerado automaticamente número de CNPJ específico**, em nome da denominação da empresa Inova Simples, em código próprio Inova Simples.
 
-E agora entra uma informação muito importante: se o preenchimento das informações acima estiver correto, será gerado automaticamente número de CNPJ específico, em nome da denominação da empresa Inova Simples, em código próprio Inova Simples.
+<span class="pdf-hl">Observação:</span> A empresa submetida ao regime do Inova Simples constituída na forma deste artigo deverá abrir, imediatamente, conta bancária de pessoa jurídica, para fins de captação e integralização de capital, proveniente de aporte próprio de seus titulares ou de investidor domiciliado no exterior, de linha de crédito público ou privado e de outras fontes previstas em lei.
 
-Observação: A empresa submetida ao regime do Inova Simples constituída na forma deste artigo deverá abrir, imediatamente, conta bancária de pessoa jurídica, para fins de captação e integralização de capital, proveniente de aporte próprio de seus titulares ou de investidor domiciliado no exterior, de linha de crédito público ou privado e de outras fontes previstas em lei.
+Vale ressaltar que **<span class="pdf-hl-red">os</span> <span class="pdf-hl-red">recursos</span> <span class="pdf-hl-red">capitalizados</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">constituirão</span> <span class="pdf-hl-red">renda</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">destinar-se-ão</span> <span class="pdf-hl-red">exclusivamente</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">custeio</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">desenvolvimento</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">projetos</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">startup.</span>**
 
-Vale ressaltar que os recursos capitalizados não constituirão renda e destinar-se-ão exclusivamente ao custeio do desenvolvimento de projetos de startup.
+Na eventualidade de não lograr êxito no desenvolvimento do escopo pretendido, **a baixa do CNPJ será automática, mediante procedimento de autodeclaração no portal da Redesim.**
 
-E se o projeto fracassar? Como se dará o fechamento? Na eventualidade de não lograr êxito no desenvolvimento do escopo pretendido, a baixa do CNPJ será automática, mediante procedimento de autodeclaração no portal da Redesim.
+No âmbito da inovação, destaca-se a necessidade do registro de marcas e patentes. Por esse motivo, a LC 167/2019 determinou o seguinte:
 
-Quando se fala em inovação, algo que se destaca é a necessidade do registro de marcas e patentes, correto? Por esse motivo, a LC 167/2019 determinou o seguinte:
+1. No portal da Redesim, no espaço destinado ao preenchimento de dados do Inova Simples, será disponibilizado ícone que direcionará a ambiente virtual do Instituto Nacional da Propriedade Industrial (INPI), do qual constarão **orientações para o depósito de pedido de patente ou de registro de marca. 2.** O exame dos pedidos de patente ou de registro de marca, que tenham sido depositados por empresas participantes do Inova Simples será realizado em **caráter prioritário.**
 
-1. No portal da Redesim, no espaço destinado ao preenchimento de dados do Inova Simples, será disponibilizado ícone que direcionará a ambiente virtual do Instituto Nacional da Propriedade Industrial (INPI), do qual constarão orientações para o depósito de pedido de patente ou de registro de marca. 2. O exame dos pedidos de patente ou de registro de marca, que tenham sido depositados por empresas participantes do Inova Simples será realizado em caráter prioritário.
-
-Destacamos, por fim, que foi permitida a comercialização experimental do serviço ou produto, desde que até o limite fixado para o MEI (R$ 81.000,0 por ano).
+Por fim, **foi permitida a comercialização experimental do serviço ou produto, desde que até o limite fixado para o MEI (R$ 81.000,0 por ano)**.
 
 Por último, o art. 67-A da LC 123/06, estabelece que órgão competente do Poder Executivo disponibilizará na internet informações sobre certificação de qualidade de produtos e processos para microempresas e empresas de pequeno porte:
 
@@ -51396,29 +51382,27 @@ Art. 39. O contencioso administrativo relativo ao Simples Nacional será de comp
 
 § 2º No caso em que o contribuinte do Simples Nacional exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de que não se consiga identificar a origem, a autuação será feita utilizando a maior alíquota prevista nesta Lei Complementar, e a parcela autuada que não seja correspondente aos tributos e contribuições federais será rateada entre Estados e Municípios ou Distrito Federal.
 
-O contencioso é de competência do ente que efetuar o lançamento, ou que indeferir a opção ao Simples Nacional, ou, ainda, que decidir pela exclusão de ofício do contribuinte do Simples nacional. Então, pode ocorrer de o Município ter que julgar o contencioso. Por isso, por questão de ausência de estrutura para isso, o § 1º permitiu a realização de convênio para transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza.
+O contencioso é de competência do ente que efetuar o lançamento, ou que indeferir a opção ao Simples Nacional, ou, ainda, que decidir pela exclusão de ofício do contribuinte do Simples nacional. Então, pode ocorrer de o Município ter que julgar o contencioso. Por isso, por questão de ausência de estrutura para isso, o § 1º **<span class="pdf-hl-red">permitiu</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">realização</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">convênio</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">transferir</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">atribuição</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">julgamento</span> <span class="pdf-hl-red">exclusivamente</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">respectivo</span> <span class="pdf-hl-red">Estado</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">localiza.</span>**
 
 A impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso, na forma estabelecida pela respectiva administração tributária. Neste caso, o CGSN poderá disciplinar procedimentos e prazos, bem como, no processo de exclusão, prever efeito suspensivo na hipótese de apresentação de impugnação, defesa ou recurso.
 
-Observação: O art. 121, § 1º, da Resolução CGSN 140/18 estabeleceu que a impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso, na forma estabelecida pela respectiva administração tributária.
+<span class="pdf-hl-red">Observação:</span> O art. 121, § 1º, da Resolução CGSN 140/18 estabeleceu que a impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso, na forma estabelecida pela respectiva administração tributária.
 
-O art. 121, § 3º, da Resolução CGSN 140/18, prevê que, no caso de o contribuinte do Simples Nacional exercer atividades sujeitas à incidência do ICMS e do ISS e ser apurada omissão de receita cuja origem não se consiga identificar, o julgamento caberá ao Estado do Município autuante, salvo na hipótese de o lançamento ter sido efetuado pela RFB, caso em que o julgamento caberá à União.
+O art. 121, § 3º, da Resolução CGSN 140/18, prevê que, no caso de o contribuinte do Simples Nacional exercer atividades sujeitas à incidência do ICMS e do ISS e ser apurada omissão de receita cuja origem não se consiga identificar, **<span class="pdf-hl">o</span> <span class="pdf-hl">julgamento</span> <span class="pdf-hl">caberá</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">Estado</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Município</span> <span class="pdf-hl">autuante</span>**, salvo na hipótese de o lançamento ter sido efetuado pela RFB, caso em que o julgamento caberá à União.
 
-Já o §4º dispõe que o ente federado que considerar procedente recurso administrativo do contribuinte contra o indeferimento de sua opção deverá registrar a liberação da respectiva pendência em aplicativo próprio, disponível no Portal do Simples Nacional.
+Já o §4º dispõe que o ente federado que considerar procedente recurso administrativo do contribuinte contra o indeferimento de sua opção **<span class="pdf-hl">deverá</span> <span class="pdf-hl">registrar</span> <span class="pdf-hl">a</span> <span class="pdf-hl">liberação</span> <span class="pdf-hl">da</span> <span class="pdf-hl">respectiva</span> <span class="pdf-hl">pendência</span> <span class="pdf-hl">em</span> <span class="pdf-hl">aplicativo</span> <span class="pdf-hl">próprio,</span> <span class="pdf-hl">disponível</span> <span class="pdf-hl">no</span> <span class="pdf-hl">Portal</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional.</span>**
 
-Observação: Neste caso, o deferimento da opção será efetuado automaticamente pelo sistema do Simples Nacional caso não haja pendências perante outros entes federados, ou, se houver, após a liberação da última pendência que tenha motivado o indeferimento.
+<span class="pdf-hl-red">Observação:</span> Neste caso, o deferimento da opção será efetuado automaticamente pelo sistema do Simples Nacional caso não haja pendências perante outros entes federados, ou, se houver, após a liberação da última pendência que tenha motivado o indeferimento.
 
-Além disso, o ente federado, independentemente de registro em seus sistemas próprios, deverá registrar, no sistema de controle do contencioso em nível nacional, as fases e os resultados do processo
+Além disso, o ente federado, independentemente de registro em seus sistemas próprios, deverá registrar, no sistema de controle do contencioso em nível nacional, as fases e os resultados do processo administrativo fiscal relativo ao lançamento por meio do AINF, bem como qualquer outra situação que altere a exigibilidade do crédito tributário por ele cobrado.
 
-administrativo fiscal relativo ao lançamento por meio do AINF, bem como qualquer outra situação que altere a exigibilidade do crédito tributário por ele cobrado.
+Em relação às intimações, a opção pelo Simples Nacional implica aceitação do sistema de comunicação eletrônica, denominado Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN).
 
-Em relação às intimações, devemos nos lembrar que a opção pelo Simples Nacional implica aceitação do sistema de comunicação eletrônica, denominado Domicílio Tributário Eletrônico do Simples Nacional (DTE-SN).
+**Vale lembrar que o DTE-SN:**
 
-Vale lembrar que o DTE-SN:
+<span class="pdf-hl">I</span> - não exclui outras formas de notificação, intimação ou avisos previstos nas legislações dos entes federados, incluídas as eletrônicas;
 
-I - não exclui outras formas de notificação, intimação ou avisos previstos nas legislações dos entes federados, incluídas as eletrônicas;
-
-II - aplica-se ao MEI.
+<span class="pdf-hl">II</span> - aplica-se ao MEI.
 
 #### Processo de Consulta
 
@@ -51446,7 +51430,7 @@ Art. 124. No caso de a ME ou a EPP possuir mais de um estabelecimento, a consult
 
 Parágrafo único. Não se aplica o disposto no caput quando a consulta se referir ao ICMS ou ao ISS. (Lei Complementar nº 123, de 2006, art. 40)
 
-Dessa forma, anote aí: a consulta pode ser formulada tanto pelo próprio sujeito passivo (de obrigação tributária principal ou acessória), como também por entidade representativa de categoria econômica ou profissional, caso haja previsão na legislação do ente federado competente.
+Dessa forma, a consulta pode ser formulada tanto pelo próprio sujeito passivo (de obrigação tributária principal ou acessória), como também por entidade representativa de categoria econômica ou profissional, caso haja previsão na legislação do ente federado competente.
 
 Art. 125:
 
@@ -51470,45 +51454,45 @@ Art. 126. A consulta será solucionada em instância única, e não caberá recu
 
 Art. 127. Os efeitos da consulta eficaz, formulada antes do prazo legal para recolhimento de tributo, dar-se-ão de acordo com o estabelecido pela legislação dos respectivos entes federados. (Lei Complementar nº 123, de 2006, art. 40)
 
-Uma vez formulada a consulta pelo contribuinte, e atendida pelo ente competente, não caberá pedido de reconsideração, isto é, será solucionada em instância única. A única ressalva é o recurso de divergência, caso previsto na legislação de cada ente federado.
+Uma vez formulada a consulta pelo contribuinte, e atendida pelo ente competente, não caberá pedido de reconsideração, isto é, será **<span class="pdf-hl-red">solucionada</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">instância</span> <span class="pdf-hl-red">única.</span>** A única ressalva é o recurso de divergência, caso previsto na legislação de cada ente federado.
 
-Vamos fazer um resumo do que comentamos sobre o processo de consulta:
+Resumo sobre o processo de consulta:
 
-Competência para solucionar:
+**Competência para solucionar:**
 
 - Como regra, as consultas serão solucionadas pela RFB.
 - Se envolver ICMS, a competência para solucionar será dos Estados/DF;
 - Se envolver ISS, a competência para solucionar será dos Municípios/DF;
 
-Obs.: A consulta formalizada perante ente não competente para solucioná-la será declarada ineficaz.
+<span class="pdf-hl-red">Obs.:</span> A consulta formalizada perante ente não competente para solucioná-la será <span class="pdf-hl-red">declarada</span> <span class="pdf-hl-red">ineficaz.</span>
 
-Quem deve formular:
+**Quem deve formular:**
 
 - A consulta poderá ser formulada pelo sujeito passivo.
 - Se houver mais de um estabelecimento, a consulta será formulada pela matriz.
 - Também pode ser formulada pela entidade que representa a categoria econômica ou profissional (caso haja previsão).
 
-Instância Única:
+**Instância Única:**
 
 - A consulta será solucionada em instância única, e não caberá recurso nem pedido de reconsideração, ressalvado o recurso de divergência.
 
 ### DO PROCESSO JUDICIAL
 
-Este tema é bem específico, e muito incomum em provas versando sobre o Simples Nacional. Mas como está previsto na LC 123/06, falaremos um pouco sobre o tema! Vamos lá! :)
+Este tema é específico e pouco frequente em provas versando sobre o Simples Nacional, mas encontra-se previsto na LC 123/06.
 
-É interessante saber que, diante da ausência de pagamento dos débitos pelo sujeito passivo, este fica sujeito à execução fiscal da dívida. Os processos de execução relativos a impostos e contribuições abrangidos pelo Simples Nacional serão ajuizados em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional.
+Diante da ausência de pagamento dos débitos pelo sujeito passivo, este fica sujeito à execução fiscal da dívida. Os processos de execução relativos a impostos e contribuições abrangidos pelo Simples Nacional serão ajuizados em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional.
 
-Veja que interessante! Os tributos submetidos à sistemática do Simples Nacional não são apenas federais, mas também estaduais, distritais e municipais. Mesmo assim, a execução desses tributos (impostos e contribuições) será ajuizada em face da União, representada pela PGFN!
+Os tributos submetidos à sistemática do Simples Nacional não são apenas federais, mas também estaduais, distritais e municipais. Mesmo assim, a execução desses tributos (impostos e contribuições) será ajuizada em face da União, representada pela PGFN.
 
 Art. 41. Os processos relativos a impostos e contribuições abrangidos pelo Simples Nacional serão ajuizados em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional, observado o disposto no § 5º deste artigo.
 
-Mas não podemos desprezar a obrigação dos Estados, Distrito Federal e Municípios de prestar auxílio à PGFN, em relação aos tributos de sua competência, conforme previsto no art. 41, § 1º, da LC 123/2006, transcrito abaixo:
+Cumpre observar a obrigação dos Estados, Distrito Federal e Municípios de prestar auxílio à PGFN, em relação aos tributos de sua competência, conforme previsto no art. 41, § 1º, da LC 123/2006, transcrito abaixo:
 
 Art. 41.
 
 § 1o Os Estados, Distrito Federal e Municípios prestarão auxílio à Procuradoria-Geral da Fazenda Nacional, em relação aos tributos de sua competência, na forma a ser disciplinada por ato do Comitê Gestor.
 
-Nesse sentido, confira a regra constante dos arts. 136 e 137 da Resolução CGSN 140/18:
+Nesse sentido, dispõem os arts. 136 e 137 da Resolução CGSN 140/18:
 
 Art. 136. Os Estados, o Distrito Federal e os Municípios, por meio de suas administrações tributárias ou outros órgãos de sua estrutura interna, quando assim determinado por ato competente, prestarão auxílio à PGFN em relação aos tributos de suas respectivas competências, independentemente da celebração de convênio, em prazo não inferior à terça parte do prazo judicial em curso.
 
@@ -51528,13 +51512,13 @@ III - cópia de documentos relacionados ao ato de fiscalização;
 
 IV - data em que foi prestada a informação, o nome do informante, sua assinatura, e seu endereço eletrônico e telefone para contato.
 
-Meus amigos, temos que entender que, como a PGFN assumiu a responsabilidade de ajuizar as execuções fiscais, e sendo um órgão responsável pelos tributos federais, há necessidade de auxílio por parte dos órgãos estaduais e municipais, afinal, são tributos de sua competência.
+Como a PGFN assumiu a responsabilidade de ajuizar as execuções fiscais, e sendo um órgão responsável pelos tributos federais, há necessidade de auxílio por parte dos órgãos estaduais e municipais, visto tratar-se de tributos de sua competência.
 
-Vale saber também que o art. 133, da Resolução CGSN 140/18 prevê que as ações que tenham por objeto atos do CGSN e o Simples Nacional também serão propostas em face da União:
+O art. 133, da Resolução CGSN 140/18, prevê também que **as ações que tenham por objeto atos do CGSN e o Simples Nacional** também serão propostas em face da União:
 
 Art. 133. Serão propostas em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional (PGFN), as ações judiciais que tenham por objeto: (Lei Complementar nº 123, de 2006, art. 41, caput)
 
-I - ato do CGSN e o Simples Nacional; e
+<em>I - ato do CGSN e o Simples Nacional; e</em>
 
 II - tributos abrangidos pelo Simples Nacional.
 
@@ -51542,7 +51526,7 @@ II - tributos abrangidos pelo Simples Nacional.
 
 § 2º Os Estados, o Distrito Federal e os Municípios poderão atuar em conjunto com a União na defesa dos processos em que houver impugnação relativa ao Simples Nacional, caso o eventual provimento da ação gere impacto no recolhimento de seus respectivos tributos.
 
-Estão excepcionados da competência da PGFN:
+**Estão excepcionados da competência da PGFN:**
 
 Art. 134. Excetuam-se ao disposto no art. 133:
 
@@ -51558,7 +51542,7 @@ V - ações que tenham por objeto o crédito tributário relativo ao ICMS e ao I
 
 Parágrafo único. O disposto no inciso III alcança todas as ações conexas com a cobrança da dívida, desde que versem exclusivamente sobre tributos estaduais ou municipais. (Lei Complementar nº 123, de 2006, art. 41, § 3º e § 5º, inciso III)
 
-Veja que, até o momento, estamos falando de ações judiciais ingressadas pelos contribuinte contra a Fazenda. Agora, vamos falar sobre a inscrição dos créditos em dívida ativa e sua respectiva cobrança judicial, que também será realizada pela PGFN:
+Até o momento, tratou-se das ações judiciais ingressadas pelo contribuinte contra a Fazenda. A seguir, trata-se da inscrição dos créditos em dívida ativa e sua respectiva cobrança judicial, que também será realizada pela PGFN:
 
 Art. 138. O crédito tributário gerado no âmbito do Simples Nacional será apurado, inscrito em DAU e cobrado judicialmente pela PGFN, exceto: (Lei Complementar nº 123, de 2006, art. 41, § 2º) (Redação dada pelo(a) Resolução CGSN nº 141, de 06 de julho de 2018)
 
@@ -51570,7 +51554,8 @@ III - o crédito tributário relativo ao ICMS e ao ISS apurado no âmbito do Sim
 
 IV - crédito tributário relativo a ICMS ou ISS constituído por Estado, pelo Distrito Federal ou por Município, na forma prevista no art. 90-A.
 
-O art. 139 da Resolução CGSN 140/18 ainda prevê que os Estados, o Distrito Federal e os Municípios deverão manifestar seu interesse na celebração de convênio com a PGFN para que efetuem a inscrição em dívida ativa e a cobrança dos tributos de suas respectivas competências.
+O art. 139 da Resolução CGSN 140/18 ainda prevê que os Estados, o Distrito Federal e os Municípios deverão manifestar seu interesse na <span class="pdf-hl-red">celebração</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">convênio</span> <span class="pdf-hl-red">com</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">PGFN</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">efetuem</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">inscrição</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">dívida</span> <span class="pdf-hl-red">ativa</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">cobrança</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">tributos</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">suas</span> <span class="pdf-hl-red">respectivas</span> <span class="pdf-hl-red">competências.</span>
+
 
 Art. 139. Os Estados, o Distrito Federal e os Municípios deverão manifestar seu interesse na celebração de convênio com a PGFN para que efetuem a inscrição em dívida ativa e a cobrança dos tributos de suas respectivas competências.
 
@@ -51582,7 +51567,7 @@ Art. 140. A existência do convênio implica a delegação pela União da compet
 
 § 3º Depois da transferência dos dados relativos a crédito de ICMS ou de ISS ao Estado, ao Distrito Federal ou Município que tenha firmado o convênio de que trata o caput, a responsabilidade pela sua administração fica transferida ao respectivo ente federado, observados os termos do citado convênio.
 
-Neste caso, ou seja, tendo sido celebrado o convênio, deverá a PGFN, na qualidade de representante da União, requerer a citação do Estado, do Distrito Federal ou Município conveniado, para que integre a lide.
+Neste caso, ou seja, tendo sido celebrado o convênio, deverá a PGFN, na qualidade de representante da União, <span class="pdf-hl-red">requerer</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">citação</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Estado,</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Distrito</span> <span class="pdf-hl-red">Federal</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">Município</span> <span class="pdf-hl-red">conveniado,</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">integre</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">lide.</span>
 
 Art. 135. Na hipótese de ter sido celebrado o convênio previsto no art. 139 e ter sido proposta ação contra a União, com a finalidade de discutir tributo da competência do outro ente federado conveniado, deverá a PGFN, na qualidade de representante da União, requerer a citação do Estado, do Distrito Federal ou Município conveniado, para que integre a lide.
 
@@ -51602,7 +51587,7 @@ Art. 138:
 
 § 6º Os valores arrecadados a título de pagamento dos créditos tributários inscritos em dívida ativa serão apropriados diretamente pela União, Estados, pelo Distrito Federal e Municípios, na exata medida de suas respectivas quotas-partes, acrescidos dos consectários legais correspondentes.
 
-Mas essa regra que vimos não retira a legitimidade ativa dos Estados, Distrito Federal e Municípios para ingressar com as ações que entenderem cabíveis contra a ME ou a EPP optante pelo Simples Nacional, independentemente da celebração do convênio.
+Mas essa regra não retira a legitimidade ativa dos Estados, Distrito Federal e Municípios para ingressar com as ações que entenderem cabíveis contra a ME ou a EPP optante pelo Simples Nacional, independentemente da celebração do convênio.
 
 Art. 141. À exceção da execução fiscal, os Estados, o Distrito Federal e os Municípios possuem legitimidade ativa para ingressar com as ações que entenderem cabíveis contra a ME ou a EPP optante pelo Simples Nacional, independentemente da celebração do convênio previsto no art. 139.
 
@@ -51613,9 +51598,9 @@ Art. 141. À exceção da execução fiscal, os Estados, o Distrito Federal e os
 - Mas os Estados, o Distrito Federal e os Municípios deverão manifestar seu interesse na celebração de convênio com a PGFN para que efetuem a inscrição em dívida ativa e a cobrança dos tributos de suas respectivas competências.
 - À exceção da execução fiscal, os Estados, o Distrito Federal e os Municípios possuem legitimidade ativa para ingressar com as ações que entenderem cabíveis contra a ME ou a EPP optante pelo Simples Nacional, independentemente da celebração do convênio
 
-O que já era específico nesta aula (tópico sobre processos judiciais), ficará ainda mais específico, a partir de agora, pois falaremos de casos envolvendo processos de transação. Não se preocupe em querer decorar tudo, pois a relação custo/benefício não nos parece vantajosa. Faça, pelo menos, uma leitura atenta. Vamos lá!
+O conteúdo específico deste tópico sobre processos judiciais torna-se ainda mais específico ao abordar os casos envolvendo processos de transação. Recomenda-se uma leitura atenta, pois a memorização integral não apresenta relação custo/benefício vantajosa.
 
-Para entender melhor, a transação em matéria tributária foi disciplinada no art. 171, do CTN, cuja redação é a seguinte:
+Para melhor compreensão, a **transação em matéria tributária foi disciplinada no** art. 171, do CTN, cuja redação é a seguinte:
 
 Art. 171. A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária celebrar transação que, mediante concessões mútuas, importe em determinação de litígio e conseqüente extinção de crédito tributário.
 
@@ -51629,11 +51614,11 @@ Art. 141-A. Os créditos da Fazenda Pública apurados na forma do Simples Nacion
 
 § 2º A transação de que trata este Capítulo:
 
-I - deverá observar o disposto no art. 171 do CTN e na Lei nº 13.988, de 14 de abril de 2020, no que for cabível; e
+<em>I - deverá observar o disposto no art. 171 do CTN e na Lei nº 13.988, de 14 de abril de 2020, no que for cabível; e</em>
 
 II - não caracteriza renúncia de receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000.
 
-Como se aprende no Direito Tributário, a transação em matéria tributária tem natureza terminativa, isto é, por fim ao litígio (administrativo ou judicial) entre a Fazenda Pública e o contribuinte. Em nosso caso, os contribuintes são optantes pelo Simples Nacional, e o litígio envolve essa matéria!
+Conforme estabelecido no Direito Tributário, **a transação em matéria tributária tem natureza terminativa**, isto é, põe fim ao litígio (administrativo ou judicial) entre a Fazenda Pública e o contribuinte. No caso em análise, os contribuintes são optantes pelo Simples Nacional, e o litígio envolve essa matéria.
 
 As modalidades de transação foram especificadas no art. 141-B:
 
@@ -51643,9 +51628,9 @@ I - proposta individual ou por adesão, na cobrança de créditos inscritos em D
 
 II - proposta individual ou por adesão, na cobrança de créditos inscritos em dívida ativa de Estado, Distrito Federal ou Município;
 
-III - adesão, nos demais casos de contencioso judicial ou administrativo tributário; e IV - adesão, no contencioso tributário de pequeno valor.
+<em>III - adesão, nos demais casos de contencioso judicial ou administrativo tributário; e</em> IV - adesão, no contencioso tributário de pequeno valor.
 
-Em relação ao âmbito federal, os procedimentos para adesão serão realizados exclusivamente por meio eletrônico, devendo haver ampla divulgação:
+Em relação ao âmbito federal, <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">procedimentos</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">adesão</span> <span class="pdf-hl-red">serão</span> <span class="pdf-hl-red">realizados</span> <span class="pdf-hl-red">exclusivamente</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">meio</span> <span class="pdf-hl-red">eletrônico</span>, **devendo haver ampla divulgação**:
 
 Art. 141-C. No âmbito da União, os procedimentos para adesão serão realizados exclusivamente por meio eletrônico.
 
@@ -51657,13 +51642,13 @@ Parágrafo único. O edital definirá as exigências a serem cumpridas, os benef
 - A transação não caracteriza renúncia de receita, para fins da Lei de Responsabilidade Fiscal.
 - A transação pode ocorrer por meio de proposta individual ou por adesão.
 
-O art. 141-E define quem fará a proposta de transação, a depende se há inscrição em dívida ativa (em DAU ou pelos demais entes), ou se há apenas discussão no contencioso administrativo fiscal:
+O art. 141-E define quem fará a proposta de transação, a depender se há inscrição em dívida ativa (em DAU ou pelos demais entes), ou se há apenas discussão no contencioso administrativo fiscal:
 
 Art. 141-E. A transação na cobrança da dívida ativa e no contencioso administrativo fiscal poderá ser proposta:
 
 I - na cobrança dos créditos apurados no âmbito do Simples Nacional inscritos em DAU, pela PGFN, na forma prevista na Lei nº 13.988, de 2020;
 
-II - na cobrança dos créditos apurados no âmbito do Simples Nacional inscritos em dívida ativa de Estado, Distrito Federal ou Município, nos termos da legislação desses entes federados; e
+<em>II - na cobrança dos créditos apurados no âmbito do Simples Nacional inscritos em dívida ativa de Estado, Distrito Federal ou Município, nos termos da legislação desses entes federados; e</em>
 
 III - no contencioso administrativo fiscal: (Incluído(a) pelo(a) Resolução CGSN nº 172, de 30 de março de 2023)
 
@@ -51671,7 +51656,7 @@ a) pelo órgão competente para a administração tributária dos Estados, Distr
 
 b) pela RFB:
 
-1. em relação aos créditos lançados nos termos do art. 87 que tramitam perante a União ou perante as administrações tributárias dos Estados, Distrito Federal e Municípios; e
+<em>1. em relação aos créditos lançados nos termos do art. 87 que tramitam perante a União ou perante as administrações tributárias dos Estados, Distrito Federal e Municípios; e</em>
 
 2. em relação às demais hipóteses não previstas neste inciso.
 
@@ -51691,7 +51676,7 @@ IV - a utilização de precatórios ou de direito creditório com sentença de v
 
 § 2º É permitida a acumulação dos benefícios previstos no § 1º.
 
-Principais benefícios da transação (permitida a acumulação):
+Principais benefícios da transação <span class="pdf-hl-red">(permitida</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">acumulação):</span>
 
 I - concessão de descontos nas multas, nos juros e nos encargos legais relativos a créditos a serem transacionados que sejam classificados como irrecuperáveis ou de difícil recuperação;
 
@@ -51701,7 +51686,7 @@ III - oferecimento, substituição ou alienação de garantias e de constriçõe
 
 IV - a utilização de precatórios ou de direito creditório com sentença de valor transitada em julgado para amortização de dívida tributária principal, multa e juros, somente em relação aos créditos tributários próprios do ente federado devedor do precatório.
 
-No tocante às garantias, poderão ser aceitas quaisquer modalidades de garantia previstas em lei, inclusive garantias reais ou fidejussórias, cessão fiduciária de direitos creditórios e alienação fiduciária de bens móveis ou imóveis ou de direitos, bem como créditos líquidos e certos do contribuinte em desfavor da União, Estado, Distrito Federal ou Município reconhecidos em decisão transitada em julgado
+No tocante às garantias, <span class="pdf-hl-red">poderão</span> <span class="pdf-hl-red">ser</span> <span class="pdf-hl-red">aceitas</span> <span class="pdf-hl-red">quaisquer</span> <span class="pdf-hl-red">modalidades</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">garantia</span> <span class="pdf-hl-red">previstas</span> <span class="pdf-hl-red">em</span> <span class="pdf-hl-red">lei</span>, inclusive garantias reais ou fidejussórias, cessão fiduciária de direitos creditórios e alienação fiduciária de bens móveis ou imóveis ou de direitos, bem como créditos líquidos e certos do contribuinte em desfavor da União, Estado, Distrito Federal ou Município reconhecidos em decisão transitada em julgado
 
 Art. 141-E.
 
@@ -51713,7 +51698,7 @@ Art. 141-E.
 
 I - reduza o montante principal do crédito, assim compreendido seu valor originário, excluídos os acréscimos de que trata o inciso I do § 1º deste artigo;
 
-II - implique redução superior a 70% (setenta por cento) do valor total dos créditos a serem transacionados; ou III - conceda prazo de quitação dos créditos superior a 145 (cento e quarenta e cinco) meses.
+<em>II - implique redução superior a 70% (setenta por cento) do valor total dos créditos a serem transacionados; ou</em> III - conceda prazo de quitação dos créditos superior a 145 (cento e quarenta e cinco) meses.
 
 - Na transação, aceita-se quaisquer modalidades de garantias.
 - Não constitui óbice à realização da transação a impossibilidade material de prestação de garantias pelo devedor ou de garantias adicionais às já formalizadas em processos judiciais.
@@ -51726,7 +51711,7 @@ Art. 141-E.
 
 § 5º Compete à autoridade máxima do órgão em que for proposta a transação assinar o respectivo termo, realizado de forma individual, diretamente ou por autoridade delegada.
 
-Relativamente à transação no contencioso tributário de relevante e disseminada controvérsia jurídica, o art. 141-F da Resolução CGSN 140/18 prescreve que caberá ao Ministro de Estado da Economia (Fazenda) ou os Secretários competentes para a administração tributária dos Estados, Distrito Federal e Municípios:
+Relativamente à transação no contencioso tributário de relevante e disseminada controvérsia jurídica, o art. 141-F da Resolução CGSN 140/18 prescreve que **<span class="pdf-hl-red">caberá</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">Ministro</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">Estado</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">Economia</span> <span class="pdf-hl-red">(Fazenda)</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">Secretários</span> <span class="pdf-hl-red">competentes</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">administração</span> <span class="pdf-hl-red">tributária</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">Estados,</span> <span class="pdf-hl-red">Distrito</span> <span class="pdf-hl-red">Federal</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">Municípios:</span>**
 
 Art. 141-F. O Ministro de Estado da Economia ou os Secretários competentes para a administração tributária dos Estados, Distrito Federal e Municípios poderão propor a transação resolutiva de litígios tributários que versem sobre relevante e disseminada controvérsia jurídica no âmbito do Simples Nacional.
 
@@ -51738,7 +51723,7 @@ Art. 141-F. O Ministro de Estado da Economia ou os Secretários competentes para
 
 § 4º Caso aprovada pelo CGSN, a proposta de transação será divulgada na imprensa oficial e no Portal do Simples Nacional disponível na internet, mediante edital que especifique, objetivamente, as hipóteses fáticas e jurídicas nas quais se propõe a transação, que estará aberta à adesão de todos os sujeitos passivos que nelas se enquadrem e que satisfaçam às condições previstas neste Capítulo e no respectivo edital.
 
-Em relação à competência, observe que caberá à RFB, em relação ao contencioso administrativo fiscal que tramita perante a União, e à PGFN, no contencioso judicial ou na cobrança da DAU:
+Em relação à competência, verifica-se que caberá à RFB, em relação ao contencioso administrativo fiscal que tramita perante a União, e à PGFN, no contencioso judicial ou na cobrança da DAU:
 
 Art. 141-F.
 
@@ -51748,21 +51733,21 @@ I - à RFB, em relação ao contencioso administrativo fiscal que tramita perant
 
 II - à PGFN, no contencioso judicial ou na cobrança da DAU;
 
-III - ao órgão competente para a administração tributária dos Estados, Distrito Federal e Municípios no contencioso administrativo que tramita perante suas administrações; ou
+<em>III - ao órgão competente para a administração tributária dos Estados, Distrito Federal e Municípios no contencioso administrativo que tramita perante suas administrações; ou</em>
 
 IV - ao órgão competente para representação judicial do Estado, Distrito Federal ou Município no contencioso judicial ou na cobrança da dívida ativa sob sua responsabilidade.
 
-Já no que se refere à transação no contencioso tributário de pequeno valor, o art. 141-G disciplina o seguinte:
+Já no que se refere à <span class="pdf-hl-red">transação</span> <span class="pdf-hl-red">no</span> <span class="pdf-hl-red">contencioso</span> <span class="pdf-hl-red">tributário</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">valor</span>, o art. 141-G disciplina o seguinte:
 
 Art. 141-G. A transação relativa a crédito tributário de pequeno valor será realizada:
 
 I - enquanto pendente de decisão definitiva no âmbito do contencioso administrativo;
 
-II - enquanto ainda for cabível impugnação, recurso ou reclamação administrativa; ou III - no processo de cobrança da dívida ativa.
+<em>II - enquanto ainda for cabível impugnação, recurso ou reclamação administrativa; ou</em> III - no processo de cobrança da dívida ativa.
 
 § 1º Considera-se contencioso tributário de pequeno valor aquele cujo crédito tributário em discussão não supere 60 (sessenta) salários-mínimos e seja apurado no âmbito do Simples Nacional.
 
-Já falamos sobre os benefícios da transação. Mas em relação à modalidade de transação no contencioso tributário de pequeno valor, os benefícios possíveis são os seguintes:
+Além dos benefícios gerais da transação, em relação à modalidade de transação no contencioso tributário de pequeno valor, os benefícios possíveis são os seguintes:
 
 Art. 141-G.
 
@@ -51770,13 +51755,13 @@ Art. 141-G.
 
 I - concessão de descontos, observado o limite máximo de 50% (cinquenta por cento) do valor total do crédito;
 
-II - oferecimento de prazos e formas de pagamento especiais, incluídos o diferimento e a moratória, obedecido o prazo máximo de quitação de 60 (sessenta) meses; e
+<em>II - oferecimento de prazos e formas de pagamento especiais, incluídos o diferimento e a moratória, obedecido o prazo máximo de quitação de 60 (sessenta) meses; e</em>
 
 III - oferecimento, substituição ou alienação de garantias e de constrições.
 
 § 3º É permitida a cumulação dos benefícios previstos nos incisos I, II e III do § 2º.
 
-Por último, o art. 141-G ainda prevê a competência para publicação do edital de transação:
+Por último, o art. 141-G ainda prevê **<span class="pdf-hl-red">a</span> <span class="pdf-hl-red">competência</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">publicação</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">edital</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">transação</span>**:
 
 Art. 141-G.
 
@@ -51790,7 +51775,7 @@ b) em relação às demais hipóteses de contencioso administrativo fiscal não 
 
 II - da PGFN, no contencioso judicial sob sua responsabilidade ou na cobrança da DAU;
 
-III - do órgão competente para a administração tributária dos Estados, Distrito Federal e Municípios na hipótese prevista no art. 90-A, nos termos da legislação desses entes federados; ou
+<em>III - do órgão competente para a administração tributária dos Estados, Distrito Federal e Municípios na hipótese prevista no art. 90-A, nos termos da legislação desses entes federados; ou</em>
 
 IV - do órgão competente para representação judicial do Estado, Distrito Federal ou Município no contencioso judicial ou na cobrança da dívida ativa sob sua responsabilidade, nos termos da legislação desses entes federados.
 
@@ -51800,29 +51785,29 @@ IV - do órgão competente para representação judicial do Estado, Distrito Fed
 
 ### DO REPASSE DO PRODUTO DA ARRECADAÇÃO
 
-O art. 22 da LC 123/06 prevê que o CGSN definirá o sistema de repasses do total arrecadado, inclusive encargos legais para os entes tributantes.
+O art. 22 da LC 123/06 prevê que o CGSN definirá o **<span class="pdf-hl-red">sistema</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">repasses</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">total</span> <span class="pdf-hl-red">arrecadado</span>**, inclusive encargos legais para os entes tributantes.
 
 O repasse deve ser feito:
 
-I – ao Município ou Distrito Federal, do valor correspondente ao ISS;
+<span class="pdf-hl">I</span> – ao Município ou Distrito Federal, do valor correspondente ao ISS;
 
-II – ao Estado ou Distrito Federal, do valor correspondente ao ICMS;
+<span class="pdf-hl">II</span> – ao Estado ou Distrito Federal, do valor correspondente ao ICMS;
 
-III – ao Instituto Nacional do Seguro Social, do valor correspondente à Contribuição para manutenção da Seguridade Social.
+<span class="pdf-hl">III</span> – ao Instituto Nacional do Seguro Social, do valor correspondente à Contribuição para manutenção da Seguridade Social.
 
 ### ACESSO AO MERCADO EXTERNO
 
-A LC 123/06 estabelece diretrizes para que as ME/EPP se beneficiem de procedimentos simplificados, visando facilitar seu acesso ao mercado externo, ou seja, para que possam exportar seus produtos de forma facilitada.
+A LC 123/06 estabelece diretrizes para que as ME/EPP se beneficiem de procedimentos simplificados, visando facilitar seu acesso ao mercado externo, ou seja, **para que possam exportar seus produtos de forma facilitada.**
 
-Vejamos a redação do art. 49-A:
+A redação do art. 49-A dispõe:
 
 Art. 49-A. A microempresa e a empresa de pequeno porte beneficiárias do SIMPLES usufruirão de regime de exportação que contemplará procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento. (Incluído pela Lei Complementar nº 147, de 2014)
 
 Parágrafo único. As pessoas jurídicas prestadoras de serviço de logística internacional, quando contratadas pelas empresas descritas nesta Lei Complementar, estão autorizadas a realizar atividades relativas a licenciamento administrativo, despacho aduaneiro, consolidação e desconsolidação de carga e a contratar seguro, câmbio, transporte e armazenagem de mercadorias, objeto da prestação do serviço, de forma simplificada e por meio eletrônico, na forma de regulamento. (Redação dada pela Lei Complementar nº 155, de 2016)
 
-A facilitação se dará por meio de procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio.
+A facilitação se dará por meio de **procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio.**
 
-Ademais, as pessoas jurídicas prestadoras de serviço de logística internacional, quando contratadas pelas ME/EPP poderão realizar as atividades de forma simplificada e por meio eletrônico.
+Ademais, as pessoas jurídicas prestadoras de serviço de logística internacional, quando contratadas pelas ME/EPP poderão realizar as atividades <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">forma</span> <span class="pdf-hl-red">simplificada</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">meio</span> <span class="pdf-hl-red">eletrônico</span>.
 
 ### DO ESTÍMULO AO CRÉDITO E À CAPITALIZAÇÃO
 
@@ -51830,13 +51815,13 @@ As microempresas e empresas de pequeno porte são muito mais dependentes do aces
 
 Art. 57. O Poder Executivo federal proporá, sempre que necessário, medidas no sentido de melhorar o acesso das microempresas e empresas de pequeno porte aos mercados de crédito e de capitais, objetivando a redução do custo de transação, a elevação da eficiência alocativa, o incentivo ao ambiente concorrencial e a qualidade do conjunto informacional, em especial o acesso e portabilidade das informações cadastrais relativas ao crédito.
 
-Estímulo ao Crédito e Capitalização
+**Estímulo ao Crédito e Capitalização**
 
-Melhorar o acesso aos mercados de crédito e de capitais;
+**Melhorar o acesso aos mercados de crédito e de capitais;**
 
-Medida proposta pelo Poder Executivo Federal;
+**Medida proposta pelo Poder Executivo Federal;**
 
-Objetivos:
+**<span class="pdf-hl-red">Objetivos:</span>**
 
 - redução do custo de transação
 - elevação da eficiência alocativa
@@ -51853,13 +51838,13 @@ Art. 58. Os bancos comerciais públicos e os bancos múltiplos públicos com car
 
 § 4º O Conselho Monetário Nacional - CMN regulamentará o percentual mínimo de direcionamento dos recursos de que trata o caput, inclusive no tocante aos recursos de que trata a alínea b do inciso III do art. 10 da Lei no 4.595, de 31 de dezembro de 1964.
 
-E, tanto os bancos públicos como os bancos privados não poderão contabilizar, para cumprimento de metas, empréstimos realizados a pessoas físicas, ainda que sócios de empresas, como disponibilização de crédito para microempresas e empresas de pequeno porte:
+E, **tanto os bancos públicos como os bancos privados não poderão contabilizar**, para cumprimento de metas, empréstimos realizados a pessoas físicas, ainda que sócios de empresas, como disponibilização de crédito para microempresas e empresas de pequeno porte:
 
 Art. 58-A. Os bancos públicos e privados não poderão contabilizar, para cumprimento de metas, empréstimos realizados a pessoas físicas, ainda que sócios de empresas, como disponibilização de crédito para microempresas e empresas de pequeno porte.
 
 Art. 59. As instituições referidas no caput do art. 58 desta Lei Complementar devem se articular com as respectivas entidades de apoio e representação das microempresas e empresas de pequeno porte, no sentido de proporcionar e desenvolver programas de treinamento, desenvolvimento gerencial e capacitação tecnológica.
 
-Agora, vejamos a regra do art. 60-A, que trata do Sistema Nacional de Garantias de Crédito, cujo objetivo é facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras:
+A regra do art. 60-A trata do Sistema Nacional de Garantias de Crédito, cujo objetivo é **facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras:**
 
 Art. 60-A. Poderá ser instituído Sistema Nacional de Garantias de Crédito pelo Poder Executivo, com o objetivo de facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras, o qual, na forma de regulamento, proporcionará a elas tratamento diferenciado, favorecido e simplificado, sem prejuízo de atendimento a outros públicos-alvo.
 
@@ -51869,9 +51854,9 @@ Art. 60-B. Os fundos garantidores de risco de crédito empresarial que possuam p
 
 Art. 61. Para fins de apoio creditício às operações de comércio exterior das microempresas e das empresas de pequeno porte, serão utilizados os parâmetros de enquadramento ou outros instrumentos de alta significância para as microempresas, empresas de pequeno porte exportadoras segundo o porte de empresas, aprovados pelo Mercado Comum do Sul - MERCOSUL.
 
-Objetivo: facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras.
+**<span class="pdf-hl-red">Objetivo:</span>** facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras.
 
-O Sistema Nacional de Garantias de Crédito será instituído pelo Poder Executivo.
+**O Sistema Nacional de Garantias de Crédito será instituído pelo Poder Executivo.**
 
 O Sistema Nacional de Garantias de Crédito integrará o Sistema Financeiro Nacional.
 
@@ -51889,19 +51874,19 @@ Art. 61-E. É autorizada a constituição de sociedade de garantia solidária (S
 
 Sociedade de Garantia Solidária:
 
-Constituída como sociedade por ações (seguem as mesmas regras das sociedades por ações);
+Constituída como <span class="pdf-hl-red">sociedade</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">ações</span> (seguem as mesmas regras das sociedades por ações);
 
 Tem por objetivo a concessão de garantia a seus sócios participantes
 
 É livre a negociação, entre sócios participantes, de suas ações na respectiva sociedade de garantia solidária
 
-O objetivo desse tipo de sociedade é celebrar contratos de garantia solidária com os seus sócios participantes. Um contrato de garantia solidária tem por finalidade regular a concessão da garantia pela sociedade ao sócio participante, mediante o recebimento de taxa de remuneração pelo serviço prestado, devendo fixar as cláusulas necessárias ao cumprimento das obrigações do sócio beneficiário perante a sociedade, conforme prevê o art. 61-F, da LC 123/06:
+O objetivo desse tipo de sociedade é celebrar **<span class="pdf-hl-red">contratos</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">garantia</span> <span class="pdf-hl-red">solidária</span> <span class="pdf-hl-red">com</span> <span class="pdf-hl-red">os</span> <span class="pdf-hl-red">seus</span> <span class="pdf-hl-red">sócios</span> <span class="pdf-hl-red">participantes.</span>** Um contrato de garantia solidária tem por finalidade regular a concessão da garantia pela sociedade ao sócio participante, <span class="pdf-hl">mediante</span> <span class="pdf-hl">o</span> <span class="pdf-hl">recebimento</span> <span class="pdf-hl">de</span> <span class="pdf-hl">taxa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">remuneração</span> <span class="pdf-hl">pelo</span> <span class="pdf-hl">serviço</span> <span class="pdf-hl">prestado,</span> devendo fixar as cláusulas necessárias ao cumprimento das obrigações do sócio beneficiário perante a sociedade, conforme prevê o art. 61-F, da LC 123/06:
 
 Art. 61-F. O contrato de garantia solidária tem por finalidade regular a concessão da garantia pela sociedade ao sócio participante, mediante o recebimento de taxa de remuneração pelo serviço prestado, devendo fixar as cláusulas necessárias ao cumprimento das obrigações do sócio beneficiário perante a sociedade. (Incluído pela Lei Complementar nº 169, de 2019)
 
 Parágrafo único. Para a concessão da garantia, a sociedade de garantia solidária poderá exigir contragarantia por parte do sócio participante beneficiário, respeitados os princípios que orientam a existência daquele tipo de sociedade. (Incluído pela Lei Complementar nº 169, de 2019)
 
-O interessante é que ainda existe a possibilidade de ser constituída sociedade de contragarantia, que tem como finalidade o oferecimento de contragarantias à sociedade de garantia solidária.
+O interessante é que ainda existe a possibilidade de ser constituída sociedade de contragarantia, **<span class="pdf-hl-red">que</span> <span class="pdf-hl-red">tem</span> <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">finalidade</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">oferecimento</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">contragarantias</span> <span class="pdf-hl-red">à</span> <span class="pdf-hl-red">sociedade</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">garantia</span> <span class="pdf-hl-red">solidária.</span>**
 
 Art. 61-G. A sociedade de garantia solidária pode conceder garantia sobre o montante de recebíveis de seus sócios participantes que sejam objeto de securitização. (Incluído pela Lei Complementar nº 169, de 2019)
 
@@ -51909,7 +51894,7 @@ Art. 61-H. É autorizada a constituição de sociedade de contragarantia, que te
 
 Art. 61-I. A sociedade de garantia solidária e a sociedade de contragarantia integrarão o Sistema Financeiro Nacional e terão sua constituição, organização e funcionamento disciplinados pelo Conselho Monetário Nacional, observado o disposto nesta Lei Complementar. (Incluído pela Lei Complementar nº 169, de 2019)
 
-Dicas importantes sobre sociedade de garantia solidária e a sociedade de contragarantia:
+Pontos importantes sobre sociedade de garantia solidária e a sociedade de contragarantia:
 
 - Integrarão o Sistema Financeiro Nacional
 - Sua Constituição, organização e funcionamento disciplinados pelo Conselho Monetário Nacional
@@ -51922,9 +51907,9 @@ Art. 62. O Banco Central do Brasil disponibilizará dados e informações das in
 
 § 2º O Banco Central do Brasil poderá garantir o acesso simplificado, favorecido e diferenciado dos dados e informações constantes no § 1o deste artigo aos seus respectivos interessados, podendo a instituição optar por realizá-lo por meio das instituições financeiras, com as quais o próprio cliente tenha relacionamento.
 
-Para finalizar, temos a possibilidade de o CODEFAT disponibilizar recursos financeiros por meio da criação de programa específico para as cooperativas de crédito de cujos quadros de cooperados participem microempreendedores, empreendedores de microempresa e empresa de pequeno porte bem como suas empresas.
+Por fim, há a possibilidade de o CODEFAT disponibilizar recursos financeiros por meio da criação de programa específico para as cooperativas de crédito de cujos quadros de cooperados participem microempreendedores, empreendedores de microempresa e empresa de pequeno porte bem como suas empresas.
 
-O CODEFAT é um órgão colegiado, de caráter tripartite e paritário, composto por representantes dos trabalhadores, dos empregadores e do governo, que atua como gestor do FAT, isto é, do Fundo de Amparo ao Trabalhador:
+O CODEFAT é um órgão **<span class="pdf-hl">colegiado</span>**, de caráter tripartite e paritário, composto por representantes dos trabalhadores, dos empregadores e do governo, que atua como gestor do FAT, isto é, do **<span class="pdf-hl-red">Fundo</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">Amparo</span> <span class="pdf-hl-red">ao</span> <span class="pdf-hl-red">Trabalhador:</span>**
 
 Art. 63. O CODEFAT poderá disponibilizar recursos financeiros por meio da criação de programa específico para as cooperativas de crédito de cujos quadros de cooperados participem microempreendedores, empreendedores de microempresa e empresa de pequeno porte bem como suas empresas.
 
@@ -51940,11 +51925,11 @@ Existem três pontos chave neste tópico:
 
 Primeiramente, em relação ao primeiro ponto, o art. 50, da LC 123/06, definiu que as ME/EPP serão estimuladas pelo poder público e pelos Serviços Sociais Autônomos a formar consórcios para acesso a serviços especializados em segurança e medicina do trabalho.
 
-Veja que é um dispositivo um tanto genérico, de orientação ao poder público:
+Trata-se de um dispositivo de caráter genérico, de orientação ao poder público:
 
 Art. 50. As microempresas e as empresas de pequeno porte serão estimuladas pelo poder público e pelos Serviços Sociais Autônomos a formar consórcios para acesso a serviços especializados em segurança e medicina do trabalho.
 
-Em relação às obrigações trabalhistas, as ME/EPP foram dispensadas de uma série de obrigações. Vejamos:
+Em relação às obrigações trabalhistas, as ME/EPP foram dispensadas de uma série de obrigações:
 
 Art. 51. As microempresas e as empresas de pequeno porte são dispensadas:
 
@@ -51954,27 +51939,27 @@ II - da anotação das férias dos empregados nos respectivos livros ou fichas d
 
 III - de empregar e matricular seus aprendizes nos cursos dos Serviços Nacionais de Aprendizagem;
 
-IV - da posse do livro intitulado “Inspeção do Trabalho”; e
+<em>IV - da posse do livro intitulado “Inspeção do Trabalho”; e</em>
 
 V - de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.
 
 Mas tais empresas continuam obrigadas a cumprir os procedimentos descritos no art. 52, resumidos abaixo:
 
-I - anotações na Carteira de Trabalho e Previdência Social - CTPS;
+<span class="pdf-hl">I</span> - anotações na Carteira de Trabalho e Previdência Social - CTPS;
 
-II - arquivamento dos documentos comprobatórios de cumprimento das obrigações trabalhistas e previdenciárias, enquanto não prescreverem essas obrigações;
+<span class="pdf-hl">II</span> - arquivamento dos documentos comprobatórios de cumprimento das obrigações trabalhistas e previdenciárias, enquanto não prescreverem essas obrigações;
 
-III - apresentação da Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social – GFIP;
+<span class="pdf-hl">III</span> - apresentação da Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social – GFIP;
 
-IV - apresentação das Relações Anuais de Empregados e da Relação Anual de Informações Sociais - RAIS e do Cadastro Geral de Empregados e Desempregados - CAGED.
+<span class="pdf-hl">IV</span> - apresentação das Relações Anuais de Empregados e da Relação Anual de Informações Sociais - RAIS e do Cadastro Geral de Empregados e Desempregados - CAGED.
 
-Por fim, em relação ao acesso à Justiça do Trabalho, foi facultado ao empregador de microempresa ou de empresa de pequeno porte substituir ou representar perante a Justiça do Trabalho por terceiros que conheçam dos fatos, ainda que não possuam vínculo trabalhista ou societário.
+Por fim, em relação ao acesso à Justiça do Trabalho, foi facultado ao empregador de microempresa ou de empresa de pequeno porte <span class="pdf-hl-red">substituir</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">representar</span> <span class="pdf-hl-red">perante</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">Justiça</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Trabalho</span> <span class="pdf-hl-red">por</span> <span class="pdf-hl-red">terceiros</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">conheçam</span> <span class="pdf-hl-red">dos</span> <span class="pdf-hl-red">fatos,</span> <span class="pdf-hl-red">ainda</span> <span class="pdf-hl-red">que</span> <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">possuam</span> <span class="pdf-hl-red">vínculo</span> <span class="pdf-hl-red">trabalhista</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">societário.</span>
 
 Art. 54. É facultado ao empregador de microempresa ou de empresa de pequeno porte fazer-se substituir ou representar perante a Justiça do Trabalho por terceiros que conheçam dos fatos, ainda que não possuam vínculo trabalhista ou societário.
 
 ### DAS REGRAS CIVIS E EMPRESARIAIS
 
-Vamos entender o que a LC 123/06 estabeleceu acerca de regras civis e empresariais.
+A seguir, apresentam-se as disposições da LC 123/06 acerca de regras civis e empresariais.
 
 O art. 68 basicamente estabelece quem é o pequeno empresário, ou seja, é o empresário individual caracterizado como microempresa que aufira receita bruta anual até o limite previsto na LC 123/06, considerando os conceitos previstos no Código Civil.
 
@@ -51988,17 +51973,17 @@ Art. 70. As microempresas e as empresas de pequeno porte são desobrigadas da re
 
 Art. 71. Os empresários e as sociedades de que trata esta Lei Complementar, nos termos da legislação civil, ficam dispensados da publicação de qualquer ato societário.
 
-ME/EPP são dispensadas da realização de reuniões e assembleias em qualquer das situações previstas na legislação civil.
+ME/EPP são **dispensadas da realização de reuniões e assembleias em qualquer das situações previstas na legislação civil.**
 
-ME/EPP ficam dispensadas da publicação de qualquer ato societário.
+ME/EPP **ficam dispensadas da publicação de qualquer ato societário.**
 
-Devem realizar deliberação representativa do primeiro número inteiro superior à metade do capital social.
+**<span class="pdf-hl-red">Devem</span> <span class="pdf-hl-red">realizar</span> <span class="pdf-hl-red">deliberação</span> <span class="pdf-hl-red">representativa</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">primeiro</span> <span class="pdf-hl-red">número</span> <span class="pdf-hl-red">inteiro</span> <span class="pdf-hl-red">superior</span> <span class="pdf-hl-red">à</span> <span class="pdf-hl-red">metade</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">capital</span> <span class="pdf-hl-red">social.</span>**
 
 Em relação ao protesto de títulos, deve-se observar as regras dos arts. 73 e 73-A.
 
 Basicamente, o inciso I buscou desonerar ao máximo os custos a serem cobrados das microempresas e empresas de pequeno porte.
 
-O devedor que pagar com “cheque sem fundos” perderá todos os benefícios aqui previstos pelo prazo de 1 ano:
+O devedor que pagar com “cheque sem fundos” perderá todos os benefícios previstos nesse artigo pelo prazo de 1 ano:
 
 Art. 73. O protesto de título, quando o devedor for microempresário ou empresa de pequeno porte, é sujeito às seguintes condições:
 
@@ -52008,7 +51993,7 @@ II - para o pagamento do título em cartório, não poderá ser exigido cheque d
 
 III - o cancelamento do registro de protesto, fundado no pagamento do título, será feito independentemente de declaração de anuência do credor, salvo no caso de impossibilidade de apresentação do original protestado;
 
-IV - para os fins do disposto no caput e nos incisos I, II e III do caput deste artigo, o devedor deverá provar sua qualidade de microempresa ou de empresa de pequeno porte perante o tabelionato de protestos de títulos, mediante documento expedido pela Junta Comercial ou pelo Registro Civil das Pessoas Jurídicas, conforme o caso;
+<em>IV - para os fins do disposto no</em> caput e nos incisos I, II e III do caput deste artigo, o devedor deverá provar sua qualidade de microempresa ou de empresa de pequeno porte perante o tabelionato de protestos de títulos, mediante documento expedido pela Junta Comercial ou pelo Registro Civil das Pessoas Jurídicas, conforme o caso;
 
 V - quando o pagamento do título ocorrer com cheque sem a devida provisão de fundos, serão automaticamente suspensos pelos cartórios de protesto, pelo prazo de 1 (um) ano, todos os benefícios previstos para o devedor neste artigo, independentemente da lavratura e registro do respectivo protesto.
 
@@ -52016,11 +52001,11 @@ Art. 73-A. São vedadas cláusulas contratuais relativas à limitação da emiss
 
 ### DO ACESSO À JUSTIÇA
 
-Como sempre comentamos, o Simples Nacional vai muito além dos benefícios tributários. Neste capítulo, percebemos que as ME/EPP também receberão tratamento diferenciado e favorecido para aceso à Justiça.
+O Simples Nacional vai além dos benefícios tributários. Neste capítulo, verifica-se que as ME/EPP também receberão tratamento diferenciado e favorecido para aceso à Justiça.
 
 Em relação aos Juizados Especiais, as microempresas e as empresas de pequeno porte passam a ser admitidas como proponentes de ação perante o Juizado Especial:
 
-Art. 74. Aplica-se às microempresas e às empresas de pequeno porte de que trata esta Lei Complementar o disposto no § 1º do art. 8º da Lei nº 9.099, de 26 de setembro de 1995, e no inciso I do caput do art. 6º da Lei nº 10.259, de 12 de julho de 2001, as quais, assim como as pessoas físicas capazes, passam a ser admitidas como proponentes de ação perante o Juizado Especial, excluídos os cessionários de direito de pessoas jurídicas.
+<em>Art. 74. Aplica-se às microempresas e às empresas de pequeno porte de que trata esta Lei Complementar o disposto no § 1º do art. 8º da Lei nº 9.099, de 26 de setembro de 1995, e no inciso I do</em> caput do art. 6º da Lei nº 10.259, de 12 de julho de 2001, as quais, assim como as pessoas físicas capazes, passam a ser admitidas como proponentes de ação perante o Juizado Especial, excluídos os cessionários de direito de pessoas jurídicas.
 
 Art. 74-A. O Poder Judiciário, especialmente por meio do Conselho Nacional de Justiça - CNJ, e o Ministério da Justiça implementarão medidas para disseminar o tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte em suas respectivas áreas de competência. (Incluído pela Lei Complementar nº 147, de 2014)
 
@@ -52034,13 +52019,13 @@ Art. 75. As microempresas e empresas de pequeno porte deverão ser estimuladas a
 
 § 2o O estímulo a que se refere o caput deste artigo compreenderá campanhas de divulgação, serviços de esclarecimento e tratamento diferenciado, simplificado e favorecido no tocante aos custos administrativos e honorários cobrados.
 
-Por último, é interessante conhecer o art. 75-A da LC 123/06, que tem relação com o que estudamos (juizados especiais e conciliações). Buscando esses objetivos, entidades privadas, públicas, inclusive o Poder Judiciário, poderão firmar parcerias entre si, objetivando a instalação ou utilização de ambientes propícios para a realização dos procedimentos inerentes a busca da solução de conflitos:
+Por último, destaca-se o art. 75-A da LC 123/06, que guarda relação com os temas de juizados especiais e conciliações. Buscando esses objetivos, entidades privadas, públicas, inclusive o Poder Judiciário, poderão firmar parcerias entre si, objetivando a instalação ou utilização de ambientes propícios para a realização dos procedimentos inerentes a busca da solução de conflitos:
 
 Art. 75-A. Para fazer face às demandas originárias do estímulo previsto nos arts. 74 e 75 desta Lei Complementar, entidades privadas, públicas, inclusive o Poder Judiciário, poderão firmar parcerias entre si, objetivando a instalação ou utilização de ambientes propícios para a realização dos procedimentos inerentes a busca da solução de conflitos.
 
 ### DO APOIO E DA REPRESENTAÇÃO
 
-O art. 76 dispõe que o poder público deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor. O objetivo é desenvolver e acompanhar políticas públicas voltadas às microempresas e empresas de pequeno porte:
+O art. 76 dispõe que o poder público deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor. O objetivo é <span class="pdf-hl-red">desenvolver</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">acompanhar</span> <span class="pdf-hl-red">políticas</span> <span class="pdf-hl-red">públicas</span> <span class="pdf-hl-red">voltadas</span> <span class="pdf-hl-red">às</span> <span class="pdf-hl-red">microempresas</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">empresas</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">pequeno</span> <span class="pdf-hl-red">porte</span>:
 
 Art. 76. Para o cumprimento do disposto nesta Lei Complementar, bem como para desenvolver e acompanhar políticas públicas voltadas às microempresas e empresas de pequeno porte, o poder público, em consonância com o Fórum Permanente das Microempresas e Empresas de Pequeno Porte, sob a coordenação da Secretaria da Micro e Pequena Empresa da Presidência da República, deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor. (Redação dada pela Lei nº 12.792, de 2013)
 
@@ -52048,7 +52033,7 @@ Parágrafo único. A Secretaria da Micro e Pequena Empresa da Presidência da Re
 
 Ademais, o art. 76-A prevê que instituições de representação e apoio empresarial deverão promover programas de sensibilização, de informação, de orientação e apoio, de educação fiscal, de regularidade dos contratos de trabalho e de adoção de sistemas informatizados e eletrônicos.
 
-A ideia é estimular a formalização de empreendimentos, de negócios e empregos, a ampliação da competitividade e a disseminação do associativismo entre as microempresas, os microempreendedores individuais, as empresas de pequeno porte e equiparados.
+A ideia é estimular a <span class="pdf-hl-red">formalização</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">empreendimentos</span>, de negócios e empregos, a **<span class="pdf-hl-red">ampliação</span> <span class="pdf-hl-red">da</span> <span class="pdf-hl-red">competitividade</span> <span class="pdf-hl-red">e</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">disseminação</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">associativismo</span> <span class="pdf-hl-red">entre</span> <span class="pdf-hl-red">as</span> <span class="pdf-hl-red">microempresas</span>**, os microempreendedores individuais, as empresas de pequeno porte e equiparados.
 
 Art. 76-A. As instituições de representação e apoio empresarial deverão promover programas de sensibilização, de informação, de orientação e apoio, de educação fiscal, de regularidade dos contratos de trabalho e de adoção de sistemas informatizados e eletrônicos, como forma de estímulo à formalização de empreendimentos, de negócios e empregos, à ampliação da competitividade e à disseminação do associativismo entre as microempresas, os microempreendedores individuais, as empresas de pequeno porte e equiparados. (Incluído pela Lei Complementar nº 147, de 2014)
 
@@ -52060,7 +52045,7 @@ Com base nas disposições do Código Civil e da Lei Complementar (LC) n.º 123/
 
 O fato de uma sociedade empresária classificada como empresa de pequeno porte e optante do tratamento jurídico diferenciado previsto na mencionada LC passar a ter como sócia pessoa jurídica distinta é causa de exclusão do respectivo regime diferenciado, a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva.
 
-Comentário: A empresa que tiver outra pessoa jurídica participando do seu capital social não poderá se beneficiar do tratamento jurídico diferenciado (Simples Nacional), para nenhum efeito legal, conforme art. 3º, § 4º, da LC 123/06. Os efeitos da exclusão já começam a valer a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva.
+<span class="pdf-hl">Comentário:</span> A empresa que tiver outra pessoa jurídica participando do seu capital social não poderá se beneficiar do tratamento jurídico diferenciado (Simples Nacional), para nenhum efeito legal, conforme art. 3º, § 4º, da LC 123/06. Os efeitos da exclusão já começam a valer a partir do mês seguinte ao da ocorrência da respectiva situação impeditiva.
 
 Gabarito: Certo
 
@@ -52092,15 +52077,15 @@ e) II, III, IV e V.
 
 Comentário:
 
-Item I: O ITR não está incluído no âmbito do Simples Nacional, conforme art. 13, § 1º, da LC 123/06. Errado.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">I:</span> O ITR não está incluído no âmbito do Simples Nacional, conforme art. 13, § 1º, da LC 123/06. Errado.
 
-Item II: O IRPJ está incluído no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">II:</span> O IRPJ está incluído no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
 
-Item III: O IPI está incluído no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">III:</span> O IPI está incluído no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
 
-Item IV: A CSLL está incluída no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
+**<span class="pdf-hl">Item</span> <span class="pdf-hl">IV:</span>** A CSLL está incluída no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
 
-Item V: A COFINS está incluída no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
+**<span class="pdf-hl">Item</span> <span class="pdf-hl">V:</span>** A COFINS está incluída no âmbito do Simples Nacional, conforme art. 13, da LC 123/06. Correto.
 
 Gabarito: E
 
@@ -52110,7 +52095,7 @@ No que se refere à administração tributária, julgue o item a seguir.
 
 O simples nacional, também conhecido como simples federal, unificou os sistemas de tributação de microempresas e pequenas empresas, englobando oito tributos distintos.
 
-Comentário: Embora o Simples Nacional englobe realmente 8 tributos, nos termos do art. 13, da LC 123/06, tal regime não se confunde com o simples federal, e é, na verdade, o seu substituto.
+<span class="pdf-hl">Comentário:</span> Embora o Simples Nacional englobe realmente 8 tributos, nos termos do art. 13, da LC 123/06, tal regime não se confunde com o simples federal, e é, na verdade, o seu substituto.
 
 Gabarito: Errado
 
@@ -52120,7 +52105,7 @@ Considerando a competência tributária prevista na Constituição Federal de 19
 
 O microempreendedor individual (MEI) tem autorização legal para, caso queira, aderir ao recolhimento dos impostos e das contribuições abrangidos pelo Simples Nacional.
 
-Comentário: É o que prevê o caput do art. 18-A, da LC 123/06:
+<span class="pdf-hl">Comentário:</span> É o que prevê o caput do art. 18-A, da LC 123/06:
 
 Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
 
@@ -52140,7 +52125,7 @@ d) 10 dias úteis, prorrogável por igual período.
 
 e) 15 dias úteis, vedada a prorrogação.
 
-Comentário: A regra relativa à comprovação de regularidade fiscal e trabalhista encontra-se prevista no art. 43 da LC 123/06:
+<span class="pdf-hl">Comentário:</span> A regra relativa à comprovação de regularidade fiscal e trabalhista encontra-se prevista no art. 43 da LC 123/06:
 
 Art. 43. As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição.
 
@@ -52164,7 +52149,7 @@ d) agência de fomento.
 
 e) núcleo de inovação tecnológica.
 
-Comentário: O art. 64 da LC 123/06 traz diversos conceitos definidos pela legislação relativamente ao estímulo à inovação, por parte das microempresas e empresas de pequeno porte.
+<span class="pdf-hl">Comentário:</span> O art. 64 da LC 123/06 traz diversos conceitos definidos pela legislação relativamente ao estímulo à inovação, por parte das microempresas e empresas de pequeno porte.
 
 Art. 64. Para os efeitos desta Lei Complementar considera-se:
 
@@ -52176,7 +52161,7 @@ III - Instituição Científica e Tecnológica - ICT: órgão ou entidade da adm
 
 IV - núcleo de inovação tecnológica: núcleo ou órgão constituído por uma ou mais ICT com a finalidade de gerir sua política de inovação;
 
-V - instituição de apoio: instituições criadas sob o amparo da Lei no 8.958, de 20 de dezembro de 1994, com a finalidade de dar apoio a projetos de pesquisa, ensino e extensão e de desenvolvimento institucional, científico e tecnológico.
+<em>V - instituição de apoio: instituições criadas sob o amparo da</em> Lei no 8.958, de 20 de dezembro de 1994, com a finalidade de dar apoio a projetos de pesquisa, ensino e extensão e de desenvolvimento institucional, científico e tecnológico.
 
 VI - instrumentos de apoio tecnológico para a inovação: qualquer serviço disponibilizado presencialmente ou na internet que possibilite acesso a informações, orientações, bancos de dados de soluções de informações, respostas técnicas, pesquisas e atividades de apoio complementar desenvolvidas pelas instituições previstas nos incisos II a V deste artigo.
 
@@ -52190,7 +52175,7 @@ Com base nas disposições do Código Civil e da Lei Complementar (LC) n.º 123/
 
 Nos termos da referida LC, o fato de uma sociedade limitada ser considerada empresa de pequeno porte não desobriga os sócios de realizarem reuniões e assembleias na forma estabelecida pelo Código Civil para suas deliberações.
 
-Comentário: No tocante às regras sobre deliberações sociais e da estrutura organizacional, previstas na LC 123/06, o seu art. 70 salienta que as MEs e EPPs são desobrigadas da realização de reuniões e assembleias:
+<span class="pdf-hl">Comentário:</span> No tocante às regras sobre deliberações sociais e da estrutura organizacional, previstas na LC 123/06, o seu art. 70 salienta que as MEs e EPPs são desobrigadas da realização de reuniões e assembleias:
 
 Art. 70. As microempresas e as empresas de pequeno porte são desobrigadas da realização de reuniões e assembléias em qualquer das situações previstas na legislação civil, as quais serão
 
@@ -52202,11 +52187,11 @@ Gabarito: Errado
 
 Os representantes do DF no Comitê Gestor do Simples Nacional, vinculado ao Ministério da Economia, e no Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios serão indicados pela Secretaria Especial da Receita Federal do Brasil.
 
-Comentário: O art. 2º, da LC 123/06, prevê que o Simples Nacional será gerido pelo Comitê Gestor do Simples Nacional, pelo Fórum Permanente das Microempresas e Empresas de Pequeno Porte e pelo Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios – CGSIM.
+<span class="pdf-hl">Comentário:</span> O art. 2º, da LC 123/06, prevê que o Simples Nacional será gerido pelo Comitê Gestor do Simples Nacional, pelo Fórum Permanente das Microempresas e Empresas de Pequeno Porte e pelo Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios – CGSIM.
 
-Em relação ao Comitê Gestor do Simples Nacional e ao CGSIM, foi estabelecido que:
+Em relação ao **Comitê Gestor do Simples Nacional e ao CGSIM**, foi estabelecido que:
 
-Art. 2º
+<em>Art. 2º</em>
 
 § 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - CONFAZ e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
 
@@ -52228,15 +52213,15 @@ e) constituída sob a forma de sociedade por ações.
 
 Comentário:
 
-Alternativa A: Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">A:</span> Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
 
 Alternativa B: Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
 
-Alternativa C: Como regra, as cooperativas são vedadas pelo art. 3º, § 4º, da LC 123/06. Porém, foi criada a ressalva em relação às cooperativas de consumo. Correto.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">C:</span> Como regra, as cooperativas são vedadas pelo art. 3º, § 4º, da LC 123/06. Porém, foi criada a ressalva em relação às cooperativas de consumo. Correto.
 
-Alternativa D: Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">D:</span> Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
 
-Alternativa E: Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
+<span class="pdf-hl">Alternativa</span> <span class="pdf-hl">E:</span> Situação vedada pelo art. 3º, § 4º, da LC 123/06. Errado.
 
 Gabarito: C
 
@@ -52268,7 +52253,7 @@ D) A receita bruta auferida em 2018 enquadra a sociedade empresária X como micr
 
 E) A receita bruta auferida em 2018 enquadra a sociedade empresária X como microempresa; em 2019 foi reenquadrada como empresa de pequeno porte, mantendo-se em 2020 e 2021.
 
-Comentário: Consoante à previsão legal da LC 123/96 temos que:
+<span class="pdf-hl">Comentário:</span> Consoante à previsão legal da LC 123/96 temos que:
 
 Art. 3º Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a empresa individual de responsabilidade limitada e o empresário a que se refere o art. 966 da Lei no 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente registrados no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
 
@@ -52278,13 +52263,13 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, recei
 
 Portanto:
 
-(i) R$ 350.000,00, no ano-calendário de 2018, enquadra-se como microempresa;
+(i) R$ 350.000,00, no ano-calendário de 2018, **enquadra-se como microempresa**;
 
-(ii) R$ 1.500.000,00, no ano-calendário de 2019, enquadra-se como empresa de pequeno porte, porque extrapolou o limite das ME;
+(ii) R$ 1.500.000,00, no ano-calendário de 2019, **enquadra-se como empresa de pequeno porte**, porque extrapolou o limite das ME;
 
-(iii) R$ 4.500.000,00, no ano-calendário de 2020, continua como EPP, porque está inferior ao limite de 4,8 milhões;
+(iii) R$ 4.500.000,00, no ano-calendário de 2020, **continua como EPP**, porque está inferior ao limite de 4,8 milhões;
 
-(iv) R$ 6.500.000,00, no ano-calendário de 2021, foi excluída do SN no mês em que ocorreu o excesso, porque extrapolou o limite em mais de 20% (5,76 milhões), caso tivesse extrapolado o limite até 20% o desenquadramento aconteceria apenas no ano subsequente.
+(iv) R$ 6.500.000,00, no ano-calendário de 2021, foi **excluída do SN no mês em que ocorreu o excesso, porque extrapolou o limite em mais de 20% (5,76 milhões)**, caso tivesse extrapolado o limite até 20% o desenquadramento aconteceria apenas no ano subsequente.
 
 Alternativa A: Ela não se manteve como ME em 2019. Alternativa errada.
 
@@ -52318,9 +52303,9 @@ Comentário:
 
 Alternativa A: Há na Lei Complementar 123/96 um rol de atividades que se exercidas é vedada a opção pelo MEI, portanto não é qualquer atividade exercida que o contribuinte pode optar pelo recolhimento fixo mensal na forma no MEI. Alternativa errada.
 
-Alternativa B: O enquadramento do MEI é por receita bruta anual de até R$ 81.000,00, podendo ele faturar em um único mês os 81 mil e no restante zero, portanto não essa média afirmada no item. Alternativa errada.
+Alternativa B: O enquadramento do MEI é por receita bruta anual de até R$ 81.000,00, podendo ele faturar em um único mês os 81 mil e no restante zero, portanto **não essa média afirmada** no item. Alternativa errada.
 
-Alternativa C: Ficou estabelecido que não pode optar pelo recolhimento do Simples Nacional em valores fixos o MEI quem participe de outra empresa como titular, sócio ou administrador. Alternativa errada.
+Alternativa C: Ficou estabelecido que não pode optar pelo recolhimento do Simples Nacional em valores fixos o MEI **quem participe de outra empresa como titular, sócio ou administrador**. Alternativa errada.
 
 Alternativa D: Ao MEI é permitido que possua um único empregado que receba exclusivamente um salário mínimo ou o piso salarial da categoria profissional. Alternativa errada.
 
@@ -52458,7 +52443,7 @@ I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igua
 
 II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais).
 
-§ 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
+§ 2º No caso de início de atividade no próprio ano-calendário, **o limite a que se refere o caput** deste artigo **será proporcional ao número de meses** em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
 
 § 7o Observado o disposto no § 2o deste artigo, no caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de receita bruta anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de empresa de pequeno porte.
 
@@ -52466,7 +52451,7 @@ Alternativa errada.
 
 Alternativa B: A EPP pode sim, passar para ME.
 
-Art. 3º, § 8o Observado o disposto no § 2o deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual previsto no inciso I do caput deste artigo passa, no ano-calendário seguinte, à condição de microempresa.
+<em>Art. 3º, § 8o Observado o disposto no § 2o deste artigo, no</em> caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual previsto no inciso I do caput deste artigo **passa, no ano-calendário seguinte, à condição de microempresa**.
 
 Alternativa errada.
 
@@ -52526,7 +52511,7 @@ II - que tenha sócio domiciliado no exterior;
 
 Item correto.
 
-Portanto temos apenas os itens II e III corretos.
+Portanto temos apenas os **itens II e III corretos**.
 
 Gabarito: Letra E
 
@@ -52574,11 +52559,11 @@ c) bebidas alcoólicas, EXCETO aquelas produzidas ou vendidas no atacado por:
 
 1. micro e pequenas cervejarias;
 
-Por conseguinte, as micro e pequenas cervejarias PODERÃO recolher os impostos e contribuições na forma do Simples Nacional. Alternativa errada.
+Por conseguinte, as micro e pequenas cervejarias **PODERÃO** recolher os impostos e contribuições na forma do Simples Nacional. Alternativa errada.
 
 Alternativa E: Por previsão expressa do art. 16, da LC 123/96.
 
-Art. 16. A opção pelo Simples Nacional da pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, sendo irretratável para todo o ano-calendário.
+Art. 16. A opção pelo Simples Nacional da pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, **sendo irretratável para todo o ano-calendário**.
 
 Consequentemente, por opção da empresa não poderá haver mudança do recolhimento durante o ano todo, entretanto, isso não impede que ela seja excluída da sistemática caso incorra em algum dos casos de desenquadramento (excesso de limite de receita bruta anual, por exemplo) ou alguma das vedações previstas. Alternativa correta.
 
@@ -52632,7 +52617,7 @@ Item correto.
 
 Item II, o ICMS, na hipótese de substituição tributária, não é recolhido na sistemática do Simples Nacional.
 
-Art. 13, § 1o O recolhimento na forma deste artigo não exclui a incidência dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+<em>Art. 13, § 1o O recolhimento na forma deste artigo</em> não exclui a incidência dos seguintes impostos ou contribuições, devidos na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
 
 XIII - ICMS devido:
 
@@ -52672,11 +52657,11 @@ D) seja optante do Simples Nacional e que apresente anualmente ao Comitê Gestor
 
 E) não seja optante do Simples Nacional e que a aquisição seja para composição do seu ativo fixo, não sendo fixado limite para sua utilização, em cumprimento ao princípio da não-cumulatividade.
 
-Comentário: Acompanhe a inteligência do art. 23, § 1º, da LC 123/96.
+<span class="pdf-hl">Comentário:</span> Acompanhe a inteligência do art. 23, § 1º, da LC 123/96.
 
 Art. 23. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
 
-§ 1º As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária não optantes pelo Simples Nacional terão direito a crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de microempresa ou empresa de pequeno porte optante pelo Simples Nacional, desde que destinadas à comercialização ou industrialização e observado, como limite, o ICMS efetivamente devido pelas optantes pelo Simples Nacional em relação a essas aquisições.
+§ 1º As **pessoas jurídicas e aquelas a elas equiparadas** pela legislação tributária **não optantes pelo Simples Nacional terão direito a crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de microempresa ou empresa de pequeno porte optante pelo Simples Nacional**, **desde que destinadas à comercialização ou industrialização e observado, como limite, o ICMS efetivamente devido pelas optantes pelo Simples Nacional** em relação a essas aquisições.
 
 Feita essa introdução vamos aos comentários.
 
@@ -52774,7 +52759,7 @@ D) O instituto do MEI é uma política pública que tem por objetivo a formaliza
 
 E) O MEI, inscrito no conselho profissional de sua categoria na qualidade de pessoa física, fica dispensado de realizar nova inscrição no mesmo conselho, na qualidade de empresário individual.
 
-Comentário: Atenção ao comando da questão que aborda a exceção.
+<span class="pdf-hl">Comentário:</span> Atenção ao comando da questão que aborda **a exceção**.
 
 Alternativa A: Essa é a previsão legal do art. 18-E, § 2º. Alternativa correta.
 
@@ -52820,15 +52805,15 @@ D) em percentual sobre a receita bruta anual.
 
 E) em percentual sobre o faturamento mensal.
 
-Comentário: No contexto da questão temos uma pessoa física, que aufere R$ 2.500,00 mensais, atividade de manicure e que opta por recolher seus tributos na sistemática do SN, feita essa contextualização vamos à previsão legal.
+<span class="pdf-hl">Comentário:</span> No contexto da questão temos uma pessoa física, que aufere R$ 2.500,00 mensais, atividade de manicure e que opta por recolher seus tributos na sistemática do SN, feita essa contextualização vamos à previsão legal.
 
-Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores FIXOS MENSAIS, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
+Art. 18-A. O **Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores FIXOS MENSAIS, independentemente da receita bruta por ele auferida no mês**, na forma prevista neste artigo.
 
 § 1º Para os efeitos desta Lei Complementar, considera-se MEI quem tenha auferido receita bruta, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo, e seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça:
 
 A atividade exercida por Maria (manicure) não possui vedação à opção, além disso, ela não extrapola o limite de R$ 81.000,00 anuais de receita bruta.
 
-Consequentemente, Maria, optando por recolher seus tributos na sistemática do Simples Nacional, recolherá seus tributos em valor fixo mensal.
+Consequentemente, Maria, optando por recolher seus tributos na sistemática do Simples Nacional, **recolherá seus tributos em valor fixo mensal**.
 
 Gabarito: Letra A
 
@@ -52846,17 +52831,17 @@ d) ICMS devido em operações com tributação concentrada em uma única etapa (
 
 e) Contribuição Patronal Previdenciária – CPP.
 
-Comentários:
+<span class="pdf-hl">Comentários:</span>
 
-Letra A: Correta. O Imposto sobre a Renda da Pessoa Jurídica – IRPJ foi incluído no Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">A:</span> Correta. O Imposto sobre a Renda da Pessoa Jurídica – IRPJ foi incluído no Simples Nacional.
 
-Letra B: Correta. A Contribuição Social sobre o Lucro Líquido – CSLL foi incluída no Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">B:</span> Correta. A Contribuição Social sobre o Lucro Líquido – CSLL foi incluída no Simples Nacional.
 
-Letra C: Correta. O Imposto sobre Produtos Industrializados – IPI foi incluído no Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">C:</span> Correta. O Imposto sobre Produtos Industrializados – IPI foi incluído no Simples Nacional.
 
-Letra D: Errada. O ICMS devido em operações com tributação concentrada em uma única etapa (monofásica) não foi incluído no Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">D:</span> Errada. O ICMS devido em operações com tributação concentrada em uma única etapa (monofásica) não foi incluído no Simples Nacional.
 
-Letra E: Correta. A Contribuição Patronal Previdenciária – CPP foi incluída no Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">E:</span> Correta. A Contribuição Patronal Previdenciária – CPP foi incluída no Simples Nacional.
 
 Gabarito: Letra D
 
@@ -52874,19 +52859,19 @@ d) Não poderá optar pela sistemática de recolhimento diferenciado o MEI que p
 
 e) Não poderá optar pela sistemática de recolhimento diferenciado o MEI constituído na forma de startup.
 
-Comentário: O Simples Nacional é o regime tributária diferenciado e favorecido destinado a microempresas (MEs) e empresas de pequeno porte (EPPs), instituído pela LC 123/2006, envolvendo tributos de competência da União, Estados, DF e Municípios.
+<span class="pdf-hl">Comentário:</span> O Simples Nacional é o regime tributária diferenciado e favorecido destinado a microempresas (MEs) e empresas de pequeno porte (EPPs), instituído pela LC 123/2006, envolvendo tributos de competência da União, Estados, DF e Municípios.
 
 A sistemática do microempreendedor individual (MEI) se baseia no recolhimento dos impostos e contribuições do Simples Nacional em valores fixos mensais, seja qual for a receita bruta auferida, respeitado, é claro, o limite para enquadramento como MEI, que por sinal é muito mais restrito do que o das MEs e EPPs: R$ 81.000,00 anual.
 
-Letra A: Correta. Trata-se do disposto no art. 18-A, da LC 123/2006: O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">A:</span> Correta. Trata-se do disposto no art. 18-A, da LC 123/2006: O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
 
-Letra B: Errada. Na realidade, o art. 18-A, § 1º, da LC 123/2006, prevê que o limite anual de receita bruta para o MEI é de R$ 81.000,00.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">B:</span> Errada. Na realidade, o art. 18-A, § 1º, da LC 123/2006, prevê que o limite anual de receita bruta para o MEI é de R$ 81.000,00.
 
-Letra C: Correta. O art. 18-A, § 4º, II, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">C:</span> Correta. O art. 18-A, § 4º, II, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
 
-Letra D: Correta. O art. 18-A, § 4º, III, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">D:</span> Correta. O art. 18-A, § 4º, III, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
 
-Letra E: Correta. O art. 18-A, § 4º, V, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">E:</span> Correta. O art. 18-A, § 4º, V, da LC 123/2006, prevê que Não poderá optar pela sistemática de recolhimento diferenciado o MEI que possua mais de um estabelecimento.
 
 Gabarito: Letra B
 
@@ -52912,21 +52897,21 @@ d) A empresa Alfa tem direito ao crédito de ICMS, apenas em relação ao Produt
 
 e) A empresa Alfa tem direito ao crédito de ICMS, apenas em relação ao Produto 01 e 02, tendo como limite o valor devido pela empresa vendedora.
 
-Comentário: De acordo com o art. 23, da LC 123/06, as microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
+<span class="pdf-hl">Comentário:</span> De acordo com o art. 23, da LC 123/06, as microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
 
 Logo, a princípio, a empresa não optante pelo Simples Nacional que adquira mercadorias de optante do Simples Nacional não teria direito a créditos. Porém, o § 1º, do art. 23, prevê o direito a crédito para as empresas não optantes do Simples Nacional, quando estas adquirirem de MEs e EPPs optantes, correspondente ao valor incidente de ICMS sobre a aquisição, desde que as mercadorias sejam destinadas à comercialização e industrialização.
 
 O detalhe ME ou EPP não faz diferença no caso em análise, o que devemos considerar é que a empresa fornecedora é optante pelo Simples Nacional, logo, a adquirente só terá direito aos créditos de ICMS caso tais mercadorias sejam destinadas pela adquirente Alfa à comercialização e industrialização. Ademais, o valor do ICMS está limitando ao valor incidente de ICMS sobre a aquisição.
 
-Letra A: Errada. A empresa Alfa tem direito ao crédito de ICMS em relação aos Produtos 1 e 2 (comercialização e industrialização).
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">A:</span> Errada. A empresa Alfa tem direito ao crédito de ICMS em relação aos Produtos 1 e 2 (comercialização e industrialização).
 
-Letra B: Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">B:</span> Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
 
-Letra C: Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é, conforme dito, aquele devido pela fornecedora no âmbito do Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">C:</span> Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é, conforme dito, aquele devido pela fornecedora no âmbito do Simples Nacional.
 
-Letra D: Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">D:</span> Errada. A empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
 
-Letra E: Correta. Tal como foi afirmado nesta letra, a empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
+<span class="pdf-hl">Letra</span> <span class="pdf-hl">E:</span> Correta. Tal como foi afirmado nesta letra, a empresa Alfa tem direito ao crédito de ICMS apenas em relação aos Produtos 1 e 2 (comercialização e industrialização). O limite de valor é aquele devido pela fornecedora no âmbito do Simples Nacional.
 
 Gabarito: Letra E
 
@@ -52952,13 +52937,13 @@ d) I, III.
 
 e) III.
 
-Comentário: Com a publicação da Lei Complementar 155/2016, foi prevista a figura do “investidor-anjo”, que nada mais é do que uma pessoa física ou jurídica que investe em pequenas empresas com alto potencial de crescimento, fornecendo recursos para viabilizar o negócio e, consequentemente, obter retorno do seu investimento.
+<span class="pdf-hl">Comentário:</span> Com a publicação da Lei Complementar 155/2016, foi prevista a figura do <span class="pdf-hl">“investidor-anjo”</span>, que nada mais é do que uma pessoa física ou jurídica que investe em pequenas empresas com alto potencial de crescimento, fornecendo recursos para viabilizar o negócio e, consequentemente, obter retorno do seu investimento.
 
-Item I: Errado. De acordo com o art. 61-A, da LC 123/2006, foi previsto que para incentivar as atividades de inovação e os investimentos produtivos, a sociedade enquadrada como microempresa ou empresa de pequeno porte, nos termos desta Lei Complementar, poderá admitir o aporte de capital, que não integrará o capital social da empresa.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">I:</span> Errado. De acordo com o art. 61-A, da LC 123/2006, foi previsto que para incentivar as atividades de inovação e os investimentos produtivos, a sociedade enquadrada como microempresa ou empresa de pequeno porte, nos termos desta Lei Complementar, poderá admitir o aporte de capital, que não integrará o capital social da empresa.
 
-Item II: Errado. De acordo com o art. 61-A, § 1º, da LC 123/2006, as finalidades de fomento a inovação e investimentos produtivos deverão constar do contrato de participação, com vigência não superior a dez anos.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">II:</span> Errado. De acordo com o art. 61-A, § 1º, da LC 123/2006, as finalidades de fomento a inovação e investimentos produtivos deverão constar do contrato de participação, com vigência não superior a dez anos.
 
-Item III: Correto. De acordo com o art. 61-A, § 3º, da LC 123/2006, caso uma microempresa ou empresa de pequeno porte venha se beneficiar do aporte de capital na forma de investidor-anjo, a atividade constitutiva do objeto social será exercida unicamente por sócios regulares, em seu nome individual e sob sua exclusiva responsabilidade.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">III:</span> Correto. De acordo com o art. 61-A, § 3º, da LC 123/2006, caso uma microempresa ou empresa de pequeno porte venha se beneficiar do aporte de capital na forma de investidor-anjo, a atividade constitutiva do objeto social será exercida unicamente por sócios regulares, em seu nome individual e sob sua exclusiva responsabilidade.
 
 Gabarito: Letra E
 
@@ -52984,13 +52969,13 @@ e) F, F, F
 
 Comentário:
 
-Item I: Errada. De acordo com o art. 1º, da LC 123/06, o Simples Nacional abrange a apuração e recolhimento dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, inclusive as obrigações acessórias.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">I:</span> Errada. De acordo com o art. 1º, da LC 123/06, o Simples Nacional abrange a apuração e recolhimento dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, inclusive as obrigações acessórias.
 
-Item II: Correta. O art. 44, da LC 123/06, prevê que, nas licitações será assegurada, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">II:</span> Correta. O art. 44, da LC 123/06, prevê que, nas licitações será assegurada, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte.
 
 O § 1º, do referido artigo, dispõe que se entende por empate, como regra, aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou até 10% superiores à proposta mais bem classificada.
 
-Item III: Errada. O art. 3º, § 4º, VI, da LC 123/06, estabelece que as cooperativas podem se beneficiar do Simples Nacional, exceto as cooperativas de consumo. Logo, essa afirmação genérica as respeito das cooperativas deve ser considerada errada.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">III:</span> Errada. O art. 3º, § 4º, VI, da LC 123/06, estabelece que as cooperativas podem se beneficiar do Simples Nacional, exceto as cooperativas de consumo. Logo, essa afirmação genérica as respeito das cooperativas deve ser considerada errada.
 
 Gabarito: D
 
@@ -53008,7 +52993,7 @@ d) Contribuição Social sobre o Lucro Líquido (CSLL).
 
 e) Imposto de Renda sobre o Ganho de Capital na alienação de bens (IR-Ganho de Capital).
 
-Comentário: Esta questão exige conhecimento da LC 123/2006, de modo que o candidato saiba exatamente quais são os tributos aplicáveis à sistemática do Simples Nacional. Diante das alternativas apresentadas, a única que inclui tributo efetivamente alcançado por esse regime de tributação é a Letra D (CSLL).
+<span class="pdf-hl">Comentário:</span> Esta questão exige conhecimento da LC 123/2006, de modo que o candidato saiba exatamente quais são os tributos aplicáveis à sistemática do Simples Nacional. Diante das alternativas apresentadas, a única que inclui tributo efetivamente alcançado por esse regime de tributação é a Letra D (CSLL).
 
 Gabarito: Letra D
 
@@ -53028,7 +53013,7 @@ d) Incide IR sobre os dois rendimentos.
 
 e) Incide IR sobre os dois rendimentos, mas o valor do IR sobre a remuneração pode ser deduzido do IR sobre os dividendos.
 
-Comentário: De acordo com o art. 14, da LC 123/2006, consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+<span class="pdf-hl">Comentário:</span> De acordo com o art. 14, da LC 123/2006, consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
 
 Portanto, em relação à remuneração mensal pelos serviços prestados (pró-labore), há incidência do IR. Contudo, não há que se falar em tributação sobre os dividendos, pois foram isentos, nos termos do dispositivo supracitado. Dessa forma, a alternativa que corresponde ao gabarito da questão é a Letra B.
 
@@ -53058,11 +53043,11 @@ e) Não poderá optar, pois somente as características II e III a impedem.
 
 Comentário:
 
-Item I: O limite para optar pelo Simples Nacional é de R$ 3.600.000,00. Logo, este não é um fator impeditivo.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">I:</span> O limite para optar pelo Simples Nacional é de R$ 3.600.000,00. Logo, este não é um fator impeditivo.
 
-Item II: A pessoa jurídica resultante de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 anos-calendário anteriores está impedida de optar pelo Simples Nacional.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">II:</span> A pessoa jurídica resultante de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 anos-calendário anteriores está impedida de optar pelo Simples Nacional.
 
-Item III: De acordo com o disposto no art. 18, § 5-I, V, da LC 123/2006, a prestação de serviços de despachantes, por si só, não impede a pessoa jurídica de participar do Simples Nacional.
+<span class="pdf-hl">Item</span> <span class="pdf-hl">III:</span> De acordo com o disposto no art. 18, § 5-I, V, da LC 123/2006, a prestação de serviços de despachantes, por si só, não impede a pessoa jurídica de participar do Simples Nacional.
 
 Diante de tais comentários, chega-se à conclusão de que apenas a característica II impede tal empresa de participar do Simples Nacional. Logo, o gabarito da questão é a Letra C.
 
@@ -53168,7 +53153,7 @@ e) constituída sob a forma de sociedade por ações.
 
 ### GABARITO DAS QUESTÕES COMENTADAS
 
-1. C 2. E 3. E 4. C 5. C 6. D 7. E 8. E 9. C
+**1. C 2. E 3. E 4. C 5. C 6. D 7. E 8. E 9. C**
 
 ### LISTA DAS QUESTÕES COMPLEMENTARES
 
@@ -53544,18 +53529,18 @@ e) Não poderá optar, pois somente as características II e III a impedem.
 
 ### GABARITO DAS QUESTÕES COMPLEMENTARES
 
-1. C 2. E 3. E 4. A 5. E 6. E 7. E
+**<span class="pdf-hl">1.</span> <span class="pdf-hl">C</span> <span class="pdf-hl">2.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">3.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">4.</span> <span class="pdf-hl">A</span> <span class="pdf-hl">5.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">6.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">7.</span> <span class="pdf-hl">E</span>**
 
-8. E 9. A 10. A 11. C 12. A 13. D 14. B
+**<span class="pdf-hl">8.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">9.</span> <span class="pdf-hl">A</span> <span class="pdf-hl">10.</span> <span class="pdf-hl">A</span> <span class="pdf-hl">11.</span> <span class="pdf-hl">C</span> <span class="pdf-hl">12.</span> <span class="pdf-hl">A</span> <span class="pdf-hl">13.</span> <span class="pdf-hl">D</span> <span class="pdf-hl">14.</span> <span class="pdf-hl">B</span>**
 
-15. E 16. E 17. D 18. D 19. B 20. C
+**<span class="pdf-hl">15.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">16.</span> <span class="pdf-hl">E</span> <span class="pdf-hl">17.</span> <span class="pdf-hl">D</span> <span class="pdf-hl">18.</span> <span class="pdf-hl">D</span> <span class="pdf-hl">19.</span> <span class="pdf-hl">B</span> <span class="pdf-hl">20.</span> <span class="pdf-hl">C</span>**
 
 ### RESUMO DOS ASSUNTOS MAIS IMPORTANTES
 
 ##### Microempresas e Empresas de Pequeno Porte (ME e EPP)
 
 - A CF/88 estabelece que A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte tratamento jurídico diferenciado e favorecido;
-- Cabe à lei complementar definir o tratamento diferenciado e favorecido que será concedido às microempresas e às empresas de pequeno porte;
+- Cabe à lei complementar definir o **tratamento diferenciado e favorecido que será concedido às microempresas e às empresas de pequeno porte**;
 - A lei complementar também poderá instituir regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, com as seguintes observações:
 - será opcional para o contribuinte;
 - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado;
@@ -53570,9 +53555,9 @@ e) Não poderá optar, pois somente as características II e III a impedem.
 - No caso de o Estado optar pelo enquadramento diferenciado no Simples Nacional, em relação aos seus tributos, TODOS os Municípios nele localizados adotam, obrigatoriamente, o mesmo limite estadual.
 - A opção pelo regime de tributação do Simples Nacional acarreta, para as MEs e EPPs, o recolhimento mensal, mediante documento único de arrecadação de diversos impostos e contribuições. Este documento é denominado Documento de Arrecadação do Simples Nacional (DAS).
 
-ME → Receita Bruta ≤ R$ 360.000,00
+<span class="pdf-hl">ME</span> → <span class="pdf-hl">Receita</span> <span class="pdf-hl">Bruta</span> ≤ <span class="pdf-hl">R$</span> <span class="pdf-hl">360.000,00</span>
 
-EPP → R$ 360.000,00 < Receita Bruta ≤ R$ 4.800.000,00
+<span class="pdf-hl">EPP</span> → <span class="pdf-hl">R$</span> <span class="pdf-hl">360.000,00</span> < <span class="pdf-hl">Receita</span> <span class="pdf-hl">Bruta</span> ≤ <span class="pdf-hl">R$</span> <span class="pdf-hl">4.800.000,00</span>
 
 - Embora os cálculos dos tributos sejam feitos com base na receita auferida no mês (regime de competência), a LC 123/06 permite, na forma regulamentada pelo Comitê Gestor, que a empresa opte do cálculo pelo regime de caixa, considerando as receitas efetivamente recebidas no mês.
 
@@ -53580,9 +53565,9 @@ EPP → R$ 360.000,00 < Receita Bruta ≤ R$ 4.800.000,00
 
 - A opção pelo sublimite considera a participação do Estado no PIB.
 - A opção pelo Estado implica adoção ao sublimite pelos seus respectivos Municípios.
-- Mesmo não optando pelo sublimite, o teto de receita bruta para o ICMS e ISS é de R$ 3.600.000,00
+- <em>Mesmo não optando pelo sublimite, o teto de receita bruta para o ICMS e ISS é de R$ 3.600.000,00</em>
 
-% de Participação no PIB Nacional Limite da EPP % de Partic. PIB ≤ 1% Até R$ 1.800.000,00 % de Partic. PIB > 1% Até R$ 3.600.000,00
+**% de Participação no PIB Nacional Limite da EPP % de Partic. PIB** ≤ 1% Até R$ 1.800.000,00 % de Partic. PIB > 1% Até R$ 3.600.000,00
 
 ##### Créditos de Tributos no Simples Nacional
 
@@ -53606,7 +53591,7 @@ X - constituída sob a forma de sociedade por ações.
 
 - Não poderão recolher os impostos e contribuições na forma do Simples Nacional (Vedação Parcial) a microempresa ou a empresa de pequeno porte:
 
-I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito; (a parte destacada foi incluída pela LC 167/2019)
+<span class="pdf-hl">I</span> - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) <span class="pdf-hl">ou</span> <span class="pdf-hl">que</span> <span class="pdf-hl">execute</span> <span class="pdf-hl">operações</span> <span class="pdf-hl">de</span> <span class="pdf-hl">empréstimo,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">financiamento</span> <span class="pdf-hl">e</span> <span class="pdf-hl">de</span> <span class="pdf-hl">desconto</span> <span class="pdf-hl">de</span> <span class="pdf-hl">títulos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">crédito,</span> <span class="pdf-hl">exclusivamente</span> <span class="pdf-hl">com</span> <span class="pdf-hl">recursos</span> <span class="pdf-hl">próprios,</span> <span class="pdf-hl">tendo</span> <span class="pdf-hl">como</span> <span class="pdf-hl">contrapartes</span> <span class="pdf-hl">microempreendedores</span> <span class="pdf-hl">individuais,</span> <span class="pdf-hl">microempresas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">empresas</span> <span class="pdf-hl">de</span> <span class="pdf-hl">pequeno</span> <span class="pdf-hl">porte,</span> <span class="pdf-hl">inclusive</span> <span class="pdf-hl">sob</span> <span class="pdf-hl">a</span> <span class="pdf-hl">forma</span> <span class="pdf-hl">de</span> <span class="pdf-hl">empresa</span> <span class="pdf-hl">simples</span> <span class="pdf-hl">de</span> <span class="pdf-hl">crédito;</span> (a parte destacada foi incluída pela LC 167/2019)
 
 II - que tenha sócio domiciliado no exterior;
 
@@ -53616,7 +53601,7 @@ V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com 
 
 ##### Exclusões do Simples Nacional
 
-Motivo da Exclusão Data-Limite para comunicação à RFB 1) Exclusão por opção Até o último dia útil do mês de janeiro (afinal, a opção é irretratável durante todo o ano). 2) Exclusão obrigatória, quando ME ou EPP incorrer em qualquer das situações de vedação previstas nesta Lei Complementar
+Motivo da Exclusão Data-Limite para comunicação à RFB <span class="pdf-hl">1)</span> Exclusão por opção Até o último dia útil do mês de janeiro <span class="pdf-hl-red">(afinal,</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">opção</span> <span class="pdf-hl-red">é</span> <span class="pdf-hl-red">irretratável</span> <span class="pdf-hl-red">durante</span> <span class="pdf-hl-red">todo</span> <span class="pdf-hl-red">o</span> <span class="pdf-hl-red">ano)</span>. <span class="pdf-hl">2)</span> **Exclusão obrigatória, quando ME ou EPP incorrer em qualquer das situações de vedação previstas nesta Lei Complementar**
 
 Até o último dia útil do mês subsequente àquele em que ocorrida a situação de vedação.
 
@@ -53636,13 +53621,13 @@ EXCLUSÕES POR EXCESSO DE FATURAMENTO NO SIMPLES NACIONAL
 
 Regra de Exclusão: Efeitos retroativos ao início das atividades
 
-2.Ano de Início de Atividades: Receita Bruta superar em até 20% do limite (até R$ 480.000,00 x nº de meses)
+2.<span class="pdf-hl">Ano</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">Atividades:</span> Receita Bruta superar em até 20% do limite (até R$ 480.000,00 x nº de meses)
 
 Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário.
 
 3.Fora do Ano de Início de Atividades: Receita Bruta superar mais de 20% do limite (acima de R$ 5.760.000,00)
 
-Regra de Exclusão: Produzirá efeitos a partir do a partir do mês seguinte.
+Regra de Exclusão: Produzirá efeitos a partir do mês seguinte.
 
 4.Fora do Ano de Início de Atividades: Receita Bruta superar em até 20% do limite (até de R$ 5.760.000,00)
 
@@ -53650,13 +53635,13 @@ Regra de Exclusão: Produzirá efeitos a partir do próximo ano-calendário
 
 ##### Tributação no Simples Nacional
 
-Tributos Incluídos no Simples Nacional: IRPJ, IPI, CSLL, COFINS, PIS/Pasep, Contribuição Prev. Patronal (CPP), ICMS e ISS.
+**<span class="pdf-hl">Tributos</span> <span class="pdf-hl">Incluídos</span> <span class="pdf-hl">no</span> <span class="pdf-hl">Simples</span> <span class="pdf-hl">Nacional:</span>** IRPJ, IPI, CSLL, COFINS, PIS/Pasep, Contribuição Prev. Patronal (CPP), ICMS e ISS.
 
-Tributos Excluídos do Simples Nacional: IOF, II, IE, ITR, IR-Ganho de Capital, CPMF, FGTS, Contribuição Prev. do Trabalhador, Contrib. Prev. Contribuinte Individual, IR sobre os rendimentos da pessoa física.
+**<span class="pdf-hl-red">Tributos</span> <span class="pdf-hl-red">Excluídos</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional:</span>** IOF, II, IE, ITR, IR-Ganho de Capital, CPMF, FGTS, Contribuição Prev. do Trabalhador, Contrib. Prev. Contribuinte Individual, IR sobre os rendimentos da pessoa física.
 
-Operações Específicas Excluídas do Simples Nacional:
+**<span class="pdf-hl-red">Operações</span> <span class="pdf-hl-red">Específicas</span> <span class="pdf-hl-red">Excluídas</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">Simples</span> <span class="pdf-hl-red">Nacional:</span>**
 
-- Importação: ICMS na importação, IPI na importação, PIS/COFINS na importação, ISS na importação.
+- **Importação:** ICMS na importação, IPI na importação, PIS/COFINS na importação, ISS na importação.
 - ICMS: substituição tributária, tributação monofásica, diferencial de alíquotas (DIFAL), operações desacobertadas de documento fiscal.
 
 Serviços excepcionados da inclusão da CPP no Simples Nacional:
@@ -53669,7 +53654,7 @@ Serviços excepcionados da inclusão da CPP no Simples Nacional:
 
 ##### Responsabilidade tributária dos sócios
 
-- Pode haver baixa nos registros dos órgãos públicos federais, estaduais e municipais, independentemente do pagamento de débitos tributários, previdenciários ou trabalhistas ou multas devidas pelo atraso na entrega das respectivas declarações nesses períodos. (não existe mais requisito de 12 meses sem movimentação)
+- Pode haver baixa nos registros dos órgãos públicos federais, estaduais e municipais, **independentemente do pagamento de débitos tributários, previdenciários ou trabalhistas ou multas devidas pelo atraso na entrega das respectivas declarações nesses períodos. (não existe mais requisito de 12 meses sem movimentação)**
 - A baixa ocorre sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção.
 - A baixa do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
 - A solicitação de baixa do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores.
@@ -53682,14 +53667,14 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 
 As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição.
 
-Em licitações, a comprovação de regularidade fiscal e trabalhista das microempresas e empresas de pequeno porte, nas licitações públicas, somente será exigida para efeito de assinatura do contrato.
+Em licitações, a comprovação de regularidade fiscal e trabalhista das microempresas e empresas de pequeno porte, nas licitações públicas, <span class="pdf-hl-red">somente</span> <span class="pdf-hl-red">será</span> <span class="pdf-hl-red">exigida</span> <span class="pdf-hl-red">para</span> <span class="pdf-hl-red">efeito</span> <span class="pdf-hl-red">de</span> <span class="pdf-hl-red">assinatura</span> <span class="pdf-hl-red">do</span> <span class="pdf-hl-red">contrato</span>.
 
 ##### Microempreendedor Individual (MEI)
 
 - A sistemática do Microempreendedor Individual (MEI) baseia-se no recolhimento dos impostos e contribuições do Simples Nacional em valores fixos mensais, seja qual for a receita bruta auferida, respeitado, é claro, o limite para enquadramento como MEI, que por sinal é muito mais restrito do que o das MEs e EPPs: R$ 81.000,00 anual.
 - No caso de início de atividades, evidentemente, o limite será de R$ 6.750,00 multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro.
-- Uma situação específica em relação ao MEI é o que exercer atividade de transportador autônomo de cargas (caminhoneiro autônomo): o limite da receita bruta será de R$ 251.600,00;
-- Vedações ao MEI:
+- Uma situação específica em relação ao MEI é o que exercer atividade de **transportador autônomo de cargas (caminhoneiro autônomo):** o limite da receita bruta será de R$ 251.600,00;
+- **Vedações ao MEI:**
 - I - exercer ocupação não prevista no Anexo XI da Resolução CGSN 140/18;
 - II - possuir mais de um estabelecimento;
 - III - participar de outra empresa como titular, sócio ou administrador;
@@ -53699,7 +53684,7 @@ Em licitações, a comprovação de regularidade fiscal e trabalhista das microe
 
 A opção pelo MEI é irretratável para todo ano-calendário;
 
-- Resumo de Exclusões do MEI 1. Exclusão por excesso de receita bruta:
+- **Resumo de Exclusões do MEI 1. Exclusão por excesso de receita bruta:**
 
 Ano de Início de Atividades: Receita Bruta superar mais de 20% do limite
 
@@ -53723,12 +53708,12 @@ Regra de Exclusão: Produzirá efeitos a partir do mês subsequente.
 
 Para todos os casos: a data-limite para Comunicação: Até o último dia útil do mês subsequente
 
-- Tributação do MEI:
+- **Tributação do MEI:**
 - Contribuição para seguridade social, relativa ao empresário (como contribuinte individual): 5% do limite mínimo mensal do salário de contribuição (no caso do transportador autônomo de cargas, o percentual será de 12%);
 - ICMS: R$ 1,00, caso seja contribuinte desse imposto;
 - ISS: R$ 5,00, caso seja contribuinte desse imposto.
 
-Obrigações do MEI em relação às notas fiscais:
+**Obrigações do MEI em relação às notas fiscais:**
 
 - O MEI está dispensado da emissão de documento fiscal:
 - 1. nas operações com venda de mercadorias ou prestações de serviços para consumidor final pessoa física; e
@@ -53739,8 +53724,8 @@ Obrigações do MEI em relação às notas fiscais:
 
 ##### Obrigações Acessórias
 
-- Notas Fiscais - Emitir documento fiscal de venda ou prestação de serviço, de acordo com instruções expedidas pelo Comitê Gestor;
-- Em relação aos livros contábeis e fiscais:
+- **Notas Fiscais -** Emitir documento fiscal de venda ou prestação de serviço, de acordo com instruções expedidas pelo Comitê Gestor;
+- **Em relação aos livros contábeis e fiscais:**
 
 Para todas ME/EPP:
 
@@ -53770,7 +53755,7 @@ Livro Registro de Impressão de Documentos Fiscais - pelo estabelecimento gráfi
 
 Livro Registro de Veículos - por todas as pessoas que interfiram habitualmente no processo de intermediação de veículos, inclusive como simples depositários ou expositores.
 
-- Possibilidade de a ME/EPP adotar contabilidade simplificada para os registros e controles das operações realizadas
+- **Possibilidade de a ME/EPP adotar contabilidade simplificada para os registros e controles das operações realizadas**
 - Declaração DEFIS – Entrega anual até o dia 31/03 do ano-calendário seguinte.
 
 ##### Competência para Fiscalizar
@@ -53791,7 +53776,7 @@ Observação: Na hipótese de ação fiscal simultânea, a autoridade fiscal dev
 
 Obrigações Acessórias: privativa da administração tributária perante a qual a obrigação deveria ter sido cumprida.
 
-- Todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional.
+- **Todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional**.
 - É permitida a prestação de assistência mútua e a permuta de informações entre a Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios, relativas às microempresas e às empresas de pequeno porte, para fins de planejamento ou de execução de procedimentos fiscais ou preparatórios.
 - As administrações tributárias poderão utilizar procedimento de notificação prévia, visando à autorregularização, na forma e nos prazos a serem regulamentados pelo CGSN, que não constituirá início de procedimento fiscal.
 
@@ -53803,5 +53788,5 @@ Obrigações Acessórias: privativa da administração tributária perante a qua
 - É possível estipular remuneração periódica, ao final de cada período, ao investidor-anjo, conforme contrato de participação; ou a possibilidade de conversão do aporte de capital em participação societária.
 - O contrato de participação terá vigência não superior a 7 anos.
 - A remuneração do investidor-anjo terá duração máxima de 7 anos.
-- A duração mínima para o resgate do aporte de capital é de 2 anos (sem possível transferir a terceiros)
+- A duração mínima para o resgate do aporte de capital é de 2 anos (sendo possível transferir a terceiros)
 
