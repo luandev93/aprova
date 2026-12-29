@@ -66,6 +66,8 @@ PROMPT = """Edite o Markdown a seguir para remover a voz do professor e adotar l
 
 Preserve EXATAMENTE todos os marcadores [[questao:...]], tabelas Markdown, tags HTML, títulos, listas, números, alternativas, citações, fórmulas, exemplos e trechos legais. Remova saudações, interjeições, chamadas ao aluno ("você", "vocês", "pessoal", "galera"), imperativos pedagógicos ("veja", "perceba", "vamos"), primeira pessoa ("eu", "nós", "nosso", "nossa", "aqui") quando forem voz do autor, gírias e diálogos com o leitor. Onde houver explicação técnica em primeira pessoa ou diálogo, reescreva-a em terceira pessoa sem perder o conteúdo.
 
+Preserve exemplos, casos práticos, itens de lista e diálogos entre personagens; esses diálogos não são voz do leitor. Se houver fala direta em um exemplo, reescreva-a em terceira pessoa/discurso indireto, mantendo o mesmo item de lista. Não apague nem mescle bullets.
+
 Responda SOMENTE com o Markdown completo do trecho, sem comentários, sem explicações e sem bloco de código.
 
 Mantenha exatamente a quantidade, a repetição, a ordem e a grafia dos números, datas e referências a normas (inclusive zeros à esquerda, como CPC 04 e 01/02/2014). Não omita, não renumere e não substitua referências numéricas por termos genéricos.
