@@ -68,6 +68,8 @@ Preserve EXATAMENTE todos os marcadores [[questao:...]], tabelas Markdown, tags 
 
 Preserve exemplos, casos práticos, itens de lista e diálogos entre personagens; esses diálogos não são voz do leitor. Se houver fala direta em um exemplo, reescreva-a em terceira pessoa/discurso indireto, mantendo o mesmo item de lista. Não apague nem mescle bullets.
 
+Preserve notas de rodapé e citações normativas completas, inclusive números de lei, artigos, incisos e anos (ex.: Lei 4.320/1964, Art. 34). Não as remova nem as substitua por referências abreviadas.
+
 Responda SOMENTE com o Markdown completo do trecho, sem comentários, sem explicações e sem bloco de código.
 
 Mantenha exatamente a quantidade, a repetição, a ordem e a grafia dos números, datas e referências a normas (inclusive zeros à esquerda, como CPC 04 e 01/02/2014). Não omita, não renumere e não substitua referências numéricas por termos genéricos.
