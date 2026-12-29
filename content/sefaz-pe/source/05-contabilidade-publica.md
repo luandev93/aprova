@@ -45794,7 +45794,7 @@ Agora observe os termos grifados em vermelho subscrito. Veja que eles denotam a 
 
 Agora, pergunto? Precisa memorizar essa montanha de exemplos ou entendendo a lógica conseguimos acertar as questões?
 
-É claro que não precisa memorizar p%**@ nenhuma, basta entender a lógica da “parada”!
+É claro que não é necessário memorizar nada; basta entender a lógica da “parada”!
 
 ##### Dividendos
 

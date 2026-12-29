@@ -9958,7 +9958,7 @@ Oito saldo anterior (D/C); movimento (D/C) e Saldos (D/C); saldo atual (D/C)
 
 * saldo anterior pode também ser denominado de “saldo do período anterior” ou “saldo inicial”
 
-** saldo atual pode também ser denominado de “saldo final”
+&#42;&#42; saldo atual pode também ser denominado de “saldo final”
 
 Vamos aproveitar o exemplo visto no tópico anterior da nossa aula e fecharmos o balancete de verificação da empresa “Tchê Bagual”.
 
