@@ -77,7 +77,7 @@ SUBJECTS = {
 }
 
 COLORS = {0x4231A4: "pdf-hl", 0xC00000: "pdf-hl-red"}
-HEADER_RE = re.compile(r"(?m)^## (Aula (?:Extra|\d+) — .+|Questões Recentes .+)$")
+HEADER_RE = re.compile(r"(?m)^## (Aula (?:Extra|\d+(?: II)?) — .+|Questões Recentes .+)$")
 QUESTAO_RE = re.compile(r"\[\[questao:")
 CELL_ARTIFACT_RE = re.compile(r"==[0-9a-fA-F]{6}==")
 TOC_LINE_RE = re.compile(r"(?:\.{5,}|…{3,}|Índice|Sumário)", re.I)
@@ -685,16 +685,24 @@ def _pdf_for_section(folder, section):
         candidates = sorted(folder.glob("**/*Aula Extra*.pdf"))
         return candidates[0] if candidates else None
     if label and label.startswith("Aula "):
-        idx = label.split()[1]
-        exact = sorted(folder.glob(f"**/Aula {idx}.pdf"))
-        if exact:
-            return exact[0]
-        candidates = [
-            p for p in folder.glob("**/*.pdf")
-            if not re.search(r"Aula Extra|\bII\b", p.name, re.I)
-            and (p.stem.startswith(f"Aula {idx}") or any(part == f"Aula {idx}" for part in p.parts))
-        ]
-        return sorted(candidates)[0] if candidates else None
+        match = re.match(r"Aula (\d+)( II)?$", label)
+        if match:
+            idx, second = match.group(1), match.group(2)
+            if second:
+                candidates = [
+                    p for p in folder.glob("**/*.pdf")
+                    if p.stem.casefold().startswith(f"aula {idx} ii".casefold())
+                ]
+                return sorted(candidates)[0] if candidates else None
+            exact = sorted(folder.glob(f"**/Aula {idx}.pdf"))
+            if exact:
+                return exact[0]
+            candidates = [
+                p for p in folder.glob("**/*.pdf")
+                if not re.search(r"Aula Extra|\bII\b", p.name, re.I)
+                and (p.stem.startswith(f"Aula {idx}") or any(part == f"Aula {idx}" for part in p.parts))
+            ]
+            return sorted(candidates)[0] if candidates else None
     # Questões Recentes (sem número de aula no PDF).
     title = section["title"].casefold()
     if "questões recentes" in title:
